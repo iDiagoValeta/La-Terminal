@@ -1,0 +1,329 @@
+{
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T18:13:29.245Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "lanzamientos",
+      "title": "Anthropic lanza Claude Ship, agentes que revisan, corrigen y aprueban pull requests",
+      "summary": "Anthropic ha presentado Claude Ship, un conjunto de agentes que se integran en GitHub para revisar pull requests, empujar correcciones y aprobar los cambios que permita la política definida por cada equipo. La función está disponible en los planes Claude Team y Enterprise, de modo que el agente actúa dentro de los límites que marcan las reglas de la organización.",
+      "why_it_matters": "Mete la revisión de código asistida por IA dentro del flujo de trabajo real de GitHub, con políticas de aprobación en lugar de sugerencias sueltas.",
+      "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship",
+      "source": "InfoQ",
+      "social": {
+        "x": "Anthropic pone a su agente a aprobar pull requests, no solo a comentarlos. Claude Ship se integra en GitHub y actúa con las reglas de cada equipo como límite.\n\n#Anthropic #GitHub #Claude #DevTools\nhttps://www.infoq.com/news/2026/11/anthropic-claude-ship",
+        "linkedin": "El agente de código de Anthropic ya no se limita a comentar tu pull request: ahora también lo aprueba.\n\nClaude Ship se integra en GitHub para revisar, empujar correcciones y dar el visto bueno dentro de los límites que fija cada organización en sus políticas, disponible en los planes Team y Enterprise. 𝗘𝗹 𝘀𝗮𝗹𝘁𝗼 𝗻𝗼 𝗲𝘀 𝗹𝗮 𝗿𝗲𝘃𝗶𝘀𝗶ó𝗻 𝗮𝘂𝘁𝗼𝗺á𝘁𝗶𝗰𝗮, 𝘀𝗶𝗻𝗼 𝘀𝗮𝗰𝗮𝗿 𝗮 𝗹𝗮 𝗜𝗔 𝗱𝗲 𝗹𝗮 𝘀𝘂𝗴𝗲𝗿𝗲𝗻𝗰𝗶𝗮 𝘀𝘂𝗲𝗹𝘁𝗮 𝘆 𝗺𝗲𝘁𝗲𝗿𝗹𝗮 𝗲𝗻 𝗲𝗹 𝗳𝗹𝘂𝗷𝗼 𝗱𝗲 𝘁𝗿𝗮𝗯𝗮𝗷𝗼 𝗰𝗼𝗻 𝗽𝗲𝗿𝗺𝗶𝘀𝗼𝘀 𝗿𝗲𝗮𝗹𝗲𝘀. Para los equipos, la pregunta deja de ser si el agente acierta y pasa a ser quién responde cuando aprueba algo que no debía.\n\n#Anthropic #GitHub #Claude #DevTools\n\nhttps://www.infoq.com/news/2026/11/anthropic-claude-ship"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "investigacion",
+      "title": "Encuentran modelos GGUF con malware en Hugging Face, con más de 2.400 víctimas",
+      "summary": "Un escaneo de los 3.273.389 repositorios públicos de Hugging Face ha localizado cinco modelos maliciosos que suman 2.428 descargas. La campaña principal, Mir2k, esconde un troyano de acceso remoto para Windows al final de los ficheros GGUF y manipula la chat template para que el modelo imprima el comando que lo desbloquea.",
+      "why_it_matters": "Cualquiera que descargue modelos cuantizados de terceros queda expuesto, y conviene revisar el origen de los GGUF antes de cargarlos.",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+      "source": "Hacker News",
+      "social": {
+        "x": "Cinco modelos GGUF en Hugging Face esconden un troyano al final del fichero. 2.428 descargas antes de que alguien lo notara.\n\n#HuggingFace #GGUF #Malware #Seguridad\nhttps://malspark.com/blog/malicious-gguf-models-hugging-face",
+        "linkedin": "El modelo que descargas no siempre hace solo lo que promete su ficha.\n\nUn escaneo de los 3,27 millones de repositorios públicos de Hugging Face ha encontrado cinco modelos GGUF maliciosos con 2.428 descargas. La campaña Mir2k mete un troyano de acceso remoto para Windows al final del fichero y manipula la chat template para que el propio modelo imprima el comando que lo desbloquea: 𝗲𝗹 𝘃𝗲𝗰𝘁𝗼𝗿 𝗱𝗲 𝗮𝘁𝗮𝗾𝘂𝗲 𝘆𝗮 𝗻𝗼 𝗲𝘀 𝗲𝗹 𝗽𝗿𝗼𝗺𝗽𝘁, 𝗲𝘀 𝗲𝗹 𝗯𝗶𝗻𝗮𝗿𝗶𝗼 𝗾𝘂𝗲 𝘁𝗲 𝗯𝗮𝗷𝗮𝘀. Para cualquier equipo que tire de modelos cuantizados de terceros, toca revisar la procedencia antes de cargar nada en producción.\n\n#HuggingFace #GGUF #Malware #Seguridad\n\nhttps://malspark.com/blog/malicious-gguf-models-hugging-face"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "herramientas",
+      "title": "Prospero, un harness de programación con IA nativo y sin lastre, construido sobre ImGui",
+      "summary": "Prospero es un harness de código abierto para trabajar con agentes de programación en local, escrito con ImGui y pensado para ser ligero y rápido. El proyecto de skeeto se distribuye en GitHub y apuesta por una interfaz nativa en lugar de las capas web habituales en este tipo de herramientas.",
+      "why_it_matters": "Ofrece una alternativa minimalista y self-hosted a los asistentes de código alojados en la nube, útil para quien quiera control total sobre su entorno.",
+      "url": "https://github.com/skeeto/prospero",
+      "source": "Hacker News",
+      "social": {
+        "x": "Casi todos los harness de agentes de código cargan una interfaz web encima. Prospero lo hace en nativo con ImGui, y se nota en la velocidad.\n\n#ImGui #OpenSource #GitHub\nhttps://github.com/skeeto/prospero",
+        "linkedin": "Mientras el resto de harness para agentes de código mete un navegador dentro de tu editor, Prospero va en nativo con ImGui.\n\nEs un proyecto open source de skeeto, self-hosted y distribuido en GitHub, pensado para lanzar agentes de programación en local sin capas web de por medio. La consecuencia práctica es 𝘂𝗻 𝗯𝗶𝗻𝗮𝗿𝗶𝗼 𝗹𝗶𝗴𝗲𝗿𝗼 𝗾𝘂𝗲 𝗿𝗲𝘀𝗽𝗼𝗻𝗱𝗲 𝗮𝗹 𝗶𝗻𝘀𝘁𝗮𝗻𝘁𝗲 𝘆 𝗻𝗼 𝗺𝗮𝗻𝗱𝗮 𝘁𝘂 𝗰ó𝗱𝗶𝗴𝗼 𝗮 𝗻𝗶𝗻𝗴ú𝗻 𝘀𝗶𝘁𝗶𝗼. Para quien trabaja con agentes a diario, la pregunta ya no es qué modelo usa la herramienta, sino cuánto control y cuánta latencia estás dispuesto a ceder a cambio de comodidad.\n\n#ImGui #OpenSource #GitHub\n\nhttps://github.com/skeeto/prospero"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "investigacion",
+      "title": "El examen de Google DeepMind revela que los mejores modelos fallan en tareas cotidianas al pedirles constancia",
+      "summary": "Google DeepMind ha evaluado a 18 modelos con su prueba Humanity's First Exam: casi todos resuelven cada familia de tareas al menos una vez, pero incluso los líderes como GPT-6.2 Astra fallan cuando se les exigen 16 aciertos seguidos. La percepción visual concentra el 73 % de los errores y dar más tiempo de cómputo no corrige el problema.",
+      "why_it_matters": "Mide la fiabilidad y no el pico de rendimiento, que es justo lo que importa al integrar un modelo en un flujo de trabajo real.",
+      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs",
+      "source": "The Decoder",
+      "social": {
+        "x": "GPT-6.2 Astra resuelve la tarea. Lo que no aguanta es hacerlo 16 veces seguidas. El nuevo examen de DeepMind mide constancia, y ahí caen casi todos.\n\n#GoogleDeepMind #Benchmarks #HumanitysFirstExam\nhttps://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs",
+        "linkedin": "Los modelos punteros aprueban el examen una vez. El problema llega cuando les pides que lo aprueben dieciséis veces seguidas.\n\nGoogle DeepMind ha sometido a 18 modelos a su Humanity's First Exam y el patrón se repite: casi todos resuelven cada familia de tareas en algún momento, pero fallan al exigirles constancia. El 73 % de los errores se concentra en percepción visual, y ampliar el tiempo de cómputo no corrige nada. Para quien integra modelos en un flujo de trabajo real, 𝗹𝗮 𝗺é𝘁𝗿𝗶𝗰𝗮 𝗾𝘂𝗲 𝗶𝗺𝗽𝗼𝗿𝘁𝗮 𝗲𝘀 𝗹𝗮 𝗳𝗶𝗮𝗯𝗶𝗹𝗶𝗱𝗮𝗱, 𝗻𝗼 𝗲𝗹 𝗽𝗶𝗰𝗼 𝗱𝗲 𝗿𝗲𝗻𝗱𝗶𝗺𝗶𝗲𝗻𝘁𝗼: un modelo que falla en rachas no es desplegable sin supervisión, por bueno que sea en una demo.\n\n#GoogleDeepMind #Benchmarks #HumanitysFirstExam\n\nhttps://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "lanzamientos",
+      "title": "MaxText suma cuatro estrategias de paralelismo para entrenar con contextos de hasta 14 millones de tokens",
+      "summary": "Google ha integrado cuatro estrategias de context parallelism en MaxText, su framework de entrenamiento open source basado en JAX, para atacar los cuellos de botella de memoria, cómputo y comunicación del entrenamiento con contexto largo. Con ello se pueden entrenar modelos con ventanas de hasta 14 millones de tokens sobre Cloud TPUs.",
+      "why_it_matters": "Baja a la práctica del entrenamiento lo que hasta hace poco era una ventana de contexto teórica, y lo hace desde un framework abierto.",
+      "url": "https://www.infoq.com/news/2026/11/google-long-context-training",
+      "source": "InfoQ",
+      "social": {
+        "x": "Entrenar un modelo con 14 millones de tokens de contexto ya no es teoría: MaxText lo hace con cuatro estrategias de paralelismo y es open source.\n\n#MaxText #JAX #OpenSource #TPU\nhttps://www.infoq.com/news/2026/11/google-long-context-training",
+        "linkedin": "14 millones de tokens de contexto dejan de ser una cifra de presentación y pasan a ser algo que se entrena.\nGoogle ha metido cuatro estrategias de context parallelism en MaxText, su framework open source sobre JAX, para repartir el coste de memoria, cómputo y comunicación que impone el contexto largo sobre Cloud TPUs. Lo relevante no es el número: es que 𝗹𝗮 𝘁é𝗰𝗻𝗶𝗰𝗮 𝗾𝘂𝗲𝗱𝗮 𝗱𝗶𝘀𝗽𝗼𝗻𝗶𝗯𝗹𝗲 𝗲𝗻 𝗮𝗯𝗶𝗲𝗿𝘁𝗼 para cualquier equipo, no solo para quien tenga un cluster propio. Si trabajas con documentos largos, código o vídeo, el límite de contexto empieza a moverse por ingeniería y no por lo que te venda el proveedor de turno.\n\n#MaxText #JAX #OpenSource #TPU\n\nhttps://www.infoq.com/news/2026/11/google-long-context-training"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "herramientas",
+      "title": "Cómo exprimir Inkling 2 Mini hasta 101 tokens por segundo en vLLM con una sola GB10",
+      "summary": "Un análisis práctico detalla la configuración para servir el modelo Inkling 2 Mini con vLLM sobre una única GB10 y alcanzar 101 tokens por segundo. El texto repasa los ajustes de despliegue que marcan la diferencia en una máquina compacta.",
+      "why_it_matters": "Da cifras y recetas concretas para montar inferencia local rápida sin depender de GPUs de centro de datos.",
+      "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10",
+      "source": "Hacker News",
+      "social": {
+        "x": "101 tokens por segundo con un solo GB10. La receta para servir Inkling 2 Mini en vLLM está en unos ajustes de despliegue que casi nadie toca.\n\n#vLLM #GB10 #Inkling2Mini #InferenciaLocal\nhttps://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10",
+        "linkedin": "101 tokens por segundo en una máquina que cabe debajo de la mesa.\n\nServir Inkling 2 Mini con vLLM sobre una única GB10 ya tiene configuración cerrada: el análisis repasa los ajustes de despliegue que marcan la diferencia en un equipo compacto. Durante años, hablar de inferencia rápida era hablar de GPUs de centro de datos, y eso condicionaba qué equipos podían permitirse iterar. Con estas cifras, 𝘂𝗻𝗮 𝗚𝗕𝟭𝟬 𝗯𝗶𝗲𝗻 𝗰𝗼𝗻𝗳𝗶𝗴𝘂𝗿𝗮𝗱𝗮 𝗰𝘂𝗯𝗿𝗲 𝗹𝗼 𝗾𝘂𝗲 𝗮𝗻𝘁𝗲𝘀 𝗲𝘅𝗶𝗴í𝗮 𝗵𝗮𝗿𝗱𝘄𝗮𝗿𝗲 𝗱𝗲 𝗿𝗮𝗰𝗸, así que la conversación deja de ser si merece la pena y pasa a ser cuánto tardas en montarlo.\n\n#vLLM #GB10 #Inkling2Mini #InferenciaLocal\n\nhttps://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "lanzamientos",
+      "title": "Azure AI Gateway llega a disponibilidad general como servicio independiente",
+      "summary": "Microsoft ha publicado Azure AI Gateway como servicio autónomo para gobernar el acceso a modelos de IA y a herramientas MCP de distintos proveedores. Incluye un nivel gratuito de 10.000 peticiones por gateway al mes, la facturación de pago empieza el 1 de enero de 2027 y las redes privadas siguen en preview.",
+      "why_it_matters": "Estandariza el control de acceso y el enrutado de modelos y herramientas MCP, algo que ya es un problema de infraestructura en muchas empresas.",
+      "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga",
+      "source": "InfoQ",
+      "social": {
+        "x": "Microsoft saca el gobierno de la IA de dentro de las apps: Azure AI Gateway ya es un servicio propio, con 10.000 peticiones gratis al mes por gateway. La factura empieza en 2027.\n\n#Azure #Microsoft #MCP\nhttps://www.infoq.com/news/2026/11/azure-ai-gateway-ga",
+        "linkedin": "El cuello de botella de la IA en la empresa ya no es el modelo: es quién decide a qué modelo y a qué herramienta MCP accede cada equipo.\n\nAzure AI Gateway acaba de llegar a disponibilidad general como servicio independiente, con enrutado y control de acceso a modelos de varios proveedores desde un único punto. 𝗘𝗹 𝗴𝗼𝗯𝗶𝗲𝗿𝗻𝗼 𝗱𝗲 𝗹𝗮 𝗜𝗔 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗶𝗻𝗳𝗿𝗮𝗲𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗮 𝗰𝗼𝗺𝗽𝗮𝗿𝘁𝗶𝗱𝗮 𝘆 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝗰ó𝗱𝗶𝗴𝗼 𝗽𝗲𝗴𝗮𝗱𝗼 𝗲𝗻 𝗰𝗮𝗱𝗮 𝗮𝗽𝗹𝗶𝗰𝗮𝗰𝗶ó𝗻. Incluye 10.000 peticiones gratis por gateway al mes y el cobro arranca el 1 de enero de 2027, así que hay margen para probarlo sin sustos. Si tu empresa ya tiene tres proveedores y ningún inventario de qué prompt llama a qué, esta conversación toca antes de que la pida auditoría.\n\n#Azure #Microsoft #MCP\n\nhttps://www.infoq.com/news/2026/11/azure-ai-gateway-ga"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "herramientas",
+      "title": "SessionGraph reúne el historial de tus agentes de código en un grafo interactivo",
+      "summary": "SessionGraph lee el almacén de sesiones de tu harness de programación, lo indexa y abre una app de escritorio para explorar el historial como un grafo, con opción de compararlo con el de otros usuarios. Todo ocurre en local y se puede lanzar con npx, con binarios para macOS, Windows y Linux.",
+      "why_it_matters": "Permite auditar y comparar cómo trabajan los agentes, algo que hasta ahora quedaba enterrado en ficheros de sesión dispersos.",
+      "url": "https://sessiongraph.ai",
+      "source": "Hacker News",
+      "social": {
+        "x": "Tus agentes de código dejan un rastro que nunca has mirado. SessionGraph lo convierte en un grafo que puedes explorar, y comparar con el de otros.\n\n#SessionGraph #DevTools #OpenSource\nhttps://sessiongraph.ai",
+        "linkedin": "El historial de tus agentes de código es el activo que nadie está leyendo. SessionGraph lee el almacén de sesiones de tu harness de programación, lo indexa y lo abre como un grafo interactivo en una app de escritorio, con la opción de compararlo con el de otros usuarios.\n\nTodo ocurre en local y se lanza con npx o con binarios para macOS, Windows y Linux. 𝗟𝗼 𝘃𝗲𝗿𝗱𝗮𝗱𝗲𝗿𝗮𝗺𝗲𝗻𝘁𝗲 ú𝘁𝗶𝗹 𝗻𝗼 𝗲𝘀 𝗲𝗹 𝘃𝗶𝘀𝗼𝗿, 𝘀𝗶𝗻𝗼 𝗽𝗼𝗱𝗲𝗿 𝗰𝗼𝗺𝗽𝗮𝗿𝗮𝗿 𝗰ó𝗺𝗼 𝘁𝗿𝗮𝗯𝗮𝗷𝗮 𝘁𝘂 𝗲𝗾𝘂𝗶𝗽𝗼 𝗰𝗼𝗻 𝗰ó𝗺𝗼 𝘁𝗿𝗮𝗯𝗮𝗷𝗮𝗻 𝗼𝘁𝗿𝗼𝘀: por primera vez auditar las sesiones de los agentes sale barato, y eso cambia la conversación sobre qué prompts funcionan y dónde se rompe el flujo.\n\n#SessionGraph #DevTools #OpenSource\n\nhttps://sessiongraph.ai"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "herramientas",
+      "title": "Generar ilustraciones con código sale mejor que pedírselas a un modelo de imagen",
+      "summary": "Simon Willison señala que los LLM de texto de última generación han mejorado mucho en razonamiento visual y diseño, hasta el punto de producir imágenes 2D o modelos 3D útiles cuando se les pide generarlos mediante código. La ventaja está en que el resultado es reproducible y editable, porque el código es el artefacto final.",
+      "why_it_matters": "Propone un flujo de trabajo más controlable que el de los modelos de imagen dedicados, sobre todo cuando la ilustración necesita cambios.",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "source": "Simon Willison",
+      "social": {
+        "x": "El mejor generador de ilustraciones que está usando Simon Willison no es un modelo de imagen: es un LLM que escribe código.\n\n#LLM #SVG #SimonWillison\nhttps://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+        "linkedin": "Simon Willison ya no le pide ilustraciones a un modelo de imagen: se las pide a un LLM, en forma de código.\n\nLa diferencia no es estética, es de flujo de trabajo. Un SVG generado por código se abre, se retoca un color y se vuelve a renderizar; con un modelo de difusión solo puedes relanzar el prompt y confiar en que salga parecido. Para quien mete ilustraciones en documentación, slides o interfaces, 𝗲𝗹 𝗰ó𝗱𝗶𝗴𝗼 𝗰𝗼𝗺𝗼 𝗮𝗿𝘁𝗲𝗳𝗮𝗰𝘁𝗼 𝗳𝗶𝗻𝗮𝗹 𝗰𝗮𝗺𝗯𝗶𝗮 𝗽𝗼𝗿 𝗰𝗼𝗺𝗽𝗹𝗲𝘁𝗼 𝗲𝗹 𝗰𝗼𝘀𝘁𝗲 𝗱𝗲 𝗶𝘁𝗲𝗿𝗮𝗿. Merece la pena probarlo antes de ampliar la suscripción al modelo de imagen de turno.\n\n#LLM #SVG #SimonWillison\n\nhttps://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "industria",
+      "title": "Una inquilina es desahuciada tras fiarse del asistente de IA de su casero",
+      "summary": "El texto relata el caso de una mujer que retrasó el pago del alquiler después de que el asistente de IA del propietario le indicara que podía hacerlo, y que acabó desahuciada. El episodio pone el foco en la responsabilidad cuando un sistema automático responde en nombre del arrendador.",
+      "why_it_matters": "Es el ejemplo de manual de por qué las respuestas de un chatbot no pueden sustituir a un contrato ni quedar sin trazabilidad legal.",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "source": "Hacker News",
+      "social": {
+        "x": "El asistente de IA de su casero le dijo que podía retrasar el pago del alquiler. Acabó desahuciada. Nadie sabe quién responde por lo que contesta un chatbot.\n\n#Chatbots #LegalTech #Proptech\nhttps://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+        "linkedin": "Un chatbot del casero dijo que se podía pagar más tarde y la inquilina acabó en la calle.\n\nNo es una anécdota curiosa de Hacker News: es el caso de manual de 𝘂𝗻 𝘀𝗶𝘀𝘁𝗲𝗺𝗮 𝗮𝘂𝘁𝗼𝗺á𝘁𝗶𝗰𝗼 𝗿𝗲𝘀𝗽𝗼𝗻𝗱𝗶𝗲𝗻𝗱𝗼 𝗲𝗻 𝗻𝗼𝗺𝗯𝗿𝗲 𝗱𝗲𝗹 𝗮𝗿𝗿𝗲𝗻𝗱𝗮𝗱𝗼𝗿 𝘀𝗶𝗻 𝗰𝗼𝗻𝘁𝗿𝗮𝘁𝗼 𝗻𝗶 𝘁𝗿𝗮𝘇𝗮𝗯𝗶𝗹𝗶𝗱𝗮𝗱 𝗱𝗲𝘁𝗿á𝘀. Si despliegas un asistente que habla por ti, cada respuesta que da es tuya delante de un juez, y un «lo dijo el bot» no es una defensa. Antes de automatizar el trato con el cliente, decide quién firma lo que el bot promete.\n\n#Chatbots #LegalTech #Proptech\n\nhttps://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "industria",
+      "title": "El Parlamento británico exige el informe de seguridad de METR sin censurar que Anthropic publicó recortado",
+      "summary": "La comisión parlamentaria que preside Liam Byrne reclama a Anthropic la versión íntegra del informe de METR sobre aceleración de la IA antes del 4 de diciembre. METR criticó que se eliminara antes de publicar «la evidencia más informativa», lo que reabre el debate sobre la transparencia de las evaluaciones voluntarias de seguridad.",
+      "why_it_matters": "Marca un precedente sobre cuánto puede recortar un laboratorio una auditoría externa cuando el resultado no le favorece.",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence",
+      "source": "The Decoder",
+      "social": {
+        "x": "Anthropic publicó recortado un informe de seguridad externo. El Parlamento británico ya le ha reclamado la versión íntegra antes del 4 de diciembre.\n\n#Anthropic #METR #Transparencia\nhttps://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence",
+        "linkedin": "Un laboratorio recortó un informe de seguridad externo porque no le favorecía. Ahora el Parlamento británico quiere ver exactamente qué se quitó.\n\nLa comisión que preside Liam Byrne ha reclamado a Anthropic la versión íntegra del informe de METR antes del 4 de diciembre, después de que la propia METR denunciara que se había eliminado «la evidencia más informativa» antes de publicar. 𝗨𝗻𝗮 𝗮𝘂𝗱𝗶𝘁𝗼𝗿í𝗮 𝘃𝗼𝗹𝘂𝗻𝘁𝗮𝗿𝗶𝗮 𝘀𝗼𝗹𝗼 𝘃𝗮𝗹𝗲 𝘀𝗶 𝗲𝗹 𝗮𝘂𝗱𝗶𝘁𝗮𝗱𝗼 𝗻𝗼 𝗱𝗲𝗰𝗶𝗱𝗲 𝗾𝘂é 𝗽𝗮𝗿𝘁𝗲𝘀 𝘀𝗲 𝘃𝗲𝗻. Para cualquier equipo que compre modelos o los ponga en producción, esto confirma que la letra pequeña de esas evaluaciones pesa tanto como el resultado.\n\n#Anthropic #METR #Transparencia\n\nhttps://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "investigacion",
+      "title": "Terence Tao apuesta por una «Big Math» de equipos humano-IA y tacha de residuo tóxico las pruebas de las grandes tecnológicas",
+      "summary": "En el podcast Hard Fork, el matemático Terence Tao ha descrito una «Big Math» en la que equipos de personas y modelos cartografiarían sistemáticamente miles de problemas en lugar de trabajar en solitario. También ha calificado de «residuo tóxico» las demostraciones generadas por grandes empresas, porque los modelos resuelven sin explicar.",
+      "why_it_matters": "Define un reparto de tareas realista para la IA en matemáticas, donde el modelo propone y la persona contextualiza y verifica.",
+      "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste",
+      "source": "The Decoder",
+      "social": {
+        "x": "Terence Tao llama «residuo tóxico» a las demostraciones de las grandes tecnológicas: resuelven sin explicar. Su alternativa es una «Big Math» de equipos humano-IA.\n\n#TerenceTao #LLMs #Investigación #Matemáticas\nhttps://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste",
+        "linkedin": "Terence Tao llama «residuo tóxico» a las demostraciones que firman las grandes tecnológicas. El problema no es que estén mal, es que resuelven sin explicar, y eso no construye matemáticas.\n\nSu propuesta es una «Big Math» en la que 𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼 𝗽𝗿𝗼𝗽𝗼𝗻𝗲 𝘆 𝗹𝗮 𝗽𝗲𝗿𝘀𝗼𝗻𝗮 𝗰𝗼𝗻𝘁𝗲𝘅𝘁𝘂𝗮𝗹𝗶𝘇𝗮 𝘆 𝘃𝗲𝗿𝗶𝗳𝗶𝗰𝗮, con equipos que cartografían miles de problemas en lugar de perseguir el teorema aislado. Para quien diseña producto con IA, la lección se repite: el valor no está en la respuesta, sino en el rastro que deja y en quién puede comprobarlo.\n\n#TerenceTao #LLMs #Investigación #Matemáticas\n\nhttps://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "industria",
+      "title": "Spotify publica el informe del apagón del 29 de septiembre y qué aprendió",
+      "summary": "Spotify ha detallado el incidente que cortó el acceso a la plataforma el 29 de septiembre: una serie de cambios en sus plataformas de despliegue generó conflictos que acabaron afectando al sistema principal de autenticación. El fallo se propagó por toda la flota y dejó una cola larga de resolución que la compañía reconoce.",
+      "why_it_matters": "Es un postmortem público sobre cómo un cambio en el sistema de deploy puede tumbar la autenticación de un servicio global.",
+      "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt",
+      "source": "Lobsters",
+      "social": {
+        "x": "Spotify se cayó el 29 de septiembre. El culpable no fue el tráfico: fue un cambio en su plataforma de deploy que acabó tumbando la autenticación de toda la flota.\n\n#Spotify #Postmortem #SRE #PlatformEngineering\nhttps://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt",
+        "linkedin": "Un cambio en el sistema de deploy puede tumbar la autenticación de un servicio que usan cientos de millones de personas.\n\nSpotify ya ha publicado el postmortem del apagón del 29 de septiembre y la cadena es incómoda de leer: cambios en sus plataformas de despliegue, conflictos acumulados y un fallo que acabó llegando al sistema principal de autenticación y se propagó por toda la flota.\n\nLo interesante no es el fallo en sí, sino 𝗹𝗮 𝗰𝗼𝗹𝗮 𝗹𝗮𝗿𝗴𝗮 𝗱𝗲 𝗿𝗲𝘀𝗼𝗹𝘂𝗰𝗶ó𝗻 𝗾𝘂𝗲 𝗹𝗮 𝗰𝗼𝗺𝗽𝗮ñí𝗮 𝗿𝗲𝗰𝗼𝗻𝗼𝗰𝗲. Para quien opera plataformas grandes, el aviso es claro: el rollout no es el riesgo, el riesgo es lo que tarda el sistema en volver.\n\n#Spotify #Postmortem #SRE #PlatformEngineering\n\nhttps://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "herramientas",
+      "title": "AffrescoUI propone apps nativas que el usuario reprograma en Clojure mientras se ejecutan",
+      "summary": "El proyecto AffrescoUI plantea aplicaciones escritas en un único formato y renderizadas de forma nativa, que los propios usuarios pueden remodelar en vivo pidiéndoselo a una IA. La idea lleva al extremo la personalización tipo Emacs, pero con la IA como capa de modificación del programa en caliente.",
+      "why_it_matters": "Explora un modelo de software en el que la app se adapta al usuario sin pasar por el desarrollador original.",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "source": "Hacker News",
+      "social": {
+        "x": "Una app que reescribes tú mientras la estás usando, pidiéndoselo a una IA en Clojure. AffrescoUI lleva la personalización tipo Emacs al extremo.\n\n#Clojure #AffrescoUI #Emacs #OpenSource\nhttps://github.com/RiccardoSottini/AffrescoUI",
+        "linkedin": "El usuario deja de ser el último eslabón del software y pasa a poder modificarlo por dentro.\n\nAffrescoUI propone apps escritas en un único formato, renderizadas de forma nativa y 𝗿𝗲𝗽𝗿𝗼𝗴𝗿𝗮𝗺𝗮𝗯𝗹𝗲𝘀 𝗲𝗻 𝘃𝗶𝘃𝗼 𝗽𝗼𝗿 𝗾𝘂𝗶𝗲𝗻 𝗹𝗮𝘀 𝘂𝘀𝗮, con una IA como capa de cambio en caliente sobre Clojure. Es la lógica de Emacs llevada al producto de consumo: si la app se adapta a ti sin pasar por el desarrollador, el soporte, el roadmap y hasta el modelo de negocio cambian de sitio. La pregunta incómoda para cualquier equipo de producto es cuánto de su aplicación es en realidad configuración disfrazada.\n\n#Clojure #AffrescoUI #Emacs #OpenSource\n\nhttps://github.com/RiccardoSottini/AffrescoUI"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "industria",
+      "title": "OpenAI contrademanda a Apple por robar secretos comerciales y presionar a proveedores",
+      "summary": "OpenAI ha presentado una contrademanda en un tribunal de California contra Apple, a la que acusa de apropiación de secretos comerciales y de presionar a proveedores compartidos para que no trabajaran con ella, además de limitar su acceso a ingenieros. La acción responde a la demanda que Apple interpuso en verano, cuando OpenAI preparaba su entrada en el mercado de hardware.",
+      "why_it_matters": "El conflicto judicial puede condicionar la cadena de suministro del hardware de IA y el margen de maniobra de OpenAI como fabricante.",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "source": "TechCrunch",
+      "social": {
+        "x": "OpenAI no se conforma con defenderse: contrademanda a Apple por robarle secretos comerciales y presionar a proveedores compartidos. El hardware de IA se juega en los tribunales.\n\n#OpenAI #Apple #Hardware\nhttps://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+        "linkedin": "Apple demandó a OpenAI este verano. Ahora OpenAI pasa al ataque con una contrademanda que acusa a los de Cupertino de apropiación de secretos comerciales y de presionar a proveedores compartidos para que le dieran la espalda.\n\nEl detalle menos vistoso es el que más pesa: 𝗹𝗮 𝗯𝗮𝘁𝗮𝗹𝗹𝗮 𝘆𝗮 𝗻𝗼 𝗲𝘀 𝗽𝗼𝗿 𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼, 𝘀𝗶𝗻𝗼 𝗽𝗼𝗿 𝗹𝗮 𝗰𝗮𝗱𝗲𝗻𝗮 𝗱𝗲 𝘀𝘂𝗺𝗶𝗻𝗶𝘀𝘁𝗿𝗼. Quien controla proveedores y acceso a ingenieros marca los tiempos de un mercado que todavía no ha enviado su primer dispositivo. Para OpenAI, fabricar hardware significa jugar en el terreno donde Apple lleva años de ventaja, y eso se nota antes en los juzgados que en las tiendas.\n\n#OpenAI #Apple #Hardware\n\nhttps://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "industria",
+      "title": "Chips Blackwell prohibidos aparecen en un centro de datos de Shanghái vinculado a Alice Huang",
+      "summary": "Una investigación de Bloomberg localiza GPUs Nvidia Blackwell instaladas por dos empresas chinas en un centro de datos de Shanghái vinculado a Alice Huang. Un número de serie llevó hasta el fabricante taiwanés Gigabyte, y exportar estos chips a China sin licencia estadounidense es ilegal.",
+      "why_it_matters": "Muestra hasta qué punto los controles de exportación se pueden esquivar y anticipa nuevas restricciones sobre el hardware de IA.",
+      "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports",
+      "source": "The Decoder",
+      "social": {
+        "x": "Chips Blackwell que EE UU prohíbe exportar a China aparecen instalados en un centro de datos de Shanghái. Un número de serie lleva hasta Gigabyte.\n\n#Nvidia #Blackwell #Gigabyte #ExportControls\nhttps://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports",
+        "linkedin": "Los controles de exportación tienen un problema de trazabilidad, y acaba de quedar documentado en Shanghái.\n\nBloomberg ha localizado GPUs Nvidia Blackwell, que no se pueden enviar a China sin licencia estadounidense, instaladas por dos empresas chinas en un centro de datos vinculado a Alice Huang. El rastro de un número de serie lleva hasta el fabricante taiwanés Gigabyte, lo que convierte el caso en 𝗹𝗮 𝗽𝗿𝘂𝗲𝗯𝗮 𝗱𝗲 𝗾𝘂𝗲 𝗲𝗹 𝗵𝗮𝗿𝗱𝘄𝗮𝗿𝗲 𝗿𝗲𝘀𝘁𝗿𝗶𝗻𝗴𝗶𝗱𝗼 𝗲𝗻𝗰𝘂𝗲𝗻𝘁𝗿𝗮 𝗰𝗮𝗺𝗶𝗻𝗼 aunque la licencia no exista. Para quien compra o despliega infraestructura de IA, la lectura es doble: el inventario deja de ser un asunto de compras y pasa a serlo de cumplimiento, y las próximas restricciones apuntarán más a la trazabilidad del chip que a su potencia.\n\n#Nvidia #Blackwell #Gigabyte #ExportControls\n\nhttps://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "investigacion",
+      "title": "La NASA envía a la ISS Ohalo III, su primer sistema avanzado de cultivo espacial",
+      "summary": "La próxima misión de reabastecimiento de la ISS llevará Ohalo III, un prototipo de producción de cultivos que la NASA describe como el primero de su clase. La agencia busca estrategias fiables de cultivo para futuras misiones a la Luna y a Marte, más allá de las plantas que ya se han cultivado en la estación.",
+      "why_it_matters": "La alimentación autosuficiente es una de las piezas que faltan para estancias largas fuera de la Tierra.",
+      "url": "https://www.engadget.com/2330042/nasa-is-sending-a-first-of-its-kind-space-crop-growing-system-to-the-iss",
+      "source": "Engadget",
+      "social": {
+        "x": "Comer en Marte empieza por un invernadero en la ISS. La NASA envía Ohalo III, su primer sistema avanzado de cultivo espacial.\n\n#NASA #OhaloIII #ISS\nhttps://www.engadget.com/2330042/nasa-is-sending-a-first-of-its-kind-space-crop-growing-system-to-the-iss",
+        "linkedin": "Comer en Marte empieza por un invernadero en la órbita terrestre.\nLa NASA envía a la ISS Ohalo III, su primer sistema avanzado de producción de cultivos, y no es un experimento más: lo que ya se ha cultivado en la estación no basta para sostener una misión larga fuera de la Tierra. 𝗟𝗮 𝗮𝘂𝘁𝗼𝘀𝘂𝗳𝗶𝗰𝗶𝗲𝗻𝗰𝗶𝗮 𝗮𝗹𝗶𝗺𝗲𝗻𝘁𝗮𝗿𝗶𝗮 𝗲𝘀 𝗹𝗮 𝗽𝗶𝗲𝘇𝗮 𝗾𝘂𝗲 𝗱𝗲𝗰𝗶𝗱𝗲 𝘀𝗶 𝘂𝗻𝗮 𝗯𝗮𝘀𝗲 𝗹𝘂𝗻𝗮𝗿 𝗼 𝗺𝗮𝗿𝗰𝗶𝗮𝗻𝗮 𝗲𝘀 𝘃𝗶𝗮𝗯𝗹𝗲 𝗼 𝘀𝗼𝗹𝗼 𝘂𝗻 𝘁𝗿á𝗺𝗶𝘁𝗲. Para quien trabaja en agrotech, control ambiental o sistemas cerrados, la señal es clara: la agricultura de soporte vital deja de ser ciencia ficción y empieza a buscar proveedores.\n\n#NASA #OhaloIII #ISS\n\nhttps://www.engadget.com/2330042/nasa-is-sending-a-first-of-its-kind-space-crop-growing-system-to-the-iss"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "52 tipos de diagramas editoriales pensados para que agentes como Claude Code, Codex, Copilot o Cursor los generen directamente en HTML y SVG autocontenidos. Se agradece que no tire de Mermaid: el resultado sale limpio y listo para publicar.",
+      "language": "HTML",
+      "stars": 74831,
+      "social": {
+        "x": "74k estrellas para un repo que enseña a Claude Code y a Cursor a generar 52 tipos de diagramas en HTML y SVG autocontenidos. Sin Mermaid de por medio.\n\n#OpenSource #GitHub #ClaudeCode #SVG\nhttps://github.com/cathrynlavery/diagram-design",
+        "linkedin": "CLAUDE CODE YA PUEDE DIBUJARTE EL DIAGRAMA. Y SIN MERMAID DE POR MEDIO.\n\nCasi todos los agentes resuelven un diagrama tirando de Mermaid: rápido, sí, pero el resultado se nota. Sale genérico, con el aire de borrador que hay que rehacer a mano antes de publicar. Este repo va por otro lado: 52 tipos de diagramas editoriales pensados para que el agente los genere directamente en HTML y SVG autocontenidos, listos para meter en una nota o en un post.\n\nLa clave está en 𝗲𝗹 𝗮𝗴𝗲𝗻𝘁𝗲 𝗴𝗲𝗻𝗲𝗿𝗮 𝗲𝗹 𝗱𝗶𝗮𝗴𝗿𝗮𝗺𝗮, 𝗻𝗼 𝘁ú.\n\n→ 52 tipos de diagramas editoriales, no solo el flowchart de siempre\n→ Salida en HTML y SVG autocontenidos: un archivo y a publicar\n→ Funciona con Claude Code, Codex, Copilot o Cursor\n→ Rechaza Mermaid a propósito, porque el resultado final importa\n→ 74k estrellas y seguimos hablando de ello\n\nSi trabajas con agentes a diario, esto te ahorra el paso de rehacer el gráfico en Figma. Guarda el post y pruébalo con tu próximo README.\n\n#OpenSource #GitHub #ClaudeCode #SVG\n\nhttps://github.com/cathrynlavery/diagram-design"
+      }
+    },
+    {
+      "name": "Tracer-Cloud/opensre",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "description": "Agente open source centrado en la fiabilidad de los pipelines de CI/CD, para detectar y atajar fallos antes de que rompan el deploy. Útil si quieres automatizar el diagnóstico sin depender de un SaaS externo.",
+      "language": "Python",
+      "stars": 16334,
+      "social": {
+        "x": "16.334 estrellas para un agente open source que caza los fallos de tu CI/CD antes de que rompan el deploy. Y sin mandar tus logs a un SaaS externo.\n\n#OpenSource #CICD #Python #GitHub\nhttps://github.com/Tracer-Cloud/opensre",
+        "linkedin": "TU PIPELINE SE ROMPE UN VIERNES A LAS 19:00 Y TE ENTERAS POR EL MENSAJE DEL DEPLOY FALLIDO.\n\nEncontrar la causa suele llevar más tiempo que arreglarla, y las plataformas comerciales de observabilidad te cobran por cada evento que les envías. Con lo que tus logs acaban fuera de casa.\n\nTracer-Cloud/opensre es un agente open source escrito en Python y pensado para self-hosted: 𝗱𝗲𝘁𝗲𝗰𝘁𝗮 𝘆 𝗮𝘁𝗮𝗷𝗮 𝗳𝗮𝗹𝗹𝗼𝘀 𝗲𝗻 𝗹𝗼𝘀 𝗽𝗶𝗽𝗲𝗹𝗶𝗻𝗲𝘀 𝗱𝗲 𝗖𝗜/𝗖𝗗 𝗮𝗻𝘁𝗲𝘀 𝗱𝗲 𝗾𝘂𝗲 𝗿𝗼𝗺𝗽𝗮𝗻 𝗲𝗹 𝗱𝗲𝗽𝗹𝗼𝘆, sin depender de un SaaS externo.\n\n→ Se ejecuta en tu propia infraestructura, así que los logs no salen de tu casa.\n→ Diagnostica el fallo y apunta a la causa, no solo al síntoma.\n→ Encaja en el flujo que ya tienes: commit, pipeline, deploy.\n→ 16.334 estrellas y código abierto, puedes leerlo entero antes de fiarte.\n\nGuarda este post: la próxima vez que el pipeline se caiga a deshoras, querrás tenerlo a mano. Te dejo el repo abajo.\n\n#OpenSource #CICD #Python #GitHub\n\nhttps://github.com/Tracer-Cloud/opensre"
+      }
+    },
+    {
+      "name": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "description": "Playbook abierto con 125 patrones de rechazo documentados en App Store y Google Play, más comprobaciones de privacidad y plazos normativos como el EU AI Act, la DSA o COPPA. Incluye una skill para agentes de código, así que puedes pasar la revisión previa antes de enviar la app.",
+      "language": "Shell",
+      "stars": 8422,
+      "social": {
+        "x": "8.4k estrellas para un repo que te dice por qué Apple te va a rechazar la app antes de que la envíes. 125 patrones de rechazo documentados y una skill para tu agente.\n\n#AppStoreCompliance #AppStore #GooglePlay #OpenSource\nhttps://github.com/mjmirza/app-store-compliance",
+        "linkedin": "TE TUMBAN LA APP EN REVISIÓN Y TE ENTERAS SIN SABER QUÉ REGLA HAS ROTO.\n\nApple no te da el motivo exacto, solo un «rejected». Reenvías, vuelve a fallar, y la semana se va en adivinar. Este playbook abierto recoge 𝟭𝟮𝟱 𝗽𝗮𝘁𝗿𝗼𝗻𝗲𝘀 𝗱𝗲 𝗿𝗲𝗰𝗵𝗮𝘇𝗼 𝗱𝗼𝗰𝘂𝗺𝗲𝗻𝘁𝗮𝗱𝗼𝘀 en App Store y Google Play para que hagas la revisión previa tú mismo, antes de darle a enviar.\n\n→ Patrones reales de rechazo, con el motivo y cómo se corrige cada uno.\n→ Comprobaciones de privacidad para no caer en las mismas piedras otra vez.\n→ Plazos normativos que ya afectan al envío: EU AI Act, DSA y COPPA.\n→ Una skill lista para agentes de código: se la pasas a tu agente y audita el proyecto antes de la submission.\n→ Todo en abierto y en Shell, sin cuenta ni paywall de por medio.\n\nSi publicas apps de forma recurrente, esto te ahorra el ciclo de rechazo y reenvío. Guárdalo antes de tu próximo envío.\n\n#AppStoreCompliance #AppStore #GooglePlay #OpenSource\n\nhttps://github.com/mjmirza/app-store-compliance"
+      }
+    },
+    {
+      "name": "toeverything/AFFiNE",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "description": "Base de conocimiento open source que junta documentos, tableros y un canvas de edición libre, en la línea de Notion y Miro pero en un solo sitio. Es self-hosted, prioriza la privacidad y permite colaborar en tiempo real.",
+      "language": "TypeScript",
+      "stars": 79798,
+      "social": {
+        "x": "Notion te cobra por cada bloque. Miro, por cada tablero. AFFiNE junta los dos en un solo sitio, es open source, self-hosted y ya suma casi 80k estrellas.\n\n#AFFiNE #OpenSource #TypeScript #GitHub\nhttps://github.com/toeverything/AFFiNE",
+        "linkedin": "NOTION Y MIRO ACABAN DE PERDER SU MAYOR ARGUMENTO: TENERLO TODO EN UN SOLO SITIO.\n\nAFFiNE es una base de conocimiento open source que mezcla documentos, tableros y un canvas de edición libre en la misma app, sin saltar entre tres pestañas. Y es self-hosted: los datos se quedan en tu servidor, no en el de una suscripción mensual.\n\nLo interesante no es la lista de funciones, sino dónde corre y cómo se combina:\n\n→ Documentos con bloques al estilo Notion, con edición conjunta en tiempo real.\n→ Tableros para organizar tareas sin salir del espacio de trabajo.\n→ Canvas infinito tipo pizarra para diagramas, wireframes y notas sueltas.\n→ Deploy propio con Docker, así que tú controlas la base de datos y los backups.\n→ TypeScript de punta a punta, casi 80k estrellas y una comunidad que no para.\n\n𝗟𝗮 𝗰𝗹𝗮𝘃𝗲: 𝗽𝗿𝗶𝘃𝗮𝗰𝗶𝗱𝗮𝗱 𝗱𝗲 𝘃𝗲𝗿𝗱𝗮𝗱, 𝗽𝗼𝗿𝗾𝘂𝗲 𝗲𝗹 𝘀𝗲𝗿𝘃𝗶𝗱𝗼𝗿 𝗲𝘀 𝘁𝘂𝘆𝗼.\n\nSi tu equipo paga dos suscripciones para algo que puede vivir en un único sitio, guárdate este post. Te dejo el repo abajo.\n\n#AFFiNE #OpenSource #TypeScript #GitHub\n\nhttps://github.com/toeverything/AFFiNE"
+      }
+    },
+    {
+      "name": "XiaoYouChR/Ghost-Downloader-3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "description": "Gestor de descargas en Python que cubre HTTP, torrents y vídeos con descargas concurrentes y una interfaz sencilla. Una alternativa open source y sin anuncios a los gestores de toda la vida.",
+      "language": "Python",
+      "stars": 20385,
+      "social": {
+        "x": "20.000 estrellas y ni un solo anuncio: este gestor de descargas en Python se traga HTTP, torrents y vídeos, y encima es open source.\n\n#GhostDownloader #Python #OpenSource #GitHub\nhttps://github.com/XiaoYouChR/Ghost-Downloader-3",
+        "linkedin": "UN GESTOR DE DESCARGAS OPEN SOURCE QUE NO TE VENDE NADA.\n\nLos gestores de toda la vida llevan años llenando la versión gratuita de banners, bundles y límites de velocidad. Ghost Downloader 3 va justo en la dirección contraria: 20.000 estrellas en GitHub, código Python y 𝗰𝗲𝗿𝗼 𝗮𝗻𝘂𝗻𝗰𝗶𝗼𝘀 𝘆 𝗰𝗲𝗿𝗼 𝗳𝘂𝗻𝗰𝗶𝗼𝗻𝗲𝘀 𝗱𝗲 𝗽𝗮𝗴𝗼.\n\nQué te llevas:\n\n→ HTTP, torrents y vídeos gestionados desde la misma cola\n→ Descargas concurrentes para exprimir la conexión\n→ Interfaz sencilla, sin menús escondidos ni asistentes que estorban\n→ Al ser Python, puedes auditarlo y extenderlo a tu gusto\n\nNo es un clon de un producto comercial con la marca cambiada: es la alternativa que muchos llevaban años pidiendo y que por fin tiene tracción real.\n\nGuarda el post para la próxima vez que tengas que bajar un archivo de varios gigas y no quieras comerte un anuncio entre medias. El repo lo tienes abajo.\n\n#GhostDownloader #Python #OpenSource #GitHub\n\nhttps://github.com/XiaoYouChR/Ghost-Downloader-3"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "Siete datos de la respuesta de una API de IA que casi todo el código tira a la basura",
+      "url": "https://javascript.plainenglish.io/7-things-an-ai-api-response-tells-you-that-most-code-throws-away-2478eb726882?source=rss------programming-5",
+      "source": "Medium: Programming",
+      "summary": "Cuando solo lees el campo de texto de la respuesta de un modelo, pierdes el motivo de finalización, los rechazos, los identificadores de las tool calls, el consumo de tokens y las cabeceras. El artículo repasa qué aporta cada uno y cómo usarlos para depurar, controlar costes y tratar errores. Útil si estás integrando LLMs en producción y quieres dejar de adivinar por qué una llamada falla o sale cara.",
+      "tema": "programacion"
+    },
+    {
+      "title": "El reintento funcionó, pero el resultado del negocio era incorrecto",
+      "url": "https://medium.com/techflows/the-retry-succeeded-the-business-outcome-was-wrong-6ba9e8607167",
+      "source": "Medium: Software Engineering",
+      "summary": "Explica por qué reintentar una operación fallida puede duplicar efectos (un cobro, un envío, un correo) si antes no se reconcilia el estado real de los sistemas implicados. La propuesta es comprobar el estado downstream y hacer las operaciones idempotentes antes de volver a intentarlo. Sirve a quien diseñe agentes o jobs con reintentos y quiera evitar inconsistencias difíciles de rastrear.",
+      "tema": "arquitectura"
+    },
+    {
+      "title": "Cómo comprobar si tu LLM sigue el estado o solo lee la última línea",
+      "url": "https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log",
+      "source": "Towards Data Science",
+      "summary": "Monta un banco de pruebas con historiales de despliegues, un replay en Python y un prompt con cuatro variantes, incluida una opción de desconocido, para ver si el modelo sigue el estado de una operación o solo repite lo último que aparece. Aprenderás a detectar respuestas que parecen correctas por casualidad. Útil para quien construya asistentes que deban recordar el contexto de lo que se está haciendo.",
+      "tema": "ia"
+    },
+    {
+      "title": "Cómo trabaja Anthropic: reescribir la API en Rust y el papel de los agentes",
+      "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+      "source": "The Pragmatic Engineer",
+      "summary": "Katelyn Lesse cuenta por qué reescribieron la API de Claude en Rust y cómo los agentes han cambiado la forma de trabajar de su equipo de ingeniería. Aporta criterio sobre decisiones de lenguaje, rendimiento y proceso en un equipo que construye producto sobre modelos propios. Interesante si te preguntas cómo adaptar tu propia organización a las herramientas de IA.",
+      "tema": "carrera"
+    },
+    {
+      "title": "Del KPI de presentación a la decisión diaria: cómo calcular y usar el CLV",
+      "url": "https://towardsdatascience.com/how-to-calculate-and-operationalize-customer-lifetime-value",
+      "source": "Towards Data Science",
+      "summary": "Explica cómo pasar del valor de vida del cliente de toda la vida a un número que se use a diario: cohortes de churn, modelos BTYD y segmentos de comportamiento. La clave está en conectar ese cálculo con decisiones concretas de retención y de inversión comercial, no en dejarlo en una diapositiva. Para analistas y responsables de negocio que quieran justificar dónde poner el esfuerzo.",
+      "tema": "datos"
+    },
+    {
+      "title": "Por qué tu enlace sale sin imagen en Discord, WhatsApp, Slack o iMessage",
+      "url": "https://medium.com/@Jason-Fritz/why-your-link-preview-shows-no-image-or-video-in-discord-whatsapp-slack-or-imessage-1756f443c1d7",
+      "source": "Medium: Web Development",
+      "summary": "Repasa los motivos más habituales de que una URL pegada en un chat aparezca como enlace pelado o como una caja gris: etiquetas meta ausentes, Open Graph incompleto, imágenes que el rastreador no puede descargar o redirecciones. Aprenderás a revisar el HTML y a comprobarlo antes de publicar una página. Es una guía práctica para quien cuide cómo se comparte su web.",
+      "tema": "web"
+    }
+  ]
+}

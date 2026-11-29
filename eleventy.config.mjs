@@ -131,7 +131,7 @@ export default function (eleventyConfig) {
 
   return {
     dir: { input: "site", output: "_site", includes: "_includes", data: "_data" },
-    pathPrefix: "/automated-news/",
+    pathPrefix: "/La-Terminal/",
     htmlTemplateEngine: "njk",
     markdownTemplateEngine: "njk",
     templateFormats: ["njk", "md"],

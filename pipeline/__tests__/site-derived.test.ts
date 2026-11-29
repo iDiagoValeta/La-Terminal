@@ -17,7 +17,7 @@ import { lecturasPagePath, temaLabel } from "../../site/_11ty/lecturas.js";
 
 const site = {
   title: "La Terminal",
-  url: "https://idiagovaleta.github.io/automated-news",
+  url: "https://idiagovaleta.github.io/La-Terminal",
   descripcion: "Diario estático de noticias de tecnología.",
 };
 
@@ -122,12 +122,12 @@ test("sitemap y robots apuntan a la URL de GitHub Pages", () => {
   const editions = [edition("2026-09-18")];
   const xml = buildSitemap(site.url, staticPagePaths(editions));
   assert.match(xml, /<urlset /);
-  assert.match(xml, /<loc>https:\/\/idiagovaleta.github.io\/automated-news\/<\/loc>/);
+  assert.match(xml, /<loc>https:\/\/idiagovaleta.github.io\/La-Terminal\/<\/loc>/);
   assert.match(xml, /\/2026\/09\/18\//);
   assert.match(xml, /\/semana\//);
   assert.match(xml, /\/archivo\/buscar\//);
   const robots = buildRobots(`${site.url}/sitemap.xml`);
-  assert.match(robots, /Sitemap: https:\/\/idiagovaleta.github.io\/automated-news\/sitemap.xml/);
+  assert.match(robots, /Sitemap: https:\/\/idiagovaleta.github.io\/La-Terminal\/sitemap.xml/);
 });
 
 test("temaLabel traduce todos los temas del esquema y deja pasar uno desconocido", () => {

@@ -38,7 +38,7 @@ jobs:
     name: Auto-merge
     if: >-
       github.event.pull_request.user.login == 'dependabot[bot]'
-      && github.repository == 'iDiagoValeta/automated-news'
+      && github.repository == 'iDiagoValeta/La-Terminal'
     runs-on: ubuntu-latest
     # Tope de seguridad del job, no del paso de espera: el bucle de abajo sale en
     # rojo mucho antes si `verificar` no llega a verde, y el PR queda abierto.

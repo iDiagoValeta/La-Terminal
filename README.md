@@ -2,7 +2,7 @@
 
 Diario estático de noticias de tecnología en español, publicado cada día en GitHub Pages.
 
-[La Terminal](https://idiagovaleta.github.io/automated-news/) reúne las noticias tecnológicas más relevantes, los repositorios open source que están ganando tracción y seis lecturas atemporales para seguir aprendiendo. El pipeline recoge las fuentes, elimina duplicados, amplía el contexto, selecciona lo importante con un LLM y publica una edición navegable en GitHub Pages.
+[La Terminal](https://idiagovaleta.github.io/La-Terminal/) reúne las noticias tecnológicas más relevantes, los repositorios open source que están ganando tracción y seis lecturas atemporales para seguir aprendiendo. El pipeline recoge las fuentes, elimina duplicados, amplía el contexto, selecciona lo importante con un LLM y publica una edición navegable en GitHub Pages.
 
 No necesita servidor ni base de datos: cada edición queda guardada como JSON dentro del propio repositorio.
 
@@ -18,7 +18,7 @@ No necesita servidor ni base de datos: cada edición queda guardada como JSON de
 - Publicación automática mediante GitHub Actions y GitHub Pages.
 - Tolerancia a fallos: una fuente, artículo o post social puede fallar sin bloquear toda la edición.
 
-**Web:** https://idiagovaleta.github.io/automated-news/
+**Web:** https://idiagovaleta.github.io/La-Terminal/
 
 ## Cómo funciona
 
@@ -65,8 +65,8 @@ El flujo técnico completo está documentado en [docs/flujo-tecnico.md](docs/flu
 - pnpm (se instala con `corepack enable`).
 
 ```bash
-git clone https://github.com/iDiagoValeta/automated-news.git
-cd automated-news
+git clone https://github.com/iDiagoValeta/La-Terminal.git
+cd La-Terminal
 corepack enable
 pnpm install --frozen-lockfile
 ```
@@ -91,7 +91,7 @@ Abrir el sitio en desarrollo:
 pnpm run dev
 ```
 
-Eleventy lo servirá bajo `http://localhost:8080/automated-news/`.
+Eleventy lo servirá bajo `http://localhost:8080/La-Terminal/`.
 
 ### Generar una edición
 
@@ -147,11 +147,11 @@ El workflow [`.github/workflows/daily.yml`](.github/workflows/daily.yml):
 
 También admite ejecución manual y una opción `skip_pipeline` para reconstruir el sitio sin generar datos nuevos.
 
-El `pathPrefix` de Eleventy está configurado como `/automated-news/`. Si despliegas un fork con otro nombre, actualízalo en [`eleventy.config.mjs`](eleventy.config.mjs).
+El `pathPrefix` de Eleventy está configurado como `/La-Terminal/`. Si despliegas un fork con otro nombre, actualízalo en [`eleventy.config.mjs`](eleventy.config.mjs).
 
 ## Publicar una nota editorial
 
-Las notas propias viven en `site/editorial/`, un fichero Markdown por nota. El nombre del fichero es el slug de la URL: `site/editorial/mi-nota.md` se publica en `/automated-news/editorial/mi-nota/`. Escribe cada valor del front matter en una sola línea.
+Las notas propias viven en `site/editorial/`, un fichero Markdown por nota. El nombre del fichero es el slug de la URL: `site/editorial/mi-nota.md` se publica en `/La-Terminal/editorial/mi-nota/`. Escribe cada valor del front matter en una sola línea.
 
 ```markdown
 ---
@@ -166,7 +166,7 @@ El cuerpo de la nota, en Markdown.
 
 `title`, `date` y `resumen` son obligatorios. La fecha manda el orden del índice: de la más nueva a la más antigua. `tema` es opcional y usa los mismos temas que Lecturas (`programacion`, `ia`, `web`, `datos`, `arquitectura`, `diseno`, `carrera`); es la etiqueta de la nota en el índice, y sin él la etiqueta dice «Editorial». Para dejar una nota a medias sin publicarla, añade `draft: true`; el fichero sigue en el repo pero no genera página, no entra en la navegación, ni en el sitemap, ni en el buscador.
 
-Para previsualizarla, arranca el sitio en local y abre `/automated-news/editorial/`, que es la ruta con el `pathPrefix` del sitio:
+Para previsualizarla, arranca el sitio en local y abre `/La-Terminal/editorial/`, que es la ruta con el `pathPrefix` del sitio:
 
 ```bash
 pnpm run dev

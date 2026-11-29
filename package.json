@@ -1,5 +1,5 @@
 {
-  "name": "automated-news",
+  "name": "la-terminal",
   "version": "1.0.0",
   "description": "Diario estático de noticias de tecnología en español, publicado cada día en GitHub Pages.",
   "type": "module",

@@ -17,7 +17,7 @@ import configurarEleventy, { metaDesc } from "../eleventy.config.mjs";
 
 const aqui = path.dirname(fileURLToPath(import.meta.url));
 const RAIZ = path.resolve(aqui, "../_site");
-const PREFIJO = "/automated-news/";
+const PREFIJO = "/La-Terminal/";
 
 // pathPrefix real del build: se saca de la configuración de Eleventy, no de
 // site.url, para que un site.url sin prefijo no pase por bueno.
@@ -47,7 +47,7 @@ let servidor, origen, navegador;
 // Bytes realmente escritos al cliente (ya comprimidos) desde el último reinicio.
 const trafico = { bytes: 0, peticiones: 0 };
 
-// Imita GitHub Pages: sirve _site/ bajo /automated-news/ y comprime con gzip los tipos texto.
+// Imita GitHub Pages: sirve _site/ bajo /La-Terminal/ y comprime con gzip los tipos texto.
 function crearServidor() {
   return http.createServer((req, res) => {
     const url = new URL(req.url, "http://x");

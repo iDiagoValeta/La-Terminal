@@ -1,7 +1,7 @@
 export default {
   title: "La Terminal",
   tagline: "La actualidad tecnológica",
-  url: "https://idiagovaleta.github.io/automated-news",
+  url: "https://idiagovaleta.github.io/La-Terminal",
   descripcion:
     "Diario estático de noticias de tecnología en español, publicado cada día en GitHub Pages.",
   keywords: [
@@ -16,7 +16,7 @@ export default {
     "Eleventy",
     "automatización",
   ],
-  repo: "https://github.com/iDiagoValeta/automated-news",
+  repo: "https://github.com/iDiagoValeta/La-Terminal",
   autor: {
     nombre: "Ignacio Diago Valeta",
     github: "https://github.com/iDiagoValeta",

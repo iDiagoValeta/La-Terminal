@@ -112,7 +112,7 @@ jobs:
             | while IFS= read -r -d '' f; do [ -f "$f" ] && printf '%s\0' "$f"; done \
             | xargs -0 sha256sum | sha256sum | cut -c1-16)
           publicada=""
-          if publicada=$(curl -sfL --max-time 20 "https://idiagovaleta.github.io/automated-news/version.txt"); then
+          if publicada=$(curl -sfL --max-time 20 "https://idiagovaleta.github.io/La-Terminal/version.txt"); then
             publicada=$(printf '%s' "$publicada" | tr -d '[:space:]')
           else
             echo "No se pudo leer version.txt del sitio (aún no existe o no responde): se trata como distinto."

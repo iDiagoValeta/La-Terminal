@@ -136,9 +136,9 @@ test("sitemapPathsConNotas publica la sección y sus notas solo si hay alguna", 
 
 test("buildSitemap produce la URL absoluta de una nota editorial", () => {
   const paths = sitemapPathsConNotas([], [nota("mi-nota", "2026-10-24")]);
-  const xml = buildSitemap("https://idiagovaleta.github.io/automated-news", paths);
-  assert.match(xml, /<loc>https:\/\/idiagovaleta.github.io\/automated-news\/editorial\/<\/loc>/);
-  assert.match(xml, /<loc>https:\/\/idiagovaleta.github.io\/automated-news\/editorial\/mi-nota\/<\/loc>/);
+  const xml = buildSitemap("https://idiagovaleta.github.io/La-Terminal", paths);
+  assert.match(xml, /<loc>https:\/\/idiagovaleta.github.io\/La-Terminal\/editorial\/<\/loc>/);
+  assert.match(xml, /<loc>https:\/\/idiagovaleta.github.io\/La-Terminal\/editorial\/mi-nota\/<\/loc>/);
 });
 
 test("fechaFrontMatter acepta un comentario YAML tras la fecha, con o sin comillas", () => {

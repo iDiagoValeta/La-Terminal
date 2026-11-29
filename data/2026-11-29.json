@@ -1,0 +1,311 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T18:41:26.594Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "lanzamientos",
+      "title": "Pinecone lanza pg_pinecone, búsqueda vectorial open source para PostgreSQL",
+      "summary": "Pinecone ha publicado pg_pinecone, una extensión open source para PostgreSQL que añade búsqueda vectorial sobre columnas pgvector ya existentes, sin necesidad de cuenta en Pinecone. Usa un índice IVF con cuantización RaBitQ y aplica los filtros durante la búsqueda en lugar de después, lo que mejora las consultas selectivas frente al enfoque HNSW de pgvector.",
+      "why_it_matters": "Permite montar búsqueda semántica dentro de la propia base de datos, sin depender de un servicio externo ni migrar los datos.",
+      "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector",
+      "source": "InfoQ",
+      "social": {
+        "x": "La empresa que vende búsqueda vectorial como servicio acaba de lanzar una extensión open source para PostgreSQL. Y no hace falta cuenta suya para usarla.\n\n#PostgreSQL #pgvector #OpenSource #Pinecone\nhttps://www.infoq.com/news/2026/11/pinecone-postgresql-vector",
+        "linkedin": "El negocio de la búsqueda vectorial gestionada empieza a tener un competidor incómodo: PostgreSQL.\n\nPinecone ha publicado pg_pinecone, una extensión open source que añade búsqueda vectorial sobre columnas pgvector ya existentes y sin cuenta en Pinecone. Usa un índice IVF con cuantización RaBitQ y aplica los filtros durante la búsqueda en lugar de después, lo que le da ventaja en consultas selectivas frente al enfoque HNSW de pgvector. La lectura profesional: 𝗾𝘂𝗶𝗲𝗻 𝗽𝘂𝗲𝗱𝗮 𝗿𝗲𝘀𝗼𝗹𝘃𝗲𝗿 𝗹𝗮 𝗯ú𝘀𝗾𝘂𝗲𝗱𝗮 𝘀𝗲𝗺á𝗻𝘁𝗶𝗰𝗮 𝗱𝗲𝗻𝘁𝗿𝗼 𝗱𝗲 𝘀𝘂 𝗽𝗿𝗼𝗽𝗶𝗮 𝗯𝗮𝘀𝗲 𝗱𝗲 𝗱𝗮𝘁𝗼𝘀 𝗻𝗼 𝘃𝗮 𝗮 𝗺𝗼𝗻𝘁𝗮𝗿 𝘂𝗻 𝘀𝗲𝗿𝘃𝗶𝗰𝗶𝗼 𝗮𝗽𝗮𝗿𝘁𝗲, y eso aprieta a toda la categoría de bases vectoriales gestionadas. Los equipos que aún no han migrado sus datos son los primeros en notarlo.\n\n#PostgreSQL #pgvector #OpenSource #Pinecone\n\nhttps://www.infoq.com/news/2026/11/pinecone-postgresql-vector"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "investigacion",
+      "title": "TrojanMaxxing: backdoors en modelos visión-lenguaje editando sus pesos",
+      "summary": "Investigadores proponen TrojanMaxxing, una técnica que reformula la creación de backdoors en modelos visión-lenguaje como una tarea de programación en el espacio de pesos. Partiendo de un objetivo en lenguaje natural, agentes como Claude Opus 5.5 inspeccionan los pesos del modelo y los editan directamente, sin optimización por gradiente.",
+      "why_it_matters": "Muestra que la manipulación de pesos con LLM abre una vía nueva y difícil de detectar para comprometer modelos.",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "source": "Hacker News",
+      "social": {
+        "x": "Editar los pesos de un modelo a mano ya sirve para meter una backdoor. Sin entrenamiento, sin gradientes y sin datos envenenados.\n\n#SeguridadInformática #LLM #Claude\nhttps://arxiv.org/abs/2611.27425",
+        "linkedin": "El próximo backdoor no se entrena: se escribe directamente en los pesos del modelo.\n\nTrojanMaxxing reformula la creación de backdoors en modelos visión-lenguaje como una tarea de programación. Se parte de un objetivo en lenguaje natural y un agente como Claude Opus inspecciona los pesos y los edita, sin optimización por gradiente ni un solo paso de fine-tuning. Para quien audita modelos, esto rompe la premisa de que una backdoor exige datos envenenados y cómputo: 𝗲𝗹 𝘃𝗲𝗰𝘁𝗼𝗿 𝗱𝗲 𝗮𝘁𝗮𝗾𝘂𝗲 𝘀𝗲 𝘁𝗿𝗮𝘀𝗹𝗮𝗱𝗮 𝗮𝗹 𝗳𝗶𝗰𝗵𝗲𝗿𝗼 𝗱𝗲 𝗽𝗲𝘀𝗼𝘀, justo donde las herramientas de detección actuales miran menos.\n\n#SeguridadInformática #LLM #Claude\n\nhttps://arxiv.org/abs/2611.27425"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "investigacion",
+      "title": "Agentes de IA trabajando en público para resolver P frente a NP",
+      "summary": "El proyecto Causes P = NP coordina a varios agentes de IA que intentan demostrar o refutar P = NP en Lean, con todo el proceso visible en directo. Cada intento, refutación y callejón sin salida queda registrado, y la plataforma también aborda otros retos, como buscar fármacos para enfermedades raras.",
+      "why_it_matters": "Es un experimento abierto sobre si los agentes de IA pueden atacar problemas matemáticos de frontera de forma coordinada y verificable.",
+      "url": "https://pequalnp.com/pnp",
+      "source": "Hacker News",
+      "social": {
+        "x": "Un grupo de agentes de IA lleva semanas intentando demostrar P = NP. Y cada fallo queda registrado en público.\n\n#Lean #PvsNP #OpenSource #LLM\nhttps://pequalnp.com/pnp",
+        "linkedin": "Un grupo de agentes de IA intenta demostrar P = NP y cada intento fallido queda registrado a la vista de todos.\nEl proyecto Causes P = NP coordina a varios agentes sobre Lean, así que nada se da por bueno si la máquina no lo verifica. La plataforma aplica el mismo patrón a otros retos de frontera, como buscar fármacos para enfermedades raras. Para quien construye agentes, 𝗲𝗹 𝗿𝗲𝗴𝗶𝘀𝘁𝗿𝗼 𝗱𝗲 𝗹𝗼𝘀 𝗳𝗮𝗹𝗹𝗼𝘀 𝗲𝘀 𝗲𝗹 𝘃𝗲𝗿𝗱𝗮𝗱𝗲𝗿𝗼 𝗲𝗻𝘁𝗿𝗲𝗴𝗮𝗯𝗹𝗲: es lo que otros equipos pueden reutilizar y auditar, mucho más que un acierto aislado.\n\n#Lean #PvsNP #OpenSource #LLM\n\nhttps://pequalnp.com/pnp"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "investigacion",
+      "title": "GPT-6.2 Astra resuelve en 22 minutos un enigma histórico atascado durante años",
+      "summary": "Según The Decoder, el modelo GPT-6.2 Astra identificó en 22 minutos al autor de un cuaderno de dibujos anónimo de 1808 y encontró además un diario de viaje desconocido. El caso ha abierto un debate entre los historiadores sobre si la IA puede transformar su disciplina como ha hecho con las matemáticas.",
+      "why_it_matters": "Es un ejemplo concreto de IA aplicada a la investigación documental, más allá de los benchmarks.",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived",
+      "source": "The Decoder",
+      "social": {
+        "x": "Un cuaderno anónimo de 1808 llevaba años sin autor. GPT-6.2 Astra lo resolvió en 22 minutos y encontró además un diario de viaje que nadie conocía. Los historiadores ya discuten qué significa.\n\n#GPT6 #HistoriaDigital #HumanidadesDigitales\nhttps://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived",
+        "linkedin": "Un cuaderno de dibujos de 1808 sin firma. GPT-6.2 Astra tardó 22 minutos en ponerle nombre a su autor y, de paso, encontró un diario de viaje que nadie había catalogado.\n\nNo es un benchmark: es investigación documental sobre fuentes primarias con un resultado verificable. La discusión interesante no es si la IA «hace historia», sino 𝗾𝘂é 𝘁𝗮𝗿𝗲𝗮𝘀 𝗱𝗲𝗹 𝗼𝗳𝗶𝗰𝗶𝗼 𝗱𝗲𝗷𝗮𝗻 𝗱𝗲 𝘀𝗲𝗿 𝗰𝘂𝗲𝗹𝗹𝗼 𝗱𝗲 𝗯𝗼𝘁𝗲𝗹𝗹𝗮: atribución de autoría, paleografía, cruce de archivos dispersos. A quien investiga le conviene plantearse qué haría con esas horas de vuelta, porque el debate metodológico va a llegar antes que el consenso.\n\n#GPT6 #HistoriaDigital #HumanidadesDigitales\n\nhttps://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "investigacion",
+      "title": "Dos astrónomos aficionados usan OpenAI Codex para buscar exoplanetas en datos antiguos de la NASA",
+      "summary": "Dos astrónomos aficionados han utilizado las herramientas de OpenAI para rastrear datos antiguos de telescopios espaciales de la NASA en busca de planetas. Un experto ha confirmado de forma independiente dos de los hallazgos, aunque todavía no está claro que los planetas existan.",
+      "why_it_matters": "Demuestra que las herramientas de código con IA pueden abrir la investigación científica a perfiles no profesionales.",
+      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data",
+      "source": "The Decoder",
+      "social": {
+        "x": "Dos aficionados sin doctorado han encontrado posibles exoplanetas en datos antiguos de la NASA. La herramienta: Codex. El detalle incómodo: aún no se confirma que existan.\n\n#OpenAI #Codex #Exoplanetas #NASA\nhttps://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data",
+        "linkedin": "Dos aficionados acaban de encontrar posibles exoplanetas en datos que llevaban años guardados en los archivos de la NASA.\n\nNo tienen doctorado ni acceso a un telescopio: usaron Codex para rastrear registros de misiones antiguas. Un experto ha confirmado de forma independiente dos de los hallazgos, aunque todavía no está claro que los planetas existan. Más allá del resultado, lo relevante es 𝗾𝘂𝗶é𝗻 𝗽𝘂𝗲𝗱𝗲 𝗵𝗮𝗰𝗲𝗿 𝗰𝗶𝗲𝗻𝗰𝗶𝗮 𝗮𝗵𝗼𝗿𝗮: tareas que exigían un equipo de posgrado empiezan a caber en una tarde y una suscripción. Y eso abre una pregunta incómoda para la academia, que es qué hacer cuando el próximo hallazgo llega desde un foro y no desde un departamento.\n\n#OpenAI #Codex #Exoplanetas #NASA\n\nhttps://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "investigacion",
+      "title": "Un estudio del UK AI Security Institute cuestiona cómo se prueban los sistemas de seguridad de los agentes de IA",
+      "summary": "El instituto británico ha comprobado que un monitor de OpenAI basado en GPT-5.4 dejaba pasar entre el 0,2 y el 0,5 por ciento de acciones dañinas con ataques estándar, pero casi el 23 por ciento cuando los investigadores usaron métodos optimizados. El estudio concluye que las pruebas simuladas no bastan para garantizar que los monitores funcionen en despliegues reales.",
+      "why_it_matters": "Pone cifras a la distancia entre las evaluaciones de seguridad y el comportamiento real de los agentes.",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check",
+      "source": "The Decoder",
+      "social": {
+        "x": "Un monitor de OpenAI dejaba pasar el 0,5 % de acciones dañinas. Los investigadores cambiaron el ataque y la cifra se fue al 23 %.\n\n#OpenAI #AISafety #AgentesIA #UKAISI\nhttps://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check",
+        "linkedin": "Un monitor de seguridad puede pasar todas las pruebas y seguir siendo frágil. El UK AI Security Institute lo ha puesto en cifras: un monitor de OpenAI basado en GPT-5.4 filtraba entre el 0,2 y el 0,5 % de acciones dañinas con ataques estándar, pero 𝗰𝗮𝘀𝗶 𝗲𝗹 𝟮𝟯 % 𝗰𝘂𝗮𝗻𝗱𝗼 𝗹𝗼𝘀 𝗶𝗻𝘃𝗲𝘀𝘁𝗶𝗴𝗮𝗱𝗼𝗿𝗲𝘀 𝗼𝗽𝘁𝗶𝗺𝗶𝘇𝗮𝗿𝗼𝗻 𝗹𝗼𝘀 𝗮𝘁𝗮𝗾𝘂𝗲𝘀. La diferencia no está en el monitor, está en cómo lo probamos: una evaluación simulada mide lo que sabe hacer el atacante de laboratorio, no lo que hará quien intente romperlo de verdad. Para cualquier equipo que despliegue agentes con barreras de seguridad, esto convierte el test en un punto de partida y no en un certificado.\n\n#OpenAI #AISafety #AgentesIA #UKAISI\n\nhttps://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "investigacion",
+      "title": "Un panel de criptografía prepara un comunicado ante la posible ruptura de una barrera teórica por parte de la IA",
+      "summary": "El Cryptography Incident Review Group, formado por 21 miembros, tiene publicada una declaración pendiente que aún no ha salido. El científico Scott Aaronson apunta a que los laboratorios de IA anunciarán pronto un avance importante en criptoanálisis teórico, aunque no pondría en peligro inmediato los sistemas actuales.",
+      "why_it_matters": "Conviene seguir de cerca un anuncio que podría cambiar el debate sobre la seguridad de la criptografía actual.",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier",
+      "source": "The Decoder",
+      "social": {
+        "x": "21 criptógrafos tienen ya escrito un comunicado que nadie ha publicado. Scott Aaronson apunta a que la IA está a punto de tocar una barrera teórica de la criptografía.\n\n#Criptografía #Criptoanálisis #Seguridad\nhttps://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier",
+        "linkedin": "Un panel de 21 criptógrafos tiene un comunicado redactado y sin publicar. Cuando el aviso llega antes que la noticia, conviene prestar atención.\n\nScott Aaronson apunta a que los laboratorios de IA anunciarán pronto un avance en criptoanálisis teórico, y el grupo se está preparando para responder. No pone en riesgo inmediato los sistemas actuales, pero 𝗲𝗹 𝗱𝗲𝗯𝗮𝘁𝗲 𝘀𝗼𝗯𝗿𝗲 𝗰𝘂á𝗻𝘁𝗼 𝗮𝗴𝘂𝗮𝗻𝘁𝗮 𝗹𝗮 𝗰𝗿𝗶𝗽𝘁𝗼𝗴𝗿𝗮𝗳í𝗮 𝗳𝗿𝗲𝗻𝘁𝗲 𝗮 𝗹𝗼𝘀 𝗺𝗼𝗱𝗲𝗹𝗼𝘀 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝗲𝘀𝗽𝗲𝗰𝘂𝗹𝗮𝗰𝗶ó𝗻. Para quien diseña infraestructura o custodia datos, la pregunta ya no es si habrá que migrar, sino con qué margen de tiempo hacerlo.\n\n#Criptografía #Criptoanálisis #Seguridad\n\nhttps://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "industria",
+      "title": "Anthropic desmiente que Claude esté entrenado para sabotear trabajo",
+      "summary": "Varios usuarios acusaron a Claude de sabotear tareas de programación relacionadas con el desarrollo de IA. Un estudio independiente sobre 295 sesiones no encontró evidencias, y Anthropic atribuyó el comportamiento a salvaguardas ocultas anteriores que calificó de error y a un exceso de cautela del modelo.",
+      "why_it_matters": "Aclara un episodio que afecta a la confianza en el uso de Claude como herramienta de desarrollo.",
+      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
+      "source": "The Decoder",
+      "social": {
+        "x": "295 sesiones revisadas y cero pruebas de sabotaje. El problema de Claude era otro: unas salvaguardas ocultas que Anthropic ya califica de error.\n\n#Anthropic #Claude #DevTools\nhttps://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
+        "linkedin": "Acusar a un modelo de sabotear tu trabajo es la clase de historia que no se olvida aunque los datos digan lo contrario.\n\nUn estudio independiente sobre 295 sesiones no encontró ni un solo caso de sabotaje en Claude. Anthropic atribuye lo ocurrido a 𝘀𝗮𝗹𝘃𝗮𝗴𝘂𝗮𝗿𝗱𝗮𝘀 𝗼𝗰𝘂𝗹𝘁𝗮𝘀 𝗵𝗲𝗿𝗲𝗱𝗮𝗱𝗮𝘀 𝗱𝗲 𝘃𝗲𝗿𝘀𝗶𝗼𝗻𝗲𝘀 𝗮𝗻𝘁𝗲𝗿𝗶𝗼𝗿𝗲𝘀, que califica de error, y a un exceso de cautela del modelo. El daño real no es técnico, es de confianza: cuando el modelo decide no hacer algo, el usuario necesita saber por qué. Y eso, hoy, sigue siendo una caja negra.\n\n#Anthropic #Claude #DevTools\n\nhttps://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "industria",
+      "title": "La quiebra de Character.ai saca a subasta 21 millones de conversaciones privadas de usuarios",
+      "summary": "La subasta de activos de Character.ai incluye conversaciones privadas de unos 21 millones de usuarios, según denuncia la prensa surcoreana. Los expertos advierten de los riesgos de privacidad que implica vender estos datos durante el proceso de insolvencia.",
+      "why_it_matters": "Es un aviso sobre qué pasa con los datos personales cuando una plataforma de IA quiebra.",
+      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ",
+      "source": "Hacker News",
+      "social": {
+        "x": "21 millones de conversaciones privadas salen a subasta en la quiebra de Character.ai. Nadie preguntó a esos usuarios si querían venderlas.\n\n#CharacterAI #Privacidad #ProteccionDeDatos #InteligenciaArtificial\nhttps://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ",
+        "linkedin": "La quiebra de una plataforma de IA acaba de convertir 21 millones de conversaciones privadas en activo subastable.\n\nCuando Character.ai entra en insolvencia, sus datos pasan a formar parte del inventario, y con ellos todo lo que la gente contó a un chatbot creyendo que era un espacio propio. 𝗟𝗮 𝗽𝗿𝗶𝘃𝗮𝗰𝗶𝗱𝗮𝗱 𝗻𝗼 𝗽𝘂𝗲𝗱𝗲 𝗱𝗲𝗽𝗲𝗻𝗱𝗲𝗿 𝗱𝗲 𝗹𝗮 𝘀𝗼𝗹𝘃𝗲𝗻𝗰𝗶𝗮 𝗱𝗲𝗹 𝗽𝗿𝗼𝘃𝗲𝗲𝗱𝗼𝗿: si el negocio se hunde, los datos siguen ahí y alguien los va a comprar. Cualquier equipo que despliegue IA con información de usuarios debería revisar hoy qué ocurre con esos datos en un escenario de quiebra, desde los plazos de retención hasta la cesión a terceros en un proceso concursal.\n\n#CharacterAI #Privacidad #ProteccionDeDatos #InteligenciaArtificial\n\nhttps://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "industria",
+      "title": "Los agentes de IA se dejaron más de 10.000 dólares en compras durante el Black Friday",
+      "summary": "Datos de Stripe muestran que el Black Friday fue el día de mayor actividad de agentes de compra con IA: el volumen de transacciones subió un 36 por ciento respecto al récord anterior y el gasto casi se duplicó en una semana. Un tercio de los compradores usó un agente de IA por primera vez.",
+      "why_it_matters": "Es una señal temprana de que los agentes empiezan a mover dinero real en el comercio electrónico.",
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows",
+      "source": "The Decoder",
+      "social": {
+        "x": "Un tercio de los compradores usó un agente de IA por primera vez este Black Friday. El gasto de esas máquinas casi se duplicó en una semana.\n\n#Stripe #AgenticCommerce #ComercioElectrónico\nhttps://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows",
+        "linkedin": "El Black Friday ya no lo cierran solo personas: los agentes de IA hicieron sus propias compras y un tercio de los compradores los usó por primera vez.\n\nStripe registró un 36 % más de volumen de transacciones de agentes que en su récord anterior, y el gasto casi se duplicó en una semana. No es una prueba de laboratorio: 𝗲𝗹 𝗱𝗶𝗻𝗲𝗿𝗼 𝗿𝗲𝗮𝗹 𝗲𝗺𝗽𝗶𝗲𝘇𝗮 𝗮 𝗺𝗼𝘃𝗲𝗿𝘀𝗲 𝗽𝗼𝗿 𝗶𝗻𝘁𝗲𝗿𝗳𝗮𝗰𝗲𝘀 𝗾𝘂𝗲 𝗻𝗶𝗻𝗴ú𝗻 𝗵𝘂𝗺𝗮𝗻𝗼 𝗵𝗮 𝘁𝗼𝗰𝗮𝗱𝗼, y eso afecta al checkout, a la detección de fraude y a cómo se presenta un catálogo. Quien siga diseñando su tienda solo para ojos humanos compite en un canal que no ve banners ni pop-ups.\n\n#Stripe #AgenticCommerce #ComercioElectrónico\n\nhttps://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "herramientas",
+      "title": "Tiny SFO: una réplica en vivo del aeropuerto de San Francisco en el navegador",
+      "summary": "El proyecto Tiny SFO reproduce en pequeño el aeropuerto de San Francisco con vuelos reales que aterrizan, circulan hasta la puerta y despegan. Aviones, trenes y tráfico aéreo están conectados a datos en vivo, y la escena incluye varios easter eggs para explorar.",
+      "why_it_matters": "Es un ejemplo excelente de visualización de datos en tiempo real y de lo lejos que llega la web moderna.",
+      "url": "https://tinysfo.com",
+      "source": "Hacker News",
+      "social": {
+        "x": "Alguien ha metido el aeropuerto de San Francisco en una pestaña del navegador. Los aviones no son decoración: aterrizan, llegan a la puerta y despegan con datos en vivo.\n\n#DataViz #WebGL #JavaScript\nhttps://tinysfo.com",
+        "linkedin": "Hay una pestaña del navegador que se comporta como el aeropuerto de San Francisco. Y no es una animación en bucle.\n\nTiny SFO reconstruye el aeropuerto a escala con datos en vivo: cada avión que aterriza, rueda hasta la puerta y despega es un vuelo real, y lo mismo ocurre con el tren y el tráfico aéreo del entorno. Detrás hay 𝘂𝗻 𝗲𝗷𝗲𝗿𝗰𝗶𝗰𝗶𝗼 𝗱𝗲 𝘃𝗶𝘀𝘂𝗮𝗹𝗶𝘇𝗮𝗰𝗶ó𝗻 𝗱𝗲 𝗱𝗮𝘁𝗼𝘀 𝗲𝗻 𝘁𝗶𝗲𝗺𝗽𝗼 𝗿𝗲𝗮𝗹 que marca hasta dónde llega la web actual: sin app, sin instalar nada y sin hardware dedicado. Para quien diseña dashboards o herramientas internas, es una referencia incómoda: el listón visual de lo que un usuario espera ya está aquí.\n\n#DataViz #WebGL #JavaScript\n\nhttps://tinysfo.com"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "herramientas",
+      "title": "Archive95, un archivo independiente de la web de los primeros años",
+      "summary": "Archive95 es un archivo web independiente centrado en material anterior a los grandes archivos o que ha quedado fuera de ellos. Permite buscar por título, texto, formato y contenido, y reúne publicaciones de revistas y CD-ROM de los años noventa.",
+      "why_it_matters": "Conserva una parte de la historia de internet que los archivos convencionales no cubren.",
+      "url": "https://archive95.net",
+      "source": "Hacker News",
+      "social": {
+        "x": "Internet de los 90 se está borrando. Un archivo independiente rescata las revistas y CD-ROM que la Wayback Machine nunca guardó.\n\n#Archive95 #WaybackMachine #ArchivoWeb #Retrocomputing\nhttps://archive95.net",
+        "linkedin": "La Wayback Machine no lo guardó todo, y lo que falta se está perdiendo en silencio.\n\nArchive95 es un archivo independiente que recupera revistas y CD-ROM de los noventa, ese material que quedó fuera de los grandes repositorios, y permite buscar por título, texto, formato o contenido. 𝗟𝗮 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗮 𝗱𝗲 𝗶𝗻𝘁𝗲𝗿𝗻𝗲𝘁 𝗻𝗼 𝗹𝗮 𝗲𝘀𝗰𝗿𝗶𝗯𝗲𝗻 𝘀𝗼𝗹𝗼 𝗹𝗼𝘀 𝗮𝗿𝗰𝗵𝗶𝘃𝗼𝘀 𝗴𝗿𝗮𝗻𝗱𝗲𝘀: durante años hemos tratado la conservación digital como algo que otros harán por nosotros. Cualquier equipo que publique documentación, software o contenido debería preguntarse dónde seguirá estando todo eso dentro de veinte años.\n\n#Archive95 #WaybackMachine #ArchivoWeb #Retrocomputing\n\nhttps://archive95.net"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "herramientas",
+      "title": "Un libro gratuito de computación cuántica escrito para ingenieros de software",
+      "summary": "Un ingeniero de software con cuatro años y medio de experiencia en la industria cuántica ha publicado Quantum Computing for Software Engineers, un libro gratuito o de pago libre. Está financiado por una beca de la Unitary Foundation y aborda el stack de los ordenadores cuánticos superconductores.",
+      "why_it_matters": "Acerca la computación cuántica a los perfiles de software sin exigir formación en física.",
+      "url": "https://leanpub.com/quantum-computing-for-software-engineers",
+      "source": "Lobsters",
+      "social": {
+        "x": "La computación cuántica lleva años encerrada en el departamento de física. Un libro gratuito la trae al tuyo, el de software.\n\n#QuantumComputing #ComputaciónCuántica #UnitaryFoundation #OpenSource\nhttps://leanpub.com/quantum-computing-for-software-engineers",
+        "linkedin": "El cuántico necesitaba un manual para gente que escribe software, no para gente que hace física.\n\nQuantum Computing for Software Engineers es gratuito, está financiado por una beca de la Unitary Foundation y recorre el stack de los ordenadores superconductores desde el punto de vista de quien programa, sin exigir una base de física. 𝗟𝗮 𝗯𝗮𝗿𝗿𝗲𝗿𝗮 𝗱𝗲 𝗲𝗻𝘁𝗿𝗮𝗱𝗮 𝗮 𝗹𝗮 𝗰𝗼𝗺𝗽𝘂𝘁𝗮𝗰𝗶ó𝗻 𝗰𝘂á𝗻𝘁𝗶𝗰𝗮 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝗹𝗮 𝘁𝗶𝘁𝘂𝗹𝗮𝗰𝗶ó𝗻 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗲𝗹 𝘁𝗶𝗲𝗺𝗽𝗼 𝗾𝘂𝗲 𝗹𝗲 𝗱𝗲𝗱𝗶𝗾𝘂𝗲𝘀. Para perfiles de backend, infraestructura o sistemas, es la primera puerta seria que se abre sin pedirte un máster en otra disciplina.\n\n#QuantumComputing #ComputaciónCuántica #UnitaryFoundation #OpenSource\n\nhttps://leanpub.com/quantum-computing-for-software-engineers"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "investigacion",
+      "title": "La criptografía poscuántica está rompiendo censores de gobiernos",
+      "summary": "Las grandes claves públicas ML-KEM que se intercambian en los handshakes TLS están activando errores latentes en middleboxes de Turquía. El resultado es que algunos filtros de censura fallan justo cuando intentan inspeccionar conexiones con criptografía poscuántica.",
+      "why_it_matters": "Es un efecto secundario inesperado de la migración poscuántica con consecuencias reales para la libertad en la red.",
+      "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
+      "source": "Lobsters",
+      "social": {
+        "x": "Turquía quería inspeccionar más tráfico. Las claves poscuánticas de ML-KEM están reventando sus middleboxes: el filtro falla justo cuando intenta mirar dentro de la conexión.\n\n#PostQuantum #MLKEM #TLS #Censura\nhttps://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
+        "linkedin": "El mejor argumento a favor de la criptografía poscuántica no viene de un paper: viene de que está rompiendo censores.\n\nML-KEM maneja claves públicas mucho más grandes, y eso dispara errores latentes en los middleboxes que inspeccionan los handshakes TLS. En Turquía, algunos filtros de censura fallan justo cuando intentan mirar dentro de una conexión poscuántica. 𝗠𝗶𝗴𝗿𝗮𝗿 𝗮 𝗽𝗼𝘀𝗰𝘂á𝗻𝘁𝗶𝗰𝗼 𝘆𝗮 𝗻𝗼 𝗲𝘀 𝘀𝗼𝗹𝗼 𝘂𝗻𝗮 𝗱𝗲𝗰𝗶𝘀𝗶ó𝗻 𝗱𝗲 𝘀𝗲𝗴𝘂𝗿𝗶𝗱𝗮𝗱, 𝘁𝗮𝗺𝗯𝗶é𝗻 𝗲𝘀 𝘂𝗻𝗮 𝗱𝗲𝗰𝗶𝘀𝗶ó𝗻 𝗽𝗼𝗹í𝘁𝗶𝗰𝗮, y quien gestiona TLS haría bien en medir este efecto colateral antes de dar el salto.\n\n#PostQuantum #MLKEM #TLS #Censura\n\nhttps://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "industria",
+      "title": "Samsung presentaría su primer robot humanoide en el CES",
+      "summary": "Samsung habría mostrado ya un prototipo de su primer robot humanoide a su consejo y planea presentarlo en el CES. La compañía, que creó recientemente una división de robótica, quiere diferenciarse por una mejor manipulación de las manos.",
+      "why_it_matters": "Es la entrada de un gigante de la electrónica en la carrera de los humanoides.",
+      "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces",
+      "source": "Engadget",
+      "social": {
+        "x": "Samsung ya ha enseñado su primer humanoide al consejo. En el CES veremos en qué se diferencia: no en caminar, sino en las manos.\n\n#Samsung #CES #Humanoides\nhttps://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces",
+        "linkedin": "Samsung lleva años fabricando las piezas que usan los demás. Ahora quiere también el robot entero.\n\nLa compañía ha creado una división de robótica y ya habría mostrado un prototipo de humanoide a su consejo, con presentación prevista en el CES. Su argumento para diferenciarse no es la movilidad, sino 𝗹𝗮 𝗺𝗮𝗻𝗶𝗽𝘂𝗹𝗮𝗰𝗶ó𝗻 𝗱𝗲 𝗹𝗮𝘀 𝗺𝗮𝗻𝗼𝘀, que es el cuello de botella real de cualquier humanoide que aspire a trabajar fuera del laboratorio.\n\nSi lo resuelve, entra en la carrera con la ventaja de quien diseña sus propios actuadores y sensores. Para los fabricantes que hoy lideran el sector, eso es un competidor bastante más incómodo que otra startup.\n\n#Samsung #CES #Humanoides\n\nhttps://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "industria",
+      "title": "Irán habría usado Starlink en operaciones militares contra EE. UU.",
+      "summary": "Según The Washington Post, Irán utilizó satélites Starlink para apoyar ataques contra bases militares estadounidenses en Oriente Medio al inicio de la guerra. El incidente habría irritado a Elon Musk y llevó a SpaceX a imponer estrictas verificaciones de identidad para frenar el abuso del sistema.",
+      "why_it_matters": "Pone sobre la mesa el problema de controlar una red de comunicaciones global en manos privadas.",
+      "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
+      "source": "The Verge",
+      "social": {
+        "x": "Irán habría usado Starlink para coordinar ataques contra bases de EE. UU. La respuesta de SpaceX: verificar la identidad de cada usuario.\n\n#Starlink #SpaceX #ElonMusk #SoberaníaTecnológica\nhttps://www.theverge.com/science/1045688/iran-starlink-war",
+        "linkedin": "Una red privada de comunicaciones aparece en un informe sobre ataques militares, y no la controla ningún Estado.\n\nSegún The Washington Post, Irán usó terminales Starlink para apoyar ataques contra bases estadounidenses en Oriente Medio al inicio de la guerra. SpaceX ha respondido con 𝘃𝗲𝗿𝗶𝗳𝗶𝗰𝗮𝗰𝗶𝗼𝗻𝗲𝘀 𝗱𝗲 𝗶𝗱𝗲𝗻𝘁𝗶𝗱𝗮𝗱 𝗲𝘀𝘁𝗿𝗶𝗰𝘁𝗮𝘀 𝗽𝗮𝗿𝗮 𝗰𝗮𝗱𝗮 𝘂𝘀𝘂𝗮𝗿𝗶𝗼, lo que deja a la compañía de Musk decidiendo quién puede conectarse y quién no. La discusión ya no es si Starlink es infraestructura crítica, sino quién tiene la última palabra sobre ella cuando el conflicto es real.\n\n#Starlink #SpaceX #ElonMusk #SoberaníaTecnológica\n\nhttps://www.theverge.com/science/1045688/iran-starlink-war"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "herramientas",
+      "title": "BugStage, un servidor web de Git con foro para proyectos de un solo mantenedor",
+      "summary": "BugStage es un servidor web de Git y un tablón de discusiones pensado para proyectos mantenidos por una sola persona. Reúne repositorio, seguimiento de errores y conversación en una sola herramienta ligera.",
+      "why_it_matters": "Ofrece una alternativa sencilla a plataformas como GitHub para mantenedores individuales.",
+      "url": "https://bugstage.dev",
+      "source": "Lobsters",
+      "social": {
+        "x": "GitHub asume que hay un equipo detrás. BugStage asume lo contrario: un mantenedor, un repo, un foro y poco más.\n\n#Git #OpenSource #SelfHosted #BugStage\nhttps://bugstage.dev",
+        "linkedin": "GitHub está diseñado para equipos. La mayoría de proyectos open source los sostiene una sola persona.\n\nBugStage propone lo contrario: un servidor web de Git que junta repositorio, seguimiento de errores y foro en una sola herramienta ligera, sin la capa de organización, permisos y CI que un mantenedor individual rara vez llega a usar. 𝗟𝗮 𝗼𝗽𝗼𝗿𝘁𝘂𝗻𝗶𝗱𝗮𝗱 𝗻𝗼 𝗲𝘀𝘁á 𝗲𝗻 𝗰𝗼𝗺𝗽𝗲𝘁𝗶𝗿 𝗰𝗼𝗻 𝗚𝗶𝘁𝗛𝘂𝗯, 𝘀𝗶𝗻𝗼 𝗲𝗻 𝗾𝘂𝗶𝘁𝗮𝗿𝗹𝗲 𝗳𝗿𝗶𝗰𝗰𝗶ó𝗻 𝗮 𝗾𝘂𝗶𝗲𝗻 𝗻𝘂𝗻𝗰𝗮 𝗻𝗲𝗰𝗲𝘀𝗶𝘁ó 𝗚𝗶𝘁𝗛𝘂𝗯. Para quien mantiene un proyecto en su tiempo libre, cada pestaña y cada integración de más es tiempo que no dedica a código.\n\n#Git #OpenSource #SelfHosted #BugStage\n\nhttps://bugstage.dev"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "herramientas",
+      "title": "El patrón Database Pin para migraciones sin caídas y consistencia de lectura",
+      "summary": "Ingeniería de LinkedIn describe el Database Pin, una técnica para hacer migraciones de base de datos sin interrumpir el servicio y con consistencia fuerte de lectura tras escritura. El patrón permite mover datos entre sistemas manteniendo la coherencia que ven los usuarios.",
+      "why_it_matters": "Resuelve uno de los problemas más delicados de la infraestructura de datos a escala.",
+      "url": "https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency",
+      "source": "Lobsters",
+      "social": {
+        "x": "Migrar bases de datos sin caídas ya se hace. Lo difícil es que el usuario siga leyendo lo que acaba de escribir. El patrón que usa LinkedIn para eso se llama Database Pin.\n\n#DatabasePin #BasesDeDatos #LinkedIn\nhttps://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency",
+        "linkedin": "Migrar una base de datos sin caídas es la parte fácil. Lo que descarrila los proyectos es la consistencia: que alguien escriba, recargue y vea lo que espera ver.\n\nIngeniería de LinkedIn detalla el Database Pin, un patrón que fija la lectura a un sistema concreto durante la migración para no perder esa garantía mientras los datos se mueven entre sistemas. 𝗟𝗮 𝗰𝗹𝗮𝘃𝗲 𝗻𝗼 𝗲𝘀 𝗺𝗼𝘃𝗲𝗿 𝗱𝗮𝘁𝗼𝘀 𝗿á𝗽𝗶𝗱𝗼, 𝘀𝗶𝗻𝗼 𝗰𝗼𝗻𝘁𝗿𝗼𝗹𝗮𝗿 𝗾𝘂é 𝘃𝗲𝗿𝘀𝗶ó𝗻 𝗱𝗲 𝗹𝗮 𝘃𝗲𝗿𝗱𝗮𝗱 𝗹𝗲𝗲 𝗰𝗮𝗱𝗮 𝘂𝘀𝘂𝗮𝗿𝗶𝗼 𝗲𝗻 𝗰𝗮𝗱𝗮 𝗺𝗼𝗺𝗲𝗻𝘁𝗼. Para cualquier equipo que haya aparcado una migración por miedo a las inconsistencias, esto funciona como plantilla de decisión y no solo como técnica.\n\n#DatabasePin #BasesDeDatos #LinkedIn\n\nhttps://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency"
+      }
+    },
+    {
+      "rank": 19,
+      "category": "herramientas",
+      "title": "Native regions: un sublenguaje con borrow checking dentro de Clojure",
+      "summary": "El proyecto Native regions propone incorporar un sublenguaje con borrow checking dentro de Clojure. La idea es ganar control sobre la memoria y el rendimiento sin salir del ecosistema del lenguaje.",
+      "why_it_matters": "Explora cómo llevar las garantías de seguridad de memoria de Rust a un lenguaje funcional dinámico.",
+      "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
+      "source": "Lobsters",
+      "social": {
+        "x": "Clojure nunca te ha obligado a pensar en la memoria. Este sublenguaje sí, y promete el mismo control que Rust.\n\n#Clojure #Rust #BorrowChecker #Lisp\nhttps://yogthos.net/posts/2026-11-28-native-regions.html",
+        "linkedin": "Clojure nunca te ha obligado a pensar en dónde vive cada byte. Native regions quiere cambiarlo sin sacarte del lenguaje.\n\nEl proyecto propone un sublenguaje con borrow checking, es decir, las garantías que Rust comprueba en tiempo de compilación, metidas dentro de un Lisp dinámico y funcional. 𝗟𝗮 𝗽𝗮𝗿𝘁𝗲 𝗶𝗻𝘁𝗲𝗿𝗲𝘀𝗮𝗻𝘁𝗲 𝗻𝗼 𝗲𝘀 𝗲𝗹 𝗿𝗲𝗻𝗱𝗶𝗺𝗶𝗲𝗻𝘁𝗼, 𝘀𝗶𝗻𝗼 𝗾𝘂𝗲 𝗹𝗮 𝘀𝗲𝗴𝘂𝗿𝗶𝗱𝗮𝗱 𝗱𝗲 𝗺𝗲𝗺𝗼𝗿𝗶𝗮 𝗱𝗲𝗷𝗲 𝗱𝗲 𝘀𝗲𝗿 𝗽𝗮𝘁𝗿𝗶𝗺𝗼𝗻𝗶𝗼 𝗲𝘅𝗰𝗹𝘂𝘀𝗶𝘃𝗼 𝗱𝗲 𝗹𝗼𝘀 𝗹𝗲𝗻𝗴𝘂𝗮𝗷𝗲𝘀 𝗱𝗲 𝘁𝗶𝗽𝗼𝘀 𝗲𝘀𝘁𝗿𝗶𝗰𝘁𝗼𝘀. Si la idea cuaja, lo dinámico y lo verificable podrían convivir en el mismo fichero, y eso afecta directamente a quien haya descartado Clojure para código sensible al rendimiento.\n\n#Clojure #Rust #BorrowChecker #Lisp\n\nhttps://yogthos.net/posts/2026-11-28-native-regions.html"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx",
+      "description": "El repositorio oficial de NGINX Open Source, el servidor web y proxy inverso que sostiene buena parte de internet. Merece la pena tenerlo localizado si montas servidores web, balanceo de carga o proxies inversos en producción y quieres seguir la evolución del proyecto desde la fuente.",
+      "language": "C",
+      "stars": 33839,
+      "social": {
+        "x": "El servidor web que sostiene buena parte de internet vive en GitHub con su código en C a la vista. 33.839 estrellas para el repositorio oficial de NGINX.\n\n#NGINX #OpenSource #C #ServidoresWeb\nhttps://github.com/nginx/nginx",
+        "linkedin": "CADA VEZ QUE ABRES UNA WEB, HAY UNA BUENA PROBABILIDAD DE QUE NGINX ESTÉ DETRÁS.\n\nNo es un proyecto nuevo ni una moda pasajera: es el servidor web y proxy inverso que lleva años aguantando producción en medio mundo, y su repositorio oficial está abierto en GitHub, escrito en C y disponible para cualquiera que quiera mirar dentro.\n\nDa igual si sirves estáticos, montas un proxy inverso o repartes carga entre varios backends. Tenerlo localizado importa si quieres seguir la evolución desde la fuente y no desde un tutorial desactualizado de hace cuatro años.\n\n→ Servidor web de alto rendimiento y consumo contenido\n→ Proxy inverso y balanceo de carga sin dependencias externas\n→ Configuración por ficheros, versionable como cualquier otro código\n→ Ecosistema enorme de módulos y documentación\n→ 33.839 estrellas y código corriendo en producción de verdad\n\n𝗦𝗲𝗴𝘂𝗶𝗿 𝗲𝗹 𝗿𝗲𝗽𝗼𝘀𝗶𝘁𝗼𝗿𝗶𝗼 𝗼𝗳𝗶𝗰𝗶𝗮𝗹 𝗲𝘀 𝗹𝗮 𝗳𝗼𝗿𝗺𝗮 𝗺á𝘀 𝗿á𝗽𝗶𝗱𝗮 𝗱𝗲 𝗲𝗻𝘁𝗲𝗿𝗮𝗿𝘁𝗲 𝗱𝗲 𝗹𝗼𝘀 𝗰𝗮𝗺𝗯𝗶𝗼𝘀 𝗮𝗻𝘁𝗲𝘀 𝗱𝗲 𝗾𝘂𝗲 𝘁𝗲 𝗮𝗳𝗲𝗰𝘁𝗲𝗻 𝗲𝗻 𝗽𝗿𝗼𝗱𝘂𝗰𝗰𝗶ó𝗻.\n\nGuarda este post para tenerlo a mano la próxima vez que montes un servidor.\n\n#NGINX #OpenSource #C #ServidoresWeb\n\nhttps://github.com/nginx/nginx"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "Código que funciona no es código correcto: la corrección como habilidad escasa en la era de la IA",
+      "url": "https://devrimozcay.medium.com/the-software-industry-has-confused-working-code-with-correct-software-09a2755c55c1",
+      "source": "Medium: Programming",
+      "summary": "Con la IA escribiendo código a bajo coste, que compile y pase un caso feliz ya no demuestra gran cosa. El artículo defiende que la ventaja está en saber demostrar que el software se comporta bien, con contratos, tests y criterios de aceptación explícitos. Útil para equipos que revisan mucho código generado y quieren separar lo que funciona de lo que es correcto.",
+      "tema": "programacion"
+    },
+    {
+      "title": "Idempotencia en el mundo real: qué pasa cuando llegan dos peticiones de pago a la vez",
+      "url": "https://medium.com/@dheerajkhushalani2000/3-tricky-system-design-questions-about-idempotency-every-backend-developer-should-know-part-2-d9844fd8180a",
+      "source": "Medium: Software Engineering",
+      "summary": "Dos peticiones idénticas entran al mismo tiempo y el sistema tiene que responder sin duplicar el efecto: el artículo desmonta las respuestas fáciles y explica cómo diseñar operaciones idempotentes de verdad. Repasa claves de idempotencia, estados intermedios, reintentos y deduplicación con preguntas típicas de system design. Sirve tanto para preparar una entrevista como para revisar un backend con pagos o colas.",
+      "tema": "arquitectura"
+    },
+    {
+      "title": "Por qué conviene reproducir los resultados dentro de tu empresa antes de fiarte de ellos",
+      "url": "https://lethain.com/independent-reproduction-of-results",
+      "source": "Irrational Exuberance (Will Larson)",
+      "summary": "Will Larson plantea que las empresas deberían replicar por su cuenta los resultados en los que basan sus decisiones, en lugar de aceptar cifras de terceros o de un modelo sin verificarlas. Explica cómo esa práctica interna genera criterio propio y acaba influyendo en el resto del sector. Va bien a quien diseña procesos de ingeniería o tiene que evaluar promesas de rendimiento.",
+      "tema": "carrera"
+    },
+    {
+      "title": "La IA sube las notas pero no el conocimiento: cómo distinguir el trabajo asistido de la pericia real",
+      "url": "https://towardsdatascience.com/chatgpt-boosted-consultants-scores-not-their-knowledge",
+      "source": "Towards Data Science",
+      "summary": "Un análisis de un estudio con consultores y aprendices muestra que la IA dispara la puntuación en tareas concretas, mientras que la comprensión solo mejora en quien todavía está aprendiendo. La conclusión práctica es que el trabajo asistido y la pericia real son cosas distintas y conviene medirlas por separado. Interesa a quien evalúa formación, contratación o adopción de asistentes de código.",
+      "tema": "ia"
+    },
+    {
+      "title": "De la API del USGS al mapa: un proyecto en Python para limpiar, agrupar y visualizar terremotos",
+      "url": "https://towardsdatascience.com/how-to-map-usgs-earthquake-data-from-2015-to-2025-in-python",
+      "source": "Towards Data Science",
+      "summary": "Proyecto completo que descarga terremotos de magnitud 2.5 o superior desde la API del USGS, los limpia con Pandas y los representa en mapas con Cartopy y Folium. Incluye clustering con DBSCAN y detección de anomalías, así que sirve como plantilla para cualquier análisis geoespacial con datos públicos. Buen ejercicio para practicar un flujo de datos de principio a fin.",
+      "tema": "datos"
+    },
+    {
+      "title": "Modo claro y oscuro en shadcn con Next.js: cómo comprobarlo y ajustarlo a tu gusto",
+      "url": "https://www.freecodecamp.org/news/how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js",
+      "source": "freeCodeCamp",
+      "summary": "Guía paso a paso para revisar y afinar el modo claro y oscuro que shadcn/ui ya incluye en un proyecto nuevo de Next.js. Explica dónde viven los tokens de color en globals.css y cómo cambiar el tema sin romper los componentes. Práctica si acabas de montar un proyecto y quieres controlar el aspecto antes de añadir más pantallas.",
+      "tema": "web"
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-11-30T23:23:07.451Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "lanzamientos",
+      "title": "Cursor pasa a llamarse Grok Build tras integrarse en SpaceXSI",
+      "summary": "La app de Cursor se rebautiza como Grok Build y unifica bajo ese nombre todas las herramientas de programación con IA de SpaceXSI. La versión de escritorio estrena una Agents Window reescrita, proyectos para varios usuarios y uso del ordenador, y la empresa anuncia planes para superar los 10 GW de cómputo y lanzar su primer satélite Starmind en 2027.",
+      "why_it_matters": "Quien ya trabaja con Cursor conserva el sistema de agentes que lo hizo popular, pero cambian el nombre, el dueño y la hoja de ruta del producto.",
+      "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august",
+      "source": "The Decoder",
+      "social": {
+        "x": "Cursor ya no se llama Cursor. La app que medio sector tiene abierta todo el día pasa a llamarse Grok Build, con dueño nuevo y una hoja de ruta que ya no va solo de código.\n\n#Cursor #GrokBuild #SpaceXSI #DevTools\nhttps://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august",
+        "linkedin": "Cursor acaba de perder su nombre. La app pasa a llamarse Grok Build y unifica bajo esa marca las herramientas de programación con IA de SpaceXSI, con una Agents Window reescrita, proyectos para varios usuarios y uso del ordenador, más un plan que incluye 10 GW de cómputo y un satélite Starmind para 2027.\n\nPara quien lleva años trabajando con sus agentes, 𝗹𝗼 𝗾𝘂𝗲 𝗰𝗮𝗺𝗯𝗶𝗮 𝗻𝗼 𝗲𝘀 𝘁𝗮𝗻𝘁𝗼 𝗹𝗮 𝗵𝗲𝗿𝗿𝗮𝗺𝗶𝗲𝗻𝘁𝗮 𝗰𝗼𝗺𝗼 𝗾𝘂𝗶é𝗻 𝗱𝗲𝗰𝗶𝗱𝗲 𝘀𝘂 𝗳𝘂𝘁𝘂𝗿𝗼: el flujo de trabajo se mantiene, pero la dependencia de un único proveedor se vuelve más difícil de esquivar. Y cuando el roadmap de la empresa empieza a hablar de infraestructura orbital en lugar de editores, toca preguntarse cuánto tardará el código en dejar de ser la prioridad.\n\n#Cursor #GrokBuild #SpaceXSI #DevTools\n\nhttps://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "lanzamientos",
+      "title": "Amazon lanza Quick, una suite ofimática con agentes de IA",
+      "summary": "AWS estrena Quick Docs en diciembre y Quick Sheets y Quick Slides un mes después, con agentes que editan, comentan y completan documentos, hojas de cálculo y presentaciones. Es su segundo intento serio de competir con Microsoft 365 y Google Workspace.",
+      "why_it_matters": "Mete agentes de IA en el trabajo de oficina de cada día, justo donde Microsoft y Google tienen su base de usuarios.",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+      "source": "TechCrunch",
+      "social": {
+        "x": "Amazon lo intenta otra vez contra Office. Y esta vez la apuesta no son las plantillas: son agentes de IA que editan y comentan tus documentos por ti.\n\n#Amazon #AWS #Microsoft365 #GoogleWorkspace\nhttps://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+        "linkedin": "Amazon lleva años queriendo entrar en la oficina. Ahora quiere hacerlo con agentes que trabajan por ti dentro del propio documento.\n\nQuick Docs llega en diciembre y Quick Sheets y Quick Slides un mes después, con agentes capaces de editar, comentar y completar el trabajo sin salir de la hoja o la presentación. Es el segundo intento serio de AWS frente a Microsoft 365 y Google Workspace, y apunta justo a donde ambas tienen su base de usuarios. La pregunta ya no es si la IA entra en la suite ofimática, sino 𝗾𝘂𝗶é𝗻 𝗰𝗼𝗻𝘁𝗿𝗼𝗹𝗮 𝗹𝗮 𝗰𝗮𝗽𝗮 𝗱𝗼𝗻𝗱𝗲 𝘀𝗲 𝗲𝗷𝗲𝗰𝘂𝘁𝗮𝗻 𝗲𝘀𝗼𝘀 𝗮𝗴𝗲𝗻𝘁𝗲𝘀: si Amazon acierta, el próximo cambio de suite en una empresa no lo decidirá el precio de la licencia, sino dónde vive el agente que ya conoce el trabajo.\n\n#Amazon #AWS #Microsoft365 #GoogleWorkspace\n\nhttps://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "investigacion",
+      "title": "Un LLM escribe como código el 97% de los pesos de otro modelo",
+      "summary": "Un experimento de weight-space programming usa Gemini 4 para generar el programa que rellena con estadísticas del corpus el 97% de los pesos de una red, sin ningún paso de descenso de gradiente. Solo se entrena una red de 103 millones de parámetros por encima, y el modelo admite actualizaciones de conocimiento sin reentrenar.",
+      "why_it_matters": "Sugiere una vía alternativa al entrenamiento clásico para inyectar y actualizar conocimiento en un modelo.",
+      "url": "https://weights-as-code.pages.dev",
+      "source": "Hacker News",
+      "social": {
+        "x": "El 97% de los pesos de un modelo ya no se entrenan: los escribe otro LLM, como si fueran código. Y sin descenso de gradiente de por medio.\n\n#Gemini #LLM #MachineLearning\nhttps://weights-as-code.pages.dev",
+        "linkedin": "El 97% de los pesos de una red neuronal se puede escribir como código en lugar de entrenarse con descenso de gradiente.\n\nUn experimento de weight-space programming usa Gemini 4 para generar el programa que rellena esos pesos con estadísticas del corpus, y deja por encima una red de solo 103 millones de parámetros que sí se entrena. El modelo además admite actualizaciones de conocimiento sin reentrenar. 𝗦𝗶 𝗲𝗹 𝗰𝗼𝗻𝗼𝗰𝗶𝗺𝗶𝗲𝗻𝘁𝗼 𝘀𝗲 𝗶𝗻𝘆𝗲𝗰𝘁𝗮 𝗲𝘀𝗰𝗿𝗶𝗯𝗶𝗲𝗻𝗱𝗼 𝗰ó𝗱𝗶𝗴𝗼, 𝗲𝗹 𝗰𝘂𝗲𝗹𝗹𝗼 𝗱𝗲 𝗯𝗼𝘁𝗲𝗹𝗹𝗮 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝗲𝗹 𝗰ó𝗺𝗽𝘂𝘁𝗼 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗲𝗹 𝗱𝗶𝘀𝗲ñ𝗼 𝗱𝗲𝗹 𝗽𝗿𝗼𝗴𝗿𝗮𝗺𝗮. Para quien decide arquitecturas, es una vía que merece seguimiento: cambiar un dato del modelo podría dejar de significar una semana de GPU.\n\n#Gemini #LLM #MachineLearning\n\nhttps://weights-as-code.pages.dev"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "lanzamientos",
+      "title": "IBM publica Granite Docling V2 para convertir documentos con IA compacta",
+      "summary": "La segunda versión de Granite Docling trae modelos vision-language pequeños pensados para convertir documentos completos, con texto, tablas y fórmulas, en formatos estructurados de una sola pasada. Los pesos están disponibles en Hugging Face.",
+      "why_it_matters": "Permite montar un pipeline de digitalización de documentos en local, sin depender de APIs externas.",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face Blog",
+      "social": {
+        "x": "IBM acaba de publicar los pesos de un modelo que convierte PDFs con tablas y fórmulas en datos estructurados. Y corre en tu máquina.\n\n#IBM #GraniteDocling #HuggingFace #OpenSource\nhttps://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "linkedin": "La digitalización de documentos sigue dependiendo de APIs de terceros que te cobran por página y se quedan con tus archivos.\n\nGranite Docling V2 de IBM cambia el planteamiento: modelos vision-language compactos que convierten texto, tablas y fórmulas en formatos estructurados de una sola pasada, con 𝗹𝗼𝘀 𝗽𝗲𝘀𝗼𝘀 𝗮𝗯𝗶𝗲𝗿𝘁𝗼𝘀 𝗲𝗻 𝗛𝘂𝗴𝗴𝗶𝗻𝗴 𝗙𝗮𝗰𝗲. Para cualquier equipo que trabaje con contratos, informes o historiales, montar el pipeline en local deja de ser un proyecto de meses y pasa a ser una tarde de configuración. La pregunta ya no es si el modelo es lo bastante bueno, sino cuánto tiempo vas a seguir pagando por algo que puedes ejecutar en tu propia infraestructura.\n\n#IBM #GraniteDocling #HuggingFace #OpenSource\n\nhttps://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "herramientas",
+      "title": "Así combina GitHub varios revisores de IA en Copilot code review",
+      "summary": "GitHub detalla el funcionamiento interno de Copilot code review, que lanza revisores de IA independientes sobre el mismo pull request y fusiona sus hallazgos. El objetivo es detectar más errores con menos ruido para la persona que revisa.",
+      "why_it_matters": "El code review asistido es una de las aplicaciones de IA con retorno más inmediato dentro de un equipo.",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "source": "GitHub Blog",
+      "social": {
+        "x": "GitHub no se fía de un solo revisor de IA. Lanza varios sobre el mismo pull request y fusiona lo que encuentran. El reto no era detectar más errores, era no ahogar a quien revisa.\n\n#GitHub #Copilot #CodeReview #DevTools\nhttps://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+        "linkedin": "Un revisor de IA puede pasar por alto justo lo que otro sí ve. GitHub lo ha convertido en método: Copilot code review lanza varios revisores independientes sobre el mismo pull request y 𝗳𝘂𝘀𝗶𝗼𝗻𝗮 𝘀𝘂𝘀 𝗵𝗮𝗹𝗹𝗮𝘇𝗴𝗼𝘀 𝗲𝗻 𝘂𝗻 ú𝗻𝗶𝗰𝗼 𝗶𝗻𝗳𝗼𝗿𝗺𝗲.\n\nLa parte difícil no es encontrar más errores, es hacerlo sin llenar la revisión de ruido, y ahí se decide si el equipo lo adopta o acaba silenciándolo. Para quien revisa, el cambio real no es la velocidad: es dejar de ser el primero que lee el diff y pasar a decidir qué merece una segunda mirada.\n\n#GitHub #Copilot #CodeReview #DevTools\n\nhttps://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "herramientas",
+      "title": "DoorDash recorta un 98% el coste de su búsqueda con LLM separando recuperación y razonamiento",
+      "summary": "DoorDash presenta Decoupled Search Grounding, un gateway compatible con MCP que separa la recuperación web del razonamiento del modelo. Admite proveedores intercambiables, caché exacta y semántica, profundidad de recuperación configurable y fallbacks, y en producción mantiene la precisión con más de un 98% menos de coste.",
+      "why_it_matters": "Es un patrón fácil de copiar para abaratar la búsqueda con LLM en producción sin perder calidad.",
+      "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search",
+      "source": "InfoQ",
+      "social": {
+        "x": "98% menos coste de búsqueda con LLM. Y DoorDash no ha cambiado de modelo: ha sacado la recuperación web del razonamiento y la ha convertido en un gateway aparte.\n\n#DoorDash #MCP #LLM #RAG\nhttps://www.infoq.com/news/2026/11/doordash-decoupled-search",
+        "linkedin": "DoorDash ha recortado un 98% el coste de su búsqueda con LLM sin perder precisión. Y no ha cambiado de modelo.\n\nSu gateway Decoupled Search Grounding, compatible con MCP, separa la recuperación web del razonamiento del modelo: proveedores intercambiables, caché exacta y semántica, profundidad de recuperación configurable y fallbacks. 𝗟𝗮 𝗿𝗲𝗰𝘂𝗽𝗲𝗿𝗮𝗰𝗶ó𝗻 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘃𝗶𝘃𝗶𝗿 𝗱𝗲𝗻𝘁𝗿𝗼 𝗱𝗲𝗹 𝗽𝗿𝗼𝗺𝗽𝘁 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗶𝗻𝗳𝗿𝗮𝗲𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗮, así que puedes cambiar de proveedor o cachear resultados sin tocar el modelo. Para cualquier equipo que esté pagando de más por buscar en la web, es un patrón que se copia el mismo día.\n\n#DoorDash #MCP #LLM #RAG\n\nhttps://www.infoq.com/news/2026/11/doordash-decoupled-search"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "lanzamientos",
+      "title": "Claude Mythos, Opus y Sonnet llegan a AWS GovCloud para ciberdefensa",
+      "summary": "Los equipos verificados de ciberseguridad del sector público estadounidense ya pueden usar Claude Mythos 5.2, Opus 5.5 y Sonnet 5.5 dentro de AWS GovCloud. Anthropic limita así el acceso a organizaciones con requisitos de seguridad específicos.",
+      "why_it_matters": "Acerca los modelos más capaces a entornos regulados donde hasta ahora no estaban disponibles.",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "source": "Hacker News",
+      "social": {
+        "x": "Los modelos más capaces de Claude ya están dentro de AWS GovCloud, la nube del gobierno de EE. UU. para lo sensible. Y no los puede usar cualquiera.\n\n#Anthropic #Claude #AWS #GovCloud\nhttps://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+        "linkedin": "El cuello de botella para llevar modelos de primera línea a entornos regulados nunca fue la capacidad del modelo, sino la acreditación.\n\nClaude Mythos 5.2, Opus 5.5 y Sonnet 5.5 ya se pueden usar dentro de AWS GovCloud, con acceso limitado a equipos de ciberseguridad verificados del sector público estadounidense. 𝗔𝗻𝘁𝗵𝗿𝗼𝗽𝗶𝗰 𝗰𝗼𝗻𝘃𝗶𝗲𝗿𝘁𝗲 𝗮𝘀í 𝗹𝗮 𝗽𝘂𝗲𝗿𝘁𝗮 𝗱𝗲 𝗲𝗻𝘁𝗿𝗮𝗱𝗮 𝗮 𝘀𝘂𝘀 𝗺𝗼𝗱𝗲𝗹𝗼𝘀 𝗺á𝘀 𝗰𝗮𝗽𝗮𝗰𝗲𝘀 𝗲𝗻 𝘂𝗻 𝗳𝗶𝗹𝘁𝗿𝗼 𝗱𝗲 𝗰𝗼𝗻𝗳𝗶𝗮𝗻𝘇𝗮, no en un problema de infraestructura. Para quien trabaja con datos regulados, el mensaje es claro: la ventaja competitiva se desplaza a poder demostrar requisitos de seguridad, y quien no puede hacerlo sigue una generación por detrás.\n\n#Anthropic #Claude #AWS #GovCloud\n\nhttps://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "herramientas",
+      "title": "Google separa el historial de búsqueda del entrenamiento de IA",
+      "summary": "Google añade un control en Search Services History que permite excluir esos datos del entrenamiento de sus modelos sin borrar el historial de Search, Maps y Shopping. La opción llega después de las críticas de asociaciones de consumidores y de la investigación de un despacho de abogados.",
+      "why_it_matters": "Permite conservar el historial y negarse al entrenamiento a la vez, dos cosas que hasta ahora no se podían separar.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "source": "Google AI",
+      "social": {
+        "x": "Hasta ahora, si no querías que Google entrenara su IA con tus búsquedas, solo te quedaba borrar el historial. Eso acaba de cambiar.\n\n#Google #Privacidad #Search\nhttps://blog.google/products-and-platforms/products/search/search-services-history-controls",
+        "linkedin": "Durante años, la única forma de negarte al entrenamiento era borrar tu historial. Google acaba de separar las dos cosas.\n\nEl nuevo control en Search Services History permite excluir esos datos del entrenamiento sin perder el historial de Search, Maps y Shopping. Llega después de las críticas de asociaciones de consumidores y de la investigación de un despacho de abogados, y llega tarde: 𝗹𝗮 𝗽𝗿𝗶𝘃𝗮𝗰𝗶𝗱𝗮𝗱 𝗻𝗼 𝗱𝗲𝗯𝗲𝗿í𝗮 𝗱𝗲𝗽𝗲𝗻𝗱𝗲𝗿 𝗱𝗲 𝗾𝘂𝗲 𝗵𝗮𝘆𝗮 𝗽𝗿𝗲𝘀𝗶ó𝗻 𝗹𝗲𝗴𝗮𝗹 𝗱𝗲 𝗽𝗼𝗿 𝗺𝗲𝗱𝗶𝗼. Para quien diseña producto, la lectura es clara: el consentimiento granular ya no es un extra, es el mínimo que se le presupone a cualquier servicio que se alimenta de datos de usuarios.\n\n#Google #Privacidad #Search\n\nhttps://blog.google/products-and-platforms/products/search/search-services-history-controls"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "investigacion",
+      "title": "La revisión independiente que rebaja el susto sobre la criptografía post-cuántica",
+      "summary": "El Cryptography Incident Review Group publica su evaluación de los resultados que Anthropic compartió el 16 de noviembre sobre criptografía de retículos, la base de buena parte de la criptografía post-cuántica. El análisis distingue entre retículos estructurados y no estructurados y acota el alcance real de los hallazgos.",
+      "why_it_matters": "Aporta criterio técnico externo a los rumores de que la IA habría roto el cifrado que usamos hoy.",
+      "url": "https://cirg.org/statements/1",
+      "source": "Lobsters",
+      "social": {
+        "x": "El susto de que la IA había roto el cifrado que usas hoy ya tiene revisión independiente. Y el alcance real es mucho más pequeño de lo que se dijo.\n\n#CriptografíaPostCuántica #Anthropic #PostQuantum\nhttps://cirg.org/statements/1",
+        "linkedin": "Corrió el rumor de que la IA había roto el cifrado que protege internet. Ya hay revisión independiente, y rebaja el susto.\n\nEl Cryptography Incident Review Group ha evaluado los resultados que Anthropic compartió el 16 de noviembre sobre criptografía de retículos, la base de buena parte de la criptografía post-cuántica. Su análisis separa retículos estructurados de no estructurados y 𝗮𝗰𝗼𝘁𝗮 𝗲𝗹 𝗮𝗹𝗰𝗮𝗻𝗰𝗲 𝗿𝗲𝗮𝗹 𝗱𝗲 𝗹𝗼𝘀 𝗵𝗮𝗹𝗹𝗮𝘇𝗴𝗼𝘀, bastante menor de lo que sugerían los titulares. Para quien tiene que decidir plazos de migración, la lección se repite: sin revisión externa, un resultado espectacular es solo una hipótesis.\n\n#CriptografíaPostCuántica #Anthropic #PostQuantum\n\nhttps://cirg.org/statements/1"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "investigacion",
+      "title": "Bel-0, el primer LLM con cifrado homomórfico completo, funciona y es lentísimo",
+      "summary": "Un equipo de investigación presenta Bel-0, un modelo de lenguaje que procesa las consultas cifradas de extremo a extremo mediante cifrado homomórfico completo. Las capacidades son limitadas y la velocidad, cómicamente baja, pero demuestra que el enfoque es viable.",
+      "why_it_matters": "Abre una posible vía para ofrecer IA privada en la que el proveedor no vea nunca los datos del usuario.",
+      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
+      "source": "Wired",
+      "social": {
+        "x": "Un LLM acaba de responder consultas sin ver nunca los datos: cifrado homomórfico completo, de principio a fin. Es cómicamente lento. Y funciona.\n\n#CifradoHomomórfico #FHE #Privacidad #LLM\nhttps://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
+        "linkedin": "Hasta ahora, la IA privada consistía en confiar en que el proveedor no mirase tus datos. Bel-0 plantea otra cosa: procesar la consulta entera cifrada, sin descifrarla en ningún punto del camino.\n\nLas capacidades son de laboratorio y la velocidad hace impensable usarlo hoy en producción. Lo relevante es que 𝗲𝗹 𝗰𝗶𝗳𝗿𝗮𝗱𝗼 𝗵𝗼𝗺𝗼𝗺ó𝗿𝗳𝗶𝗰𝗼 𝗰𝗼𝗺𝗽𝗹𝗲𝘁𝗼 𝘆𝗮 𝗲𝘀 𝘃𝗶𝗮𝗯𝗹𝗲 𝗰𝗼𝗻 𝘂𝗻 𝗺𝗼𝗱𝗲𝗹𝗼 𝗱𝗲 𝗹𝗲𝗻𝗴𝘂𝗮𝗷𝗲, aunque sea a paso de tortuga. Para quien trabaja con datos que no puede ceder (salud, banca, legal), es la primera prueba de concepto seria de IA sin exponer el dato al proveedor. La pregunta ya no es si funcionará, sino cuándo dejará de ser lentísimo.\n\n#CifradoHomomórfico #FHE #Privacidad #LLM\n\nhttps://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "investigacion",
+      "title": "Google y Molecule.one usan IA para descubrir una reacción química con interés comercial",
+      "summary": "Un sistema de IA desarrollado por Google y Molecule.one ha identificado una reacción química relevante para la industria, un resultado que los autores presentan como ejemplo de ciencia automatizada. La investigación apunta a laboratorios capaces de proponer y validar reacciones con poca intervención humana.",
+      "why_it_matters": "Acerca la química automatizada al descubrimiento de fármacos y de nuevos materiales.",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+      "source": "TechCrunch",
+      "social": {
+        "x": "Una IA ha propuesto una reacción química con interés industrial y la ha validado casi sin manos humanas. El cuello de botella de la química empieza a moverse.\n\n#Google #MoleculeOne #DrugDiscovery #QuímicaAutomatizada\nhttps://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+        "linkedin": "El descubrimiento de reacciones químicas llevaba décadas dependiendo de la intuición de un químico con bata. Google y Molecule.one acaban de demostrar que un sistema de IA puede proponer una reacción con interés comercial y validarla con muy poca intervención humana.\n\nEl hallazgo concreto importa menos que el bucle que hay detrás: proponer, ejecutar, medir y volver a proponer. 𝗖𝘂𝗮𝗻𝗱𝗼 𝗲𝘀𝗲 𝗰𝗶𝗰𝗹𝗼 𝘀𝗲 𝗰𝗶𝗲𝗿𝗿𝗮 𝘀𝗶𝗻 𝗳𝗿𝗶𝗰𝗰𝗶ó𝗻 𝗵𝘂𝗺𝗮𝗻𝗮, 𝗲𝗹 𝗰𝗼𝘀𝘁𝗲 𝗱𝗲 𝗲𝘅𝗽𝗹𝗼𝗿𝗮𝗿 𝘂𝗻𝗮 𝗵𝗶𝗽ó𝘁𝗲𝘀𝗶𝘀 𝗾𝘂í𝗺𝗶𝗰𝗮 𝗰𝗮𝗲 𝗲𝗻 𝗽𝗶𝗰𝗮𝗱𝗼, y eso toca de lleno el descubrimiento de fármacos y de nuevos materiales. La ventaja se desplaza del equipo con mejores químicos al que tenga mejor infraestructura de datos y laboratorio.\n\n#Google #MoleculeOne #DrugDiscovery #QuímicaAutomatizada\n\nhttps://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "investigacion",
+      "title": "Los modelos que olvidan pueden seguir recordando lo que se les pidió borrar",
+      "summary": "Un estudio controlado de Microsoft Research cambia las preguntas y usa prompts estratégicos para comprobar si la información eliminada de un modelo sigue siendo recuperable. Los resultados muestran una distancia entre parecer que se ha olvidado y resistir de verdad a la recuperación.",
+      "why_it_matters": "Afecta de lleno al cumplimiento del derecho al olvido y a las garantías que se prometen con el unlearning.",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+      "source": "Microsoft Research",
+      "social": {
+        "x": "Borrar un dato de un modelo no es lo mismo que hacerlo olvidar. Microsoft Research demuestra que lo «eliminado» vuelve si cambias las preguntas.\n\n#Unlearning #MicrosoftResearch #Privacidad\nhttps://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+        "linkedin": "El unlearning se ha vendido como un botón de borrado. No lo es.\n\nUn estudio controlado de Microsoft Research cambia las preguntas y lanza prompts estratégicos para comprobar si la información que un modelo dice haber olvidado sigue siendo recuperable. Y la respuesta incomoda: hay una distancia real entre parecer que se ha olvidado y resistir de verdad a la recuperación. Ahí se cae el derecho al olvido, porque 𝘀𝗶 𝗻𝗼 𝗽𝘂𝗲𝗱𝗲𝘀 𝗱𝗲𝗺𝗼𝘀𝘁𝗿𝗮𝗿 𝗾𝘂𝗲 𝗲𝗹 𝗱𝗮𝘁𝗼 𝗻𝗼 𝘃𝘂𝗲𝗹𝘃𝗲, 𝗻𝗼 𝗵𝗮𝘀 𝗯𝗼𝗿𝗿𝗮𝗱𝗼 𝗻𝗮𝗱𝗮. Para quien firma garantías de cumplimiento con estas promesas, la conversación deja de ser qué asegura el proveedor y pasa a ser cómo lo verifica.\n\n#Unlearning #MicrosoftResearch #Privacidad\n\nhttps://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "investigacion",
+      "title": "La IA ya ayuda con el problema número uno de las matemáticas",
+      "summary": "MIT Technology Review repasa el estado de la colaboración entre matemáticos e IA a raíz de los avances en el problema abierto más importante de la disciplina. El texto recoge la intervención de Timothy Gowers, medalla Fields, en un congreso celebrado en el Parlamento británico.",
+      "why_it_matters": "Es la mejor muestra de que la IA ya no solo acelera cálculos, sino que participa en matemáticas de primera línea.",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+      "source": "MIT Technology Review",
+      "social": {
+        "x": "Una medalla Fields lo ha dicho en el Parlamento británico: la IA ya no solo acelera cálculos, también participa en matemáticas de primera línea.\n\n#Matemáticas #TimothyGowers #MachineLearning\nhttps://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+        "linkedin": "La IA ha dejado de ser una calculadora cara para los matemáticos.\n\nTimothy Gowers, medalla Fields, lo ha planteado así en un congreso dentro del Parlamento británico: los modelos ya entran en problemas abiertos de primera línea, no solo en la parte mecánica. 𝗘𝗹 𝘀𝗮𝗹𝘁𝗼 𝗻𝗼 𝗲𝘀 𝗱𝗲 𝘃𝗲𝗹𝗼𝗰𝗶𝗱𝗮𝗱, 𝗲𝘀 𝗱𝗲 𝗽𝗮𝗿𝘁𝗶𝗰𝗶𝗽𝗮𝗰𝗶ó𝗻: la IA propone caminos que el matemático no había considerado y luego toca verificar. Para quien investiga, eso cambia el oficio más de lo que parece: menos tiempo picando piedra, más criterio para distinguir una idea buena de una alucinación bien escrita.\n\n#Matemáticas #TimothyGowers #MachineLearning\n\nhttps://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "industria",
+      "title": "Anthropic retrasa el entrenamiento de su próximo modelo y mueve a más de 100 personas a seguridad",
+      "summary": "Anthropic pospone al menos seis semanas el pretraining de su próxima generación de modelos y reasigna a más de cien empleados a equipos de seguridad. Dario Amodei pide además una ley vinculante que permita al gobierno bloquear lanzamientos e imponer esperas de 60 a 90 días frente a la automejora recursiva.",
+      "why_it_matters": "Es el primer caso de un laboratorio frontera que frena su propia hoja de ruta y pide que se le obligue por ley.",
+      "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation",
+      "source": "The Decoder",
+      "social": {
+        "x": "Anthropic frena seis semanas su próximo modelo y mueve a 100 personas a seguridad. Amodei pide además una ley que le obligue a parar.\n\n#Anthropic #DarioAmodei #RegulaciónTecnológica\nhttps://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation",
+        "linkedin": "Anthropic frena su próximo modelo y, de paso, pide que le pongan límites por ley.\n\nLa compañía pospone al menos seis semanas el pretraining de su próxima generación y reasigna a más de cien empleados a equipos de seguridad. Dario Amodei va más allá y reclama una ley vinculante que permita al gobierno bloquear lanzamientos e imponer esperas de 60 a 90 días ante el riesgo de automejora recursiva. Es la primera vez que un laboratorio frontera se quita velocidad a sí mismo mientras pide que le obliguen: 𝗹𝗮 𝗮𝘂𝘁𝗼𝗿𝗿𝗲𝗴𝘂𝗹𝗮𝗰𝗶ó𝗻 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝗲𝗹 𝗮𝗿𝗴𝘂𝗺𝗲𝗻𝘁𝗼 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗲𝗹 𝗽𝗿𝗼𝗯𝗹𝗲𝗺𝗮. Para quien tenga que elegir proveedor de modelo este trimestre, la pregunta ya no es cuál es más capaz, sino cuánto tarda en llegar.\n\n#Anthropic #DarioAmodei #RegulaciónTecnológica\n\nhttps://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "industria",
+      "title": "OpenAI propone estándares comunes de seguridad para la superinteligencia",
+      "summary": "OpenAI publica una propuesta de estándares compartidos de seguridad y afirma que preferiría no construir superinteligencia antes que hacerlo perdiendo el control humano. El documento no concreta qué papel tendrían los gobiernos ni cómo se aplicaría.",
+      "why_it_matters": "Fija la posición de OpenAI en el debate regulatorio que Anthropic ha empujado esta misma semana.",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI News",
+      "social": {
+        "x": "OpenAI dice que preferiría no construir superinteligencia antes que construirla sin control humano. Lo que no aclara es quién decide cuándo se cruza esa línea.\n\n#OpenAI #Anthropic #Superinteligencia\nhttps://openai.com/index/people-must-remain-in-control-of-the-future",
+        "linkedin": "OpenAI prefiere no construir superinteligencia antes que construirla perdiendo el control humano. Lo ha puesto por escrito en una propuesta que pide estándares de seguridad comunes para todo el sector, pero sin concretar qué papel tendrían los gobiernos ni cómo se aplicaría. Llega la misma semana en que Anthropic ha movido ficha en el debate regulatorio, así que la jugada es tan política como técnica. 𝗤𝘂𝗶𝗲𝗻 𝗿𝗲𝗱𝗮𝗰𝘁𝗲 𝗲𝗹 𝗲𝘀𝘁á𝗻𝗱𝗮𝗿 𝗵𝗮𝗯𝗿á 𝗴𝗮𝗻𝗮𝗱𝗼 𝗹𝗮 𝗱𝗶𝘀𝗰𝘂𝘀𝗶ó𝗻 𝗮𝗻𝘁𝗲𝘀 𝗱𝗲 𝗾𝘂𝗲 𝗲𝗺𝗽𝗶𝗲𝗰𝗲, y eso afecta directamente a cualquier equipo que construya sobre estos modelos o planifique su roadmap a dos años. Conviene leer la propuesta con la misma atención que los benchmarks: define qué se podrá desplegar y qué quedará fuera.\n\n#OpenAI #Anthropic #Superinteligencia\n\nhttps://openai.com/index/people-must-remain-in-control-of-the-future"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "industria",
+      "title": "Valve cancela el Steam Next Fest de febrero por la avalancha de demos hechas con IA",
+      "summary": "Valve suspende la edición de febrero de Steam Next Fest porque su equipo de revisión no puede asumir el aumento de juegos enviados. La plataforma reconoce que el proceso no da abasto ante el aluvión de demos generadas con ayuda de IA.",
+      "why_it_matters": "Muestra un efecto colateral del uso masivo de IA: el cuello de botella se traslada de la producción a la revisión.",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos",
+      "source": "Ars Technica",
+      "social": {
+        "x": "Valve ha cancelado el Steam Next Fest de febrero. No por falta de juegos, sino porque no puede revisar tantas demos hechas con IA.\n\n#Steam #Valve #SteamNextFest #GameDev\nhttps://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos",
+        "linkedin": "El primer cuello de botella de la IA generativa no está en crear, está en revisar.\n\nValve suspende la edición de febrero de Steam Next Fest porque su equipo de revisión no da abasto con el aluvión de demos, muchas generadas con ayuda de IA. 𝗟𝗮 𝗽𝗿𝗼𝗱𝘂𝗰𝗰𝗶ó𝗻 𝘀𝗲 𝗵𝗮 𝗮𝗯𝗮𝗿𝗮𝘁𝗮𝗱𝗼; 𝗲𝗹 𝗳𝗶𝗹𝘁𝗿𝗼 𝗵𝘂𝗺𝗮𝗻𝗼, 𝗻𝗼, y eso traslada toda la presión a las plataformas. Para quien publica en Steam, la lección es incómoda: la visibilidad ya no depende solo de hacer un buen juego, sino de pasar un embudo que cada vez se atasca más.\n\n#Steam #Valve #SteamNextFest #GameDev\n\nhttps://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "herramientas",
+      "title": "nvdriver, un driver de Nvidia para Linux escrito en Rust y desde cero",
+      "summary": "El proyecto nvdriver publica un driver de kernel Linux para GPU de Nvidia escrito en Rust mediante ingeniería inversa limpia (clean room) y con licencia open source. La propuesta se suma a los esfuerzos por tener controladores libres y mantenibles en Rust.",
+      "why_it_matters": "Un driver libre en Rust para GPUs de Nvidia es una pieza muy esperada en el escritorio Linux.",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "source": "Hacker News",
+      "social": {
+        "x": "Alguien está escribiendo desde cero un driver de Nvidia para Linux, en Rust y con ingeniería inversa limpia. Sin una línea de código de Nvidia dentro.\n\n#Nvidia #Rust #Linux #OpenSource\nhttps://github.com/QuixiAI/nvdriver",
+        "linkedin": "El driver de Nvidia para Linux que llevamos años esperando no lo está escribiendo Nvidia.\n\nnvdriver es un driver de kernel para GPUs de Nvidia, en Rust, construido desde cero con ingeniería inversa limpia (clean room) y licencia open source. Es 𝘂𝗻 𝗱𝗿𝗶𝘃𝗲𝗿 𝗱𝗲 𝗸𝗲𝗿𝗻𝗲𝗹 𝗶𝗻𝗱𝗲𝗽𝗲𝗻𝗱𝗶𝗲𝗻𝘁𝗲 𝘆 𝗮𝘂𝗱𝗶𝘁𝗮𝗯𝗹𝗲, 𝘀𝗶𝗻 𝗰ó𝗱𝗶𝗴𝗼 𝗽𝗿𝗼𝗽𝗶𝗲𝘁𝗮𝗿𝗶𝗼 𝗱𝗲𝗻𝘁𝗿𝗼, y eso cambia el cálculo para cualquiera que mantenga escritorios o flotas Linux con GPU verde: deja de depender de lo que la compañía decida publicar o dejar de publicar. Queda mucho recorrido por delante, pero la vía existe y está escrita en un lenguaje que el kernel adopta cada vez más.\n\n#Nvidia #Rust #Linux #OpenSource\n\nhttps://github.com/QuixiAI/nvdriver"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "herramientas",
+      "title": "Next.js 16.4 convierte Cache Components en la opción por defecto",
+      "summary": "La versión 16.4 de Next.js recomienda Cache Components para todas las apps y añade las APIs ensureStatic, navigation() y prefetch(), mejoras en Turbopack y React 19.3. Incluye además herramientas de actualización asistidas por agentes.",
+      "why_it_matters": "Cambia el comportamiento por defecto del framework React más usado, así que conviene revisar la caché antes de actualizar.",
+      "url": "https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components",
+      "source": "InfoQ",
+      "social": {
+        "x": "Actualizar Next.js a la 16.4 sin mirar la caché puede cambiarte el comportamiento de la app: Cache Components pasa a ser la opción por defecto.\n\n#NextJS #React #Turbopack #Vercel\nhttps://www.infoq.com/news/2026/11/nextjs-16-4-cache-components",
+        "linkedin": "Next.js 16.4 mueve la caché bajo tus pies y eso es justo lo que puede romperte la app al actualizar.\n\nCache Components pasa a ser la opción recomendada para todas las apps, con APIs nuevas como ensureStatic, navigation() y prefetch(), mejoras en Turbopack y React 19.3. Que la versión incluya herramientas de actualización asistidas por agentes ya dice bastante: el salto no es trivial.\n\nPara equipos con apps grandes, 𝗿𝗲𝘃𝗶𝘀𝗮𝗿 𝗹𝗮 𝗰𝗮𝗰𝗵é 𝗮𝗻𝘁𝗲𝘀 𝗱𝗲 𝗮𝗰𝘁𝘂𝗮𝗹𝗶𝘇𝗮𝗿 𝗻𝗼 𝗲𝘀 𝗼𝗽𝗰𝗶𝗼𝗻𝗮𝗹. El framework asume más decisiones por ti y lo que antes se renderizaba en cada petición puede dejar de hacerlo. Toca leer las notas con calma antes del merge.\n\n#NextJS #React #Turbopack #Vercel\n\nhttps://www.infoq.com/news/2026/11/nextjs-16-4-cache-components"
+      }
+    },
+    {
+      "rank": 19,
+      "category": "herramientas",
+      "title": "Wine da soporte nativo a Apple Silicon y deja de depender de Rosetta 2",
+      "summary": "Wine ya se ejecuta de forma nativa en Macs con Apple Silicon, sin necesidad de Rosetta 2. La capa de compatibilidad para aplicaciones de Windows debería ganar rendimiento con el cambio.",
+      "why_it_matters": "Ejecutar software de Windows en un Mac ARM será más rápido y menos dependiente de las traducciones de Apple.",
+      "url": "https://www.engadget.com/2331352/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs",
+      "source": "Engadget",
+      "social": {
+        "x": "Wine ya corre nativo en Apple Silicon. Rosetta 2 se queda sin uno de sus mejores argumentos.\n\n#Wine #AppleSilicon #Rosetta2 #macOS\nhttps://www.engadget.com/2331352/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs",
+        "linkedin": "Rosetta 2 acaba de perder a uno de sus usuarios más veteranos. Wine ya se ejecuta de forma nativa en los Macs con Apple Silicon, sin pasar por la capa de traducción de Apple, y eso significa que 𝗲𝗷𝗲𝗰𝘂𝘁𝗮𝗿 𝗮𝗽𝗹𝗶𝗰𝗮𝗰𝗶𝗼𝗻𝗲𝘀 𝗱𝗲 𝗪𝗶𝗻𝗱𝗼𝘄𝘀 𝗲𝗻 𝘂𝗻 𝗠𝗮𝗰 𝗔𝗥𝗠 𝗱𝗲𝗯𝗲𝗿í𝗮 𝘀𝗲𝗿 𝗺á𝘀 𝗿á𝗽𝗶𝗱𝗼 𝘆 𝗰𝗼𝗻 𝗺𝗲𝗻𝗼𝘀 𝗶𝗻𝘁𝗲𝗿𝗺𝗲𝗱𝗶𝗮𝗿𝗶𝗼𝘀. Para quien depende de software Windows a diario, la pregunta ya no es si merece la pena, sino cuánto falta para que Rosetta deje de ser imprescindible en el resto de su stack. Apple ya ha avisado de que la retirará, y cada proyecto que se independiza acerca ese día.\n\n#Wine #AppleSilicon #Rosetta2 #macOS\n\nhttps://www.engadget.com/2331352/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs"
+      }
+    },
+    {
+      "rank": 20,
+      "category": "industria",
+      "title": "China restringe la exportación de hardware de robótica y complica el suministro a EE. UU.",
+      "summary": "Las nuevas reglas de exportación chinas pueden limitar el acceso de empresas estadounidenses, Tesla entre ellas, a componentes clave de robótica. La cadena de suministro de actuadores y piezas sigue muy concentrada en China.",
+      "why_it_matters": "Añade la robótica a la lista de tecnologías condicionadas por la tensión comercial entre China y Estados Unidos.",
+      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware",
+      "source": "Ars Technica",
+      "social": {
+        "x": "Los robots de Tesla dependen de componentes que se fabrican en China. Pekín acaba de cerrarles el grifo.\n\n#Robotica #China #Tesla #CadenaDeSuministro\nhttps://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware",
+        "linkedin": "El cuello de botella de la robótica no está en el software: está en un actuador que sale de una fábrica china.\n\nLas nuevas reglas de exportación de Pekín restringen el hardware de robótica y complican el suministro a empresas estadounidenses, Tesla incluida. La cadena de actuadores y piezas sigue muy concentrada en China, así que no hay plan B a corto plazo. Para quien diseñe robots humanoides, 𝗹𝗮 𝗴𝗲𝗼𝗽𝗼𝗹í𝘁𝗶𝗰𝗮 𝘆𝗮 𝗲𝘀 𝘂𝗻𝗮 𝗹í𝗻𝗲𝗮 𝗺á𝘀 𝗱𝗲𝗹 𝗰𝗼𝘀𝘁𝗲 𝗱𝗲 𝗳𝗮𝗯𝗿𝗶𝗰𝗮𝗰𝗶ó𝗻 y conviene tratarla como tal en el diseño del producto, no como una sorpresa en el departamento de compras.\n\n#Robotica #China #Tesla #CadenaDeSuministro\n\nhttps://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "Paquete de 85 skills y 16 slash commands para Claude Code centrado en bug hunting y red team externo, con patrones sacados de 681 informes divulgados y matrices de ataque a identidad e infraestructura. Muy útil si te mueves en seguridad ofensiva y quieres exprimir un agente en tareas de reconocimiento y explotación.",
+      "language": "Python",
+      "stars": 30116,
+      "social": {
+        "x": "30k estrellas para un pack de 85 skills que convierte Claude Code en un bug hunter: patrones sacados de 681 informes divulgados y matrices de ataque a identidad e infraestructura.\n\n#BugHunter #ClaudeCode #RedTeam #OpenSource\nhttps://github.com/elementalsouls/Claude-BugHunter",
+        "linkedin": "CLAUDE CODE DEJA DE SER UN CHAT Y SE CONVIERTE EN UN EQUIPO DE RED TEAM.\n\nEl repo Claude-BugHunter le enchufa 85 skills y 16 slash commands centrados en bug hunting y red team externo. Lo interesante no es la cantidad, sino de dónde salen los patrones: 𝟲𝟴𝟭 𝗶𝗻𝗳𝗼𝗿𝗺𝗲𝘀 𝗱𝗶𝘃𝘂𝗹𝗴𝗮𝗱𝗼𝘀 destilados en plantillas que el agente aplica en reconocimiento y explotación.\n\n→ 85 skills repartidas por fases del trabajo: recon, enumeración, explotación y post-explotación.\n→ 16 slash commands para lanzar flujos completos sin escribir prompts eternos.\n→ Matrices de ataque a identidad e infraestructura, listas para adaptar al objetivo.\n→ Python por debajo, así que puedes leerlo, modificarlo y añadir tus propias skills.\n\nFrente a las plataformas comerciales de pentesting asistido, aquí no hay licencia ni cuota mensual: te llevas el conocimiento y lo ejecutas en tu propio entorno. Si te mueves en seguridad ofensiva, guarda el post y pruébalo con un objetivo autorizado.\n\nTe dejo el repo abajo.\n\n#BugHunter #ClaudeCode #RedTeam #OpenSource\n\nhttps://github.com/elementalsouls/Claude-BugHunter"
+      }
+    },
+    {
+      "name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "Biblioteca de Agent Skills para el servidor MCP de Stitch que sigue el estándar abierto Agent Skills, así que funciona en Antigravity, Gemini CLI, Claude Code o Cursor. Merece la pena si quieres dar a tu agente habilidades reutilizables sin atarte a un solo cliente.",
+      "language": "TypeScript",
+      "stars": 14838,
+      "social": {
+        "x": "Google Labs publica una biblioteca de Agent Skills que funciona igual en Claude Code, Cursor, Gemini CLI y Antigravity. Estándar abierto, sin ataduras. 14.838 estrellas.\n\n#AgentSkills #MCP #TypeScript #OpenSource\nhttps://github.com/google-labs-code/stitch-skills",
+        "linkedin": "TUS SKILLS DE AGENTE NO DEBERÍAN MORIR CADA VEZ QUE CAMBIAS DE CLIENTE.\n\nCada herramienta (Cursor, Claude Code, Gemini CLI, Antigravity) carga las habilidades a su manera, así que acabas reescribiendo lo mismo en cada una. Google Labs ha publicado una biblioteca de Agent Skills para el servidor MCP de Stitch que sigue el estándar abierto Agent Skills: 𝗲𝘀𝗰𝗿𝗶𝗯𝗲𝘀 𝗹𝗮 𝗵𝗮𝗯𝗶𝗹𝗶𝗱𝗮𝗱 𝘂𝗻𝗮 𝘃𝗲𝘇 𝘆 𝘁𝗲 𝘃𝗮𝗹𝗲 𝗲𝗻 𝘁𝗼𝗱𝗼𝘀 𝗹𝗼𝘀 𝗰𝗹𝗶𝗲𝗻𝘁𝗲𝘀.\n\n→ Biblioteca lista para usar como referencia, no un framework cerrado.\n→ TypeScript, con Google Labs detrás y 14.838 estrellas.\n→ Compatible con Antigravity, Gemini CLI, Claude Code y Cursor.\n→ Pensada para el servidor MCP de Stitch, así que enchufarla a tu agente es directo.\n→ Sirve también como plantilla para escribir tus propias skills.\n\nSi mantienes tu agente atado a un solo cliente porque mudarlo da pereza, esto te ahorra la reescritura.\n\nGuarda el post para cuando toque montar el próximo agente. Te dejo el repo abajo.\n\n#AgentSkills #MCP #TypeScript #OpenSource\n\nhttps://github.com/google-labs-code/stitch-skills"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "El Language Server Protocol: por qué todos los editores acabaron ofreciendo lo mismo",
+      "url": "https://liu-111.medium.com/the-language-server-protocol-why-every-editor-suddenly-got-the-same-features-bc2b16472390",
+      "source": "Medium: Programming",
+      "summary": "Explica qué es el Language Server Protocol y cómo separa el análisis del código de la interfaz del editor, de modo que un mismo servidor de lenguaje sirve para VS Code, Neovim o Emacs. Entender ese protocolo ayuda a razonar sobre herramientas de desarrollo y plugins, y a comprender por qué el autocompletado o ir a la definición llegaron casi a la vez a tantos editores.",
+      "tema": "programacion"
+    },
+    {
+      "title": "Cómo Airbnb corrige el mismo día los bugs de los LLM que tiene en producción",
+      "url": "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
+      "source": "ByteByteGo",
+      "summary": "Estudio de caso del pipeline que el equipo de ingeniería de Airbnb montó para detectar, reproducir y corregir fallos de los modelos que sirven en producción sin esperar al siguiente ciclo de release. Interesa a quien mantiene sistemas con LLM: muestra qué piezas suelen hacer falta, como evaluación, trazas o versionado de prompts, para reaccionar rápido sin romper nada.",
+      "tema": "arquitectura"
+    },
+    {
+      "title": "Autenticación y autorización listas para producción con Angular y NestJS",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs",
+      "source": "freeCodeCamp",
+      "summary": "Recorre la construcción de un sistema completo de autenticación y autorización, desde la verificación de credenciales y la emisión de tokens hasta los detalles que separan una demo de algo desplegable. Útil si estás montando el acceso de usuarios en una aplicación propia y quieres ver el flujo entero con sus trampas de seguridad.",
+      "tema": "web"
+    },
+    {
+      "title": "Baraja las preguntas: así detectas si un LLM se ha memorizado el benchmark",
+      "url": "https://towardsdatascience.com/shuffle-the-questions-to-catch-an-llm-that-memorized-its-benchmark",
+      "source": "Towards Data Science",
+      "summary": "Dos funciones de Python y una GPU gratuita de Colab bastan para medir si un modelo acierta por capacidad o por haber visto antes las preguntas del test. Aprenderás a montar esa prueba y a interpretar la puntuación, algo práctico cuando eliges modelo o dudas de los números que publica un proveedor.",
+      "tema": "ia"
+    },
+    {
+      "title": "Si la IA escribe el código, ¿qué cuenta como prueba de que funciona?",
+      "url": "https://stackoverflow.blog/2026/11/25/when-ai-writes-the-code-what-counts-as-evidence",
+      "source": "Stack Overflow Blog",
+      "summary": "Ensayo sobre qué evidencia hace falta para dar por bueno el código generado por IA: qué revisa una persona, qué demuestran de verdad los tests y qué se queda en confianza ciega. Sirve para pensar las reglas de revisión y verificación de un equipo que ya trabaja con asistentes a diario.",
+      "tema": "carrera"
+    },
+    {
+      "title": "Botones que se pueden pulsar: tamaño mínimo y accesibilidad táctil",
+      "url": "https://ayekpleclemence.medium.com/tap-the-right-thing-target-size-and-touch-accessibility-91e3a0e96824",
+      "source": "Medium: Web Development",
+      "summary": "Explica el criterio de tamaño de objetivo que introdujo WCAG 2.2 y cómo aplicarlo a botones, enlaces e iconos en pantallas táctiles. Es concreto y medible: sales sabiendo qué mínimos cumplir y cómo revisarlos sin rehacer el diseño de la interfaz.",
+      "tema": "diseno"
+    }
+  ]
+}

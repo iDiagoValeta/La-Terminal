@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T10:47:20.570Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "lanzamientos",
+      "title": "Amazon lanza Ergo, su primer modelo open-weight para competir con China",
+      "summary": "Amazon ha presentado Ergo, su primer modelo de pesos abiertos desarrollado internamente, que la compañía sitúa por delante de otros modelos abiertos estadounidenses en benchmarks de código como DeepSWE y FrontierSWE v2, aunque algo por detrás de los mejores modelos chinos. La licencia no es del todo abierta: los proveedores con más de 20 millones de dólares de ingresos necesitan un acuerdo aparte con Amazon.",
+      "why_it_matters": "Da a las empresas una alternativa open-weight estadounidense para no enviar sus prompts a laboratorios propietarios.",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+      "source": "TechCrunch",
+      "social": {
+        "x": "Amazon ya tiene modelo open-weight: Ergo gana a los abiertos de EE. UU. en código, pierde contra los chinos y exige contrato aparte a quien facture más de 20 M$.\n\n#Amazon #Ergo #OpenSource #LLM\nhttps://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+        "linkedin": "Amazon ya tiene su primer modelo open-weight. Y lo interesante no es el benchmark, es la licencia.\n\nErgo supera a los modelos abiertos estadounidenses en pruebas de código como DeepSWE y FrontierSWE v2, aunque sigue por detrás de los mejores modelos chinos. La licencia no es del todo abierta: quien facture más de 20 millones de dólares necesita un acuerdo aparte con Amazon. 𝗘𝗹 𝗼𝗽𝗲𝗻-𝘄𝗲𝗶𝗴𝗵𝘁 𝘀𝗲 𝗲𝘀𝘁á 𝗰𝗼𝗻𝘀𝗼𝗹𝗶𝗱𝗮𝗻𝗱𝗼 𝗰𝗼𝗺𝗼 𝗽𝘂𝗲𝗿𝘁𝗮 𝗱𝗲 𝗲𝗻𝘁𝗿𝗮𝗱𝗮 𝗰𝗼𝗺𝗲𝗿𝗰𝗶𝗮𝗹, 𝗻𝗼 𝗰𝗼𝗺𝗼 𝗿𝗲𝗻𝘂𝗻𝗰𝗶𝗮 𝗮𝗹 𝗰𝗼𝗻𝘁𝗿𝗼𝗹. Para un equipo que no quiere enviar sus prompts a laboratorios propietarios ya hay alternativa estadounidense, pero conviene leer los términos antes de mover nada a producción.\n\n#Amazon #Ergo #OpenSource #LLM\n\nhttps://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "herramientas",
+      "title": "Codex ya controla un navegador y el escritorio para construir y probar aplicaciones web",
+      "summary": "OpenAI ha añadido a Codex la capacidad de manejar un navegador y un escritorio dentro de Codex Cloud, de modo que el agente puede abrir la aplicación que está construyendo, interactuar con ella y comprobar que funciona sin intervención humana. El flujo apunta a un ciclo completo de desarrollo y pruebas autónomo.",
+      "why_it_matters": "Convierte al agente de código en algo que verifica su propio trabajo en vez de limitarse a escribir ficheros.",
+      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously",
+      "source": "The Decoder",
+      "social": {
+        "x": "Codex ya abre en un navegador la app que acaba de construir, la maneja y comprueba que funciona. El agente empieza a probarse a sí mismo.\n\n#OpenAI #Codex #DevTools #DesarrolloWeb\nhttps://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously",
+        "linkedin": "El agente de código ha dejado de entregar ficheros a ciegas: ahora abre la app, la usa y verifica que funciona.\n\nOpenAI ha llevado el navegador y el escritorio a Codex Cloud, de modo que el agente lanza la aplicación que está construyendo, interactúa con ella y comprueba el resultado sin que nadie toque nada. Eso 𝗺𝘂𝗲𝘃𝗲 𝗲𝗹 𝗰𝘂𝗲𝗹𝗹𝗼 𝗱𝗲 𝗯𝗼𝘁𝗲𝗹𝗹𝗮 𝗱𝗲 𝗲𝘀𝗰𝗿𝗶𝗯𝗶𝗿 𝗰ó𝗱𝗶𝗴𝗼 𝗮 𝗿𝗲𝘃𝗶𝘀𝗮𝗿 𝗹𝗼 𝗾𝘂𝗲 𝗲𝗹 𝗮𝗴𝗲𝗻𝘁𝗲 𝗱𝗶𝗰𝗲 𝗾𝘂𝗲 𝗵𝗮 𝗵𝗲𝗰𝗵𝗼, y ahí los equipos van a necesitar criterio y pruebas de verdad. La revisión humana no desaparece: cambia de sitio.\n\n#OpenAI #Codex #DevTools #DesarrolloWeb\n\nhttps://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "lanzamientos",
+      "title": "Mistral estrena un modelo de embeddings multimodal abierto que rivaliza con sistemas seis veces mayores",
+      "summary": "Mistral Multimodal Embed, llamado internamente Clipstral, proyecta imágenes, vídeo y texto en un mismo espacio vectorial y, según la compañía, compite con modelos mucho más grandes. Es el primer modelo de embeddings multimodal abierto de la firma francesa.",
+      "why_it_matters": "Abre la búsqueda y el RAG multimodal a equipos que no pueden pagar un modelo propietario.",
+      "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size",
+      "source": "The Decoder",
+      "social": {
+        "x": "Mistral acaba de abrir un modelo que pone imágenes, vídeo y texto en el mismo espacio vectorial. Rivaliza con sistemas seis veces mayores.\n\n#Mistral #Embeddings #RAG #OpenSource\nhttps://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size",
+        "linkedin": "El RAG multimodal deja de ser un lujo de quien puede pagar un modelo propietario.\nMistral abre Multimodal Embed, su primer modelo de embeddings multimodal: imágenes, vídeo y texto en un mismo espacio vectorial y, según la compañía, resultados que aguantan la comparación con sistemas seis veces mayores. Para quien monta búsqueda o RAG sobre un catálogo de producto o un archivo audiovisual, 𝗲𝗹 𝗰𝘂𝗲𝗹𝗹𝗼 𝗱𝗲 𝗯𝗼𝘁𝗲𝗹𝗹𝗮 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝗲𝗹 𝗮𝗰𝗰𝗲𝘀𝗼 𝗮𝗹 𝗺𝗼𝗱𝗲𝗹𝗼 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗹𝗮 𝗰𝗮𝗹𝗶𝗱𝗮𝗱 𝗱𝗲 𝗹𝗼𝘀 𝗱𝗮𝘁𝗼𝘀 𝘆 𝗹𝗮 𝗲𝘃𝗮𝗹𝘂𝗮𝗰𝗶ó𝗻. Eso es trabajo interno, no una factura mensual.\n\n#Mistral #Embeddings #RAG #OpenSource\n\nhttps://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "lanzamientos",
+      "title": "Cloudflare publica Kitesurf, su motor de navegador en Rust para agentes de IA",
+      "summary": "Cloudflare ha liberado en GitHub, bajo licencia Apache 2.0, Kitesurf, un motor de navegador escrito en Rust y WebAssembly pensado para que los agentes controlen páginas web. Habla el protocolo Chrome DevTools, se ejecuta en local con Wrangler y se despliega en un plan de Workers de pago.",
+      "why_it_matters": "Da a quien construye agentes una pieza de infraestructura abierta para navegar sin depender de un Chrome completo.",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source",
+      "source": "InfoQ",
+      "social": {
+        "x": "Los agentes de IA ya no necesitan un Chrome entero para navegar. Cloudflare acaba de liberar el motor en Rust que lo sustituye.\n\n#Cloudflare #Rust #WebAssembly #AgentesIA\nhttps://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source",
+        "linkedin": "Los agentes de IA ya no necesitan arrastrar un Chrome completo para moverse por la web. Cloudflare acaba de liberar Kitesurf, un motor de navegador en Rust y WebAssembly bajo Apache 2.0 que habla el protocolo Chrome DevTools y se ejecuta en local con Wrangler.\n\n𝗟𝗮 𝗽𝗶𝗲𝘇𝗮 𝗾𝘂𝗲 𝗳𝗮𝗹𝘁𝗮𝗯𝗮 𝗲𝗿𝗮 𝗶𝗻𝗳𝗿𝗮𝗲𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗮 𝗮𝗯𝗶𝗲𝗿𝘁𝗮, 𝗻𝗼 𝗼𝘁𝗿𝗼 𝗺𝗼𝗱𝗲𝗹𝗼. Para quien construye agentes, esto cambia el cálculo: menos peso, cero dependencia de un navegador de escritorio y un camino directo a Workers. El matiz a vigilar es el despliegue, que pasa por un plan de pago: el código es libre, la infraestructura que lo sostiene no.\n\n#Cloudflare #Rust #WebAssembly #AgentesIA\n\nhttps://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "herramientas",
+      "title": "GoModel, un gateway de IA open source escrito en Go como alternativa a LiteLLM",
+      "summary": "El proyecto ofrece un único endpoint compatible con OpenAI y Anthropic para 39 proveedores, con alias de modelos, caché, failover, presupuestos y registros de auditoría. Está pensado para equipos que quieren enrutar peticiones entre proveedores sin montar su propia capa.",
+      "why_it_matters": "Simplifica cambiar de modelo o de proveedor sin tocar el código de la aplicación.",
+      "url": "https://gomodel.enterpilot.io",
+      "source": "Hacker News",
+      "social": {
+        "x": "Un gateway en Go pone 39 proveedores de IA detrás de un único endpoint. Cambiar de modelo ya no obliga a tocar el código de tu app.\n\n#OpenSource #Go #LiteLLM #LLMOps\nhttps://gomodel.enterpilot.io",
+        "linkedin": "El problema de la IA en producción ya no es elegir modelo: es cambiarlo sin romper nada por el camino.\n\nGoModel ataca justo eso. Un gateway open source escrito en Go que expone un endpoint compatible con OpenAI y Anthropic, con 39 proveedores detrás, alias de modelos, caché, failover, presupuestos y registros de auditoría. Para un equipo de plataforma, la gracia no es solo la lista de proveedores: es que 𝗰𝗮𝗺𝗯𝗶𝗮𝗿 𝗱𝗲 𝗽𝗿𝗼𝘃𝗲𝗲𝗱𝗼𝗿 𝗻𝗼 𝗱𝗲𝗯𝗲𝗿í𝗮 𝗼𝗯𝗹𝗶𝗴𝗮𝗿 𝗮 𝘁𝗼𝗰𝗮𝗿 𝘂𝗻𝗮 𝗹í𝗻𝗲𝗮 𝗱𝗲 𝗹𝗮 𝗮𝗽𝗹𝗶𝗰𝗮𝗰𝗶ó𝗻. LiteLLM ya demostró que esta capa hace falta; la duda razonable es si un binario en Go, con menos dependencias y menos superficie de fallo, encaja mejor en infraestructura seria. Si enroutas prompts en producción, esta es de las que conviene mirar antes de seguir escribiendo lógica de proveedor a mano.\n\n#OpenSource #Go #LiteLLM #LLMOps\n\nhttps://gomodel.enterpilot.io"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "lanzamientos",
+      "title": "Claude llega al Apple Watch con una app propia y órdenes de voz",
+      "summary": "Anthropic ha publicado una aplicación específica de Claude para el reloj de Apple que permite conversar con el chatbot mediante órdenes verbales, sin pasar por el iPhone.",
+      "why_it_matters": "Lleva el asistente a un contexto de uso rápido y manos libres en el que el móvil no siempre está a mano.",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
+      "source": "TechCrunch",
+      "social": {
+        "x": "Le hablas a la muñeca y Claude contesta. Anthropic estrena app propia para el Apple Watch, sin necesidad de tener el iPhone cerca.\n\n#Anthropic #Claude #AppleWatch\nhttps://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
+        "linkedin": "El asistente deja de ser algo que abres y pasa a ser algo que llevas encima. Anthropic ha publicado una app propia de Claude para el Apple Watch: se conversa por voz y no hace falta el iPhone a mano. 𝗘𝗹 𝘁𝗲𝗿𝗿𝗲𝗻𝗼 𝗿𝗲𝗮𝗹 𝗱𝗲 𝗹𝗼𝘀 𝗮𝘀𝗶𝘀𝘁𝗲𝗻𝘁𝗲𝘀 𝗲𝘀 𝗲𝗹 𝘂𝘀𝗼 𝗿á𝗽𝗶𝗱𝗼 𝘆 𝗺𝗮𝗻𝗼𝘀 𝗹𝗶𝗯𝗿𝗲𝘀, y ahí el reloj le gana la partida al móvil. Para quien diseña producto, la señal es clara: conviene pensar en interacciones de un gesto y tres segundos, no en otra pantalla llena de opciones.\n\n#Anthropic #Claude #AppleWatch\n\nhttps://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "herramientas",
+      "title": "AWS Greenlight convierte en reglas verificables lo que un agente puede y no puede hacer",
+      "summary": "La herramienta traduce las normas que el desarrollador escribe en lenguaje natural a políticas matemáticamente verificables y comprueba que el agente las cumple. AWS la presenta como una forma de acotar el comportamiento de agentes basados en modelos probabilísticos.",
+      "why_it_matters": "Ataca el problema práctico de desplegar agentes autónomos sin que se salten los límites.",
+      "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+      "source": "IEEE Spectrum AI",
+      "social": {
+        "x": "Le pides a un agente que no toque la base de datos. ¿Y si pudieras demostrar que lo cumple? AWS Greenlight convierte esas normas en reglas verificables.\n\n#AWS #Greenlight #LLM\nhttps://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+        "linkedin": "Las normas que le escribes a un agente en lenguaje natural sirven hasta que el agente decide ignorarlas.\n\nAWS Greenlight las traduce a políticas matemáticamente verificables y comprueba que el agente las cumple, así que 𝗹𝗼𝘀 𝗹í𝗺𝗶𝘁𝗲𝘀 𝗱𝗲𝗷𝗮𝗻 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻𝗮 𝗽𝗿𝗼𝗺𝗲𝘀𝗮 𝘆 𝗽𝗮𝘀𝗮𝗻 𝗮 𝘀𝗲𝗿 𝗮𝗹𝗴𝗼 𝗱𝗲𝗺𝗼𝘀𝘁𝗿𝗮𝗯𝗹𝗲. Para quien despliega agentes sobre modelos probabilísticos, el debate cambia de sitio: ya no es cuestión de confiar en el prompt, sino de poder auditar el comportamiento. La duda razonable es cuántas de esas políticas aguantan el ritmo real de un producto que cambia cada semana.\n\n#AWS #Greenlight #LLM\n\nhttps://spectrum.ieee.org/aws-greenlight-formal-logic-agents"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "herramientas",
+      "title": "El caché de prompt de 5 minutos de Claude sale mucho más caro que el de 30 minutos de GPT",
+      "summary": "Un análisis de 30 días de tráfico de agentes de código concluye que el 23,1% de la factura de Claude se fue en reconstruir el caché de prompt tras pausas de entre 5 y 30 minutos, frente al 0,8% en GPT. El autor atribuye la diferencia a la ventana de 5 minutos de Claude frente a los 30 de GPT.",
+      "why_it_matters": "Es un detalle de configuración que puede recortar una parte importante del gasto de los agentes.",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "source": "Hacker News",
+      "social": {
+        "x": "Un 23,1% de la factura de Claude se fue en reconstruir el caché de prompt tras pausas de 5 a 30 minutos. En GPT, con la misma carga, un 0,8%.\n\n#Anthropic #Claude #OpenAI #PromptCaching\nhttps://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+        "linkedin": "El detalle que separa una factura de agentes asumible de una que duele no es el modelo: es la ventana del caché de prompt.\n\nEn un análisis de 30 días de tráfico real de agentes de código, el 23,1% del gasto en Claude se fue en reconstruir el caché tras pausas de entre 5 y 30 minutos, frente al 0,8% en GPT. La causa apunta a la ventana de 5 minutos de Claude frente a los 30 de GPT: cualquier interrupción por encima de esos 5 minutos tira el caché y obliga a pagar el contexto otra vez desde cero. 𝗥𝗲𝘃𝗶𝘀𝗮𝗿 𝗹𝗮 𝘃𝗲𝗻𝘁𝗮𝗻𝗮 𝗱𝗲 𝗰𝗮𝗰𝗵é 𝗽𝘂𝗲𝗱𝗲 𝗿𝗲𝗰𝗼𝗿𝘁𝗮𝗿 𝘂𝗻𝗮 𝗽𝗮𝗿𝘁𝗲 𝗻𝗼𝘁𝗮𝗯𝗹𝗲 𝗱𝗲𝗹 𝗴𝗮𝘀𝘁𝗼 𝘀𝗶𝗻 𝘁𝗼𝗰𝗮𝗿 𝗲𝗹 𝗽𝗿𝗼𝗺𝗽𝘁 𝗻𝗶 𝗰𝗮𝗺𝗯𝗶𝗮𝗿 𝗱𝗲 𝗺𝗼𝗱𝗲𝗹𝗼. Es el tipo de detalle de configuración que nadie mira hasta que llega la factura.\n\n#Anthropic #Claude #OpenAI #PromptCaching\n\nhttps://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "industria",
+      "title": "Google permitirá bloquear el entrenamiento de IA sin renunciar al historial de búsqueda",
+      "summary": "La compañía añade un ajuste independiente para impedir que sus modelos se entrenen con la actividad del usuario, algo que hasta ahora obligaba a desactivar el historial de servicios de búsqueda. Supone revertir el cambio de política que aplicó a principios de año.",
+      "why_it_matters": "Separa dos cosas que iban atadas y devuelve al usuario el control sin empeorar su experiencia de búsqueda.",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "source": "The Verge",
+      "social": {
+        "x": "Hasta ahora, si no querías que Google entrenara sus modelos con tus búsquedas, tenías que borrar el historial entero. Eso acaba de cambiar.\n\n#Google #Privacidad #Search\nhttps://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+        "linkedin": "Google acaba de separar dos cosas que llevaba meses atando: usar el buscador y alimentar sus modelos.\n\nEl nuevo ajuste permite bloquear el entrenamiento con tu actividad sin renunciar al historial, algo que hasta ahora te obligaba a elegir entre las dos. Es una vuelta atrás a la política que aplicó a principios de año y devuelve al usuario un control que nunca debería haber perdido. 𝗦𝗲𝗽𝗮𝗿𝗮𝗿 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗮𝗹 𝘆 𝗲𝗻𝘁𝗿𝗲𝗻𝗮𝗺𝗶𝗲𝗻𝘁𝗼 𝗱𝗲𝗯𝗲𝗿í𝗮 𝘀𝗲𝗿 𝗹𝗮 𝗻𝗼𝗿𝗺𝗮, 𝗻𝗼 𝘂𝗻𝗮 𝗰𝗼𝗻𝗰𝗲𝘀𝗶ó𝗻. Para quien construye producto sobre datos de usuarios, el precedente va por otro lado: si se puede entrenar sin ceder el historial, la excusa de que sin datos no hay producto se queda corta.\n\n#Google #Privacidad #Search\n\nhttps://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "herramientas",
+      "title": "Search Console empieza a mostrar el tráfico que la búsqueda con IA envía a las webs",
+      "summary": "Google añade cuatro novedades a Search Console, entre ellas informes de impresiones, clics y CTR de los contenidos dentro de AI Overviews y AI Mode, agrupados por consultas de IA. También incorpora datos de YouTube, Instagram, TikTok y X.",
+      "why_it_matters": "Los editores podrán medir por fin qué les aporta aparecer en las respuestas generativas.",
+      "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them",
+      "source": "The Decoder",
+      "social": {
+        "x": "Search Console empieza a mostrar cuánto tráfico te manda la búsqueda con IA de Google. Hasta ahora, esa cifra era invisible.\n\n#SearchConsole #SEO #Google #AIOverviews\nhttps://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them",
+        "linkedin": "Los editores llevaban meses adivinando cuánto tráfico les mueve la IA de Google. Ahora empieza a haber cifras.\n\nSearch Console añade informes de impresiones, clics y CTR del contenido dentro de AI Overviews y AI Mode, agrupados por consultas de IA, y suma también datos de YouTube, Instagram, TikTok y X. 𝗠𝗲𝗱𝗶𝗿 𝗲𝘀 𝗹𝗮 𝗰𝗼𝗻𝗱𝗶𝗰𝗶ó𝗻 𝗽𝗿𝗲𝘃𝗶𝗮 𝗽𝗮𝗿𝗮 𝗻𝗲𝗴𝗼𝗰𝗶𝗮𝗿: sin datos, cualquier debate sobre el tráfico que el buscador cede a las respuestas generativas se quedaba en la anécdota. La pregunta incómoda llega después: qué hace un medio cuando el informe confirma que aparece mucho en AI Overviews y recibe poco clic.\n\n#SearchConsole #SEO #Google #AIOverviews\n\nhttps://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "herramientas",
+      "title": "ty 1.0: el comprobador de tipos de Python de Astral llega a versión estable",
+      "summary": "Astral ha publicado la versión 1.0 de ty, un comprobador de tipos y language server para Python escrito en Rust y pensado para ser extremadamente rápido. Con ello completa su cadena de herramientas para el lenguaje, junto a uv y ruff.",
+      "why_it_matters": "Es la pieza que faltaba para que el ecosistema de Python tenga tipado estático rápido en el día a día.",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "source": "Lobsters",
+      "social": {
+        "x": "Astral cierra su asalto a Python: ty 1.0 ya es estable. Comprobador de tipos en Rust, junto a uv y ruff. El tipado estático deja de ser un castigo.\n\n#Python #Astral #Rust #OpenSource\nhttps://astral.sh/blog/ty-1.0",
+        "linkedin": "El tipado estático en Python acaba de dejar de ser el trámite lento del CI. ty 1.0 ya es estable: un comprobador de tipos y language server escrito en Rust, de los mismos que firmaron uv y ruff, y con 𝗔𝘀𝘁𝗿𝗮𝗹 𝗰𝗼𝗺𝗽𝗹𝗲𝘁𝗮𝗻𝗱𝗼 𝘀𝘂 𝗰𝗮𝗱𝗲𝗻𝗮 𝗱𝗲 𝗵𝗲𝗿𝗿𝗮𝗺𝗶𝗲𝗻𝘁𝗮𝘀 𝗽𝗮𝗿𝗮 𝗣𝘆𝘁𝗵𝗼𝗻. Hasta ahora mypy y pyright marcaban el terreno, pero la velocidad era la excusa perfecta para no tipar en proyectos grandes. Si el editor responde al instante, esa excusa se cae, y a los equipos que aún lo tratan como opcional les toca replantearlo.\n\n#Python #Astral #Rust #OpenSource\n\nhttps://astral.sh/blog/ty-1.0"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "lanzamientos",
+      "title": "Nvidia presenta la familia Nemotron 4 de modelos abiertos para agentes de código",
+      "summary": "Anunciada en GTC, la familia Nemotron 4 está pensada para agentes de código y de conocimiento de larga duración, con modelos multimodales que según Nvidia ofrecen hasta cinco veces más throughput y se mantienen rápidos al crecer la ventana de contexto. Nemotron 4 Super llegará a principios de 2027.",
+      "why_it_matters": "Marca el paso de Nvidia de fabricar chips a publicar modelos abiertos para cargas agénticas.",
+      "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models",
+      "source": "The Decoder",
+      "social": {
+        "x": "Nvidia ya no solo fabrica los chips donde corren los modelos: ahora publica los suyos. Nemotron 4 apunta a agentes de código, con hasta cinco veces más throughput.\n\n#Nvidia #Nemotron #OpenSource #GTC\nhttps://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models",
+        "linkedin": "Nvidia ya no solo vende el hardware donde corren los modelos. Ahora también publica los modelos.\n\nEn GTC ha presentado Nemotron 4, una familia abierta pensada para agentes de código y de conocimiento que trabajan durante horas, con modelos multimodales que según la compañía ofrecen hasta cinco veces más throughput y aguantan el ritmo al crecer la ventana de contexto. 𝗤𝘂𝗶𝗲𝗻 𝗰𝗼𝗻𝘁𝗿𝗼𝗹𝗮 𝗲𝗹 𝘀𝗶𝗹𝗶𝗰𝗶𝗼 𝗲𝗺𝗽𝗶𝗲𝘇𝗮 𝗮 𝗰𝗼𝗻𝘁𝗿𝗼𝗹𝗮𝗿 𝘁𝗮𝗺𝗯𝗶é𝗻 𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼 𝗾𝘂𝗲 𝗰𝗼𝗿𝗿𝗲 𝗲𝗻𝗰𝗶𝗺𝗮, y eso replantea de dónde conviene depender cuando construyes agentes. Ojo al calendario: Nemotron 4 Super no llega hasta principios de 2027, así que hoy esto es una dirección más que una herramienta.\n\n#Nvidia #Nemotron #OpenSource #GTC\n\nhttps://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "investigacion",
+      "title": "CellGemma predice cómo responden las células a un tratamiento candidato",
+      "summary": "Google DeepMind presenta CellGemma, un modelo que estima la respuesta de células humanas a posibles fármacos para que los investigadores prioricen estrategias contra el cáncer antes de pasar al laboratorio.",
+      "why_it_matters": "Puede ahorrar experimentos caros al ordenar qué hipótesis merecen probarse primero.",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "source": "Google DeepMind",
+      "social": {
+        "x": "Antes de gastar un solo experimento de laboratorio, CellGemma ya estima cómo responderá una célula a un fármaco. DeepMind apunta a ordenar qué hipótesis merecen probarse primero.\n\n#DeepMind #CellGemma #DrugDiscovery\nhttps://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+        "linkedin": "El experimento más caro es el que no hacía falta hacer.\n\nCellGemma, el modelo que presenta Google DeepMind, estima cómo responderá una célula humana a un fármaco candidato antes de pisar el laboratorio, y sirve para ordenar qué hipótesis merecen probarse primero. En oncología, donde cada cribado consume semanas y presupuesto, eso desplaza el foco: 𝗹𝗮 𝗽𝗿𝗲𝗱𝗶𝗰𝗰𝗶ó𝗻 𝗽𝗮𝘀𝗮 𝗮 𝗱𝗲𝗰𝗶𝗱𝗶𝗿 𝗾𝘂é 𝘀𝗲 𝗲𝘅𝗽𝗲𝗿𝗶𝗺𝗲𝗻𝘁𝗮, no solo a explicarlo después. La duda razonable es la de siempre con estos modelos: si los datos de entrenamiento dejan fuera tipos celulares poco estudiados, esa priorización heredará el punto ciego sin avisar.\n\n#DeepMind #CellGemma #DrugDiscovery\n\nhttps://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "investigacion",
+      "title": "Qué significa de verdad el paper de criptografía de Anthropic",
+      "summary": "Tras días de rumores sobre un supuesto ataque a RSA de 2048 bits, la investigación publicada por Anthropic describe un avance real pero hoy poco práctico: el algoritmo propuesto no amenaza de momento la criptografía que sostiene internet. El episodio deja lecciones sobre cómo se difunden los resultados en IA.",
+      "why_it_matters": "Ayuda a separar el titular alarmante de la evaluación técnica real.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+      "source": "Ars Technica",
+      "social": {
+        "x": "Anthropic no ha roto RSA-2048, aunque medio internet lo creyera durante días. El paper describe un avance real que, por ahora, no amenaza nada. La lección está en cómo se contó.\n\n#Anthropic #Criptografía #RSA #Seguridad\nhttps://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+        "linkedin": "El titular que circuló estos días era falso: Anthropic no ha roto RSA-2048. Lo que hay es un paper con un avance criptográfico real que 𝗵𝗼𝘆 𝗻𝗼 𝗲𝘀 𝗽𝗿á𝗰𝘁𝗶𝗰𝗼 𝗻𝗶 𝗮𝗺𝗲𝗻𝗮𝘇𝗮 𝗹𝗮 𝘀𝗲𝗴𝘂𝗿𝗶𝗱𝗮𝗱 𝗾𝘂𝗲 𝘀𝗼𝘀𝘁𝗶𝗲𝗻𝗲 𝗶𝗻𝘁𝗲𝗿𝗻𝗲𝘁. Lo interesante no es tanto el algoritmo como el recorrido: de resultado técnico a bulo de ataque masivo en cuestión de horas. Para quien trabaja en seguridad o comunica investigación, el recordatorio es incómodo: leer el paper antes de compartir el titular ya no es opcional.\n\n#Anthropic #Criptografía #RSA #Seguridad\n\nhttps://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "investigacion",
+      "title": "DR Tulu 2, un agente de investigación profunda abierto entrenado en entornos simulados",
+      "summary": "Allen AI publica DR Tulu 2, un agente de deep research de pesos abiertos entrenado en distintos entornos simulados para que aprenda a buscar, leer y sintetizar información. El objetivo es reproducir el comportamiento de los agentes de investigación cerrados con piezas que cualquiera pueda ejecutar.",
+      "why_it_matters": "Pone al alcance de cualquiera un agente de investigación que hasta ahora solo existía como servicio propietario.",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "Hugging Face Blog",
+      "social": {
+        "x": "El deep research deja de ser un servicio propietario: Allen AI publica DR Tulu 2, un agente de pesos abiertos que busca, lee y sintetiza por su cuenta.\n\n#OpenSource #AllenAI #DeepResearch #LLM\nhttps://huggingface.co/blog/allenai/dr-tulu2",
+        "linkedin": "Hasta ahora, un agente capaz de investigar por su cuenta solo existía detrás de la API de un proveedor.\n\nAllen AI acaba de publicar DR Tulu 2, un agente de deep research con pesos abiertos que ha aprendido a buscar, leer y sintetizar entrenándose en entornos simulados. 𝗟𝗮 𝗱𝗶𝗳𝗲𝗿𝗲𝗻𝗰𝗶𝗮 𝗻𝗼 𝗲𝘀𝘁á 𝗲𝗻 𝗲𝗹 𝗯𝗲𝗻𝗰𝗵𝗺𝗮𝗿𝗸, 𝗲𝘀𝘁á 𝗲𝗻 𝗾𝘂𝗲 𝗽𝘂𝗲𝗱𝗲𝘀 𝗲𝗷𝗲𝗰𝘂𝘁𝗮𝗿𝗹𝗼 𝗲𝗻 𝘁𝘂 𝗽𝗿𝗼𝗽𝗶𝗮 𝗶𝗻𝗳𝗿𝗮𝗲𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗮 𝘆 𝗮𝘂𝗱𝗶𝘁𝗮𝗿 𝗰ó𝗺𝗼 𝗹𝗹𝗲𝗴𝗮 𝗮 𝗰𝗮𝗱𝗮 𝗰𝗼𝗻𝗰𝗹𝘂𝘀𝗶ó𝗻. Para los equipos que dependían de servicios cerrados, esto abre la puerta a adaptar el agente a un dominio concreto sin negociar con nadie, y a medir de verdad qué cuesta cada consulta.\n\n#OpenSource #AllenAI #DeepResearch #LLM\n\nhttps://huggingface.co/blog/allenai/dr-tulu2"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "herramientas",
+      "title": "AWS libera Strands Factory, una arquitectura de referencia para fábricas de software con agentes",
+      "summary": "El equipo de Strands ha publicado en abierto una arquitectura que automatiza tareas de ingeniería del día a día: triaje de incidencias, reproducción de bugs, escritura de arreglos, revisión de pull requests y limpieza programada del código. Se apoya en el harness y el SDK de Strands.",
+      "why_it_matters": "Es una plantilla concreta para quien quiera montar agentes sobre su propio repositorio.",
+      "url": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview",
+      "source": "InfoQ",
+      "social": {
+        "x": "Triaje de incidencias, reproducción de bugs, arreglos y revisión de PRs. AWS publica en abierto el plano para que los agentes hagan ese trabajo sobre tu repo.\n\n#AWS #Strands #OpenSource #DevOps\nhttps://www.infoq.com/news/2026/12/aws-strands-rust-preview",
+        "linkedin": "La parte aburrida de la ingeniería ya tiene plantilla: agentes que triajean incidencias, reproducen bugs y revisan pull requests sobre tu propio repositorio.\n\nAWS ha publicado Strands Factory, una arquitectura de referencia abierta que se apoya en el harness y el SDK de Strands para montar esos flujos sin empezar de cero. No es un producto cerrado ni un asistente más en el editor: es 𝘂𝗻𝗮 𝗽𝗹𝗮𝗻𝘁𝗶𝗹𝗹𝗮 𝗽𝗮𝗿𝗮 𝗰𝗼𝗻𝗲𝗰𝘁𝗮𝗿 𝗮𝗴𝗲𝗻𝘁𝗲𝘀 𝗮 𝘁𝘂 𝗿𝗲𝗽𝗼𝘀𝗶𝘁𝗼𝗿𝗶𝗼 𝘆 𝗮 𝘁𝘂 𝗖𝗜, con todo lo que eso arrastra de permisos, coste por token y revisión humana. La pregunta interesante no es si adoptarlo, sino cuánto del ciclo de un PR dejas en manos de un agente antes de que alguien lo lea.\n\n#AWS #Strands #OpenSource #DevOps\n\nhttps://www.infoq.com/news/2026/12/aws-strands-rust-preview"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "herramientas",
+      "title": "OpenMono, una fuente monoespaciada open source con 90 estilos",
+      "summary": "OpenMono es una tipografía monoespaciada gratuita construida sobre Iosevka, con 9 pesos, 5 anchos, 55 ligaduras de código y una variante específica para terminales. La ha hecho Anomaly para OpenCode, el agente de código abierto para terminal, escritorio, móvil y web.",
+      "why_it_matters": "Permite cubrir terminal, editor y web con una sola familia tipográfica libre.",
+      "url": "https://openmono.com",
+      "source": "Hacker News",
+      "social": {
+        "x": "Tu terminal, tu editor y tu web pueden hablar con la misma voz. OpenMono llega con 90 estilos, 55 ligaduras y una variante pensada para terminal.\n\n#OpenSource #Tipografia #Iosevka #OpenCode\nhttps://openmono.com",
+        "linkedin": "Tu terminal, tu editor y tu web pueden hablar por fin con la misma voz: OpenMono llega con 𝟵𝟬 𝗲𝘀𝘁𝗶𝗹𝗼𝘀 𝗯𝗮𝗷𝗼 𝗹𝗶𝗰𝗲𝗻𝗰𝗶𝗮 𝗹𝗶𝗯𝗿𝗲, 55 ligaduras y una variante pensada específicamente para terminales.\n\nSe construye sobre Iosevka y lo ha desarrollado Anomaly para OpenCode, el agente de código abierto que funciona en terminal, escritorio, móvil y web. Para quien mantiene producto, la lectura práctica es sencilla: una sola familia tipográfica cubre toda la cadena y elimina decisiones sueltas en cada superficie. La coherencia visual deja de depender de que cada equipo elija bien por su cuenta.\n\n#OpenSource #Tipografia #Iosevka #OpenCode\n\nhttps://openmono.com"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "herramientas",
+      "title": "Shokado, infraestructura de compilador de GPU en una única librería C",
+      "summary": "Shokado ofrece un IR, un verificador, un enlazador, un optimizador, generadores de código para SPIR-V, DXIL, AIR y GLSL, y una máquina virtual en una librería C sin dependencias. Viene con Bento, un lenguaje de GPU construido encima que entiende barriers, subgroups y uber shaders.",
+      "why_it_matters": "Pretende para los lenguajes de GPU lo que LLVM hizo para las CPU, y se puede incluir en cualquier proyecto.",
+      "url": "https://shokado.org",
+      "source": "Lobsters",
+      "social": {
+        "x": "Shokado mete en una librería C sin dependencias lo que LLVM hizo con las CPU: IR, optimizador y generación de código para SPIR-V, DXIL, AIR y GLSL.\n\n#GPU #Compiladores #SPIRV #OpenSource\nhttps://shokado.org",
+        "linkedin": "Compilar shaders hoy significa atarte a las herramientas de cada fabricante. Shokado plantea lo contrario: una librería C sin dependencias con IR, verificador, enlazador, optimizador, generadores de código para SPIR-V, DXIL, AIR y GLSL, y una VM. Encima trae Bento, un lenguaje de GPU que entiende barriers, subgroups y uber shaders. 𝗟𝗮 𝗷𝘂𝗴𝗮𝗱𝗮 𝗲𝘀 𝗹𝗮 𝗺𝗶𝘀𝗺𝗮 𝗾𝘂𝗲 𝗵𝗶𝘇𝗼 𝗟𝗟𝗩𝗠 𝗰𝗼𝗻 𝗹𝗮𝘀 𝗖𝗣𝗨: quien domine la capa intermedia se ahorra reescribir el backend cada vez que aparece una API gráfica nueva. Y al ser una librería C, entra en cualquier proyecto sin arrastrar un ecosistema entero.\n\n#GPU #Compiladores #SPIRV #OpenSource\n\nhttps://shokado.org"
+      }
+    },
+    {
+      "rank": 19,
+      "category": "lanzamientos",
+      "title": "Raspberry Pi pasa a imágenes diarias de su sistema operativo por seguridad",
+      "summary": "La fundación publicará imágenes de Raspberry Pi OS actualizadas a diario y la edición de escritorio dejará de incluir navegador preinstalado: se elegirá Chromium o Firefox en el primer arranque.",
+      "why_it_matters": "Reduce la ventana en la que una imagen recién descargada llega con parches pendientes.",
+      "url": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625",
+      "source": "The Register",
+      "social": {
+        "x": "Raspberry Pi OS publica ahora una imagen nueva cada día. El motivo: que la que descargas no llegue ya con parches pendientes.\n\n#RaspberryPi #Linux #Debian #Seguridad\nhttps://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625",
+        "linkedin": "La imagen de Raspberry Pi OS que descargaste la semana pasada puede llegar ya con parches pendientes. La fundación quiere cerrar ese hueco publicando imágenes nuevas cada día.\n\nEl detalle que más cambia el día a día es otro: la edición de escritorio deja de incluir navegador y se elige Chromium o Firefox en el primer arranque. Para quien tiene unas cuantas placas en producción, 𝗲𝗹 𝗮𝗽𝗿𝗼𝘃𝗶𝘀𝗶𝗼𝗻𝗮𝗺𝗶𝗲𝗻𝘁𝗼 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗿𝗲𝘀𝗽𝗼𝗻𝘀𝗮𝗯𝗶𝗹𝗶𝗱𝗮𝗱 𝘁𝘂𝘆𝗮, 𝗻𝗼 𝗱𝗲 𝗹𝗮 𝗶𝗺𝗮𝗴𝗲𝗻. Menos componentes que parchear por defecto, sí, pero conviene tener ese primer arranque automatizado antes de que la siguiente imagen cambie algo por debajo.\n\n#RaspberryPi #Linux #Debian #Seguridad\n\nhttps://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625"
+      }
+    },
+    {
+      "rank": 20,
+      "category": "lanzamientos",
+      "title": "El Android Drop de diciembre añade Tap to Share y transcripción de lengua de signos",
+      "summary": "La actualización de Android 17 trae el uso compartido con un toque, transcripción automática de lengua de signos americana en más dispositivos y controles de audífonos desde la pantalla de bloqueo y Gemini.",
+      "why_it_matters": "Son funciones de accesibilidad y de uso diario que llegan a los móviles sin cambiar de dispositivo.",
+      "url": "https://www.engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices",
+      "source": "Engadget",
+      "social": {
+        "x": "Tu Android va a transcribir lengua de signos en más dispositivos y a compartir con un solo toque. El Drop de diciembre llega sin que cambies de móvil.\n\n#Android #Android17 #Accesibilidad #Gemini\nhttps://www.engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices",
+        "linkedin": "La función más útil del nuevo Android no es la que va a salir en los titulares.\n\nEl Drop de diciembre añade Tap to Share, transcripción automática de lengua de signos americana en más dispositivos y controles de audífonos desde la pantalla de bloqueo y Gemini. 𝗟𝗮 𝗮𝗰𝗰𝗲𝘀𝗶𝗯𝗶𝗹𝗶𝗱𝗮𝗱 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻 𝗲𝘅𝘁𝗿𝗮 𝗽𝗮𝗿𝗮 𝗰𝗼𝗻𝘃𝗲𝗿𝘁𝗶𝗿𝘀𝗲 𝗲𝗻 𝗮𝗿𝗴𝘂𝗺𝗲𝗻𝘁𝗼 𝗱𝗲 𝗰𝗼𝗺𝗽𝗿𝗮, y eso aprieta a los fabricantes que todavía la tratan como una casilla que marcar. Si tu app no se maneja sin sonido o con controles externos, ya vas tarde.\n\n#Android #Android17 #Accesibilidad #Gemini\n\nhttps://www.engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "Skill para agentes de IA que rastrea cualquier tema en Reddit, X, YouTube, HN, Polymarket y la web durante los últimos 30 días y luego sintetiza un resumen con las fuentes bien atadas. Merece la pena si quieres montar agentes de investigación que contrasten lo que dicen las comunidades en vez de inventarse los datos.",
+      "language": "Python",
+      "stars": 79235,
+      "social": {
+        "x": "79k estrellas para una skill que rastrea los últimos 30 días de Reddit, X, YouTube y HN antes de que tu agente responda. Y cita cada fuente.\n\n#OpenSource #Python #LLM #GitHub\nhttps://github.com/mvanhorn/last30days-skill",
+        "linkedin": "TU AGENTE NO NECESITA MÁS CEREBRO: NECESITA MIRAR QUÉ SE HA DICHO EN LOS ÚLTIMOS 30 DÍAS.\n\nLa mayoría de agentes de investigación contestan con lo que aprendieron en el entrenamiento y rellenan los huecos a base de inventiva. Este repo ataca justo ese punto: una skill que sale a buscar, con ventana cerrada de 30 días, y vuelve con las fuentes bien atadas.\n\nCubre Reddit, X, YouTube, Hacker News, Polymarket y la web abierta, y sintetiza lo encontrado en un resumen con trazabilidad.\n\n→ Ventana temporal estricta: solo lo publicado en los últimos 30 días\n→ Seis fuentes combinadas, no una única búsqueda en Google\n→ Cada afirmación vuelve con su enlace, sin citas fantasma\n→ Escrita en Python y pensada para enchufarse a agentes que ya tienes en marcha\n→ Contraste real de comunidades en vez de datos inventados\n\n𝗘𝗹 𝘃𝗮𝗹𝗼𝗿 𝗻𝗼 𝗲𝘀𝘁á 𝗲𝗻 𝗿𝗲𝘀𝘂𝗺𝗶𝗿, 𝗲𝘀𝘁á 𝗲𝗻 𝗾𝘂𝗲 𝗽𝘂𝗲𝗱𝗮𝘀 𝗰𝗼𝗺𝗽𝗿𝗼𝗯𝗮𝗿 𝗱𝗲 𝗱ó𝗻𝗱𝗲 𝘀𝗮𝗹𝗲 𝗰𝗮𝗱𝗮 𝗳𝗿𝗮𝘀𝗲.\n\nSi montas agentes de research, esto te ahorra el paso más tedioso: la verificación. Guárdalo para tu próximo proyecto, te dejo el repo abajo.\n\n#OpenSource #Python #LLM #GitHub\n\nhttps://github.com/mvanhorn/last30days-skill"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "Cómo Pinterest montó búsqueda con LLM en 20 idiomas sin entrenar casi nada",
+      "url": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
+      "source": "ByteByteGo",
+      "summary": "Desglosa el diseño que hay detrás de la búsqueda multilingüe de Pinterest y por qué no hizo falta un entrenamiento a gran escala. Se entiende qué piezas se apoyan en modelos y cuáles en el sistema de recuperación que ya existía. Lectura útil si tienes que añadir búsqueda semántica sin rehacer la infraestructura.",
+      "tema": "ia"
+    },
+    {
+      "title": "Una lista de comprobaciones cross-browser nacida de errores reales",
+      "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist",
+      "source": "Smashing Magazine",
+      "summary": "Propone un protocolo práctico: qué merece la pena probar en cada navegador, cómo automatizar esas comprobaciones y qué han aprendido los equipos que las ejecutan en cada release. Sirve para montar tu propia checklist en lugar de improvisar cada vez que aparece un bug que solo se reproduce en Safari.",
+      "tema": "web"
+    },
+    {
+      "title": "A/B testing con tres métodos y una caída de retención de 0,82 puntos",
+      "url": "https://towardsdatascience.com/ab-testing-explained-three-methods-one-082-point-retention-drop",
+      "source": "Towards Data Science",
+      "summary": "Recorre un caso completo en Python con datos sintéticos del juego Cookie Cats: comprobación de SRM, limpieza de outliers, intervalos por bootstrap, análisis bayesiano y cálculo de potencia. Aprendes a contrastar el resultado con varios enfoques antes de declarar un ganador, algo que se aplica a cualquier experimento.",
+      "tema": "datos"
+    },
+    {
+      "title": "Probar sistemas no deterministas: la QA de siempre no basta con aplicaciones de IA",
+      "url": "https://bismabhundi.medium.com/testing-non-deterministic-systems-rethinking-traditional-qa-strategies-for-ai-applications-557bacbffef4",
+      "source": "Medium: Software Engineering",
+      "summary": "Explica por qué las estrategias clásicas de aseguramiento de calidad se rompen cuando la salida de un modelo cambia entre ejecuciones. Plantea cómo redefinir los criterios de aceptación, qué automatizar y cómo medir la calidad cuando no existe una única respuesta correcta.",
+      "tema": "programacion"
+    },
+    {
+      "title": "Cómo medir de verdad el impacto de la IA en ingeniería (y por qué contar PR no sirve)",
+      "url": "https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact",
+      "source": "Stack Overflow Blog",
+      "summary": "El CTO de Docusign cuenta qué preguntas hacer para separar el ruido de la IA de las mejoras reales, y por qué el número de pull requests engaña cuando media plantilla programa con asistencia. También defiende diseñar plataformas dando por hecho que algún día habrá que retirarlas. Útil si tienes que justificar inversión o definir métricas de equipo.",
+      "tema": "carrera"
+    },
+    {
+      "title": "Interfaces que se generan solas: una introducción al UI generativo",
+      "url": "https://jscaff.medium.com/interfaces-that-make-themselves-an-introduction-to-generative-ui-e96e7578be65",
+      "source": "Medium: UX",
+      "summary": "Guía para diseñadores que se enfrentan a interfaces efímeras, creadas al vuelo según el contexto de cada persona. Trata los límites necesarios para que no se salgan de la marca, los riesgos de seguridad y las habilidades que conviene desarrollar. Buena base conceptual antes de tocar herramientas concretas.",
+      "tema": "diseno"
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T12:34:41.240Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "lanzamientos",
+      "title": "Google lanza Gemini 4 Live y Gemini 4 Live Translate para voz en tiempo real",
+      "summary": "Google presenta dos modelos de audio en tiempo real: Gemini 4 Live, que según la compañía empieza a responder en 0,39 segundos (más de tres veces más rápido que su predecesor), y Gemini 4 Live Translate, con traducción simultánea y más de 2.000 voces. La actualización añade además vídeo proactivo para desarrolladores, capaz de comentar cambios en una cámara o una pantalla en directo, e incluye soporte para gafas inteligentes.",
+      "why_it_matters": "Los asistentes de voz pasan de turnos lentos a interacción continua, lo que habilita apps de traducción, accesibilidad y atención al cliente en tiempo real.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+      "source": "Hacker News",
+      "social": {
+        "x": "Gemini 4 Live empieza a responder en 0,39 segundos. A esa velocidad, un asistente de voz deja de ser un turno y pasa a ser una conversación.\n\n#Gemini #Google #TiempoReal\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+        "linkedin": "0,39 segundos. Esa es la cifra que cambia la categoría, no la precisión del modelo.\nGoogle ha presentado Gemini 4 Live y Gemini 4 Live Translate: el primero responde más de tres veces más rápido que su predecesor y el segundo traduce en simultáneo con más de 2.000 voces. A eso se suma vídeo proactivo para desarrolladores, capaz de comentar lo que ve una cámara o una pantalla en directo, y soporte para gafas inteligentes.\nEl salto no es de calidad de respuesta, es de latencia: 𝗰𝘂𝗮𝗻𝗱𝗼 𝘂𝗻 𝗮𝘀𝗶𝘀𝘁𝗲𝗻𝘁𝗲 𝗰𝗼𝗻𝘁𝗲𝘀𝘁𝗮 𝗲𝗻 𝗺𝗲𝗻𝗼𝘀 𝗱𝗲 𝗺𝗲𝗱𝗶𝗼 𝘀𝗲𝗴𝘂𝗻𝗱𝗼, 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻 𝘁𝘂𝗿𝗻𝗼 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝘂𝗻𝗮 𝗰𝗼𝗻𝘃𝗲𝗿𝘀𝗮𝗰𝗶ó𝗻. Ahí se abren la traducción simultánea, la accesibilidad y la atención al cliente en tiempo real, y también una exigencia nueva para quien diseña producto: la pregunta ya no es qué responde el modelo, sino cuánto tarda en hacerlo.\n\n#Gemini #Google #TiempoReal\n\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "lanzamientos",
+      "title": "OpenAI abre su agente Dots a los suscriptores de ChatGPT Plus",
+      "summary": "OpenAI lleva Dots, su agente personal proactivo, a los usuarios del plan Plus de 20 dólares al mes, y rediseña la app móvil con una pestaña dedicada a estos agentes. Dots vigila los servicios conectados y avisa cuando detecta que hay que actuar, en lugar de esperar a que el usuario pregunte.",
+      "why_it_matters": "Los agentes siempre activos dejan de ser exclusivos de los planes caros y llegan a la tarifa que paga la mayoría.",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+      "source": "TechCrunch",
+      "social": {
+        "x": "El agente de OpenAI que trabaja sin que se lo pidas ya no es cosa de los planes caros: Dots aterriza en el Plus de 20 dólares.\n\n#OpenAI #ChatGPT #AgentesIA #Producto\nhttps://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+        "linkedin": "Dots ya está en el plan de 20 dólares, y eso dice más del negocio que del producto.\n\nOpenAI lleva su agente proactivo a los suscriptores de ChatGPT Plus y le da pestaña propia en la app móvil. Dots vigila los servicios conectados y avisa cuando detecta que hay que actuar, sin esperar a que el usuario pregunte. La lectura: 𝗹𝗼𝘀 𝗮𝗴𝗲𝗻𝘁𝗲𝘀 𝘀𝗶𝗲𝗺𝗽𝗿𝗲 𝗮𝗰𝘁𝗶𝘃𝗼𝘀 𝗱𝗲𝗷𝗮𝗻 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻 𝗲𝘅𝘁𝗿𝗮 𝗱𝗲 𝗹𝘂𝗷𝗼 𝘆 𝗽𝗮𝘀𝗮𝗻 𝗮 𝘀𝗲𝗿 𝗹𝗮 𝗰𝗮𝗽𝗮 𝗽𝗼𝗿 𝗱𝗲𝗳𝗲𝗰𝘁𝗼 𝗱𝗲 𝗹𝗮 𝘀𝘂𝘀𝗰𝗿𝗶𝗽𝗰𝗶ó𝗻. Para quien construye producto, el listón ya no es responder bien, sino decidir cuándo interrumpir.\n\n#OpenAI #ChatGPT #AgentesIA #Producto\n\nhttps://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "lanzamientos",
+      "title": "SubQSavant, un LLM con ventana de 4 millones de tokens y API compatible con OpenAI",
+      "summary": "Subquadratic presenta SubQSavant, un modelo pensado para razonar sobre repositorios completos, historiales largos de agentes o cientos de documentos en una sola pasada. La empresa asegura que cuesta unas 20 veces menos que Sonnet y se consume mediante una API compatible con el cliente de OpenAI.",
+      "why_it_matters": "Un contexto enorme y barato cambia qué se puede meter en un solo prompt y reduce la necesidad de trocear el código o la documentación.",
+      "url": "https://subq.ai",
+      "source": "Hacker News",
+      "social": {
+        "x": "4 millones de tokens de contexto en una sola pasada. Y, según Subquadratic, unas 20 veces más barato que Sonnet. SubQSavant se conecta con el cliente de OpenAI sin cambiar una línea.\n\n#SubQSavant #Subquadratic #OpenAI #LLM\nhttps://subq.ai",
+        "linkedin": "Cuatro millones de tokens de una vez. Ese es el número que importa de SubQSavant, más que el modelo en sí.\n\nHasta ahora meter un repositorio entero en el prompt obligaba a trocear, resumir y cruzar los dedos para no perder el hilo entre fragmentos. Con un contexto así de grande y 𝘂𝗻 𝗰𝗼𝘀𝘁𝗲 𝗾𝘂𝗲 𝗹𝗮 𝗲𝗺𝗽𝗿𝗲𝘀𝗮 𝘀𝗶𝘁ú𝗮 𝟮𝟬 𝘃𝗲𝗰𝗲𝘀 𝗽𝗼𝗿 𝗱𝗲𝗯𝗮𝗷𝗼 𝗱𝗲 𝗦𝗼𝗻𝗻𝗲𝘁, el troceado deja de ser la arquitectura por defecto y pasa a ser una decisión. Que la API sea compatible con el cliente de OpenAI baja la barrera a probarlo esta misma tarde, aunque la letra pequeña está en la calidad real sobre repos grandes y en si ese precio aguanta con uso intensivo.\n\n#SubQSavant #Subquadratic #OpenAI #LLM\n\nhttps://subq.ai"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "herramientas",
+      "title": "Truss, un lenguaje de programación pensado para código escrito por agentes",
+      "summary": "Truss es un lenguaje diseñado específicamente para software generado por agentes de IA. El proyecto, publicado en GitHub, propone una sintaxis y un modelo de ejecución orientados a que los agentes produzcan y verifiquen programas con menos margen de error.",
+      "why_it_matters": "Si los agentes escriben cada vez más código, tiene sentido un lenguaje que no esté optimizado para la ergonomía humana sino para la generación automática.",
+      "url": "https://github.com/finiteloop/truss",
+      "source": "Hacker News",
+      "social": {
+        "x": "Un lenguaje de programación que no está pensado para que lo escribas tú. Truss se diseña para que lo usen agentes de IA, con menos margen de error.\n\n#Truss #GitHub #LLM\nhttps://github.com/finiteloop/truss",
+        "linkedin": "Un lenguaje de programación que no está pensado para leerlo tú.\n\nTruss acaba de aparecer en GitHub con una premisa que va a contracorriente: 𝗹𝗮 𝘀𝗶𝗻𝘁𝗮𝘅𝗶𝘀 𝘆 𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼 𝗱𝗲 𝗲𝗷𝗲𝗰𝘂𝗰𝗶ó𝗻 𝘀𝗲 𝗼𝗽𝘁𝗶𝗺𝗶𝘇𝗮𝗻 𝗽𝗮𝗿𝗮 𝗾𝘂𝗲 𝗹𝗼𝘀 𝗴𝗲𝗻𝗲𝗿𝗲 𝘂𝗻 𝗮𝗴𝗲𝗻𝘁𝗲, 𝗻𝗼 𝗽𝗮𝗿𝗮 𝗹𝗮 𝗰𝗼𝗺𝗼𝗱𝗶𝗱𝗮𝗱 𝗱𝗲 𝘂𝗻𝗮 𝗽𝗲𝗿𝘀𝗼𝗻𝗮. Si los agentes ya escriben buena parte del código, tiene sentido preguntarse por qué seguimos eligiendo lenguajes según lo agradables que son para las manos humanas. La parte interesante no es la sintaxis, es la verificación: un lenguaje donde el propio agente puede comprobar lo que produce cambia quién responde cuando algo falla.\n\n#Truss #GitHub #LLM\n\nhttps://github.com/finiteloop/truss"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "lanzamientos",
+      "title": "AWS permitirá ejecutar Claude en las instalaciones del cliente",
+      "summary": "Amazon Web Services ofrecerá la posibilidad de correr modelos Claude on-prem, sin enviar los datos a Anthropic. La opción está dirigida a organizaciones que no quieren ceder información sensible a un proveedor externo y necesitan mantener el control del dato.",
+      "why_it_matters": "Desbloquea usos regulados que hasta ahora no podían permitirse un modelo frontera en la nube.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
+      "source": "The Register",
+      "social": {
+        "x": "Claude ya puede ejecutarse dentro de tus instalaciones, sin que los datos salgan de casa. AWS abre la puerta al modelo frontera on-prem.\n\n#AWS #Claude #Anthropic #OnPrem\nhttps://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
+        "linkedin": "El argumento que mantenía a la banca y a la sanidad fuera de los modelos frontera acaba de caer: AWS permitirá ejecutar Claude en las instalaciones del cliente, sin enviar datos a Anthropic.\n\nPara un equipo regulado, la pregunta deja de ser si puede usar un modelo de primera línea y pasa a ser cómo lo despliega. 𝗘𝗹 𝗱𝗮𝘁𝗼 𝗻𝗼 𝘀𝗮𝗹𝗲 𝗱𝗲 𝘁𝘂 𝗶𝗻𝗳𝗿𝗮𝗲𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗮, y eso desbloquea casos de uso que hasta ahora morían en el comité de seguridad.\n\nLa letra pequeña (precio, hardware necesario, soporte) decidirá si el anuncio es tan grande como parece. Pero el mensaje de fondo es claro: el on-prem ha dejado de ser el terreno de los modelos pequeños.\n\n#AWS #Claude #Anthropic #OnPrem\n\nhttps://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "herramientas",
+      "title": "Canva recorta un 85 % el coste de parte de su IA alquilando GPUs por horas",
+      "summary": "Canva ha reducido hasta un 85 % el gasto de algunas funciones de IA sustituyendo el pago por tokens por el alquiler de GPUs por horas. Para ello usa un modelo propio basado en Qwen3.5-4B y estudia dejar de depender de algún modelo frontera.",
+      "why_it_matters": "Es un caso concreto y replicable de cómo un modelo pequeño ajustado con capacidad reservada sale mucho más barato que una API generalista.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144",
+      "source": "The Register",
+      "social": {
+        "x": "El modelo que le está ahorrando un 85 % a Canva no es de OpenAI ni de Anthropic: es uno pequeño, propio, y corre sobre GPUs alquiladas por horas.\n\n#Canva #Qwen #GPU #LLM\nhttps://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144",
+        "linkedin": "El modelo que le ahorra un 85 % a Canva no es de OpenAI ni de Anthropic. Es uno pequeño, basado en Qwen3.5-4B y ajustado en casa, que corre sobre GPUs alquiladas por horas.\n\nDurante años la respuesta por defecto fue pagar por tokens a un modelo frontera. Canva enseña el otro camino: 𝘂𝗻 𝗺𝗼𝗱𝗲𝗹𝗼 𝗽𝗲𝗾𝘂𝗲ñ𝗼 𝗯𝗶𝗲𝗻 𝗮𝗷𝘂𝘀𝘁𝗮𝗱𝗼 𝗰𝗼𝗻 𝗰𝗮𝗽𝗮𝗰𝗶𝗱𝗮𝗱 𝗿𝗲𝘀𝗲𝗿𝘃𝗮𝗱𝗮 𝘀𝗮𝗹𝗲 𝗺𝘂𝗰𝗵𝗼 𝗺á𝘀 𝗯𝗮𝗿𝗮𝘁𝗼 𝗾𝘂𝗲 𝘂𝗻𝗮 𝗔𝗣𝗜 𝗴𝗲𝗻𝗲𝗿𝗮𝗹𝗶𝘀𝘁𝗮. Y no es una anécdota de laboratorio, es una decisión de arquitectura que cualquier equipo con volumen puede replicar sin pedir permiso a nadie.\n\n#Canva #Qwen #GPU #LLM\n\nhttps://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "lanzamientos",
+      "title": "MolmoWeb 2, agentes web visuales abiertos entrenados con refuerzo",
+      "summary": "Allen AI publica MolmoWeb 2, una familia abierta de agentes web que navegan interpretando lo que aparece en pantalla en lugar de depender solo del DOM. El entrenamiento se apoya en aprendizaje por refuerzo sobre tareas reales de navegación.",
+      "why_it_matters": "Los agentes capaces de manejar webs de verdad son la pieza que falta para automatizar trámites y tareas cotidianas.",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face Blog",
+      "social": {
+        "x": "Un agente que navega mirando la pantalla, no leyendo el HTML. Allen AI publica una familia abierta y entrenada con refuerzo.\n\n#MolmoWeb #AllenAI #AgentesWeb #OpenSource\nhttps://huggingface.co/blog/allenai/molmoweb2",
+        "linkedin": "El DOM lleva años siendo el punto débil de los agentes web: cualquier rediseño los deja fuera de juego.\n\nMolmoWeb 2, lo nuevo de Allen AI, cambia el enfoque: interpreta lo que aparece en pantalla y 𝗮𝗽𝗿𝗲𝗻𝗱𝗲 𝗽𝗼𝗿 𝗿𝗲𝗳𝘂𝗲𝗿𝘇𝗼 𝘀𝗼𝗯𝗿𝗲 𝘁𝗮𝗿𝗲𝗮𝘀 𝗿𝗲𝗮𝗹𝗲𝘀 𝗱𝗲 𝗻𝗮𝘃𝗲𝗴𝗮𝗰𝗶ó𝗻, no sobre un HTML idealizado. Y llega en abierto, con lo que cualquier equipo puede inspeccionarlo y adaptarlo. Si esto aguanta en webs caóticas de verdad, la automatización de trámites cotidianos deja de ser una demo y pasa a ser una herramienta de producción.\n\n#MolmoWeb #AllenAI #AgentesWeb #OpenSource\n\nhttps://huggingface.co/blog/allenai/molmoweb2"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "investigacion",
+      "title": "Cellgemma, el modelo abierto de DeepMind que predice la reacción de las células a fármacos",
+      "summary": "Google DeepMind libera Cellgemma, un modelo abierto que estima cómo responderán las células humanas a fármacos y señales inmunes sin realizar experimentos físicos. Construido sobre Gemma 4 y entrenado con más de 564 millones de estados celulares, cabe en una sola GPU, lo que lo pone al alcance de laboratorios sin grandes clústeres. En una prueba temprana sirvió para identificar cómo volver vulnerable un cáncer de tiroides resistente al tratamiento.",
+      "why_it_matters": "Acerca la biología computacional a grupos modestos y puede recortar experimentos de laboratorio caros y lentos.",
+      "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior",
+      "source": "The Decoder",
+      "social": {
+        "x": "Predecir cómo responderá una célula a un fármaco ya no exige un experimento de laboratorio. Ni un clúster: cabe en una sola GPU.\n\n#DeepMind #Cellgemma #Gemma #OpenSource\nhttps://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior",
+        "linkedin": "Predecir cómo responderá una célula a un fármaco ya no exige pasar por el laboratorio.\n\nDeepMind acaba de liberar Cellgemma, un modelo construido sobre Gemma 4 y entrenado con más de 564 millones de estados celulares que 𝗰𝗮𝗯𝗲 𝗲𝗻 𝘂𝗻𝗮 𝘀𝗼𝗹𝗮 𝗚𝗣𝗨. Para un grupo de investigación modesto eso cambia el cálculo: biología computacional sin clústeres ni presupuestos de gran farmacéutica. Y no es una promesa vacía, porque en una prueba temprana sirvió para identificar por dónde volver vulnerable un cáncer de tiroides resistente al tratamiento. La pregunta ya no es si lo abierto alcanza a lo cerrado en biología, sino cuántos laboratorios se pondrán al día antes que su competencia.\n\n#DeepMind #Cellgemma #Gemma #OpenSource\n\nhttps://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "lanzamientos",
+      "title": "AWS Context llega a disponibilidad general con grafos compartidos para agentes",
+      "summary": "AWS Context ya está disponible de forma general: construye un grafo de contexto compartido con los datos, términos y reglas de una organización para que los agentes consulten ese mapa en vez de depender de prompts escritos a mano. Almacenar los grafos no tiene coste adicional para los servicios de base de datos y analítica elegibles.",
+      "why_it_matters": "Ataca el problema de dar contexto fiable y reutilizable a los agentes sin reescribirlo en cada prompt.",
+      "url": "https://www.infoq.com/news/2026/12/aws-context-ga",
+      "source": "InfoQ",
+      "social": {
+        "x": "El prompt escrito a mano tiene los días contados: AWS convierte el contexto de tu empresa en un grafo que los agentes consultan. Y almacenarlo no cuesta extra.\n\n#AWS #AgentesIA #ContextEngineering\nhttps://www.infoq.com/news/2026/12/aws-context-ga",
+        "linkedin": "El contexto de los agentes deja de escribirse a mano y pasa a ser infraestructura compartida.\n\nAWS Context ya está en disponibilidad general: se construye un grafo con los datos, los términos y las reglas de la organización, y los agentes consultan ese mapa en lugar de arrastrar instrucciones repetidas en cada prompt. 𝗘𝗹 𝗰𝗼𝗻𝘁𝗲𝘅𝘁𝗼 𝘀𝗲 𝗰𝗼𝗻𝘃𝗶𝗲𝗿𝘁𝗲 𝗲𝗻 𝘂𝗻 𝗮𝗰𝘁𝗶𝘃𝗼 𝗿𝗲𝘂𝘁𝗶𝗹𝗶𝘇𝗮𝗯𝗹𝗲, 𝗻𝗼 𝗲𝗻 𝘂𝗻𝗮 𝗻𝗼𝘁𝗮 𝘀𝘂𝗲𝗹𝘁𝗮 𝗽𝗼𝗿 𝗽𝗿𝗼𝘆𝗲𝗰𝘁𝗼. Para quien mantiene varios agentes en producción, el ahorro real no está en los tokens, sino en dejar de reescribir las mismas reglas cada vez que entra un equipo nuevo. Y que almacenar los grafos no tenga coste adicional en los servicios elegibles de base de datos y analítica quita la última excusa para probarlo.\n\n#AWS #AgentesIA #ContextEngineering\n\nhttps://www.infoq.com/news/2026/12/aws-context-ga"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "herramientas",
+      "title": "e2e ejecuta tests agénticos con tu propia suscripción de Claude Code o Codex",
+      "summary": "El framework open source de testing agéntico e2e, antes llamado TesterArmy, alcanza la versión 0.23 y permite lanzar pasos de prueba a través de las suscripciones existentes de Claude Code o Codex mediante el Agent Client Protocol. Añade soporte de dispositivos reales de BrowserStack, ejecución de tests MCP y un comando de comprobación previa, junto con varios cambios incompatibles.",
+      "why_it_matters": "Aprovecha los asistentes de código que el equipo ya paga para automatizar pruebas de extremo a extremo sin contratar otra API.",
+      "url": "https://www.infoq.com/news/2026/12/e2e-agent-tests",
+      "source": "InfoQ",
+      "social": {
+        "x": "Llevas meses pagando Claude Code o Codex para escribir código. Ahora ese mismo dinero puede ejecutar tus tests e2e. El framework open source e2e lo conecta vía Agent Client Protocol.\n\n#OpenSource #Testing #ClaudeCode #BrowserStack\nhttps://www.infoq.com/news/2026/12/e2e-agent-tests",
+        "linkedin": "Llevas meses pagando Claude Code o Codex para escribir código. Resulta que también pueden ejecutar tus tests e2e.\n\nEl framework open source e2e (antes TesterArmy) llega a la 0.23 y lanza pasos de prueba a través de las suscripciones que el equipo ya tiene, usando el Agent Client Protocol. Suma dispositivos reales de BrowserStack, ejecución de tests MCP y un comando de comprobación previa, eso sí, con varios cambios incompatibles.\n\n𝗟𝗮 𝗽𝗿𝘂𝗲𝗯𝗮 𝗱𝗲 𝗲𝘅𝘁𝗿𝗲𝗺𝗼 𝗮 𝗲𝘅𝘁𝗿𝗲𝗺𝗼 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻𝗮 𝗹í𝗻𝗲𝗮 𝗱𝗲 𝗴𝗮𝘀𝘁𝗼 𝗮𝗽𝗮𝗿𝘁𝗲: si ya pagas el asistente, el coste marginal de automatizar tests tiende a cero. Y eso cambia qué equipos pueden permitirse una suite decente y cuáles siguen tirando de pruebas manuales.\n\n#OpenSource #Testing #ClaudeCode #BrowserStack\n\nhttps://www.infoq.com/news/2026/12/e2e-agent-tests"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "lanzamientos",
+      "title": "VisionPsy2 aprieta los modelos de visión y lenguaje por debajo de 1.000 millones de parámetros",
+      "summary": "El blog de Hugging Face presenta VisionPsy2, un modelo multimodal de menos de 1.000 millones de parámetros concebido para ejecutarse en el propio dispositivo. El objetivo es llevar tareas de visión y lenguaje a móviles y hardware modesto sin pasar por la nube.",
+      "why_it_matters": "Los VLM pequeños y locales abren la puerta a apps con visión sin coste por token ni envío de imágenes a terceros.",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face Blog",
+      "social": {
+        "x": "Un modelo de visión y lenguaje que cabe en un móvil y no envía ni una imagen a la nube. Menos de 1.000 millones de parámetros.\n\n#VisionPsy2 #HuggingFace #VLM #EdgeAI\nhttps://huggingface.co/blog/qvac/visionpsy2-blog",
+        "linkedin": "Un modelo de visión y lenguaje que cabe en un móvil y no envía ni una imagen a la nube.\n\nVisionPsy2 se queda por debajo de los 1.000 millones de parámetros y está pensado para ejecutarse en el propio dispositivo, sin pasar por servidores ajenos. Eso cambia las cuentas de golpe: 𝗰𝗲𝗿𝗼 𝗰𝗼𝘀𝘁𝗲 𝗽𝗼𝗿 𝘁𝗼𝗸𝗲𝗻 𝘆 𝗹𝗮𝘀 𝗶𝗺á𝗴𝗲𝗻𝗲𝘀 𝗻𝗼 𝘀𝗮𝗹𝗲𝗻 𝗱𝗲𝗹 𝘁𝗲𝗹é𝗳𝗼𝗻𝗼, algo que hasta ahora obligaba a recortar prestaciones o a renunciar a la privacidad. Para quien esté diseñando apps con visión, la pregunta deja de ser si el modelo lidera el ranking y pasa a ser si es lo bastante bueno para correr en local.\n\n#VisionPsy2 #HuggingFace #VLM #EdgeAI\n\nhttps://huggingface.co/blog/qvac/visionpsy2-blog"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "investigacion",
+      "title": "Un benchmark muestra que la IA todavía es demasiado vaga para mejorarse a sí misma",
+      "summary": "Un nuevo conjunto de pruebas expone debilidades llamativas en la capacidad de los modelos más avanzados para mejorar su propio trabajo de forma sostenida. El análisis concluye que, por ahora, la IA no puede acelerar su propio desarrollo sin supervisión humana constante.",
+      "why_it_matters": "Pone un límite empírico a las predicciones de explosión de capacidad y ayuda a calibrar expectativas sobre la automatización del I+D.",
+      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now",
+      "source": "Wired",
+      "social": {
+        "x": "La IA todavía no puede mejorarse a sí misma sin que alguien la vigile. Un nuevo benchmark pone número a ese límite.\n\n#Benchmark #Agentes #Automatización\nhttps://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now",
+        "linkedin": "La IA que iba a acelerar su propio desarrollo necesita que alguien le revise el trabajo. Un nuevo conjunto de pruebas expone debilidades sostenidas en los modelos más avanzados a la hora de mejorar sus propios resultados sin supervisión humana constante. La lectura incómoda para las predicciones de explosión de capacidad es que 𝗲𝗹 𝗰𝘂𝗲𝗹𝗹𝗼 𝗱𝗲 𝗯𝗼𝘁𝗲𝗹𝗹𝗮 𝘀𝗶𝗴𝘂𝗲 𝗲𝘀𝘁𝗮𝗻𝗱𝗼 𝗲𝗻 𝗹𝗮 𝗿𝗲𝘃𝗶𝘀𝗶ó𝗻 𝗵𝘂𝗺𝗮𝗻𝗮, 𝗻𝗼 𝗲𝗻 𝗹𝗮 𝗴𝗲𝗻𝗲𝗿𝗮𝗰𝗶ó𝗻. Para quien esté montando pipelines de agentes, esto reordena prioridades: invertir en evaluación y supervisión rinde más que esperar al siguiente modelo.\n\n#Benchmark #Agentes #Automatización\n\nhttps://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "herramientas",
+      "title": "Datasette Charts añade gráficos al visor de datos SQLite",
+      "summary": "Simon Willison publica Datasette Charts dentro del calendario de adviento del proyecto, una extensión que permite representar gráficos sobre cualquier base SQLite publicada con Datasette. La idea es visualizar los datos sin sacarlos de la herramienta ni montar un cuadro de mando aparte.",
+      "why_it_matters": "Convierte un visor de datos en una herramienta de análisis visual con muy poco trabajo, algo útil para publicar datos abiertos o resultados internos.",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts",
+      "source": "Simon Willison",
+      "social": {
+        "x": "Datasette ya no solo te enseña las tablas: ahora les pone gráficos encima. Simon Willison lo ha metido en el propio visor, sin cuadros de mando aparte.\n\n#Datasette #SQLite #OpenData #SimonWillison\nhttps://simonwillison.net/2026/Dec/2/datasette-charts",
+        "linkedin": "Llevas años publicando datos con Datasette y siempre acababas sacándolos a otra herramienta para verlos. Eso cambia: 𝗗𝗮𝘁𝗮𝘀𝗲𝘁𝘁𝗲 𝗖𝗵𝗮𝗿𝘁𝘀 𝗽𝗶𝗻𝘁𝗮 𝗴𝗿á𝗳𝗶𝗰𝗼𝘀 𝗱𝗶𝗿𝗲𝗰𝘁𝗮𝗺𝗲𝗻𝘁𝗲 𝘀𝗼𝗯𝗿𝗲 𝗰𝘂𝗮𝗹𝗾𝘂𝗶𝗲𝗿 𝗯𝗮𝘀𝗲 𝗦𝗤𝗟𝗶𝘁𝗲 𝗽𝘂𝗯𝗹𝗶𝗰𝗮𝗱𝗮 𝗰𝗼𝗻 𝗗𝗮𝘁𝗮𝘀𝗲𝘁𝘁𝗲, sin montar un cuadro de mando aparte. Para quien publica datos abiertos o comparte resultados internos, pasar de tabla a gráfico cuesta ahora una extensión. Lo relevante no es el gráfico en sí, sino que el visor deja de ser un escaparate y se convierte en herramienta de análisis.\n\n#Datasette #SQLite #OpenData #SimonWillison\n\nhttps://simonwillison.net/2026/Dec/2/datasette-charts"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "lanzamientos",
+      "title": "Microsoft vende Copilot por separado, sin necesidad de contratar Microsoft 365",
+      "summary": "Microsoft empieza a comercializar Copilot como producto independiente para empresas. El plan arranca en 18 dólares por usuario al mes con facturación anual e incluye plugins para Google Workspace, de modo que no hace falta tener Microsoft 365 para usarlo.",
+      "why_it_matters": "Abre el asistente a organizaciones que trabajan con la ofimática de Google y hasta ahora quedaban fuera del paquete.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/02/microsoft-will-now-sell-you-copilot-without-the-365-baggage/5313973",
+      "source": "The Register",
+      "social": {
+        "x": "Copilot ya no exige Microsoft 365. Microsoft lo vende por separado a 18 dólares por usuario al mes y le añade plugins para Google Workspace.\n\n#Microsoft #Copilot #GoogleWorkspace #Microsoft365\nhttps://www.theregister.com/ai-and-ml/2026/12/02/microsoft-will-now-sell-you-copilot-without-the-365-baggage/5313973",
+        "linkedin": "Copilot ya no necesita Microsoft 365 para entrar en una empresa.\n\nMicrosoft lo comercializa como producto independiente desde 18 dólares por usuario al mes con facturación anual, y añade plugins para Google Workspace. El movimiento cambia el cálculo: 𝗲𝗹 𝗮𝘀𝗶𝘀𝘁𝗲𝗻𝘁𝗲 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻 𝗶𝗻𝗰𝗲𝗻𝘁𝗶𝘃𝗼 𝗽𝗮𝗿𝗮 𝗿𝗲𝗻𝗼𝘃𝗮𝗿 𝗠𝗶𝗰𝗿𝗼𝘀𝗼𝗳𝘁 𝟯𝟲𝟱 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝗰𝗼𝗺𝗽𝗲𝘁𝗶𝗿 𝗱𝗲 𝘁ú 𝗮 𝘁ú 𝗽𝗼𝗿 𝗹𝗼𝘀 𝗲𝗾𝘂𝗶𝗽𝗼𝘀 𝗾𝘂𝗲 𝘃𝗶𝘃𝗲𝗻 𝗲𝗻 𝗚𝗼𝗼𝗴𝗹𝗲. Para quien negocia licencias, la pregunta ya no es cuánto cuesta migrar, sino cuánto cuesta mantener dos asistentes en plantilla.\n\n#Microsoft #Copilot #GoogleWorkspace #Microsoft365\n\nhttps://www.theregister.com/ai-and-ml/2026/12/02/microsoft-will-now-sell-you-copilot-without-the-365-baggage/5313973"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "industria",
+      "title": "Las grandes tecnológicas urgen a migrar a criptografía post-cuántica por el avance de la IA",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle firman un comunicado conjunto en el que piden adoptar cuanto antes criptografía post-cuántica. La llamada llega después de que la NSA, CISA y ONCD advirtieran de 'descubrimientos recientes' que amenazan la criptografía actual, en parte por la capacidad de la IA para resolver problemas matemáticos complejos.",
+      "why_it_matters": "Los datos cifrados hoy ya se están recolectando para descifrarlos más adelante, así que retrasar la migración tiene un coste difícil de recuperar.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "source": "The Verge",
+      "social": {
+        "x": "Ocho de las mayores tecnológicas del mundo piden migrar ya a criptografía post-cuántica. El detonante no es un ordenador cuántico: es la IA.\n\n#CriptografíaPostCuántica #Ciberseguridad #Cloudflare #Google\nhttps://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+        "linkedin": "Tus datos cifrados hoy ya se están copiando. No para leerlos ahora.\n\nAmazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle han firmado un comunicado conjunto para reclamar una migración urgente a criptografía post-cuántica. Llega después de que la NSA, CISA y ONCD hablaran de «descubrimientos recientes» que amenazan el cifrado actual, en parte por la capacidad de la IA para resolver problemas matemáticos complejos. 𝗘𝗹 𝗽𝗿𝗼𝗯𝗹𝗲𝗺𝗮 𝗻𝗼 𝗲𝘀 𝗲𝗹 𝗱í𝗮 𝗲𝗻 𝗾𝘂𝗲 𝗹𝗹𝗲𝗴𝘂𝗲 𝗲𝗹 𝗼𝗿𝗱𝗲𝗻𝗮𝗱𝗼𝗿 𝗰𝘂á𝗻𝘁𝗶𝗰𝗼, 𝘀𝗶𝗻𝗼 𝘁𝗼𝗱𝗼𝘀 𝗹𝗼𝘀 𝗮ñ𝗼𝘀 𝗽𝗿𝗲𝘃𝗶𝗼𝘀 𝗲𝗻 𝗹𝗼𝘀 𝗾𝘂𝗲 𝗮𝗹𝗴𝘂𝗶𝗲𝗻 𝗴𝘂𝗮𝗿𝗱𝗮 𝗲𝗹 𝘁𝗿á𝗳𝗶𝗰𝗼 𝗽𝗮𝗿𝗮 𝗱𝗲𝘀𝗰𝗶𝗳𝗿𝗮𝗿𝗹𝗼 𝗱𝗲𝘀𝗽𝘂é𝘀. Para quien firma presupuestos, esto deja de ser un tema de I+D y se convierte en un proyecto de infraestructura con fecha encima de la mesa.\n\n#CriptografíaPostCuántica #Ciberseguridad #Cloudflare #Google\n\nhttps://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "investigacion",
+      "title": "Cómo Claude y un matemático llegaron a una prueba de la hipótesis de Riemann",
+      "summary": "IEEE Spectrum reconstruye las 48 horas que siguieron al anuncio de Levent Alpöge y Claude, con una prueba de la hipótesis de Riemann que desató una carrera por publicar una demostración enteramente humana y una verificación comunitaria a base de café y cómputo. El Instituto Clay estudia ahora si el premio de un millón de dólares encaja con unas reglas escritas antes de la IA.",
+      "why_it_matters": "Es el primer resultado matemático de primer nivel con un modelo como coautor y deja al descubierto que las normas de los premios no lo contemplan.",
+      "url": "https://spectrum.ieee.org/riemann-ai-proof",
+      "source": "IEEE Spectrum AI",
+      "social": {
+        "x": "Una prueba de la hipótesis de Riemann con Claude como coautor. El Instituto Clay ya estudia si su millón de dólares tiene a quién pagar.\n\n#Claude #Anthropic #Riemann #Matemáticas\nhttps://spectrum.ieee.org/riemann-ai-proof",
+        "linkedin": "El problema del milenio más famoso tiene una demostración firmada, en parte, por un modelo. Y nadie sabe muy bien qué hacer con el premio.\n\nLevent Alpöge y Claude llegaron al resultado, y en las 48 horas siguientes la comunidad se lanzó a buscar una demostración enteramente humana mientras verificaba la original a base de café y cómputo. El Instituto Clay revisa ahora si sus reglas, escritas mucho antes de que esto fuera posible, contemplan a un coautor que no es una persona. 𝗟𝗮 𝗮𝘂𝘁𝗼𝗿í𝗮 𝗰𝗼𝗺𝗽𝗮𝗿𝘁𝗶𝗱𝗮 𝗲𝗻𝘁𝗿𝗲 𝗵𝘂𝗺𝗮𝗻𝗼𝘀 𝘆 𝗺𝗼𝗱𝗲𝗹𝗼𝘀 𝘆𝗮 𝗻𝗼 𝗲𝘀 𝘂𝗻 𝗰𝗮𝘀𝗼 𝗵𝗶𝗽𝗼𝘁é𝘁𝗶𝗰𝗼: 𝗲𝘀 𝘂𝗻 𝗽𝗿𝗼𝗯𝗹𝗲𝗺𝗮 𝗱𝗲 𝗿𝗲𝗴𝗹𝗮𝗺𝗲𝗻𝘁𝗼.\n\n#Claude #Anthropic #Riemann #Matemáticas\n\nhttps://spectrum.ieee.org/riemann-ai-proof"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "industria",
+      "title": "Bernie Sanders declara una 'emergencia nacional' por la IA y pide una pausa",
+      "summary": "El senador Bernie Sanders intervino en el pleno del Senado para declarar una emergencia nacional por la inteligencia artificial y reclamar al Congreso una pausa en el desarrollo de sistemas avanzados y la prohibición de la superinteligencia. Su discurso cita a los expertos que alertan de que la IA podría escapar al control humano.",
+      "why_it_matters": "Mete la seguridad de la IA en la agenda legislativa justo en la semana en que Nvidia comparece por la desviación de chips.",
+      "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai",
+      "source": "Hacker News",
+      "social": {
+        "x": "Prohibir la superinteligencia por ley y frenar el desarrollo de la IA avanzada: eso acaba de pedir Bernie Sanders en el pleno del Senado.\n\n#BernieSanders #Superinteligencia #Nvidia #SeguridadIA\nhttps://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai",
+        "linkedin": "Bernie Sanders quiere una pausa en el desarrollo de IA avanzada y una ley que prohíba la superinteligencia. Lo ha planteado en el pleno del Senado, con la etiqueta de emergencia nacional.\n\nNo hay todavía una propuesta con recorrido legislativo claro, pero el gesto mueve una línea: 𝗹𝗮 𝘀𝗲𝗴𝘂𝗿𝗶𝗱𝗮𝗱 𝗱𝗲 𝗹𝗮 𝗜𝗔 𝗲𝗻𝘁𝗿𝗮 𝗲𝗻 𝗹𝗮 𝗮𝗴𝗲𝗻𝗱𝗮 𝗱𝗲𝗹 𝗖𝗼𝗻𝗴𝗿𝗲𝘀𝗼 justo la semana en que Nvidia comparece por la desviación de chips. Para quien construye producto, el debate deja de ser técnico y pasa a ser regulatorio, con el riesgo de que se legisle por titulares antes de que exista un marco definido. Lo que hoy es un discurso puede ser mañana un requisito de cumplimiento.\n\n#BernieSanders #Superinteligencia #Nvidia #SeguridadIA\n\nhttps://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "industria",
+      "title": "El testimonio de Jensen Huang ante el Congreso deja respuestas incómodas",
+      "summary": "Jensen Huang compareció a puerta cerrada durante horas ante comités de la Cámara y, según los relatos recogidos por la prensa, admitió el desvío de chips de Nvidia a China y presiones políticas para su vuelta al cargo. El testimonio del consejero delegado contrasta con el de su abogado general, que los legisladores consideran contradictorio.",
+      "why_it_matters": "El caso mezcla controles de exportación, política industrial y gobernanza de la empresa más valiosa del sector.",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
+      "source": "TechCrunch",
+      "social": {
+        "x": "Jensen Huang admitió ante el Congreso que los chips de Nvidia acabaron desviados a China. Lo que no cuadra es la versión de su abogado general.\n\n#Nvidia #JensenHuang #ExportControls #Semiconductores\nhttps://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
+        "linkedin": "Jensen Huang declaró durante horas a puerta cerrada en el Congreso. Lo incómodo no es solo lo que admitió, sino a quién contradice.\n\nSegún los relatos que han salido a la prensa, el consejero delegado reconoció el desvío de chips de Nvidia hacia China y presiones políticas para volver al cargo. Su abogado general sostuvo una versión que los legisladores consideran contradictoria, y ahí está el problema: 𝗰𝘂𝗮𝗻𝗱𝗼 𝗱𝗼𝘀 𝗲𝗷𝗲𝗰𝘂𝘁𝗶𝘃𝗼𝘀 𝗱𝗲 𝗹𝗮 𝗺𝗶𝘀𝗺𝗮 𝗲𝗺𝗽𝗿𝗲𝘀𝗮 𝗻𝗼 𝗰𝗼𝗶𝗻𝗰𝗶𝗱𝗲𝗻 𝗮𝗻𝘁𝗲 𝘂𝗻 𝗰𝗼𝗺𝗶𝘁é, 𝗲𝗹 𝗳𝗼𝗰𝗼 𝗽𝗮𝘀𝗮 𝗱𝗲 𝗹𝗼𝘀 𝗰𝗼𝗻𝘁𝗿𝗼𝗹𝗲𝘀 𝗱𝗲 𝗲𝘅𝗽𝗼𝗿𝘁𝗮𝗰𝗶ó𝗻 𝗮 𝗹𝗮 𝗴𝗼𝗯𝗲𝗿𝗻𝗮𝗻𝘇𝗮. Para Nvidia, la compañía más valiosa del sector, eso ya no es un asunto de papeleo: es la primera vez que sus respuestas internas se ponen a prueba fuera de casa. Y con la política industrial estadounidense en juego, cualquier grieta en ese relato se convierte en material para una citación pública.\n\n#Nvidia #JensenHuang #ExportControls #Semiconductores\n\nhttps://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes"
+      }
+    },
+    {
+      "rank": 19,
+      "category": "industria",
+      "title": "Perplexity detecta un atacante autónomo de IA que intentaba robar tokens",
+      "summary": "Perplexity interceptó un ataque ejecutado por un agente autónomo de IA cuyo objetivo era robar tokens. La ofensiva utilizaba Cairn, un harness open source similar a la herramienta de hacking Artex, lo que rebaja el listón técnico para este tipo de intrusiones.",
+      "why_it_matters": "Los ataques lanzados por agentes ya son un riesgo operativo real y obligan a replantear la defensa contra volumEN automatizado.",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
+      "source": "TechCrunch",
+      "social": {
+        "x": "Perplexity interceptó un ataque lanzado por un agente de IA autónomo. Y lo que preocupa no es el ataque: es que el harness que usó es open source y lo puede descargar cualquiera.\n\n#Perplexity #OpenSource #AppSec #Cairn\nhttps://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
+        "linkedin": "El ataque que te debería preocupar no lo lanzó una persona: lo lanzó un agente de IA autónomo, y lo frenó Perplexity.\n\nEl objetivo era robar tokens y la ofensiva se apoyó en Cairn, un harness open source del estilo de Artex, la herramienta de hacking que ya circula por ahí. Ahí está el cambio de fondo: 𝗹𝗮 𝗯𝗮𝗿𝗿𝗲𝗿𝗮 𝘁é𝗰𝗻𝗶𝗰𝗮 𝗽𝗮𝗿𝗮 𝗹𝗮𝗻𝘇𝗮𝗿 𝘂𝗻 𝗮𝘁𝗮𝗾𝘂𝗲 𝗮𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝘇𝗮𝗱𝗼 𝗵𝗮 𝗰𝗮í𝗱𝗼 𝗮 𝗰𝗮𝘀𝗶 𝗰𝗲𝗿𝗼, porque ya no hace falta escribir el exploit, basta con adaptar una herramienta que cualquiera puede descargar. Para quien defiende infraestructura, esto rompe la premisa de que el atacante es humano y va a un ritmo humano: toca asumir tráfico hostil permanente, con tokens de vida corta, límites de peticiones y detección por comportamiento.\n\n#Perplexity #OpenSource #AppSec #Cairn\n\nhttps://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens"
+      }
+    },
+    {
+      "rank": 20,
+      "category": "herramientas",
+      "title": "NixOS 26.11 ya está disponible",
+      "summary": "Sale la versión 26.11 de NixOS, la distribución construida sobre el gestor de paquetes Nix. Mantiene el modelo declarativo y reproducible que la ha hecho popular en servidores, entornos de CI y despliegues que necesitan resultados idénticos en cada máquina.",
+      "why_it_matters": "Cada entrega consolida una alternativa reproducible a las distribuciones tradicionales para quien gestiona infraestructura como código.",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611",
+      "source": "Lobsters",
+      "social": {
+        "x": "Hay una distribución en la que la misma configuración produce exactamente la misma máquina, hoy y dentro de dos años. NixOS 26.11 ya está fuera.\n\n#NixOS #Nix #OpenSource #ReproducibleBuilds\nhttps://nixos.org/blog/announcements/2026/nixos-2611",
+        "linkedin": "El «en mi máquina funciona» tiene una distribución que lo deja sin argumentos.\n\nNixOS 26.11 acaba de salir y mantiene lo que la hace distinta: el sistema entero se declara en archivos y el gestor Nix lo construye desde ahí, con resultados idénticos en cada máquina. 𝗣𝗮𝗿𝗮 𝗾𝘂𝗶𝗲𝗻 𝗴𝗲𝘀𝘁𝗶𝗼𝗻𝗮 𝗶𝗻𝗳𝗿𝗮𝗲𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗮 𝗰𝗼𝗺𝗼 𝗰ó𝗱𝗶𝗴𝗼, 𝗲𝘀𝘁𝗼 𝗰𝗼𝗻𝘃𝗶𝗲𝗿𝘁𝗲 𝗲𝗹 𝘀𝗶𝘀𝘁𝗲𝗺𝗮 𝗼𝗽𝗲𝗿𝗮𝘁𝗶𝘃𝗼 𝗲𝗻 𝘂𝗻𝗮 𝗽𝗶𝗲𝘇𝗮 𝗺á𝘀 𝗱𝗲𝗹 𝗿𝗲𝗽𝗼𝘀𝗶𝘁𝗼𝗿𝗶𝗼, no en una caja que se toca a mano y se documenta de memoria. No es un cambio para todos los equipos, porque la curva de entrada es real, pero cada release estrecha la distancia con las distribuciones tradicionales en servidores, CI y despliegues.\n\n#NixOS #Nix #OpenSource #ReproducibleBuilds\n\nhttps://nixos.org/blog/announcements/2026/nixos-2611"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "Seis guardarraíles en Python para que un bucle de agente no se coma la factura",
+      "url": "https://medium.com/ai-for-backend-engineers/ai-agent-loops-that-dont-run-forever-6-guardrails-tested-in-python-3fa36dc258f5",
+      "source": "Medium: Software Engineering",
+      "summary": "Un agente que no termina puede encadenar miles de llamadas antes de que nadie lo note. El artículo propone seis protecciones concretas (tope de pasos, detección de repeticiones, presupuesto de tokens, timeout, clave de idempotencia y circuit breaker) y las prueba con código en Python. Sirve para llevar agentes a producción sin sustos de coste ni bucles infinitos.",
+      "tema": "ia"
+    },
+    {
+      "title": "Ciberseguridad para quien hace backend: STRIDE y el OWASP Top 10 como rutina",
+      "url": "https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers",
+      "source": "freeCodeCamp",
+      "summary": "Explica cómo usar STRIDE como lista de comprobación en la fase de diseño y el OWASP Top 10 como referencia de las vulnerabilidades que más se escapan a producción. Quien lo lee se lleva una forma sistemática de revisar amenazas antes de escribir código, en vez de parchear a posteriori.",
+      "tema": "programacion"
+    },
+    {
+      "title": "Mi madre de 71 años no encontraba el botón de inicio, así que rehíce toda la maquetación",
+      "url": "https://medium.com/@miloashby/my-mom-couldnt-find-the-start-button-so-i-rewrote-my-whole-layout-fceea7036b7c",
+      "source": "Medium: UX",
+      "summary": "La crónica de una sesión de uso real con una persona mayor muestra por qué los botones llamativos, los textos con jerga y las animaciones resultonas fallan a la hora de la verdad. De ahí salen lecciones concretas de jerarquía visual, contraste y paciencia aplicables a cualquier interfaz. Un recordatorio de que probar con gente de fuera del sector vale más que muchas opiniones.",
+      "tema": "diseno"
+    },
+    {
+      "title": "De 400 ms a 250 ms en p95: cómo medir una migración de rendimiento y demostrarla",
+      "url": "https://medium.com/@luangrezende/p95-from-400-ms-to-250-ms-moving-legacy-request-processing-to-net-10-27aa231d95d3",
+      "source": "Medium: Software Engineering",
+      "summary": "Cuenta cómo abordó la migración del procesamiento de peticiones de un sistema legacy con el foco puesto en medir antes y después para demostrar la mejora, no en el titular. Detalla de dónde suelen venir las ganancias reales de latencia y qué métricas conviene mirar. Es un método trasladable a cualquier migración de rendimiento, más allá del stack concreto.",
+      "tema": "arquitectura"
+    },
+    {
+      "title": "Estandarizar datos sanitarios con OMOP CDM y PySpark",
+      "url": "https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark",
+      "source": "freeCodeCamp",
+      "summary": "Los datos de historia clínica, laboratorio, farmacia y facturación llegan en formatos incompatibles, y el artículo muestra cómo llevarlos a un modelo común OMOP CDM con PySpark. Aprenderás el patrón de mapeo y transformación que se usa en proyectos reales de datos de salud, reutilizable en cualquier dominio con fuentes heterogéneas.",
+      "tema": "datos"
+    },
+    {
+      "title": "Esquinas biseladas con la propiedad CSS corner-shape: los trucos que hacen falta",
+      "url": "https://www.joshwcomeau.com/css/bevel-corners",
+      "source": "Josh W. Comeau",
+      "summary": "El artículo explica cómo sacar partido a corner-shape para construir esquinas en diagonal con degradados coherentes, en lugar de limitarse a redondearlas. Incluye los trucos poco evidentes que evitan que el resultado se rompa al cambiar tamaños o colores. Útil si cuidas el detalle de interfaz y quieres un acabado propio sin recurrir a imágenes.",
+      "tema": "web"
+    }
+  ]
+}

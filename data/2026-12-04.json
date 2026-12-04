@@ -1,0 +1,355 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T19:01:44.597Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "lanzamientos",
+      "title": "Qwen4-35B-A3B: el modelo abierto de Alibaba que solo activa 3.000 millones de parámetros",
+      "summary": "Alibaba publica Qwen4-35B-A3B, un modelo abierto de 35.000 millones de parámetros del que solo se activan 3.000 millones en cada pasada y que procesa texto e imágenes. Según Artificial Analysis es el modelo más capaz por debajo de 150.000 millones y cuesta unos 0,55 dólares por tarea, seis veces menos que su predecesor. Los pesos se pueden ejecutar en local con Ollama, vLLM y SGLang.",
+      "why_it_matters": "Rebaja a la vez el coste por tarea y el hardware necesario para tener un modelo multimodal puntero sin pasar por una API.",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "Hacker News",
+      "social": {
+        "x": "Solo se activan 3.000 de sus 35.000 millones de parámetros. Y aun así es el modelo más capaz por debajo de los 150.000 millones.\n\n#Qwen #Alibaba #OpenSource #Ollama\nhttps://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "linkedin": "Un modelo abierto que corre en local, procesa imágenes y cuesta 0,55 dólares por tarea. Seis veces menos que su predecesor.\n\nQwen4-35B-A3B tiene 35.000 millones de parámetros, pero solo activa 3.000 en cada pasada: la arquitectura MoE deja el coste y el hardware muy por debajo de lo que su tamaño haría temer. Los pesos se ejecutan con Ollama, vLLM y SGLang, así que cualquier equipo puede montarlo sin pasar por una API. 𝗟𝗮 𝗯𝗮𝗿𝗿𝗲𝗿𝗮 𝗽𝗮𝗿𝗮 𝘁𝗲𝗻𝗲𝗿 𝘂𝗻 𝗺𝘂𝗹𝘁𝗶𝗺𝗼𝗱𝗮𝗹 𝗽𝘂𝗻𝘁𝗲𝗿𝗼 𝘆𝗮 𝗻𝗼 𝗲𝘀 𝗲𝗹 𝗽𝗿𝗲𝘀𝘂𝗽𝘂𝗲𝘀𝘁𝗼, 𝘀𝗶𝗻𝗼 𝗱𝗲𝗰𝗶𝗱𝗶𝗿 𝘀𝗶 𝗾𝘂𝗶𝗲𝗿𝗲𝘀 𝗴𝗲𝘀𝘁𝗶𝗼𝗻𝗮𝗿 𝘁ú 𝗹𝗮 𝗶𝗻𝗳𝗿𝗮𝗲𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗮.\n\n#Qwen #Alibaba #OpenSource #Ollama\n\nhttps://huggingface.co/Qwen/Qwen4-35B-A3B"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "lanzamientos",
+      "title": "Black Forest Labs lanza FLUX 3.1 Image: ediciones de un megapíxel en tres segundos desde 0,015 dólares",
+      "summary": "El nuevo modelo de Black Forest Labs genera o edita imágenes de un megapíxel en unos tres segundos y llega hasta 16 megapíxeles en menos de 15 segundos. Incluye máscaras para ediciones puntuales y mantiene la consistencia de las personas entre imágenes. La compañía lo sitúa por delante de Nano Banana 2.1 en sus benchmarks externos, con precios desde 1,5 céntimos por imagen.",
+      "why_it_matters": "La edición de imagen de alta resolución entra en un rango de coste y latencia que permite integrarla en producción.",
+      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015",
+      "source": "The Decoder",
+      "social": {
+        "x": "Editar una imagen de un megapíxel en 3 segundos y por 1,5 céntimos. FLUX 3.1 acaba de poner el listón donde nadie miraba: el precio.\n\n#BlackForestLabs #FLUX #NanoBanana\nhttps://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015",
+        "linkedin": "Un megapíxel editado en tres segundos y por 1,5 céntimos. Con esas cifras se cae el argumento de que la edición de imagen en alta resolución era demasiado cara y lenta para producción.\n\nFLUX 3.1, de Black Forest Labs, llega a 16 megapíxeles en menos de 15 segundos, añade máscaras para retoques puntuales y mantiene la consistencia de las personas entre imágenes. La compañía lo sitúa por delante de Nano Banana 2.1 en sus benchmarks externos. Lo relevante no es solo la calidad, sino que 𝗲𝗹 𝗽𝗿𝗲𝗰𝗶𝗼 𝘆 𝗹𝗮 𝗹𝗮𝘁𝗲𝗻𝗰𝗶𝗮 𝘆𝗮 𝗲𝗻𝘁𝗿𝗮𝗻 𝗲𝗻 𝗲𝗹 𝗿𝗮𝗻𝗴𝗼 𝗱𝗲 𝘂𝗻 𝗳𝗹𝘂𝗷𝗼 𝗱𝗲 𝗽𝗿𝗼𝗱𝘂𝗰𝗰𝗶ó𝗻 𝗿𝗲𝗮𝗹, y eso reordena qué herramientas aguantan el ritmo de un equipo.\n\n#BlackForestLabs #FLUX #NanoBanana\n\nhttps://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "lanzamientos",
+      "title": "AWS Greenlight redacta y verifica formalmente las políticas de los agentes de IA",
+      "summary": "Amazon tiene en preview Greenlight, un servicio que redacta reglas para agentes a partir de documentos y trazas de ejecución y las comprueba con razonamiento automatizado. Las políticas aprobadas se aplican fuera del agente, de modo que el control no depende del propio modelo.",
+      "why_it_matters": "Da a los equipos una forma verificable de acotar lo que puede hacer un agente antes de llevarlo a producción.",
+      "url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents",
+      "source": "InfoQ",
+      "social": {
+        "x": "Nadie puede demostrar qué reglas cumple un agente en producción. AWS quiere que eso deje de ser cuestión de fe: Greenlight las verifica formalmente y las aplica fuera del modelo.\n\n#AWS #Greenlight #AgentesIA #LLM\nhttps://www.infoq.com/news/2026/12/aws-greenlight-agents",
+        "linkedin": "Un agente no se controla pidiéndole que respete las reglas y confiando en que lo hará. AWS Greenlight las redacta a partir de documentos y trazas de ejecución, las verifica con razonamiento automatizado y las aplica fuera del propio agente.\n\nEso cambia dónde vive el control: 𝗹𝗮 𝗽𝗼𝗹í𝘁𝗶𝗰𝗮 𝗱𝗲𝗷𝗮 𝗱𝗲 𝗱𝗲𝗽𝗲𝗻𝗱𝗲𝗿 𝗱𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗮𝗹𝗴𝗼 𝗾𝘂𝗲 𝘀𝗲 𝗽𝘂𝗲𝗱𝗲 𝗱𝗲𝗺𝗼𝘀𝘁𝗿𝗮𝗿 antes de llevar el agente a producción. Para cualquier equipo con agentes en staging, la pregunta ya no es si el modelo obedece, sino qué puede hacer exactamente y cómo lo acredito cuando me lo pidan.\n\n#AWS #Greenlight #AgentesIA #LLM\n\nhttps://www.infoq.com/news/2026/12/aws-greenlight-agents"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "lanzamientos",
+      "title": "Azure HorizonDB llega a disponibilidad general con búsqueda vectorial y funciones de IA en PostgreSQL",
+      "summary": "Microsoft pone en disponibilidad general su base de datos compatible con PostgreSQL, con cómputo y almacenamiento desagregados, en 13 regiones. La versión añade funciones de IA dentro de la base de datos y búsqueda híbrida, y una variante serverless entra en preview. Algunas funciones operativas siguen pendientes.",
+      "why_it_matters": "Lleva RAG y búsqueda semántica al mismo PostgreSQL que ya usan muchos equipos, sin montar una base vectorial aparte.",
+      "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga",
+      "source": "InfoQ",
+      "social": {
+        "x": "Tu base vectorial aparte puede dejar de tener sentido: Azure HorizonDB mete la búsqueda vectorial dentro del PostgreSQL que ya usas.\n\n#PostgreSQL #Azure #Microsoft #RAG\nhttps://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga",
+        "linkedin": "Montar una base vectorial aparte para hacer RAG empieza a ser discutible: Azure HorizonDB ya está en disponibilidad general con búsqueda vectorial e híbrida dentro de PostgreSQL.\n\nMicrosoft desagrega cómputo y almacenamiento, lo despliega en 13 regiones y deja una variante serverless en preview. Para los equipos que ya viven en PostgreSQL, 𝗹𝗮 𝗰𝗮𝗽𝗮 𝗱𝗲 𝗜𝗔 𝗱𝗲𝗷𝗮 𝗱𝗲 𝗲𝘅𝗶𝗴𝗶𝗿 𝘂𝗻𝗮 𝗽𝗶𝗲𝘇𝗮 𝗱𝗲 𝗶𝗻𝗳𝗿𝗮𝗲𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗮 𝗲𝘅𝘁𝗿𝗮. La letra pequeña importa: algunas funciones operativas siguen pendientes, así que antes de mover cargas críticas conviene revisar qué falta de verdad y qué solo está en el roadmap.\n\n#PostgreSQL #Azure #Microsoft #RAG\n\nhttps://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "herramientas",
+      "title": "AutoClean de Uber borra más de un millón de líneas de código muerto con agentes de IA",
+      "summary": "Uber ha eliminado más de 16.000 feature flags obsoletos y más de un millón de líneas de código en sus monorepositorios con AutoClean. El sistema combina agentes de IA, transformaciones estructurales de PolyglotPiranha, reparación de CI y una validación independiente en CodeCourt. Los cambios llegan después a los equipos propietarios para revisión humana.",
+      "why_it_matters": "Es un patrón replicable para que la deuda técnica no crezca al mismo ritmo al que la IA genera código.",
+      "url": "https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup",
+      "source": "InfoQ",
+      "social": {
+        "x": "Uber ha borrado más de un millón de líneas de código con agentes de IA. Lo llamativo no es cuánto eliminó, sino el patrón que deja para el resto.\n\n#Uber #DeudaTécnica #CodeCleanup #IngenieríaDeSoftware\nhttps://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup",
+        "linkedin": "El problema del código que genera la IA no es escribirlo, es que nadie lo borra. Uber ha eliminado más de 16.000 feature flags obsoletos y un millón de líneas muertas de sus monorepositorios con AutoClean, un sistema que combina agentes de IA, las transformaciones estructurales de PolyglotPiranha, reparación de CI y una validación independiente en CodeCourt. Los cambios llegan después a los equipos propietarios para revisión humana, y ahí está la clave del patrón: 𝗹𝗮 𝗜𝗔 𝗽𝗿𝗼𝗽𝗼𝗻𝗲 𝗲𝗹 𝗯𝗼𝗿𝗿𝗮𝗱𝗼, 𝗽𝗲𝗿𝗼 𝗹𝗮 𝗱𝗲𝗰𝗶𝘀𝗶ó𝗻 𝘀𝗶𝗴𝘂𝗲 𝘀𝗶𝗲𝗻𝗱𝗼 𝗵𝘂𝗺𝗮𝗻𝗮. Para cualquier equipo que ya genera más código del que puede mantener, la deuda técnica deja de ser un problema de esfuerzo y pasa a ser uno de proceso.\n\n#Uber #DeudaTécnica #CodeCleanup #IngenieríaDeSoftware\n\nhttps://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "investigacion",
+      "title": "Commitment tuning: entrenar modelos de razonamiento sin cadenas de pensamiento anotadas",
+      "summary": "Google Research presenta commitment tuning, una técnica para entrenar modelos de razonamiento sin disponer de cadenas de pensamiento anotadas por humanos. El método busca que el modelo llegue a respuestas consistentes sin depender de justificaciones escritas a mano.",
+      "why_it_matters": "Ataca el cuello de botella más caro del razonamiento artificial: los datos de justificación que hay que producir para entrenar.",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
+      "source": "Google Research",
+      "social": {
+        "x": "El cuello de botella más caro del razonamiento artificial no son las GPUs: son las justificaciones escritas a mano. Google Research propone entrenar sin ellas.\n\n#GoogleResearch #LLM #MachineLearning #CommitmentTuning\nhttps://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
+        "linkedin": "El coste oculto del razonamiento artificial no está en las GPUs, sino en las cadenas de pensamiento que alguien tiene que escribir a mano.\nGoogle Research presenta commitment tuning, una técnica para entrenar modelos de razonamiento sin depender de justificaciones anotadas por humanos. Si funciona, 𝗿𝗲𝗱𝘂𝗰𝗲 𝗲𝗹 𝗰𝘂𝗲𝗹𝗹𝗼 𝗱𝗲 𝗯𝗼𝘁𝗲𝗹𝗹𝗮 𝗺á𝘀 𝗰𝗮𝗿𝗼 𝗱𝗲𝗹 𝗲𝗻𝘁𝗿𝗲𝗻𝗮𝗺𝗶𝗲𝗻𝘁𝗼 y permite aprovechar corpus que ya existen. Para los equipos que construyen modelos de razonamiento, la ventaja puede venir de cómo se entrena, no solo de cuántos datos etiquetados se acumulan.\n\n#GoogleResearch #LLM #MachineLearning #CommitmentTuning\n\nhttps://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "lanzamientos",
+      "title": "Ash, un modelo de IA física compacto pensado para robots en el edge",
+      "summary": "El blog de Hugging Face presenta Ash, un modelo de IA física de tamaño reducido diseñado para ejecutarse en el propio dispositivo. Está orientado a robótica y a entornos con recursos de cómputo limitados, sin depender de la nube.",
+      "why_it_matters": "Acerca la robótica basada en modelos a hardware barato, que es donde se juega la adopción real.",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face Blog",
+      "social": {
+        "x": "La robótica con modelos de IA no necesita la nube ni un clúster: Ash corre en el propio robot. Y eso cambia quién puede permitírsela.\n\n#HuggingFace #Robotica #EdgeAI #ModelosCompactos\nhttps://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+        "linkedin": "La robótica basada en modelos lleva años atada a la nube. Ash rompe esa dependencia: 𝘂𝗻 𝗺𝗼𝗱𝗲𝗹𝗼 𝗱𝗲 𝗜𝗔 𝗳í𝘀𝗶𝗰𝗮 𝗾𝘂𝗲 𝗰𝗼𝗿𝗿𝗲 𝗲𝗻 𝗲𝗹 𝗽𝗿𝗼𝗽𝗶𝗼 𝗿𝗼𝗯𝗼𝘁, sin clúster y con recursos limitados. El detalle importa porque la adopción real no va a llegar en laboratorios con GPUs de sobra, sino en hardware barato. Ahí es donde se libra la carrera, y los modelos compactos llevan ventaja.\n\n#HuggingFace #Robotica #EdgeAI #ModelosCompactos\n\nhttps://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "investigacion",
+      "title": "HumanLean, el sistema que verifica y humaniza las demostraciones matemáticas generadas por IA",
+      "summary": "Un equipo de investigadores ha creado HumanLean, un sistema que comprueba soluciones matemáticas producidas por modelos y las reescribe para que resulten legibles para personas. El trabajo aborda los errores y el formato ilegible que abundan en las pruebas generadas automáticamente.",
+      "why_it_matters": "Si la IA va a hacer matemáticas, hace falta una cadena de verificación fiable y comprensible antes de fiarse de ella.",
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it",
+      "source": "Wired",
+      "social": {
+        "x": "La IA ya demuestra teoremas. El problema es que casi nadie puede leer lo que escribe. HumanLean verifica esas pruebas y las reescribe para que las entienda una persona.\n\n#HumanLean #Lean4 #VerificaciónFormal\nhttps://www.wired.com/story/ai-generated-math-problems-humans-fix-it",
+        "linkedin": "La IA ya produce demostraciones matemáticas. El cuello de botella ahora no es generarlas, sino creérselas.\n\nHumanLean comprueba las soluciones que salen de los modelos y las reescribe para que una persona pueda seguirlas paso a paso. 𝗟𝗮 𝘃𝗲𝗿𝗶𝗳𝗶𝗰𝗮𝗰𝗶ó𝗻 𝗹𝗲𝗴𝗶𝗯𝗹𝗲 𝗲𝘀 𝗹𝗮 𝗽𝗶𝗲𝘇𝗮 𝗾𝘂𝗲 𝗳𝗮𝗹𝘁𝗮𝗯𝗮 para que la IA haga matemáticas de verdad: sin ella, cada resultado exige confiar a ciegas en el modelo. Para quien investiga, el trabajo deja de ser revisar desde cero y pasa a ser auditar con criterio.\n\n#HumanLean #Lean4 #VerificaciónFormal\n\nhttps://www.wired.com/story/ai-generated-math-problems-humans-fix-it"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "industria",
+      "title": "Google exigirá certificados sin P-256 antes de marzo de 2027 o Chrome mostrará avisos a pantalla completa",
+      "summary": "Chrome dejará de confiar el 15 de marzo de 2027 en cadenas de certificados que usen claves ECDSA P-256 en un certificado raíz o intermedio, y los sitios afectados verán una advertencia a pantalla completa. Google justifica el cambio por el avance hacia la criptografía post-cuántica, después de que la NSA y otras agencias advirtieran de que la IA podría debilitar los estándares actuales.",
+      "why_it_matters": "Los administradores de sitios tienen ya un plazo concreto para renovar certificados que llevan años sin tocarse.",
+      "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings",
+      "source": "The Decoder",
+      "social": {
+        "x": "El certificado que llevas años sin tocar tiene fecha: 15 de marzo de 2027. Ese día Chrome deja de confiar en las cadenas con P-256 y muestra un aviso a pantalla completa.\n\n#Chrome #PKI #PostQuantum #TLS\nhttps://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings",
+        "linkedin": "Hay una fecha marcada en rojo que muchas infraestructuras todavía no han visto: el 15 de marzo de 2027.\n\nEse día Chrome dejará de confiar en cualquier cadena que use ECDSA P-256 en un certificado raíz o intermedio, y los sitios afectados verán una advertencia a pantalla completa. El motivo no es un fallo de seguridad, sino el avance hacia la criptografía post-cuántica: la NSA y otras agencias ya advierten de que la IA podría debilitar los estándares actuales. Para quien gestiona CAs internas, 𝗲𝗹 𝘁𝗿𝗮𝗯𝗮𝗷𝗼 𝗻𝗼 𝗲𝘀 𝗿𝗲𝗻𝗼𝘃𝗮𝗿 𝘂𝗻 𝗰𝗲𝗿𝘁𝗶𝗳𝗶𝗰𝗮𝗱𝗼 𝘀𝘂𝗲𝗹𝘁𝗼, 𝗲𝘀 𝗮𝘂𝗱𝗶𝘁𝗮𝗿 𝘁𝗼𝗱𝗮 𝗹𝗮 𝗷𝗲𝗿𝗮𝗿𝗾𝘂í𝗮 𝗮𝗻𝘁𝗲𝘀 𝗱𝗲 𝗾𝘂𝗲 𝗲𝗹 𝗻𝗮𝘃𝗲𝗴𝗮𝗱𝗼𝗿 𝗱𝗲𝗰𝗶𝗱𝗮 𝗽𝗼𝗿 𝘁𝗶.\n\n#Chrome #PKI #PostQuantum #TLS\n\nhttps://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "lanzamientos",
+      "title": "Firefox 159 activa las animaciones CSS ligadas al scroll y completa el soporte en todos los navegadores",
+      "summary": "Firefox 159 habilita por defecto las animaciones CSS scroll-driven, que ligan una animación a la posición del scroll o a la visibilidad de un elemento sin usar JavaScript. Con ello la función alcanza Baseline en los navegadores principales. Firefox exige una animation-duration distinta de cero y no cubre casos avanzados como el pinning.",
+      "why_it_matters": "Efectos que antes pedían JavaScript o una librería pasan a ser CSS estándar con soporte universal.",
+      "url": "https://www.infoq.com/news/2026/12/firefox-159-scroll-animations",
+      "source": "InfoQ",
+      "social": {
+        "x": "Las animaciones ligadas al scroll dejan de necesitar JavaScript. Firefox 159 las activa por defecto y la función ya es estándar en todos los navegadores.\n\n#Firefox #CSS #DesarrolloWeb #Baseline\nhttps://www.infoq.com/news/2026/12/firefox-159-scroll-animations",
+        "linkedin": "Durante años, un efecto de scroll decente significaba JavaScript o una librería de terceros. Firefox 159 activa por defecto las animaciones CSS scroll-driven y cierra el círculo: 𝗹𝗮 𝗳𝘂𝗻𝗰𝗶ó𝗻 𝗮𝗹𝗰𝗮𝗻𝘇𝗮 𝗕𝗮𝘀𝗲𝗹𝗶𝗻𝗲 𝗲𝗻 𝘁𝗼𝗱𝗼𝘀 𝗹𝗼𝘀 𝗻𝗮𝘃𝗲𝗴𝗮𝗱𝗼𝗿𝗲𝘀 𝗽𝗿𝗶𝗻𝗰𝗶𝗽𝗮𝗹𝗲𝘀. Para quien mantiene webs con mucho movimiento, esto es menos código, menos dependencias y menos peso; eso sí, Firefox exige una animation-duration distinta de cero y quedan fuera casos avanzados como el pinning, así que las librerías no desaparecen del todo.\n\n#Firefox #CSS #DesarrolloWeb #Baseline\n\nhttps://www.infoq.com/news/2026/12/firefox-159-scroll-animations"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "herramientas",
+      "title": "Una universidad australiana y una agencia crean una tipografía que la IA no puede leer",
+      "summary": "El proyecto sustituye los caracteres por códigos aleatorios que una extensión de Chrome vuelve a traducir, de modo que el texto sigue siendo legible para las personas pero no para los modelos que lo rastrean. La fuente mantiene la apariencia normal en pantalla mientras rompe la lectura automática.",
+      "why_it_matters": "Es una defensa concreta, aunque limitada, contra el scraping masivo de contenido para entrenar modelos.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/04/australian-university-and-ad-agency-create-a-font-ai-cant-read/5314475",
+      "source": "The Register",
+      "social": {
+        "x": "Una universidad ha creado una tipografía que tú lees sin problema y un modelo solo ve basura. El texto sigue igual en pantalla; el scraping, no.\n\n#Scraping #Chrome #Tipografía #InteligenciaArtificial\nhttps://www.theregister.com/ai-and-ml/2026/12/04/australian-university-and-ad-agency-create-a-font-ai-cant-read/5314475",
+        "linkedin": "Tu página se ve exactamente igual, pero un modelo que la rastree solo encuentra ruido. Una universidad australiana y una agencia han creado una tipografía que cambia cada carácter por códigos aleatorios, con una extensión de Chrome que los traduce de vuelta para el lector humano.\n\nCon esto 𝗾𝘂𝗶𝗲𝗻 𝗾𝘂𝗶𝗲𝗿𝗮 𝗲𝗻𝘁𝗿𝗲𝗻𝗮𝗿 𝗰𝗼𝗻 𝘁𝘂 𝗰𝗼𝗻𝘁𝗲𝗻𝗶𝗱𝗼 𝘁𝗲𝗻𝗱𝗿á 𝗾𝘂𝗲 𝗽𝗮𝗴𝗮𝗿 𝗲𝗹 𝗽𝗿𝗲𝗰𝗶𝗼 𝗱𝗲 𝗿𝗲𝗻𝗱𝗲𝗿𝗶𝘇𝗮𝗿𝗹𝗼 𝘆 𝗽𝗮𝘀𝗮𝗿𝗹𝗼 𝗽𝗼𝗿 𝗢𝗖𝗥, y eso cambia la economía del scraping masivo. No es una barrera infranqueable ni mucho menos, pero sí un primer movimiento práctico para quien publica y no quiere ser materia prima gratuita.\n\n#Scraping #Chrome #Tipografía #InteligenciaArtificial\n\nhttps://www.theregister.com/ai-and-ml/2026/12/04/australian-university-and-ad-agency-create-a-font-ai-cant-read/5314475"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "industria",
+      "title": "Jensen Huang atribuye el contrabando de chips a filtraciones de la cadena de suministro ante el Senado",
+      "summary": "El consejero delegado de Nvidia declaró ante el Comité Bancario del Senado que la empresa no puede seguir el rastro de sus chips si los clientes los revenden. La comparecencia, de varias horas, también abordó su relación con Trump y las operaciones de Nvidia en China, y dejó insatisfechos a legisladores de ambos partidos. Trump respaldó después una investigación del Congreso.",
+      "why_it_matters": "El caso abre un frente político que puede traducirse en restricciones más duras a la exportación de chips.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+      "source": "TechCrunch",
+      "social": {
+        "x": "Nvidia no puede saber dónde acaban sus chips una vez vendidos. Jensen Huang lo ha admitido ante el Senado, y Trump ya respalda una investigación.\n\n#Nvidia #JensenHuang #Semiconductores #ExportControls\nhttps://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+        "linkedin": "Jensen Huang admitió ante el Senado que Nvidia pierde la pista de sus chips en cuanto los vende.\n\nSu versión es que el contrabando no nace de un fallo de la empresa, sino de 𝗳𝗶𝗹𝘁𝗿𝗮𝗰𝗶𝗼𝗻𝗲𝘀 𝗲𝗻 𝗹𝗮 𝗰𝗮𝗱𝗲𝗻𝗮 𝗱𝗲 𝘀𝘂𝗺𝗶𝗻𝗶𝘀𝘁𝗿𝗼 𝗾𝘂𝗲 𝗻𝗶𝗻𝗴ú𝗻 𝗳𝗮𝗯𝗿𝗶𝗰𝗮𝗻𝘁𝗲 𝗰𝗼𝗻𝘁𝗿𝗼𝗹𝗮 𝗱𝗲𝗹 𝘁𝗼𝗱𝗼. La comparecencia duró horas, dejó insatisfechos a legisladores de ambos partidos y acabó con Trump respaldando una investigación del Congreso. La lectura para el sector es incómoda: la trazabilidad va camino de convertirse en requisito para exportar, y quien no pueda demostrarla competirá en desventaja.\n\n#Nvidia #JensenHuang #Semiconductores #ExportControls\n\nhttps://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "industria",
+      "title": "Deno se apaga tras la compra por Cloudflare y Lume busca refugio en otros runtimes",
+      "summary": "El creador de Lume, el generador de sitios estáticos para Deno, explica que el runtime se mantendrá solo un año después de su adquisición por Cloudflare. Lume ya ha reorganizado su arquitectura para poder portarse a otros runtimes y publica una FAQ con alternativas.",
+      "why_it_matters": "Aviso para quien tiene su stack atado a Deno: toca planificar la migración antes de que el runtime deje de recibir soporte.",
+      "url": "https://lume.land/blog/posts/lume-4",
+      "source": "Lobsters",
+      "social": {
+        "x": "Deno tiene fecha de caducidad: un año de soporte tras la compra por Cloudflare. El creador de Lume ya ha movido su generador a otros runtimes.\n\n#Deno #Cloudflare #Lume #JavaScript\nhttps://lume.land/blog/posts/lume-4",
+        "linkedin": "Deno tiene fecha de caducidad, y esta vez la ha puesto quien lo compró.\n\nTras la adquisición por Cloudflare, el runtime seguirá recibiendo soporte solo un año. El creador de Lume no ha esperado: ha reorganizado la arquitectura del generador para poder portarlo a otros runtimes y ha publicado una FAQ con alternativas. Para cualquier equipo con el stack atado a Deno, 𝗽𝗹𝗮𝗻𝗶𝗳𝗶𝗰𝗮𝗿 𝗹𝗮 𝗺𝗶𝗴𝗿𝗮𝗰𝗶ó𝗻 𝘆𝗮 𝗻𝗼 𝗲𝘀 𝗽𝗿𝘂𝗱𝗲𝗻𝗰𝗶𝗮, 𝗲𝘀 𝗰𝗮𝗹𝗲𝗻𝗱𝗮𝗿𝗶𝗼: un año pasa rápido y las dependencias de un generador de sitios no se cambian en una tarde.\n\n#Deno #Cloudflare #Lume #JavaScript\n\nhttps://lume.land/blog/posts/lume-4"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "industria",
+      "title": "Meta retira de las recomendaciones de Instagram el contenido con IA sin etiquetar",
+      "summary": "Meta bloqueará el contenido fotorrealista generado con IA que no esté etiquetado y lo excluirá de las recomendaciones de Instagram. La empresa amplía la obligación de etiquetar imágenes sintéticas y sacará de las recomendaciones el perfil completo de los reincidentes. Meta admite que su propia detección de contenido genera errores.",
+      "why_it_matters": "Marca las reglas del juego para los creadores que usan imagen generada en redes sociales.",
+      "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform",
+      "source": "The Decoder",
+      "social": {
+        "x": "Etiquetar tu imagen generada con IA en Instagram deja de ser opcional: Meta la saca de las recomendaciones y, si reincides, saca también tu perfil entero.\n\n#Instagram #Meta #CreadoresDeContenido #C2PA\nhttps://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform",
+        "linkedin": "Etiquetar la imagen generada con IA deja de ser un detalle: Meta la excluye de las recomendaciones de Instagram y, si reincides, saca el perfil completo de circulación.\n\nLa empresa amplía la obligación de marcar imágenes sintéticas y admite, de paso, que su propia detección falla. Para quien construye audiencia con imagen generada, el mensaje es claro: 𝗹𝗮 𝗲𝘁𝗶𝗾𝘂𝗲𝘁𝗮 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗰𝗼𝗻𝗱𝗶𝗰𝗶ó𝗻 𝗱𝗲 𝗱𝗶𝘀𝘁𝗿𝗶𝗯𝘂𝗰𝗶ó𝗻, no una cortesía. Y como la detección no es infalible, conviene documentar el proceso antes de que la plataforma decida por ti.\n\n#Instagram #Meta #CreadoresDeContenido #C2PA\n\nhttps://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "industria",
+      "title": "DoorDash confirma una brecha de datos perpetrada con herramientas de IA automatizadas",
+      "summary": "DoorDash ha reconocido que un ataque en noviembre expuso nombres, correos, teléfonos y direcciones de entrega de usuarios. Según su aviso, los intrusos accedieron a los sistemas con herramientas de IA automatizadas y la compañía ya ha contactado a los afectados. No ha precisado cuántas personas hay detrás del incidente.",
+      "why_it_matters": "Es uno de los primeros casos en los que una empresa atribuye el ataque a herramientas de IA, y anticipa lo que viene.",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "The Verge",
+      "social": {
+        "x": "DoorDash ya sabe cómo le entraron: con herramientas de IA automatizadas. La brecha expuso nombres, correos, teléfonos y direcciones de entrega.\n\n#DoorDash #Ciberseguridad #Automatización\nhttps://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+        "linkedin": "El eslabón débil de la seguridad ya no es solo el humano: DoorDash acaba de señalar a herramientas de IA automatizadas como la vía de entrada del ataque que sufrió en noviembre.\n\nLa brecha expuso nombres, correos, teléfonos y direcciones de entrega, y la compañía ya ha contactado a los afectados, aunque no ha dicho cuántas personas había detrás ni cuántas cuentas se han visto comprometidas. Es uno de los primeros casos en los que una empresa atribuye el ataque a IA, y marca un cambio de fondo: si el coste de lanzar un ataque automatizado tiende a cero, la defensa también tendrá que serlo. Para cualquier equipo con datos de clientes, 𝗹𝗮 𝗱𝗲𝗳𝗲𝗻𝘀𝗮 𝘁𝗮𝗺𝗯𝗶é𝗻 𝘁𝗲𝗻𝗱𝗿á 𝗾𝘂𝗲 𝗮𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝘇𝗮𝗿𝘀𝗲 o la asimetría solo irá a peor.\n\n#DoorDash #Ciberseguridad #Automatización\n\nhttps://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "herramientas",
+      "title": "El vídeo generativo ya cambia el punto de vista de un rodaje real",
+      "summary": "Las nuevas herramientas de vídeo generativo permiten grabar una escena real y generar después ángulos de cámara que no existían durante el rodaje. El resultado mezcla material auténtico con puntos de vista sintéticos, lo que complica distinguir qué parte de un vídeo es real.",
+      "why_it_matters": "La cámara deja de ser testigo: cualquiera puede reescribir el encuadre de un hecho ya grabado.",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "The Verge",
+      "social": {
+        "x": "Grabas una escena con una sola cámara y después generas los ángulos que nunca rodaste. El punto de vista de un hecho ya grabado se puede reescribir.\n\n#VideoGenerativo #Postproducción #InteligenciaArtificial\nhttps://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+        "linkedin": "La cámara ha dejado de ser testigo: ahora el encuadre se decide después del rodaje.\n\nGraba una escena real y el vídeo generativo produce ángulos de cámara que no existían en el set. El material resultante mezcla lo auténtico con lo sintético y ya no hay forma trivial de separar una cosa de la otra. 𝗘𝗹 𝗽𝘂𝗻𝘁𝗼 𝗱𝗲 𝘃𝗶𝘀𝘁𝗮 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻 𝗵𝗲𝗰𝗵𝗼 𝗽𝗮𝗿𝗮 𝗰𝗼𝗻𝘃𝗲𝗿𝘁𝗶𝗿𝘀𝗲 𝗲𝗻 𝘂𝗻𝗮 𝗱𝗲𝗰𝗶𝘀𝗶ó𝗻 𝗱𝗲 𝗽𝗼𝘀𝘁𝗽𝗿𝗼𝗱𝘂𝗰𝗰𝗶ó𝗻, y eso toca a cualquiera que publique vídeo: redacciones, productoras, equipos de marketing. La pregunta ya no es solo si el vídeo es real, sino quién decidió el encuadre y cuándo.\n\n#VideoGenerativo #Postproducción #InteligenciaArtificial\n\nhttps://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "lanzamientos",
+      "title": "Commodore vuelve con un teléfono de tapa y su propia tarifa móvil",
+      "summary": "La marca histórica lanza el Commodore Callback 8020, un móvil de tapa presentado como alternativa minimalista y libre de distracciones. Llega junto a un plan de servicio móvil propio con el que la compañía quiere cerrar el círculo.",
+      "why_it_matters": "El nicho de teléfonos sin apenas apps deja de ser cosa de una sola empresa y gana un competidor con nombre conocido.",
+      "url": "https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan",
+      "source": "Engadget",
+      "social": {
+        "x": "Commodore resucita para vender un móvil de tapa con su propia tarifa móvil. El nicho de los teléfonos sin distracciones ya no es cosa de una sola empresa.\n\n#Commodore #Callback8020 #Dumbphone\nhttps://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan",
+        "linkedin": "Commodore vuelve. Y no con un ordenador: con un móvil de tapa y su propia tarifa móvil.\nEl nicho de teléfonos con apenas apps deja de ser territorio de una sola empresa y suma un competidor con una marca que mucha gente recuerda. 𝗘𝗹 𝗺𝗶𝗻𝗶𝗺𝗮𝗹𝗶𝘀𝗺𝗼 𝗱𝗶𝗴𝗶𝘁𝗮𝗹 𝘀𝗲 𝗲𝗺𝗽𝗶𝗲𝘇𝗮 𝗮 𝘃𝗲𝗻𝗱𝗲𝗿 𝗰𝗼𝗺𝗼 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗼 𝗰𝗼𝗺𝗽𝗹𝗲𝘁𝗼, hardware más servicio, y no como experimento de nicho. Queda por ver si el nombre basta para sostener una tarifa propia frente a operadores con años de infraestructura detrás.\n\n#Commodore #Callback8020 #Dumbphone\n\nhttps://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "lanzamientos",
+      "title": "Fortnite llega a Linux en beta y arrastra requisitos de kernel firmado",
+      "summary": "Epic ha abierto una beta de Fortnite para Linux, un movimiento empujado por la realidad comercial del anticheat. La versión exige kernels firmados y sellados, y abre la puerta a que otros juegos con protección similar sigan el mismo camino.",
+      "why_it_matters": "Es el gran agujero del gaming en Linux y su solución puede marcar el ritmo de futuros ports.",
+      "url": "https://www.theregister.com/os-platforms/2026/12/04/good-news-everyone-fortnite-on-linux-is-in-beta/5314701",
+      "source": "The Register",
+      "social": {
+        "x": "Fortnite ya tiene beta en Linux. La pega no es el rendimiento: es que tu kernel tiene que ir firmado y sellado.\n\n#Fortnite #Linux #EpicGames #Gaming\nhttps://www.theregister.com/os-platforms/2026/12/04/good-news-everyone-fortnite-on-linux-is-in-beta/5314701",
+        "linkedin": "El agujero más viejo del gaming en Linux empieza a cerrarse, y no por idealismo: a Epic le salían las cuentas con el anticheat.\n\nLa beta de Fortnite para Linux exige kernels firmados y sellados, lo que 𝘁𝗿𝗮𝘀𝗹𝗮𝗱𝗮 𝗲𝗹 𝗽𝗿𝗼𝗯𝗹𝗲𝗺𝗮 𝗱𝗲𝗹 𝗮𝗻𝘁𝗶𝗰𝗵𝗲𝗮𝘁 𝗮𝗹 𝘀𝗶𝘀𝘁𝗲𝗺𝗮 𝗼𝗽𝗲𝗿𝗮𝘁𝗶𝘃𝗼 en vez de resolverlo dentro del juego. Para quien juega en escritorio significa menos fricción para instalar y arrancar, pero también menos margen para tocar su propio sistema. Y para el resto de estudios con Easy Anti-Cheat o BattlEye, la pregunta deja de ser si se puede y pasa a ser cuánto cuesta.\n\n#Fortnite #Linux #EpicGames #Gaming\n\nhttps://www.theregister.com/os-platforms/2026/12/04/good-news-everyone-fortnite-on-linux-is-in-beta/5314701"
+      }
+    },
+    {
+      "rank": 19,
+      "category": "industria",
+      "title": "OpenAI se queda casi un 20% por debajo de su previsión de ingresos antes de una posible salida a bolsa",
+      "summary": "Según un informe recogido por The Decoder, OpenAI no alcanza su previsión interna de ingresos por casi un 20%, con una facturación anualizada estancada en 50.000 millones de dólares. El lanzamiento de GPT-6.2 no habría cumplido las expectativas, mientras Anthropic recaudó 81.000 millones en su salida a bolsa.",
+      "why_it_matters": "Es la primera señal clara de que el ritmo de ingresos del sector no acompaña a sus valoraciones.",
+      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says",
+      "source": "The Decoder",
+      "social": {
+        "x": "OpenAI se queda casi un 20% por debajo de sus propios números. Y el dato llega justo antes de una posible salida a bolsa.\n\n#OpenAI #Anthropic #SalidaABolsa\nhttps://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says",
+        "linkedin": "OpenAI no llega a sus propios números: casi un 20% por debajo de su previsión interna y con la facturación anualizada estancada en 50.000 millones de dólares.\n\nEl desfase llega en el peor momento posible, con una posible salida a bolsa en el horizonte y con GPT-6.2 sin cumplir las expectativas de lanzamiento. Al mismo tiempo, Anthropic recaudó 81.000 millones en su debut. 𝗘𝗹 𝗿𝗶𝘁𝗺𝗼 𝗱𝗲 𝗶𝗻𝗴𝗿𝗲𝘀𝗼𝘀 𝗱𝗲𝗹 𝘀𝗲𝗰𝘁𝗼𝗿 𝘆𝗮 𝗻𝗼 𝗮𝗰𝗼𝗺𝗽𝗮ñ𝗮 𝗮 𝘀𝘂𝘀 𝘃𝗮𝗹𝗼𝗿𝗮𝗰𝗶𝗼𝗻𝗲𝘀, y eso va a reordenar qué proyectos se financian, a qué precio y con qué margen se negocian los contratos de cómputo.\n\n#OpenAI #Anthropic #SalidaABolsa\n\nhttps://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "Un estándar abierto para interfaces generativas: el modelo describe la UI y esta se renderiza de forma controlada. Muy útil si quieres que un agente genere pantallas sin perder el control del diseño ni de los componentes.",
+      "language": "TypeScript",
+      "stars": 17014,
+      "social": {
+        "x": "Tu agente puede generar pantallas sin cargarse tu design system. Este repo open source lo convierte en estándar: 17k estrellas y subiendo.\n\n#OpenUI #TypeScript #OpenSource #GitHub\nhttps://github.com/thesysdev/openui",
+        "linkedin": "TU AGENTE YA PUEDE GENERAR PANTALLAS. LO QUE NO PUEDE ES DESTROZARTE EL DISEÑO.\n\nEse es el cuello de botella real de la generative UI: le pides una pantalla al modelo y te devuelve algo que no encaja con tus componentes, tus tokens ni tu forma de trabajar. OpenUI lo ataca con un estándar abierto: 𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼 𝗱𝗲𝘀𝗰𝗿𝗶𝗯𝗲 𝗹𝗮 𝗶𝗻𝘁𝗲𝗿𝗳𝗮𝘇 𝘆 𝘁ú 𝗱𝗲𝗰𝗶𝗱𝗲𝘀 𝗰ó𝗺𝗼 𝘀𝗲 𝗿𝗲𝗻𝗱𝗲𝗿𝗶𝘇𝗮.\n\nEn la práctica significa que la UI generada pasa por tus reglas, no al revés:\n\n→ El modelo emite una descripción declarativa de la interfaz, no una pantalla cerrada.\n→ Tu app la renderiza de forma controlada, con los componentes que ya tienes.\n→ Mantienes el control del diseño de principio a fin.\n→ Encaja en productos donde un agente tiene que generar pantallas reales, no maquetas sueltas.\n→ TypeScript, open source y 17k estrellas de respaldo.\n\nSi estás metiendo agentes en tu producto y te da miedo lo que puedan pintar, este repo te lo pone fácil. Guárdate el post y échale un ojo al repo, lo tienes abajo.\n\n#OpenUI #TypeScript #OpenSource #GitHub\n\nhttps://github.com/thesysdev/openui"
+      }
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Servidor MCP que da a los agentes de código acceso a Chrome DevTools: inspeccionar el DOM, leer la consola, revisar peticiones de red y medir el rendimiento. Es la vía más directa para que un agente depure una aplicación web por su cuenta.",
+      "language": "TypeScript",
+      "stars": 60537,
+      "social": {
+        "x": "Tu agente de código ya puede abrir Chrome DevTools: inspeccionar el DOM, leer la consola, revisar la red y medir el rendimiento. 60k estrellas y lo firma el propio equipo de Chrome DevTools.\n\n#ChromeDevTools #MCP #TypeScript #OpenSource\nhttps://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "linkedin": "TU AGENTE DE CÓDIGO YA PUEDE DEPURAR EN EL NAVEGADOR POR SU CUENTA.\n\nHasta ahora, cuando un agente tocaba frontend, tocaba adivinar: leía el código, lanzaba el build y confiaba en que el fallo estuviera donde él creía. El equipo de Chrome DevTools acaba de publicar un servidor MCP que le da acceso directo a lo que antes solo veías tú con la pestaña abierta.\n\n𝗘𝗹 𝗮𝗴𝗲𝗻𝘁𝗲 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝘂𝗽𝗼𝗻𝗲𝗿 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝗺𝗶𝗿𝗮𝗿 𝗹𝗼 𝗾𝘂𝗲 𝗱𝗲 𝘃𝗲𝗿𝗱𝗮𝗱 𝗲𝘀𝘁á 𝗽𝗮𝘀𝗮𝗻𝗱𝗼 𝗲𝗻 𝗲𝗹 𝗻𝗮𝘃𝗲𝗴𝗮𝗱𝗼𝗿.\n\n→ Inspeccionar el DOM y quedarse con el nodo que falla, no con el que parece fallar.\n→ Leer la consola y capturar el error real, con su stack.\n→ Revisar las peticiones de red y ver qué endpoint devuelve 500 o tarda tres segundos.\n→ Medir el rendimiento y localizar qué está bloqueando el hilo principal.\n\nEs TypeScript, es open source y lo mantiene el propio equipo de Chrome DevTools, así que no hay capa de terceros de por medio. Y ya pasa de las 60.000 estrellas, que para un repo con unos meses de vida dice bastante de la falta que hacía.\n\nSi trabajas con agentes que tocan frontend, esto cambia el bucle: el agente reproduce, inspecciona y corrige sin que tú hagas de intermediario copiando errores de la consola.\n\nGuarda el post para cuando el siguiente bug solo se reproduzca en el navegador. El repo te lo dejo abajo.\n\n#ChromeDevTools #MCP #TypeScript #OpenSource\n\nhttps://github.com/ChromeDevTools/chrome-devtools-mcp"
+      }
+    },
+    {
+      "name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Plataforma open source para gestionar secretos, certificados y accesos, con soporte también para credenciales de agentes de IA. Una alternativa self-hosted a los gestores de secretos en la nube, con SDK y CLI para integrarla en el deploy.",
+      "language": "TypeScript",
+      "stars": 31245,
+      "social": {
+        "x": "31.245 estrellas y ni un secreto en un .env. Infisical gestiona secretos, certificados y credenciales de agentes de IA, self-hosted y open source.\n\n#Infisical #OpenSource #TypeScript #GitHub\nhttps://github.com/Infisical/infisical",
+        "linkedin": "TIENES LOS SECRETOS REPARTIDOS ENTRE UN .ENV, LAS VARIABLES DEL CI Y UN POST-IT PEGADO AL MONITOR.\n\nInfisical los centraliza en una plataforma open source que puedes levantar en tu propia infraestructura. Es la alternativa self-hosted a los gestores de secretos en la nube y, además, cubre algo que casi nadie estaba mirando: las credenciales de los agentes de IA.\n\n→ Secretos, certificados y accesos gestionados desde el mismo sitio\n→ SDK y CLI para inyectarlos en el deploy sin tocar el código\n→ Self-hosted: 𝗹𝗮 𝗰𝗹𝗮𝘃𝗲 𝗻𝘂𝗻𝗰𝗮 𝘀𝗮𝗹𝗲 𝗱𝗲 𝘁𝘂 𝗶𝗻𝗳𝗿𝗮𝗲𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗮\n→ TypeScript de arriba abajo y más de 31.000 estrellas en GitHub\n\nSi tu equipo ya ha pasado por el momento «¿y esta API key quién la rotó?», guarda el post. El repo te lo dejo abajo.\n\n#Infisical #OpenSource #TypeScript #GitHub\n\nhttps://github.com/Infisical/infisical"
+      }
+    },
+    {
+      "name": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "Framework multiagente que simula un equipo de analistas, investigadores y gestores para estudiar decisiones de inversión. Interesante para experimentar con agentes aplicados a finanzas, eso sí, sin tomar sus conclusiones como asesoramiento.",
+      "language": "TypeScript",
+      "stars": 124959,
+      "social": {
+        "x": "TradingAgents monta una mesa de inversión entera con agentes: analistas, investigadores y gestores que debaten cada decisión. 124.959 estrellas y cero asesoramiento.\n\n#TradingAgents #OpenSource #GitHub #LLM\nhttps://github.com/TauricResearch/TradingAgents",
+        "linkedin": "UN REPO SIMULA UNA MESA DE INVERSIÓN COMPLETA CON AGENTES. Y NO TE VA A DECIR QUÉ COMPRAR.\n\nTradingAgents es un framework multiagente que reproduce el flujo de trabajo de una firma de análisis: hay analistas, investigadores y gestores, cada uno con su papel, y debaten antes de sacar conclusiones. La idea no es delegar tu cartera, sino tener un banco de pruebas para ver cómo razonan los agentes cuando el dominio es la inversión.\n\nLo interesante no es el resultado: 𝗲𝗹 𝘃𝗮𝗹𝗼𝗿 𝗲𝘀𝘁á 𝗲𝗻 𝗲𝗹 𝗽𝗿𝗼𝗰𝗲𝘀𝗼, 𝗲𝗻 𝗰ó𝗺𝗼 𝘀𝗲 𝗿𝗲𝗽𝗮𝗿𝘁𝗲𝗻 𝗲𝗹 𝘁𝗿𝗮𝗯𝗮𝗷𝗼 𝘆 𝗰ó𝗺𝗼 𝘀𝗲 𝗰𝗼𝗿𝗿𝗶𝗴𝗲𝗻 𝗲𝗻𝘁𝗿𝗲 𝗲𝗹𝗹𝗼𝘀.\n\n→ Analistas que cubren cada parcela del análisis.\n→ Investigadores que contrastan y discuten las tesis.\n→ Gestores que cierran la decisión final.\n→ Todo orquestado en TypeScript, con 124.959 estrellas detrás.\n\nSirve para experimentar, para estudiar patrones de debate entre modelos y para entender dónde falla un agente cuando le pides criterio financiero. Sus conclusiones no son asesoramiento, y conviene tenerlo claro antes de tocar nada.\n\nGuarda el post y pruébalo con un caso pequeño antes de fiarte de nada.\n\n#TradingAgents #OpenSource #GitHub #LLM\n\nhttps://github.com/TauricResearch/TradingAgents"
+      }
+    },
+    {
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "La especificación de plugins de Cursor junto con los oficiales, para ampliar el editor con integraciones y herramientas propias. Buen punto de partida si quieres entender cómo se construyen extensiones para este IDE con IA.",
+      "language": "TypeScript",
+      "stars": 21605,
+      "social": {
+        "x": "Cursor suelta la especificación de sus plugins junto a los oficiales: 21k estrellas y vía libre para ampliar el IDE con IA a tu manera.\n\n#Cursor #TypeScript #OpenSource #GitHub\nhttps://github.com/cursor/plugins",
+        "linkedin": "CURSOR ABRE LA ESPECIFICACIÓN DE SUS PLUGINS.\n\nHasta ahora, ampliar Cursor dependía de lo que el equipo sacara por su cuenta. Con este repo cambia el juego: la especificación y los plugins oficiales están publicados, así que cualquiera puede entender el modelo y montar sus propias integraciones. 21k estrellas en TypeScript.\n\nLa clave no es el catálogo de extensiones, sino que 𝗲𝗹 𝗲𝗱𝗶𝘁𝗼𝗿 𝗰𝗼𝗻 𝗜𝗔 𝗽𝗮𝘀𝗮 𝗮 𝗰𝗼𝗺𝗽𝗼𝗿𝘁𝗮𝗿𝘀𝗲 𝗰𝗼𝗺𝗼 𝘂𝗻𝗮 𝗽𝗹𝗮𝘁𝗮𝗳𝗼𝗿𝗺𝗮.\n\n→ La especificación del formato de plugin, sin capas de por medio.\n→ Los plugins oficiales como referencia real de implementación, no documentación teórica.\n→ TypeScript de punta a punta, fácil de leer si ya vienes del ecosistema de VS Code.\n→ Punto de partida para conectar tus herramientas internas, tus flujos o tus modelos.\n\nSi desarrollas con IA a diario, este repo te ahorra semanas de prueba y error: partes de código que ya funciona y de un contrato claro de lo que espera el IDE.\n\nGuárdalo, porque cada vez que quieras rascar un poco más en tu editor vas a volver a él. El enlace al repositorio va justo abajo.\n\n#Cursor #TypeScript #OpenSource #GitHub\n\nhttps://github.com/cursor/plugins"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "Workflows y ejecución duradera: cuando la petición y la respuesta no bastan",
+      "url": "https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond",
+      "source": "ByteByteGo",
+      "summary": "Explica qué es la ejecución duradera (durable execution) y cómo modelar procesos de larga duración con workflows que persisten estado, reintentan pasos y sobreviven a caídas. Sirve para diseñar sistemas donde perder trabajo a medias no es una opción, desde pagos hasta procesos de datos.",
+      "tema": "arquitectura"
+    },
+    {
+      "title": "Las matemáticas de LoRA: qué pasa de verdad cuando afinas un LLM",
+      "url": "https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms",
+      "source": "freeCodeCamp",
+      "summary": "Desmonta el fine-tuning con LoRA: la descomposición de bajo rango, qué pesos se entrenan y cuáles se congelan, y por qué el coste baja tanto. Sirve para entender qué estás ajustando y elegir hiperparámetros con criterio en lugar de copiar recetas.",
+      "tema": "ia"
+    },
+    {
+      "title": "Tres experimentos de terminal para entender de verdad los permisos en Linux",
+      "url": "https://touqeerpathan.medium.com/i-thought-i-knew-linux-until-i-started-learning-cybersecurity-a08cf3f672ed",
+      "source": "Medium: Programming",
+      "summary": "Con tres pruebas pequeñas en la terminal repasa permisos, procesos y relaciones de confianza en Linux, y muestra por qué algunas suposiciones muy extendidas son falsas. Útil si administras servidores o quieres afianzar la base antes de meterte en seguridad.",
+      "tema": "programacion"
+    },
+    {
+      "title": "Colores de sistema en CSS: qué son y cómo se comportan en cada motor",
+      "url": "https://levelup.gitconnected.com/system-colors-in-css-df5e70769495?source=rss------web_development-5",
+      "source": "Medium: Web Development",
+      "summary": "Repasa las palabras clave de color de sistema de CSS y las diferencias reales entre motores de navegador, con detalles sobre modo oscuro y contraste. Sirve para construir interfaces que respeten las preferencias del usuario sin duplicar hojas de estilo.",
+      "tema": "web"
+    },
+    {
+      "title": "Por qué una media por día de la semana batió a SARIMAX",
+      "url": "https://towardsdatascience.com/why-a-weekday-average-beat-sarimax-on-bucketheads-wikipedia-traffic",
+      "source": "Towards Data Science",
+      "summary": "Compara SARIMAX, LightGBM, TimesFM y Chronos contra un baseline sencillo sobre una serie temporal real, y explica por qué el modelo complejo se equivocaba de forma sistemática. La lección es transferible: fija un baseline, respétalo y no añadas complejidad hasta que quede claro que aporta.",
+      "tema": "datos"
+    },
+    {
+      "title": "Diseñar citas de IA que aguanten una verificación de datos",
+      "url": "https://medium.com/@aditya.sur2001/how-i-design-ai-citation-ui-that-survives-a-fact-check-949073451a74",
+      "source": "Medium: UX",
+      "summary": "Guía práctica para que las citas en productos de IA sean algo más que una insignia de confianza: qué mostrar, cómo enlazar la fuente y cómo evitar que la cita contradiga al texto que acompaña. Útil para quien diseñe interfaces con contenido generado y quiera que la persona pueda comprobar lo que lee.",
+      "tema": "diseno"
+    }
+  ]
+}

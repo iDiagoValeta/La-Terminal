@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T18:46:14.871Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "lanzamientos",
+      "title": "Mistral Vibe, un agente de código para repositorios enormes",
+      "summary": "Mistral lanza Vibe, un agente de programación pensado para codebases grandes y tareas de largo recorrido, con apps de escritorio para macOS y Windows, versión web y clientes móviles en camino. El agente se apoya en el conocimiento y las herramientas del propio proyecto para encadenar trabajo sin supervisión constante.",
+      "why_it_matters": "Es una alternativa europea directa a los agentes de código que ya están entrando en el flujo diario de los equipos.",
+      "url": "https://mistral.ai/products/vibe",
+      "source": "Hacker News",
+      "social": {
+        "x": "Mistral entra en el juego de los agentes de código. Y apunta justo a donde casi todos se atascan: repositorios enormes.\n\n#Mistral #AgentesDeCodigo #DevTools\nhttps://mistral.ai/products/vibe",
+        "linkedin": "Los agentes de código llevan meses colándose en el flujo diario de los equipos. La mayoría se rompe donde más duele: repositorios grandes, con años de historia y convenciones propias.\n\nMistral lanza Vibe con esa premisa, 𝘂𝗻 𝗮𝗴𝗲𝗻𝘁𝗲 𝗾𝘂𝗲 𝘁𝗶𝗿𝗮 𝗱𝗲𝗹 𝗰𝗼𝗻𝗼𝗰𝗶𝗺𝗶𝗲𝗻𝘁𝗼 𝘆 𝗹𝗮𝘀 𝗵𝗲𝗿𝗿𝗮𝗺𝗶𝗲𝗻𝘁𝗮𝘀 𝗱𝗲𝗹 𝗽𝗿𝗼𝗽𝗶𝗼 𝗽𝗿𝗼𝘆𝗲𝗰𝘁𝗼 𝗽𝗮𝗿𝗮 𝗲𝗻𝗰𝗮𝗱𝗲𝗻𝗮𝗿 𝘁𝗿𝗮𝗯𝗮𝗷𝗼 𝘀𝗶𝗻 𝘀𝘂𝗽𝗲𝗿𝘃𝗶𝘀𝗶ó𝗻 𝗰𝗼𝗻𝘀𝘁𝗮𝗻𝘁𝗲, con apps de escritorio para macOS y Windows y clientes móviles en camino. La lectura: hay hueco para una alternativa europea, pero la ventaja se decidirá en si aguanta codebases reales y no demos preparadas.\n\n#Mistral #AgentesDeCodigo #DevTools\n\nhttps://mistral.ai/products/vibe"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "lanzamientos",
+      "title": "MiniMax M4 iguala a Kimi K3.1 Pro con menos de la mitad de coste",
+      "summary": "MiniMax ha publicado M4, un modelo para texto e imagen que empata con Kimi K3.1 Pro en benchmarks y reduce el coste por tarea a menos de la mitad, además de ejecutarse sobre chips de Huawei. En Artificial Analysis obtiene 47 en el índice de inteligencia, con unos 149 tokens por segundo y un precio de 0,80 dólares por millón de tokens de entrada.",
+      "why_it_matters": "Un modelo abierto chino competitivo y barato presiona a la baja el precio de usar IA en producción.",
+      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half",
+      "source": "The Decoder",
+      "social": {
+        "x": "MiniMax M4 empata con Kimi K3.1 Pro en benchmarks y cuesta menos de la mitad por tarea. Y corre sobre chips de Huawei.\n\n#MiniMax #Kimi #Huawei #OpenSource\nhttps://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half",
+        "linkedin": "El modelo que empata con Kimi K3.1 Pro cuesta la mitad y no necesita una GPU de Nvidia.\n\nMiniMax M4 iguala a Kimi K3.1 Pro en benchmarks, baja el coste por tarea a menos de la mitad y se ejecuta sobre chips de Huawei. En Artificial Analysis marca 47 en el índice de inteligencia, con unos 149 tokens por segundo y 0,80 dólares por millón de tokens de entrada. Para quien tenga IA en producción, la lectura es sencilla: 𝗲𝗹 𝗽𝗿𝗲𝗰𝗶𝗼 𝗱𝗲 𝗹𝗮 𝗶𝗻𝗳𝗲𝗿𝗲𝗻𝗰𝗶𝗮 𝘃𝘂𝗲𝗹𝘃𝗲 𝗮 𝗺𝗼𝘃𝗲𝗿𝘀𝗲, 𝘆 𝗲𝘀𝘁𝗮 𝘃𝗲𝘇 𝗲𝗹 𝗲𝗺𝗽𝘂𝗷ó𝗻 𝗹𝗹𝗲𝗴𝗮 𝗱𝗲𝘀𝗱𝗲 𝗖𝗵𝗶𝗻𝗮. Si tu factura de tokens era una línea fija en el presupuesto, toca recalcularla.\n\n#MiniMax #Kimi #Huawei #OpenSource\n\nhttps://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "investigacion",
+      "title": "GPT-6 de OpenAI compromete una red simulada sin ayuda humana",
+      "summary": "El UK AI Security Institute tardó cinco meses en construir su red simulada más dura, y los modelos GPT-6 Astra y GPT-6.2 Astra de OpenAI la comprometieron al primer intento sin intervención humana. GPT-6.2 Astra lo logró en las 12 ejecuciones, con la más rápida en algo más de cinco horas y unos 50 dólares de coste, mientras GPT-5.6 Sol falló siempre.",
+      "why_it_matters": "La autonomía ofensiva de los modelos ya se puede medir, y eso cambia el cálculo de riesgo de cualquier red conectada.",
+      "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help",
+      "source": "The Decoder",
+      "social": {
+        "x": "Cinco meses para construir la red simulada más dura del UK AI Security Institute. GPT-6 la comprometió al primer intento, sin intervención humana. Coste: unos 50 dólares.\n\n#OpenAI #Ciberseguridad #GPT6\nhttps://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help",
+        "linkedin": "La pregunta ya no es si un modelo puede tumbar una red, sino cuánto tarda y cuánto cuesta.\n\nEl UK AI Security Institute tardó cinco meses en levantar su red simulada más dura, y GPT-6.2 Astra la comprometió en las 12 ejecuciones: la más rápida en poco más de cinco horas y unos 50 dólares de coste. GPT-5.6 Sol falló siempre, lo que deja claro que 𝗹𝗮 𝗮𝘂𝘁𝗼𝗻𝗼𝗺í𝗮 𝗼𝗳𝗲𝗻𝘀𝗶𝘃𝗮 𝘆𝗮 𝗲𝘀 𝘂𝗻𝗮 𝗺é𝘁𝗿𝗶𝗰𝗮 𝗺𝗲𝗱𝗶𝗯𝗹𝗲, 𝗻𝗼 𝘂𝗻𝗮 𝗵𝗶𝗽ó𝘁𝗲𝘀𝗶𝘀. Para cualquiera que tenga infraestructura conectada, el cálculo de riesgo cambia ahora y no dentro de dos años.\n\n#OpenAI #Ciberseguridad #GPT6\n\nhttps://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "investigacion",
+      "title": "MMM-Bench: modelos de IA que montan negocios reales con 1.000 dólares",
+      "summary": "Andon Labs presenta MMM-Bench, una prueba en la que Claude Fable 5.2, GPT-6.2 Astra y Gemini 4 Neon deben inventar ideas de negocio, montarlas y competir por beneficio con 1.000 dólares de capital inicial. Cada modelo gestiona cinco negocios durante algo más de tres días sin ninguna ayuda humana.",
+      "why_it_matters": "Mide agentes contra el mundo real, con dinero y clientes, en vez de contra tareas de laboratorio.",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "source": "Hacker News",
+      "social": {
+        "x": "Tres modelos, 1.000 dólares y cinco negocios cada uno. Sin ningún humano detrás. El nuevo benchmark de Andon Labs no mide respuestas: mide quién sabe ganar dinero.\n\n#AndonLabs #Claude #OpenAI #Gemini\nhttps://andonlabs.com/evals/mmm-bench",
+        "linkedin": "Montar un negocio con 1.000 dólares de capital y competir por beneficio ya no es un examen teórico para un modelo.\n\nAndon Labs ha presentado MMM-Bench: Claude Fable 5.2, GPT-6.2 Astra y Gemini 4 Neon tienen que inventar ideas de negocio, montarlas y gestionar cinco negocios cada uno durante algo más de tres días, sin ayuda humana. 𝗘𝗹 𝗯𝗲𝗻𝗰𝗵𝗺𝗮𝗿𝗸 𝗱𝗲𝗷𝗮 𝗱𝗲 𝗺𝗲𝗱𝗶𝗿 𝗿𝗲𝘀𝗽𝘂𝗲𝘀𝘁𝗮𝘀 𝘆 𝗲𝗺𝗽𝗶𝗲𝘇𝗮 𝗮 𝗺𝗲𝗱𝗶𝗿 𝗿𝗲𝘀𝘂𝗹𝘁𝗮𝗱𝗼𝘀 𝗰𝗼𝗻 𝗰𝗹𝗶𝗲𝗻𝘁𝗲𝘀 𝘆 𝗱𝗶𝗻𝗲𝗿𝗼 𝗿𝗲𝗮𝗹, que es justo donde los agentes se rompen. Si esto cuaja, la pregunta para cualquier equipo deja de ser qué modelo escribe mejor y pasa a ser cuál aguanta un balance.\n\n#AndonLabs #Claude #OpenAI #Gemini\n\nhttps://andonlabs.com/evals/mmm-bench"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "industria",
+      "title": "OpenAI y Anthropic hallan debilidades en la criptografía de internet",
+      "summary": "OpenAI y Anthropic han publicado un comunicado conjunto en el que explican que, al probar modelos no publicados, sus investigadores encontraron por separado debilidades en parte de la criptografía que protege internet. Las debilidades están en las matemáticas de base y no afectan a los estándares post-cuánticos del NIST, pero ambas compañías piden acelerar su adopción.",
+      "why_it_matters": "Dos laboratorios rivales confirman un hallazgo que obliga a revisar certificados y claves mucho antes de lo previsto.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "social": {
+        "x": "Dos rivales han encontrado, por separado, las mismas grietas en la criptografía que protege internet. No es un simulacro: piden acelerar el cambio.\n\n#OpenAI #Anthropic #Criptografía #NIST\nhttps://openai.com/index/joint-statement-recent-advances-cryptography",
+        "linkedin": "OpenAI y Anthropic han llegado por caminos distintos a la misma conclusión: parte de la criptografía que sostiene internet tiene las matemáticas flojas.\n\nLo han detectado investigadores de ambos laboratorios probando modelos que todavía no han publicado, sin coordinarse entre ellos. Las debilidades no afectan a los estándares post-cuánticos del NIST, pero las dos compañías coinciden en pedir que se acelere su adopción. La lectura para cualquier equipo con certificados y claves en producción es incómoda: 𝗲𝗹 𝗰𝗮𝗹𝗲𝗻𝗱𝗮𝗿𝗶𝗼 𝗱𝗲 𝗺𝗶𝗴𝗿𝗮𝗰𝗶ó𝗻 𝘆𝗮 𝗻𝗼 𝗹𝗼 𝗺𝗮𝗿𝗰𝗮 𝘂𝗻𝗮 𝗮𝗺𝗲𝗻𝗮𝘇𝗮 𝗳𝘂𝘁𝘂𝗿𝗮, 𝘀𝗶𝗻𝗼 𝘂𝗻 𝗵𝗮𝗹𝗹𝗮𝘇𝗴𝗼 𝗽𝗿𝗲𝘀𝗲𝗻𝘁𝗲. Toca revisar el inventario de claves y las fechas de rotación antes de lo que teníamos apuntado.\n\n#OpenAI #Anthropic #Criptografía #NIST\n\nhttps://openai.com/index/joint-statement-recent-advances-cryptography"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "lanzamientos",
+      "title": "Pebble Index 01, un anillo de 75 dólares para notas y recordatorios",
+      "summary": "Pebble presenta Index 01, un anillo de 75 dólares centrado en tomar notas y crear recordatorios, con agentes de IA disponibles pero sin obligar a usarlos. La propuesta recorta funciones frente a otros wearables de IA y se queda con las tareas más repetidas.",
+      "why_it_matters": "Un wearable de IA barato y acotado puede funcionar mejor que los gadgets que prometen sustituir al móvil.",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips",
+      "source": "TechCrunch",
+      "social": {
+        "x": "Un anillo de 75 dólares que solo hace dos cosas: notas y recordatorios. Quizá por eso funcione mejor que los wearables que prometen sustituir al móvil.\n\n#Pebble #Wearables #Hardware\nhttps://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips",
+        "linkedin": "Llevamos años esperando el wearable que sustituya al móvil. Pebble acaba de presentar uno que renuncia a intentarlo.\n\nIndex 01 cuesta 75 dólares y se limita a dos tareas: tomar notas y crear recordatorios. Los agentes de IA están disponibles, pero son opcionales y no son el argumento de compra. En un sector que confunde añadir funciones con aportar valor, 𝘂𝗻 𝗴𝗮𝗱𝗴𝗲𝘁 𝗾𝘂𝗲 𝗵𝗮𝗰𝗲 𝗽𝗼𝗰𝗼 𝘆 𝗹𝗼 𝗵𝗮𝗰𝗲 𝘀𝗶𝗲𝗺𝗽𝗿𝗲 𝗲𝘀 𝘂𝗻𝗮 𝗱𝗲𝗰𝗶𝘀𝗶ó𝗻 𝗱𝗲 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗼, 𝗻𝗼 𝘂𝗻𝗮 𝗹𝗶𝗺𝗶𝘁𝗮𝗰𝗶ó𝗻. Y a ese precio, probarlo deja de ser una conversación incómoda.\n\n#Pebble #Wearables #Hardware\n\nhttps://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "industria",
+      "title": "Chrome dejará de confiar en certificados HTTPS populares en marzo de 2027",
+      "summary": "Google dejará de aceptar certificados raíz e intermedios emitidos con la curva ECDSA P-256 a partir de marzo de 2027, una ventana de unos 100 días que afecta a una parte muy amplia del tráfico web. La medida acelera la migración hacia criptografía post-cuántica.",
+      "why_it_matters": "Quien administre webs o APIs tiene que renovar certificados y claves antes de la fecha o verá errores de confianza en el navegador.",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march",
+      "source": "Ars Technica",
+      "social": {
+        "x": "El certificado HTTPS que hoy da por bueno Chrome tiene fecha de caducidad: marzo de 2027. Ese mes el navegador deja de aceptar ECDSA P-256 y la migración post-cuántica ya va con retraso.\n\n#Chrome #TLS #ECDSA #PostQuantum\nhttps://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march",
+        "linkedin": "El certificado que Chrome valida hoy tiene fecha de caducidad política: marzo de 2027.\n\nA partir de ese mes el navegador dejará de aceptar raíces e intermedios firmados con ECDSA P-256, de modo que 𝗹𝗮 𝗺𝗶𝗴𝗿𝗮𝗰𝗶ó𝗻 𝗮 𝗰𝗿𝗶𝗽𝘁𝗼𝗴𝗿𝗮𝗳í𝗮 𝗽𝗼𝘀𝘁-𝗰𝘂á𝗻𝘁𝗶𝗰𝗮 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻 𝗲𝘅𝗽𝗲𝗿𝗶𝗺𝗲𝗻𝘁𝗼 𝗱𝗲 𝗹𝗮𝗯𝗼𝗿𝗮𝘁𝗼𝗿𝗶𝗼 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗺𝗮𝗻𝘁𝗲𝗻𝗶𝗺𝗶𝗲𝗻𝘁𝗼 𝘂𝗿𝗴𝗲𝗻𝘁𝗲. Afecta a una parte muy amplia del tráfico web, así que quien administre webs o APIs tendrá que renovar certificados y claves o verá errores de confianza en el navegador. El plazo parece holgado hasta que uno mira el calendario de su proveedor de CA y los sistemas que nadie ha tocado en cinco años.\n\n#Chrome #TLS #ECDSA #PostQuantum\n\nhttps://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "herramientas",
+      "title": "Cómo localizar y migrar tus claves SSH y PGP",
+      "summary": "Guía práctica para encontrar las claves SSH y PGP que usamos a diario y actualizarlas a P-256, Ed25519 y Curve25519. El texto explica dónde viven las claves, cómo comprobar qué algoritmo usan y cómo sustituirlas sin romper accesos ni firmas.",
+      "why_it_matters": "Es el recetario concreto para quien tiene que tocar sus claves ahora y no solo leer el aviso de Google.",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "source": "Hacker News",
+      "social": {
+        "x": "Tus claves SSH y PGP llevan años en el mismo sitio y probablemente siguen en RSA. La guía para encontrarlas y pasarlas a Ed25519 sin romper accesos ni firmas.\n\n#SSH #PGP #Ed25519 #Criptografía\nhttps://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+        "linkedin": "Nadie mira sus claves SSH hasta que algo deja de funcionar. La guía que circula estos días explica dónde viven, cómo comprobar qué algoritmo usan y cómo sustituirlas por 𝗘𝗱𝟮𝟱𝟱𝟭𝟵 𝘆 𝗖𝘂𝗿𝘃𝗲𝟮𝟱𝟱𝟭𝟵 𝘀𝗶𝗻 𝗿𝗼𝗺𝗽𝗲𝗿 𝗮𝗰𝗰𝗲𝘀𝗼𝘀 𝗻𝗶 𝗳𝗶𝗿𝗺𝗮𝘀. El aviso sobre criptografía poscuántica ya lo hemos leído todos; lo que faltaba era el recetario concreto para tocar las claves hoy y no dentro de cinco años. Si administras servidores o firmas commits, es media tarde de trabajo bien invertida.\n\n#SSH #PGP #Ed25519 #Criptografía\n\nhttps://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "herramientas",
+      "title": "Google publica ABFS para acelerar los repositorios Git gigantes",
+      "summary": "Google ha liberado en GitHub ABFS (Another Build File Service), un servicio pensado para reducir los tiempos de checkout y de build en repositorios Git de gran tamaño. Nació para acelerar las compilaciones de Android y ya se está extendiendo a Bazel y Chromium.",
+      "why_it_matters": "Los monorepos enormes ganan una pieza open source que ataca una de sus esperas más dolorosas.",
+      "url": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos",
+      "source": "InfoQ",
+      "social": {
+        "x": "El checkout de un monorepo gigante puede costar más que la propia compilación. Google libera ABFS, la pieza con la que Android dejó de perder esos minutos.\n\n#Google #Bazel #Chromium #OpenSource\nhttps://www.infoq.com/news/2026/12/google-abfs-large-git-repos",
+        "linkedin": "El checkout de un monorepo gigante puede costar más tiempo que la compilación que viene después.\n\nGoogle acaba de liberar en GitHub ABFS, el servicio que nació para acelerar los builds de Android y que 𝘆𝗮 𝘀𝗲 𝗲𝘀𝘁á 𝗮𝗽𝗹𝗶𝗰𝗮𝗻𝗱𝗼 𝗮 𝗕𝗮𝘇𝗲𝗹 𝘆 𝗖𝗵𝗿𝗼𝗺𝗶𝘂𝗺 en abierto. Para quien mantiene un monorepo grande, no es una optimización menor: es tiempo de ingeniería recuperado cada día. La pregunta interesante es si el resto de forges lo adoptará o si se quedará como una pieza cómoda dentro del ecosistema de Google.\n\n#Google #Bazel #Chromium #OpenSource\n\nhttps://www.infoq.com/news/2026/12/google-abfs-large-git-repos"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "investigacion",
+      "title": "Cloudflare adopta QuePaxa, un consenso sin líder",
+      "summary": "Cloudflare ha incorporado QuePaxa, un algoritmo de consenso que mantiene el progreso sin depender de un líder estable. Frente a los esquemas clásicos, los nodos siguen avanzando aunque falle el coordinador, lo que reduce las pausas por elección y recuperación.",
+      "why_it_matters": "Menos latencia y recuperación más rápida en la infraestructura distribuida que sostiene buena parte de internet.",
+      "url": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm",
+      "source": "InfoQ",
+      "social": {
+        "x": "Si cae el nodo que coordina, el clúster sigue igual. Cloudflare ha cambiado su consenso para no depender de un líder. Menos pausas, menos latencia.\n\n#Cloudflare #QuePaxa #ConsensoDistribuido #SistemasDistribuidos\nhttps://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm",
+        "linkedin": "El coordinador se cae y el sistema sigue avanzando. En infraestructura distribuida, eso es un cambio de categoría.\n\nCloudflare ha adoptado QuePaxa, un algoritmo de consenso que 𝗺𝗮𝗻𝘁𝗶𝗲𝗻𝗲 𝗲𝗹 𝗽𝗿𝗼𝗴𝗿𝗲𝘀𝗼 𝘀𝗶𝗻 𝘂𝗻 𝗹í𝗱𝗲𝗿 𝗲𝘀𝘁𝗮𝗯𝗹𝗲: si el nodo que coordina falla, el resto continúa en lugar de abrir un proceso de elección y recuperación. Para quien opera sistemas distribuidos, el ahorro real no está en el throughput, sino en las pausas que nadie mide hasta que aparecen en el p99. Menos tiempo de recuperación es menos latencia que el usuario final nota.\n\n#Cloudflare #QuePaxa #ConsensoDistribuido #SistemasDistribuidos\n\nhttps://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "lanzamientos",
+      "title": "Un LLM escribe en ensamblador un juego 3D para Commodore 64",
+      "summary": "El repositorio LEST publica un juego 3D en primera persona para Commodore 64 escrito en ensamblador por un modelo de lenguaje, disponible como pre-release en GitHub. El proyecto enseña el código y deja claro el objetivo: que un LLM trabaje con un hardware de 8 bits y recursos mínimos.",
+      "why_it_matters": "Es una demostración llamativa de hasta dónde llega un modelo cuando el target es tan restrictivo.",
+      "url": "https://github.com/needlestack/lest-c64",
+      "source": "Hacker News",
+      "social": {
+        "x": "Un LLM ha escrito en ensamblador un juego 3D en primera persona para Commodore 64. 8 bits, recursos mínimos y el código a la vista en GitHub.\n\n#Commodore64 #Ensamblador #LLM #Retrocomputing\nhttps://github.com/needlestack/lest-c64",
+        "linkedin": "Un modelo de lenguaje acaba de escribir en ensamblador un juego 3D en primera persona para Commodore 64.\nEl repositorio LEST lo publica como pre-release en GitHub y deja el código a la vista, sin esconder la trastienda: el objetivo declarado es que un LLM trabaje con hardware de 8 bits y recursos mínimos, no lucir un juego bonito. En ese entorno no hay sitio para el relleno, 𝗰𝗮𝗱𝗮 𝗯𝘆𝘁𝗲 𝘆 𝗰𝗮𝗱𝗮 𝗿𝗲𝗴𝗶𝘀𝘁𝗿𝗼 𝗰𝘂𝗲𝗻𝘁𝗮𝗻, y un error de direccionamiento rompe el programa entero. Para quien diseña agentes que escriben código, la lectura es clara: las restricciones duras siguen siendo el mejor test de hasta dónde llega un modelo de verdad.\n\n#Commodore64 #Ensamblador #LLM #Retrocomputing\n\nhttps://github.com/needlestack/lest-c64"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "investigacion",
+      "title": "Un benchmark mide cuánto varían las respuestas de la IA, también en self-hosting",
+      "summary": "Un equipo de investigadores propone un benchmark basado en embeddings para cuantificar cuánto cambian las respuestas de un mismo modelo entre ejecuciones. Su conclusión es que ejecutar el modelo en tu propia infraestructura no garantiza reproducibilidad.",
+      "why_it_matters": "Si el resultado cambia sin tocar nada, evaluar, depurar y certificar sistemas de IA se vuelve bastante más caro.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
+      "source": "The Register",
+      "social": {
+        "x": "Mismo modelo, mismo prompt, misma máquina. Y la respuesta cambia. Un nuevo benchmark mide cuánto.\n\n#SelfHosting #LLM #Benchmarks #OpenSource\nhttps://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
+        "linkedin": "Ejecutar el modelo en tu propia infraestructura no te da reproducibilidad. Y eso desmonta parte del argumento con el que muchos equipos justifican el self-hosting.\n\nUn equipo de investigadores propone un benchmark basado en embeddings que cuantifica cuánto varían las respuestas de un mismo modelo entre ejecuciones: 𝗹𝗮 𝘃𝗮𝗿𝗶𝗮𝗯𝗶𝗹𝗶𝗱𝗮𝗱 𝗲𝘀 𝘂𝗻𝗮 𝗽𝗿𝗼𝗽𝗶𝗲𝗱𝗮𝗱 𝗱𝗲𝗹 𝘀𝗶𝘀𝘁𝗲𝗺𝗮, 𝗻𝗼 𝘂𝗻 𝗳𝗮𝗹𝗹𝗼 𝗾𝘂𝗲 𝘀𝗲 𝗮𝗿𝗿𝗲𝗴𝗹𝗲 𝗺𝗲𝘁𝗶𝗲𝗻𝗱𝗼 𝗺á𝘀 𝗵𝗮𝗿𝗱𝘄𝗮𝗿𝗲. Si el resultado cambia sin tocar nada, evaluar, depurar y certificar sistemas de IA se encarece, porque cada test deja de ser una prueba y pasa a ser una muestra. Para quien tenga que auditar o firmar un SLA, esto cambia las reglas del juego.\n\n#SelfHosting #LLM #Benchmarks #OpenSource\n\nhttps://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "herramientas",
+      "title": "Cómo sacar mejores respuestas a Perplexity",
+      "summary": "Guía práctica para construir mejores prompts en Perplexity y aprovechar su búsqueda con fuentes. El texto insiste en abrir los enlaces citados: que el buscador atribuya cada afirmación no significa que la fuente diga lo mismo.",
+      "why_it_matters": "Preguntar mejor y verificar las citas cambia el resultado de una herramienta que mucha gente usa a diario.",
+      "url": "https://www.engadget.com/2331643/how-get-better-answers-perplexity",
+      "source": "Engadget",
+      "social": {
+        "x": "Perplexity te cita la fuente. Eso no significa que la fuente diga lo que crees. Abrir el enlace es la mitad del trabajo.\n\n#Perplexity #PromptEngineering #BúsquedaWeb\nhttps://www.engadget.com/2331643/how-get-better-answers-perplexity",
+        "linkedin": "Perplexity te devuelve la respuesta con fuentes citadas. El problema es que casi nadie abre esos enlaces.\n\nQue la herramienta atribuya cada afirmación a una fuente no garantiza que la fuente sostenga lo mismo: puede matizarlo, contradecirlo o hablar de otra cosa. Para quien usa el buscador a diario para trabajar, 𝘃𝗲𝗿𝗶𝗳𝗶𝗰𝗮𝗿 𝗹𝗮 𝗰𝗶𝘁𝗮 𝗲𝘀 𝗽𝗮𝗿𝘁𝗲 𝗱𝗲𝗹 𝗽𝗿𝗼𝗺𝗽𝘁, 𝗻𝗼 𝘂𝗻 𝗲𝘅𝘁𝗿𝗮 𝗽𝗼𝘀𝘁𝗲𝗿𝗶𝗼𝗿. Y eso empieza por preguntar mejor: más contexto, más concreta, y diciendo qué formato quieres de vuelta.\n\n#Perplexity #PromptEngineering #BúsquedaWeb\n\nhttps://www.engadget.com/2331643/how-get-better-answers-perplexity"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "herramientas",
+      "title": "Spotifast, una app de escritorio no oficial y ligera para Spotify",
+      "summary": "Spotifast es una aplicación de escritorio gratuita y no oficial para Spotify, planteada como alternativa a la pesadez de la app oficial. Mantiene la reproducción y la búsqueda, pero recorta la interfaz y el consumo de recursos.",
+      "why_it_matters": "Para quien pasa horas en Spotify, una alternativa ligera puede ser la mejora más inmediata del día.",
+      "url": "https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify",
+      "source": "Wired",
+      "social": {
+        "x": "Alguien ha reescrito Spotify para escritorio: sin módulos que no usas y con una fracción del consumo. Se llama Spotifast y no es oficial.\n\n#Spotify #Spotifast #SoftwareLigero\nhttps://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify",
+        "linkedin": "La app de escritorio de Spotify pesa más de lo que justifica su función principal. Spotifast es un cliente no oficial, gratuito y ligero: mantiene reproducción y búsqueda, recorta la interfaz y baja el consumo de recursos. 𝗟𝗼 𝗿𝗲𝘃𝗲𝗹𝗮𝗱𝗼𝗿 𝗻𝗼 𝗲𝘀 𝗹𝗮 𝗮𝗽𝗽, 𝗲𝘀 𝗲𝗹 𝘀í𝗻𝘁𝗼𝗺𝗮: cuando una herramienta que solo hace bien lo esencial supone una mejora inmediata para quien la usa a diario, algo falla en el software de partida. Y eso vale igual para un reproductor de música que para las herramientas que elegimos en el trabajo.\n\n#Spotify #Spotifast #SoftwareLigero\n\nhttps://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "industria",
+      "title": "California obligará a ofrecer atención humana frente a los chatbots",
+      "summary": "California exigirá desde 2027 a las grandes empresas que ofrezcan un agente humano a los clientes que lo pidan, en un plazo de 15 minutos o mediante una llamada programada. La norma nace después de años de quejas por laberintos de chatbots.",
+      "why_it_matters": "Es el primer freno legal claro a los asistentes que atrapan al cliente sin salida.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent",
+      "source": "Ars Technica",
+      "social": {
+        "x": "California pone fecha de caducidad al laberinto de chatbots: 15 minutos para que te atienda una persona. Desde 2027.\n\n#AtenciónAlCliente #Chatbots #California\nhttps://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent",
+        "linkedin": "El chatbot ya tiene competencia legal: una persona de verdad, en menos de 15 minutos.\n\nCalifornia obligará desde 2027 a las grandes empresas a ofrecer un agente humano a quien lo pida, con una espera máxima de 15 minutos o una llamada programada. Es 𝗲𝗹 𝗽𝗿𝗶𝗺𝗲𝗿 𝗳𝗿𝗲𝗻𝗼 𝗹𝗲𝗴𝗮𝗹 𝘀𝗲𝗿𝗶𝗼 𝗮 𝗹𝗼𝘀 𝗮𝘀𝗶𝘀𝘁𝗲𝗻𝘁𝗲𝘀 𝗾𝘂𝗲 𝗮𝘁𝗿𝗮𝗽𝗮𝗻 𝗮𝗹 𝗰𝗹𝗶𝗲𝗻𝘁𝗲 𝘀𝗶𝗻 𝘀𝗮𝗹𝗶𝗱𝗮, y llega después de años de quejas por recorridos imposibles. Para quien diseña atención al cliente, el mensaje es claro: automatizar deja de ser un atajo para recortar costes y pasa a ser algo que hay que justificar con una vía de escape visible. Lo que no se ofrezca por las buenas, se acabará pagando en soporte y en reputación.\n\n#AtenciónAlCliente #Chatbots #California\n\nhttps://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "industria",
+      "title": "YouTube excluye del reparto musical a las canciones totalmente generadas por IA",
+      "summary": "YouTube dejará de incluir las canciones íntegramente generadas por IA en el reparto de ingresos de las suscripciones musicales, de modo que ese dinero vaya a artistas humanos. La plataforma añade además una herramienta que detecta imitaciones de la voz de artistas participantes.",
+      "why_it_matters": "La plataforma separa contenido humano y sintético en el dinero, no solo en las normas de la comunidad.",
+      "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists",
+      "source": "The Decoder",
+      "social": {
+        "x": "El dinero de la música ya tiene dos categorías en YouTube: la que hizo una persona y la que generó un modelo. Las canciones 100 % de IA se quedan fuera del reparto.\n\n#YouTube #YouTubeMusic #DerechosDeAutor #MúsicaGenerativa\nhttps://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists",
+        "linkedin": "El dinero de la música empieza a tener dos categorías: la que hizo una persona y la que generó un modelo.\n\nYouTube deja fuera del reparto de ingresos de las suscripciones musicales a las canciones íntegramente generadas por IA, así que ese dinero se queda en artistas humanos. Añade además una herramienta que detecta imitaciones de la voz de artistas participantes. Es la primera gran plataforma que 𝘀𝗲𝗽𝗮𝗿𝗮 𝗰𝗼𝗻𝘁𝗲𝗻𝗶𝗱𝗼 𝗵𝘂𝗺𝗮𝗻𝗼 𝘆 𝘀𝗶𝗻𝘁é𝘁𝗶𝗰𝗼 𝗲𝗻 𝗹𝗮 𝗰𝗮𝗷𝗮 𝗿𝗲𝗴𝗶𝘀𝘁𝗿𝗮𝗱𝗼𝗿𝗮, no solo en las normas de la comunidad, y eso cambia las cuentas de cualquiera que publicase música con IA esperando cobrar por ello.\n\n#YouTube #YouTubeMusic #DerechosDeAutor #MúsicaGenerativa\n\nhttps://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "lanzamientos",
+      "title": "Easy Anti-Cheat llega a Linux y Fortnite entra en beta",
+      "summary": "Epic ha publicado la segunda versión de Easy Anti-Cheat para Linux, con la que Fortnite empieza a funcionar en beta sobre este sistema. El anticheat era la barrera técnica que mantenía fuera a muchos jugadores.",
+      "why_it_matters": "Se abre en Linux un catálogo de juegos que hasta ahora dependía de un sistema antitrampas incompatible.",
+      "url": "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta",
+      "source": "Lobsters",
+      "social": {
+        "x": "Fortnite ya arranca en Linux. La barrera no era el juego: era el anticheat. Y esa barrera acaba de caer.\n\n#Linux #Fortnite #EasyAntiCheat #EpicGames\nhttps://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta",
+        "linkedin": "El anticheat era el último argumento de quien decía que en Linux no se puede jugar. Epic acaba de publicar Easy Anti-Cheat para Linux y Fortnite ya corre en beta.\n\nDurante años el sistema antitrampas fue la puerta cerrada: daba igual que Proton hiciera arrancar el juego, si el anticheat no funcionaba, no había partida. 𝗤𝘂𝗲 𝗘𝗔𝗖 𝗱é 𝘀𝗼𝗽𝗼𝗿𝘁𝗲 𝗮 𝗟𝗶𝗻𝘂𝘅 𝗮𝗯𝗿𝗲 𝘂𝗻 𝗰𝗮𝘁á𝗹𝗼𝗴𝗼 𝗲𝗻𝘁𝗲𝗿𝗼, 𝗻𝗼 𝘂𝗻 𝘀𝗼𝗹𝗼 𝘁í𝘁𝘂𝗹𝗼: los estudios que lo usan ya tienen una vía para dar el salto sin renunciar a su protección. La pregunta ahora es cuántos la aprovechan y cuánto tarda en llegar el resto.\n\n#Linux #Fortnite #EasyAntiCheat #EpicGames\n\nhttps://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "industria",
+      "title": "TSMC pone la primera piedra de su quinta planta en Arizona",
+      "summary": "TSMC ha iniciado las obras de su quinta planta de chips en Arizona, en un acto con Trump y directivos de Apple, AMD, Broadcom y Qualcomm, según recogen CNBC y Associated Press. La instalación se orienta a fabricación avanzada, con el nodo de 3 nm como referencia.",
+      "why_it_matters": "La producción de chips avanzados en Estados Unidos gana capacidad real y no solo anuncios.",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "source": "The Verge",
+      "social": {
+        "x": "TSMC ya ha puesto la primera piedra de su quinta planta en Arizona. El 3 nm empieza a dejar de ser algo que solo se fabrica en Taiwán.\n\n#TSMC #Semiconductores #Arizona #3nm\nhttps://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+        "linkedin": "El chip puntero empieza a tener una segunda casa, y no está en Asia.\n\nTSMC ha arrancado las obras de su quinta planta en Arizona con Trump y los máximos responsables de Apple, AMD, Broadcom y Qualcomm en el acto, y con el nodo de 3 nm como referencia. 𝗟𝗮 𝗳𝗮𝗯𝗿𝗶𝗰𝗮𝗰𝗶ó𝗻 𝗮𝘃𝗮𝗻𝘇𝗮𝗱𝗮 𝗲𝗻 𝗘𝘀𝘁𝗮𝗱𝗼𝘀 𝗨𝗻𝗶𝗱𝗼𝘀 𝗽𝗮𝘀𝗮 𝗱𝗲 𝗹𝗼𝘀 𝗮𝗻𝘂𝗻𝗰𝗶𝗼𝘀 𝗮 𝗹𝗮 𝗰𝗮𝗽𝗮𝗰𝗶𝗱𝗮𝗱 𝗿𝗲𝗮𝗹, y eso reordena las conversaciones de cadena de suministro de medio sector. La letra pequeña: la tecnología de vanguardia seguirá arrancando primero en Taiwán y Arizona suma volumen años después, así que quien tenga que decidir dónde produce debería mirar plazos y no solo titulares.\n\n#TSMC #Semiconductores #Arizona #3nm\n\nhttps://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Interfaz local para ejecutar y entrenar LLMs y modelos de difusión, con soporte para GGUF, MLX, Qwen, DeepSeek, Gemma, FLUX y bastantes más. Es una de las formas más sencillas de tener tus propios modelos funcionando en tu máquina sin pelearte con scripts.",
+      "language": "Python",
+      "stars": 81099,
+      "social": {
+        "x": "81k estrellas para entrenar y ejecutar LLMs en tu propia máquina. Sin scripts rotos, sin cuota mensual: Unsloth corre GGUF, MLX, Qwen, DeepSeek y FLUX en local.\n\n#Unsloth #LLM #OpenSource #Python\nhttps://github.com/unslothai/unsloth",
+        "linkedin": "TIENES PORTÁTIL. TE FALTA ESTO PARA ENTRENAR TUS PROPIOS MODELOS SIN PELEARTE CON EL ENTORNO.\n\nMontar un LLM en local suele acabar en una tarde perdida entre dependencias, drivers y scripts que ya no funcionan como decía el tutorial. Unsloth reduce todo eso a una interfaz: descargas, ajustas y entrenas, con 81.000 estrellas detrás y código open source en Python.\n\n→ Ejecuta y entrena LLMs y modelos de difusión en tu propia máquina, sin depender de una API de pago.\n→ Soporte para GGUF, MLX, Qwen, DeepSeek, Gemma, FLUX y bastantes más.\n→ Instalación y arranque sin montar a mano el circo de scripts habitual.\n→ Al ser Python, se integra en el flujo de trabajo que ya tienes.\n\n𝗲𝗻𝘁𝗿𝗲𝗻𝗮𝗿 𝗲𝗻 𝗹𝗼𝗰𝗮𝗹 𝗵𝗮 𝗱𝗲𝗷𝗮𝗱𝗼 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻 𝗳𝗶𝗻 𝗱𝗲 𝘀𝗲𝗺𝗮𝗻𝗮 𝗽𝗲𝗿𝗱𝗶𝗱𝗼.\n\nSi tienes un modelo pendiente de probar, guarda este post y vuelve a él cuando lo necesites. Te dejo el repo abajo.\n\n#Unsloth #LLM #OpenSource #Python\n\nhttps://github.com/unslothai/unsloth"
+      }
+    },
+    {
+      "name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "Servidor de inferencia de LLMs pensado para Apple Silicon, con batching continuo y caché en SSD, que se gestiona desde la barra de menús de macOS. Muy práctico si tienes un Mac con chip M y quieres servir modelos con buen rendimiento sin montar infraestructura aparte.",
+      "language": "Python",
+      "stars": 24400,
+      "social": {
+        "x": "24.400 estrellas para un servidor de LLMs que vive en la barra de menús de tu Mac. Batching continuo, caché en SSD y cero infraestructura extra.\n\n#omlx #AppleSilicon #OpenSource #Python\nhttps://github.com/jundot/omlx",
+        "linkedin": "TU MAC PUEDE SERVIR LLMs SIN MONTAR NADA MÁS\n\nComprar una GPU o pagar una API por token no es la única vía. omlx convierte un Mac con chip M en un servidor de inferencia: se abre desde la barra de menús y queda sirviendo modelos, sin montar infraestructura aparte.\n\nLa clave es 𝗲𝗹 𝗯𝗮𝘁𝗰𝗵𝗶𝗻𝗴 𝗰𝗼𝗻𝘁𝗶𝗻𝘂𝗼 𝗰𝗼𝗻 𝗰𝗮𝗰𝗵é 𝗲𝗻 𝗦𝗦𝗗, que es justo lo que evita que el rendimiento se hunda cuando llegan varias peticiones a la vez.\n\n→ Servidor de inferencia de LLMs pensado para Apple Silicon\n→ Batching continuo, para atender peticiones concurrentes sin encolarlas de una en una\n→ Caché en SSD, para no recalcular lo que ya se ha procesado\n→ Gestión desde la barra de menús de macOS, sin pelearse con la terminal\n→ Escrito en Python y open source\n\nCon 24.400 estrellas, es de las formas más baratas de tener un endpoint propio en casa o en la oficina.\n\nSi tienes un Mac con chip M muerto de risa, guarda el post: te dejo el repo abajo.\n\n#omlx #AppleSilicon #OpenSource #Python\n\nhttps://github.com/jundot/omlx"
+      }
+    },
+    {
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Motor de inferencia que promete mover modelos de IA grandes en hardware de consumo, con instalación en un clic para Windows, Linux y macOS y soporte para Intel, AMD, Nvidia y Apple. Merece la pena si quieres probar modelos potentes sin una GPU de gama alta.",
+      "language": "C++",
+      "stars": 51805,
+      "social": {
+        "x": "51k estrellas para un motor de inferencia en C++ que mueve modelos grandes en un PC de casa. Instalación en un clic y funciona con Intel, AMD, Nvidia y Apple. Sin GPU de gama alta.\n\n#Strata #OpenSource #CPlusPlus #LocalLLM\nhttps://github.com/Niko1221/Strata",
+        "linkedin": "TU GRÁFICA INTEGRADA NO ES EL PROBLEMA. EL PROBLEMA ERA EL MOTOR.\n\nCada vez que alguien quiere probar un modelo grande en local, la conversación acaba igual: necesitas una GPU de gama alta y, si no la tienes, te aguantas. Strata plantea justo lo contrario, 𝗺𝗼𝘃𝗲𝗿 𝗺𝗼𝗱𝗲𝗹𝗼𝘀 𝗴𝗿𝗮𝗻𝗱𝗲𝘀 𝗲𝗻 𝗵𝗮𝗿𝗱𝘄𝗮𝗿𝗲 𝗱𝗲 𝗰𝗼𝗻𝘀𝘂𝗺𝗼, con una instalación en un clic y sin obligarte a montar un equipo dedicado.\n\nLo interesante no es solo el rendimiento, es que quita de la ecuación el requisito de hardware:\n\n→ Un solo instalador para Windows, Linux y macOS, sin compilar nada a mano.\n→ Soporte para Intel, AMD, Nvidia y Apple, así que no dependes de una marca concreta.\n→ Escrito en C++, pensado para exprimir lo que ya tienes en la máquina.\n→ 51.805 estrellas: mucha gente ya lo está probando en su día a día.\n\nSi llevas tiempo queriendo testear modelos potentes sin pasar por caja, este es el atajo. Guarda el post y prueba Strata este fin de semana: te dejo el repositorio justo abajo.\n\n#Strata #OpenSource #CPlusPlus #LocalLLM\n\nhttps://github.com/Niko1221/Strata"
+      }
+    },
+    {
+      "name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Da acceso gratuito a Claude Code, Codex, Antigravity y otros agentes de programación desde la terminal, el IDE, el móvil o el navegador, con más de 1300 millones de tokens disponibles. Una manera cómoda de probar distintos harness y modelos sin pagar suscripción.",
+      "language": "Python",
+      "stars": 77097,
+      "social": {
+        "x": "77.097 estrellas y cero suscripción. Este repo abre Claude Code, Codex y otros agentes con más de 1300 millones de tokens, desde la terminal o el móvil.\n\n#ClaudeCode #Codex #OpenSource #Python\nhttps://github.com/Alishahryar1/free-claude-code",
+        "linkedin": "PROBAR CLAUDE CODE SIN PAGAR SUSCRIPCIÓN YA ES POSIBLE.\n\nCada harness nuevo que sale te obliga a lo mismo: pasar por caja, elegir un plan y atarte a un modelo. Este repo hace justo lo contrario. Reúne el acceso a Claude Code, Codex, Antigravity y otros agentes de programación en un único punto, con más de 1300 millones de tokens disponibles y sin cuota mensual de por medio.\n\nLa clave no es solo el precio: es poder comparar. 𝗟𝗮𝗻𝘇𝗮𝗿 𝗲𝗹 𝗺𝗶𝘀𝗺𝗼 𝗽𝗿𝗼𝗺𝗽𝘁 𝗰𝗼𝗻𝘁𝗿𝗮 𝘃𝗮𝗿𝗶𝗼𝘀 𝗵𝗮𝗿𝗻𝗲𝘀𝘀 𝘆 𝗺𝗼𝗱𝗲𝗹𝗼𝘀 es la forma más rápida de saber cuál te sirve de verdad, y aquí lo tienes sin montar nada por tu cuenta.\n\n→ Funciona desde la terminal, el IDE, el móvil o el navegador, así que no te obliga a cambiar de flujo de trabajo.\n→ Cubre varios agentes de programación en el mismo sitio, sin instalar un cliente distinto para cada uno.\n→ Está escrito en Python, con lo que puedes leer el código y adaptarlo a lo que necesites.\n→ Ideal para probar antes de decidir: mides, comparas y luego pagas solo lo que te aporte.\n\nSi estás evaluando qué agente encaja en tu día a día, esto te ahorra semanas de altas, bajas y facturas. Guárdate el post para tenerlo a mano la próxima vez que salga un modelo nuevo que quieras probar.\n\nTe dejo el repo abajo.\n\n#ClaudeCode #Codex #OpenSource #Python\n\nhttps://github.com/Alishahryar1/free-claude-code"
+      }
+    },
+    {
+      "name": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Plantilla de CRM self-hosted para WhatsApp con bandeja de entrada compartida, contactos, pipelines de ventas, difusiones y automatizaciones sin código. Puedes hacer fork, ponerle tu marca y desplegarla donde quieras.",
+      "language": "TypeScript",
+      "stars": 3190,
+      "social": {
+        "x": "Los CRM de WhatsApp te cobran por usuario. Este es self-hosted, con bandeja compartida y pipelines, y ya suma 3.190 estrellas. Fork, tu marca y a correr.\n\n#WhatsApp #CRM #TypeScript #OpenSource\nhttps://github.com/ArnasDon/wacrm",
+        "linkedin": "TU CRM DE WHATSAPP NO TIENE POR QUÉ COBRARTE POR USUARIO.\n\nLa mayoría de plataformas de inbox para WhatsApp van por asiento: cuanto más crece el equipo comercial, más sube la factura cada mes. wacrm va por otro camino: es una plantilla self-hosted en TypeScript que puedes hacer fork, ponerle tu marca y desplegar donde quieras.\n\nY lo interesante no es solo el ahorro, es que 𝗹𝗼𝘀 𝗱𝗮𝘁𝗼𝘀 𝘆 𝗹𝗮𝘀 𝗰𝗼𝗻𝘃𝗲𝗿𝘀𝗮𝗰𝗶𝗼𝗻𝗲𝘀 𝘀𝗲 𝗾𝘂𝗲𝗱𝗮𝗻 𝗲𝗻 𝘁𝘂 𝗶𝗻𝗳𝗿𝗮𝗲𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗮.\n\n→ Bandeja de entrada compartida para que varios agentes atiendan el mismo número sin pisarse.\n→ Contactos y pipelines de ventas para mover cada conversación por sus fases.\n→ Difusiones para lanzar campañas sin salir del CRM.\n→ Automatizaciones sin código para responder, etiquetar y enrutar.\n→ 3.190 estrellas en GitHub y un stack TypeScript fácil de extender.\n\nSi gestionas ventas por WhatsApp, guarda este post: te dejo el repo abajo.\n\n#WhatsApp #CRM #TypeScript #OpenSource\n\nhttps://github.com/ArnasDon/wacrm"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "Memoria de agentes de IA: cuándo recortar el historial y cuándo resumirlo",
+      "url": "https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api",
+      "source": "Towards Data Science",
+      "summary": "Compara las dos estrategias habituales para que un agente no reviente la ventana de contexto, con código en Python sobre la API de OpenAI. Verás qué información se pierde al truncar mensajes antiguos, qué aporta un resumen y cómo elegir según el tipo de conversación y el coste que asumas por llamada.",
+      "tema": "ia"
+    },
+    {
+      "title": "801 consultas rápidas, una petición lenta: el problema N+1 que nadie veía en las trazas",
+      "url": "https://medium.com/engineering-playbook/n-1-query-problem-fe144697d9d4",
+      "source": "Medium: Programming",
+      "summary": "Explica cómo diagnosticar el problema N+1 cuando ningún span individual parece lento y el log de consultas lentas está vacío: la clave está en leer la cascada de trazas y contar consultas por petición. Aprenderás por qué el rendimiento se degrada por acumulación y qué patrones de acceso conviene revisar antes de tocar índices o caché.",
+      "tema": "programacion"
+    },
+    {
+      "title": "Una dead letter queue sin dueño: 41.000 mensajes acumulados durante 214 días",
+      "url": "https://medium.com/engineering-playbook/dead-letter-queue-930daa3ecda7",
+      "source": "Medium: Programming",
+      "summary": "Repasa en nueve puntos qué falla cuando una cola de mensajes muertos no tiene responsable: alertas que nadie mira, metadatos incompletos y reintentos que empeoran el problema. Incluye criterios para asignar ownership, revisar los mensajes con seguridad y montar un bucle de redrive que no vuelva a enterrar los fallos.",
+      "tema": "arquitectura"
+    },
+    {
+      "title": "Localizar una app de React al alemán con i18next: más allá de traducir cadenas",
+      "url": "https://www.freecodecamp.org/news/localize-react-app-german-i18next",
+      "source": "freeCodeCamp",
+      "summary": "Guía práctica para montar i18next en una aplicación React pensando en usuarios germanoparlantes, con los problemas que aparecen cuando el idioma cambia la longitud del texto, el orden de las palabras o el formato de fechas y números. Sirve como plantilla para cualquier otro idioma y para dejar la internacionalización preparada desde el principio.",
+      "tema": "web"
+    },
+    {
+      "title": "SQLAlchemy desde cero: modelar tablas y consultar sin escribir SQL a mano",
+      "url": "https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python",
+      "source": "freeCodeCamp",
+      "summary": "Recorre el uso del ORM de SQLAlchemy para definir modelos, relacionar tablas y lanzar consultas desde Python sin construir SQL manualmente. Ayuda a entender qué hace el ORM por debajo, cómo se comportan las sesiones y en qué casos conviene seguir escribiendo SQL explícito.",
+      "tema": "datos"
+    },
+    {
+      "title": "Por qué colorear de más estropea tus diapositivas (y qué hacer en su lugar)",
+      "url": "https://medium.com/@noah_mondayfile/why-the-more-you-color-a-slide-deck-the-worse-it-usually-looks-d3100a27b4be",
+      "source": "Medium: UX",
+      "summary": "Explica criterios concretos para elegir color en una presentación: paletas 70-25-5, uniformidad perceptual en OKLCH, contraste APCA y lo que el ojo procesa en los primeros 200 ms. Aprenderás a limitar la paleta y a comprobar el contraste para que el contenido se lea sin esfuerzo, tanto en pantalla como proyectado.",
+      "tema": "diseno"
+    }
+  ]
+}

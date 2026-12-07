@@ -1,0 +1,355 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-07T23:48:56.660Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "lanzamientos",
+      "title": "Cohere estrena Transcribe 2, dos modelos de voz open source para transcribir en directo",
+      "summary": "Cohere ha publicado la familia Transcribe 2, formada por un modelo completo de 4,32 GB y una variante Nano, ambos con licencia Apache 2.0 y buenos resultados en el leaderboard OpenASR de Hugging Face. Simon Willison ha montado, con ayuda de Claude Opus 5.5, una aplicación web que los usa para transcripción en vivo y permite probarlos sin instalar nada.",
+      "why_it_matters": "Son modelos de reconocimiento de voz que cualquiera puede descargar, ejecutar en su propia infraestructura y adaptar sin pasar por una API de pago.",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+      "source": "Simon Willison",
+      "social": {
+        "x": "Cohere suelta dos modelos de voz open source que puedes ejecutar en tu propia máquina. Y ya hay una web para probarlos sin instalar nada.\n\n#Cohere #OpenSource #ASR #HuggingFace\nhttps://simonwillison.net/2026/Dec/7/transcribe-2",
+        "linkedin": "La transcripción en vivo deja de pasar por la API de nadie.\n\nCohere ha publicado la familia Transcribe 2 bajo licencia Apache 2.0: un modelo completo de 4,32 GB y una variante Nano, con buenos resultados en el leaderboard OpenASR de Hugging Face. Simon Willison ya ha montado, con ayuda de Claude, una aplicación web que los usa para transcribir en directo, así que se pueden probar sin instalar nada. Para quien maneja audio sensible o muchas horas al mes, 𝗲𝗷𝗲𝗰𝘂𝘁𝗮𝗿 𝗲𝗹 𝗔𝗦𝗥 𝗲𝗻 𝘁𝘂 𝗽𝗿𝗼𝗽𝗶𝗮 𝗶𝗻𝗳𝗿𝗮𝗲𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗮 𝗰𝗮𝗺𝗯𝗶𝗮 𝗹𝗮 𝗳𝗮𝗰𝘁𝘂𝗿𝗮 𝘆 𝘁𝗮𝗺𝗯𝗶é𝗻 𝗲𝗹 𝗰𝘂𝗺𝗽𝗹𝗶𝗺𝗶𝗲𝗻𝘁𝗼: los datos dejan de salir de casa.\n\n#Cohere #OpenSource #ASR #HuggingFace\n\nhttps://simonwillison.net/2026/Dec/7/transcribe-2"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "lanzamientos",
+      "title": "GitHub presenta Copilot Fusion, su orquestador de agentes de código",
+      "summary": "Copilot Fusion decide el modelo, el flujo de trabajo y el esfuerzo de razonamiento en cada turno de una tarea de código con agentes. GitHub asegura que encabeza el índice de agentes de código de Artificial Analysis con un tercio del coste habitual.",
+      "why_it_matters": "Señala hacia dónde va la programación asistida: no un único modelo, sino un orquestador que elige el más rentable en cada paso.",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "source": "GitHub Blog",
+      "social": {
+        "x": "GitHub asegura que su orquestador de agentes lidera el índice de código con un tercio del coste. La clave no es el modelo: es quién lo elige.\n\n#GitHubCopilot #CopilotFusion #GitHub #ArtificialAnalysis\nhttps://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+        "linkedin": "El debate sobre qué modelo escribe mejor código puede estar mirando al sitio equivocado.\n\nCopilot Fusion no entrena nada nuevo: decide en cada turno qué modelo usar, cuánto razonar y qué flujo seguir. GitHub afirma que así encabeza el índice de agentes de código de Artificial Analysis con 𝘂𝗻 𝘁𝗲𝗿𝗰𝗶𝗼 𝗱𝗲𝗹 𝗰𝗼𝘀𝘁𝗲 𝗵𝗮𝗯𝗶𝘁𝘂𝗮𝗹. Si el dato se sostiene, la ventaja competitiva se desplaza del modelo al orquestador, y a los equipos les tocará medir coste por tarea terminada en lugar de calidad en abstracto.\n\n#GitHubCopilot #CopilotFusion #GitHub #ArtificialAnalysis\n\nhttps://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "lanzamientos",
+      "title": "Google publica A2UI 1.0, un protocolo abierto para interfaces generadas por agentes",
+      "summary": "La versión 1.0 permite que los agentes devuelvan interfaces interactivas en lugar de texto plano, con llamadas a funciones bidireccionales, catálogos mixtos de componentes y accesibilidad integrada. Hay renderers para React, Angular, Lit, Flutter y SwiftUI, aunque algunos críticos han señalado riesgos de seguridad y que el SDK de Python aún no cubre las llamadas nuevas.",
+      "why_it_matters": "Es una pieza clave para que los agentes dejen de responder con texto y empiecen a construir pantallas utilizables dentro de otras aplicaciones.",
+      "url": "https://www.infoq.com/news/2026/12/google-a2ui-1",
+      "source": "InfoQ",
+      "social": {
+        "x": "El agente deja de escribirte párrafos y te devuelve una pantalla que puedes usar. Google publica A2UI 1.0, con renderers para React, Angular, Flutter y SwiftUI.\n\n#A2UI #Google #OpenSource #React\nhttps://www.infoq.com/news/2026/12/google-a2ui-1",
+        "linkedin": "Los agentes llevan dos años soltando párrafos que el usuario tiene que interpretar y traducir a clics. A2UI 1.0 cambia el entregable: en lugar de texto, el agente devuelve 𝘂𝗻𝗮 𝗶𝗻𝘁𝗲𝗿𝗳𝗮𝘇 𝗶𝗻𝘁𝗲𝗿𝗮𝗰𝘁𝗶𝘃𝗮 𝗾𝘂𝗲 𝘀𝗲 𝗿𝗲𝗻𝗱𝗲𝗿𝗶𝘇𝗮 𝗱𝗲𝗻𝘁𝗿𝗼 𝗱𝗲 𝘁𝘂 𝗽𝗿𝗼𝗽𝗶𝗮 𝗮𝗽𝗹𝗶𝗰𝗮𝗰𝗶ó𝗻, con llamadas a funciones bidireccionales y accesibilidad incluida. Google abre el protocolo y publica renderers para React, Angular, Lit, Flutter y SwiftUI, así que la carrera deja de ir sobre quién redacta mejor la respuesta y pasa a ir sobre quién define cómo se pinta. La letra pequeña importa: una pantalla generada en tiempo de ejecución es superficie de ataque nueva, y el SDK de Python todavía no cubre las llamadas nuevas.\n\n#A2UI #Google #OpenSource #React\n\nhttps://www.infoq.com/news/2026/12/google-a2ui-1"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "lanzamientos",
+      "title": "NVIDIA abre en NeurIPS nuevos modelos y research para agentes, robótica y clima",
+      "summary": "En NeurIPS, NVIDIA ha presentado modelos abiertos orientados a agentes más rápidos, robots más capaces y avances en ciencia del clima. La compañía invita a los investigadores a adaptar y entrenar esos modelos por su cuenta.",
+      "why_it_matters": "Los pesos abiertos permiten a los equipos de investigación partir de modelos potentes sin depender de una API propietaria.",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research",
+      "source": "NVIDIA Blog",
+      "social": {
+        "x": "NVIDIA publica los pesos de sus nuevos modelos de agentes, robótica y clima. El mensaje de fondo: no hace falta pasar por su API.\n\n#NVIDIA #NeurIPS #OpenSource #Robotica\nhttps://blogs.nvidia.com/blog/neurips-open-models-research",
+        "linkedin": "NVIDIA acaba de abrir pesos en tres frentes que rara vez van juntos: agentes, robótica y clima.\nEn NeurIPS ha presentado modelos que cualquier investigador puede adaptar y entrenar por su cuenta, y ese detalle es el que importa. Para un equipo con GPUs y prisa, el punto de partida deja de ser cero: se arranca desde un modelo potente en vez de montar el pipeline entero. 𝗟𝗮 𝘃𝗲𝗻𝘁𝗮𝗷𝗮 𝗰𝗼𝗺𝗽𝗲𝘁𝗶𝘁𝗶𝘃𝗮 𝘀𝗲 𝗺𝘂𝗲𝘃𝗲 𝗱𝗲𝗹 𝗮𝗰𝗰𝗲𝘀𝗼 𝗮𝗹 𝗺𝗼𝗱𝗲𝗹𝗼 𝗮𝗹 𝗰𝗿𝗶𝘁𝗲𝗿𝗶𝗼 𝗽𝗮𝗿𝗮 𝗲𝗻𝘁𝗿𝗲𝗻𝗮𝗿𝗹𝗼, y quien no tenga ese criterio solo habrá cambiado una dependencia por otra.\n\n#NVIDIA #NeurIPS #OpenSource #Robotica\n\nhttps://blogs.nvidia.com/blog/neurips-open-models-research"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "investigacion",
+      "title": "Fujitsu promete multiplicar por diez la velocidad de los LLM en tareas con mucho contexto",
+      "summary": "Fujitsu ha desvelado una nueva arquitectura de LLM que, según la compañía, acelera hasta diez veces las tareas con contextos largos. La presentación se acompaña de un modelo propio con un rendimiento similar a Gemma 4.",
+      "why_it_matters": "Procesar contextos largos es uno de los cuellos de botella prácticos de los agentes, y cualquier avance ahí se nota de inmediato en coste y latencia.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120",
+      "source": "The Register",
+      "social": {
+        "x": "Fujitsu dice que puede acelerar los LLM diez veces en tareas de contexto largo. Es justo el cuello de botella que frena a los agentes.\n\n#Fujitsu #LLM #Agentes\nhttps://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120",
+        "linkedin": "El freno real de los agentes no está en el modelo, está en el contexto.\n\nFujitsu acaba de presentar una arquitectura que, según sus cifras, acelera hasta diez veces las tareas con contextos largos, acompañada de un modelo propio que rinde de forma parecida a Gemma 4. Si el dato se sostiene fuera del laboratorio, 𝗰𝗮𝗱𝗮 𝘁𝗼𝗸𝗲𝗻 𝗱𝗲 𝗰𝗼𝗻𝘁𝗲𝘅𝘁𝗼 𝗽𝗮𝘀𝗮 𝗮 𝗰𝗼𝘀𝘁𝗮𝗿 𝗺𝗲𝗻𝗼𝘀 𝘆 𝗮 𝗹𝗹𝗲𝗴𝗮𝗿 𝗮𝗻𝘁𝗲𝘀, y eso amplía de golpe lo que un agente puede leer de una tirada. De momento es una promesa sin benchmarks independientes: toca esperar a verla en producción, pero la dirección del problema es la correcta.\n\n#Fujitsu #LLM #Agentes\n\nhttps://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "industria",
+      "title": "OpenAI, NVIDIA, Microsoft y Notion se alían para que los agentes compartan contexto",
+      "summary": "Las cuatro compañías se han comprometido a adoptar los estándares de contexto interoperable, un conjunto de especificaciones para que distintos agentes compartan skills, plugins e instrucciones. El objetivo es que un agente pueda reutilizar las capacidades definidas para otro sin integraciones a medida.",
+      "why_it_matters": "Si el estándar cuaja, los agentes dejarán de vivir en compartimentos estancos y podrán colaborar entre plataformas.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source": "The Verge",
+      "social": {
+        "x": "OpenAI, NVIDIA, Microsoft y Notion pactan algo poco habitual: que sus agentes compartan contexto entre ellos. Si el estándar cuaja, se acaban las integraciones a medida.\n\n#OpenAI #NVIDIA #Microsoft #AIAgents\nhttps://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+        "linkedin": "Cuatro de las empresas con más agentes en producción acaban de admitir que ninguno gana si se queda en su propio jardín.\n\nOpenAI, NVIDIA, Microsoft y Notion se comprometen a adoptar los estándares de contexto interoperable: especificaciones para que un agente reutilice skills, plugins e instrucciones definidas para otro, sin conectar nada a mano. 𝗘𝗹 𝘃𝗮𝗹𝗼𝗿 𝘆𝗮 𝗻𝗼 𝗲𝘀𝘁á 𝗲𝗻 𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼, 𝘀𝗶𝗻𝗼 𝗲𝗻 𝗾𝘂𝗲 𝗲𝗹 𝗲𝗰𝗼𝘀𝗶𝘀𝘁𝗲𝗺𝗮 𝗵𝗮𝗯𝗹𝗲 𝗲𝗹 𝗺𝗶𝘀𝗺𝗼 𝗶𝗱𝗶𝗼𝗺𝗮, y eso desplaza la ventaja competitiva hacia quien tenga más capacidad conectada. Si el estándar cuaja, muchos equipos pueden dejar de invertir en conectores a medida y replantear su hoja de ruta de integraciones.\n\n#OpenAI #NVIDIA #Microsoft #AIAgents\n\nhttps://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "herramientas",
+      "title": "Sans AI, una tipografía que convierte el texto en ruido para los bots de IA",
+      "summary": "La Universidad RMIT de Australia ha creado Sans AI, una tipografía que las personas leen con normalidad pero que los bots convierten en texto ilegible. Una extensión de Chrome cambia al azar el código que hay detrás de cada letra, de modo que los scrapers reciben basura; no protege el texto que aparece en capturas de pantalla.",
+      "why_it_matters": "Es una defensa barata contra el scraping masivo de contenido para entrenar modelos, aunque no resuelva el problema de fondo.",
+      "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots",
+      "source": "The Decoder",
+      "social": {
+        "x": "Tú la lees sin esfuerzo. Un scraper de IA recibe basura. La trampa está en el código de cada letra y ya funciona como extensión de Chrome.\n\n#SansAI #RMIT #WebScraping\nhttps://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots",
+        "linkedin": "Sans AI es una tipografía que tú lees con normalidad y que un bot convierte en ruido.\nLa Universidad RMIT de Australia ha creado un tipo de letra que cambia al azar el código que hay detrás de cada letra: los scrapers reciben texto ilegible mientras la página se ve intacta, y una extensión de Chrome ya lo aplica. 𝗘𝘀 𝗹𝗮 𝗱𝗲𝗳𝗲𝗻𝘀𝗮 𝗺á𝘀 𝗯𝗮𝗿𝗮𝘁𝗮 𝗾𝘂𝗲 𝗵𝗮 𝗮𝗽𝗮𝗿𝗲𝗰𝗶𝗱𝗼 𝗰𝗼𝗻𝘁𝗿𝗮 𝗲𝗹 𝘀𝗰𝗿𝗮𝗽𝗶𝗻𝗴 𝗺𝗮𝘀𝗶𝘃𝗼 𝗽𝗮𝗿𝗮 𝗲𝗻𝘁𝗿𝗲𝗻𝗮𝗿 𝗺𝗼𝗱𝗲𝗹𝗼𝘀, aunque no toca el problema de fondo: si el texto se ve en pantalla, una captura se lo lleva igual. Para medios y proyectos que viven de su contenido, esto es una capa más, no una muralla.\n\n#SansAI #RMIT #WebScraping\n\nhttps://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "herramientas",
+      "title": "Cómo activar prompt caching en modelos open weight sobre Amazon SageMaker AI",
+      "summary": "AWS explica cómo habilitar el prefix caching de SGLang para modelos open weight desplegados en Amazon SageMaker AI. El artículo mide el ahorro en tiempo hasta el primer token, en throughput y en coste sobre endpoints en tiempo real.",
+      "why_it_matters": "El prompt caching deja de ser exclusivo de las APIs gestionadas y pasa a estar al alcance de quien sirve modelos por su cuenta.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai",
+      "source": "AWS Machine Learning",
+      "social": {
+        "x": "El prompt caching ya no es solo cosa de las APIs gestionadas. AWS explica cómo activarlo con SGLang en modelos open weight sobre SageMaker.\n\n#SageMaker #SGLang #AWS #OpenSource\nhttps://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai",
+        "linkedin": "El prompt caching deja de ser un privilegio de las APIs gestionadas.\n\nAWS ha publicado cómo habilitar el prefix caching de SGLang para modelos open weight desplegados en SageMaker AI, con medidas de tiempo hasta el primer token, throughput y coste sobre endpoints en tiempo real. Para quien sirve modelos por su cuenta, el cambio es de fondo: 𝗲𝗹 𝗽𝗿𝗲𝗳𝗶𝗷𝗼 𝗱𝗲𝗷𝗮 𝗱𝗲 𝗿𝗲𝗽𝗿𝗼𝗰𝗲𝘀𝗮𝗿𝘀𝗲 𝗲𝗻 𝗰𝗮𝗱𝗮 𝗽𝗲𝘁𝗶𝗰𝗶ó𝗻 y el ahorro aparece donde más duele, en la factura de GPU y en la latencia percibida. Toca revisar qué endpoints tienen prompts de sistema lo bastante largos como para que esto se note.\n\n#SageMaker #SGLang #AWS #OpenSource\n\nhttps://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "herramientas",
+      "title": "AWS relanza Amplify como plataforma full-stack con Postgres y deploys guiados por agentes",
+      "summary": "Amplify pasa a agrupar hosting web, PostgreSQL gestionado, autenticación y una Data API compatible con PostgREST, todo con planes mensuales fijos. Añade bases de datos por rama, backends locales y vuelta atrás a cualquiera de los 50 últimos deploys, con desarrolladores y agentes de código como público objetivo.",
+      "why_it_matters": "Simplifica montar el backend de una aplicación, aunque algunos desarrolladores alertan del lock-in y del modelo de pausa al alcanzar el límite del plan.",
+      "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres",
+      "source": "InfoQ",
+      "social": {
+        "x": "Montar el backend de una app eran cinco servicios y una tarde de fontanería. AWS lo quiere dejar en uno solo, y que lo despliegue un agente.\n\n#AWS #Amplify #PostgreSQL #PostgREST\nhttps://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres",
+        "linkedin": "Montar el backend de una aplicación eran cinco servicios, tres consolas y una tarde de pegamento. AWS quiere reducirlo a uno solo.\n\nAmplify vuelve como plataforma full-stack: hosting, PostgreSQL gestionado, autenticación y una Data API compatible con PostgREST, todo con planes mensuales fijos y 𝗱𝗲𝗽𝗹𝗼𝘆𝘀 𝗾𝘂𝗲 𝗽𝘂𝗲𝗱𝗲 𝗹𝗮𝗻𝘇𝗮𝗿 𝘂𝗻 𝗮𝗴𝗲𝗻𝘁𝗲 𝗱𝗲 𝗰ó𝗱𝗶𝗴𝗼, no solo una persona. Para un equipo pequeño esto quita meses de fontanería, aunque conviene leer la letra pequeña: bases de datos por rama, vuelta atrás a cualquiera de los 50 últimos deploys y un modelo de pausa al tocar el límite del plan que ya ha levantado recelos por lock-in. La comodidad se paga en dependencia, y cada equipo debería decidir cuánta está dispuesto a firmar.\n\n#AWS #Amplify #PostgreSQL #PostgREST\n\nhttps://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "herramientas",
+      "title": "Chrome 154 estrena la propiedad CSS frame-sizing para iframes adaptables",
+      "summary": "Chrome y Edge 154, estables desde el 22 de septiembre, incorporan frame-sizing y una meta etiqueta opcional que permiten crear iframes adaptables sin recurrir a postMessage. Firefox y Safari todavía no la soportan, así que los scripts clásicos siguen siendo necesarios, y algunos revisores han advertido de riesgos de seguridad por el opt-in sin ámbito definido.",
+      "why_it_matters": "Elimina un hack muy extendido en el desarrollo web y conviene saber cuándo se puede usar y cuándo hay que mantener el fallback.",
+      "url": "https://www.infoq.com/news/2026/12/chrome-154-iframe",
+      "source": "InfoQ",
+      "social": {
+        "x": "Llevas años ajustando iframes con postMessage. Chrome 154 quiere que dejes de hacerlo: llega frame-sizing, y solo funciona en Chromium.\n\n#CSS #Chrome #Edge #DesarrolloWeb\nhttps://www.infoq.com/news/2026/12/chrome-154-iframe",
+        "linkedin": "El hack de postMessage para ajustar la altura de un iframe tiene los días contados.\n\nChrome y Edge 154, estables desde el 22 de septiembre, incorporan 𝗳𝗿𝗮𝗺𝗲-𝘀𝗶𝘇𝗶𝗻𝗴: 𝗶𝗳𝗿𝗮𝗺𝗲𝘀 𝗮𝗱𝗮𝗽𝘁𝗮𝗯𝗹𝗲𝘀 𝘀𝗶𝗻 𝗲𝘀𝗰𝗿𝗶𝗯𝗶𝗿 𝘂𝗻𝗮 𝗹í𝗻𝗲𝗮 𝗱𝗲 𝗝𝗮𝘃𝗮𝗦𝗰𝗿𝗶𝗽𝘁. El detalle incómodo es que Firefox y Safari no lo soportan, así que el fallback sigue siendo obligatorio durante un tiempo, y el opt-in sin ámbito definido ya ha hecho saltar avisos de seguridad a algunos revisores. Para un equipo con iframes embebidos de terceros, la lectura es clara: probarlo ya en entornos internos, pero no retirar el script clásico hasta que el soporte sea real en todos los navegadores.\n\n#CSS #Chrome #Edge #DesarrolloWeb\n\nhttps://www.infoq.com/news/2026/12/chrome-154-iframe"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "industria",
+      "title": "Google duplica el precio de la API de sus modelos Gemini para código",
+      "summary": "Google ha puesto fin a los descuentos de lanzamiento de Carbon y Argon, sus modelos Gemini orientados a código, y subirá también el precio de Flash en enero. Quien integre estos modelos notará el salto en la factura.",
+      "why_it_matters": "Afecta de lleno al coste de las herramientas de programación con IA que se apoyan en la API de Google.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+      "source": "The Register",
+      "social": {
+        "x": "Programar con Gemini acaba de subir de precio: Google duplica la tarifa de sus modelos para código y en enero sube también Flash.\n\n#Gemini #Google #APIs #DevTools\nhttps://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+        "linkedin": "Google acaba de duplicar el precio de la API de sus modelos Gemini para código. Y no es un ajuste puntual: Carbon y Argon pierden los descuentos de lanzamiento, y Flash sube también en enero.\n\nPara quien tiene un asistente de programación montado sobre la API de Google, el golpe llega a la factura sin haber tocado una sola línea de código. 𝗘𝗹 𝗰𝗼𝘀𝘁𝗲 𝗽𝗼𝗿 𝘁𝗼𝗸𝗲𝗻 𝘃𝘂𝗲𝗹𝘃𝗲 𝗮 𝘀𝗲𝗿 𝘂𝗻 𝗰𝗿𝗶𝘁𝗲𝗿𝗶𝗼 𝗱𝗲 𝗮𝗿𝗾𝘂𝗶𝘁𝗲𝗰𝘁𝘂𝗿𝗮: quien eligió Gemini por precio tiene ahora un motivo muy concreto para meter una capa de abstracción y poder cambiar de proveedor sin reescribir nada.\n\n#Gemini #Google #APIs #DevTools\n\nhttps://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "herramientas",
+      "title": "Por qué conviene cambiar el allocator por defecto en servicios Rust con Tokio",
+      "summary": "Un análisis en producción muestra que el allocator por defecto de Rust provoca contención cuando la memoria se libera en un hilo distinto del que la reservó, algo habitual en servicios con Tokio. El autor replica el problema, lo mide normalizando por carga y propone sustituir el allocator como solución principal.",
+      "why_it_matters": "Un cambio de configuración de una línea puede recortar la latencia de un servicio Rust sin tocar el código de negocio.",
+      "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service",
+      "source": "Lobsters",
+      "social": {
+        "x": "El allocator por defecto de Rust se atasca cuando liberas memoria en un hilo distinto del que la reservó. Con Tokio eso pasa todo el rato. Y se arregla con una línea.\n\n#Rust #Tokio #Performance\nhttps://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service",
+        "linkedin": "El cuello de botella de tu servicio Rust puede no estar en tu código, sino en el allocator que trae por defecto.\n\nCuando la memoria se libera en un hilo distinto del que la reservó, el allocator por defecto entra en contención. En un servicio con Tokio eso no es la excepción, es el patrón habitual. 𝗦𝘂𝘀𝘁𝗶𝘁𝘂𝗶𝗿 𝗲𝗹 𝗮𝗹𝗹𝗼𝗰𝗮𝘁𝗼𝗿 𝗲𝘀 𝘂𝗻𝗮 𝗹í𝗻𝗲𝗮 𝗱𝗲 𝗰𝗼𝗻𝗳𝗶𝗴𝘂𝗿𝗮𝗰𝗶ó𝗻 y el análisis lo mide normalizando por carga, así que la comparación se sostiene. Antes de reescribir handlers, revisa esto: es de las optimizaciones con mejor relación esfuerzo/impacto que quedan en Rust.\n\n#Rust #Tokio #Performance\n\nhttps://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "herramientas",
+      "title": "JEP 546: ZGC podrá ajustar su propio heap en JDK 28",
+      "summary": "La propuesta añade al recolector ZGC un ajuste adaptativo del tamaño del heap, activable con -XX:+ZAdaptiveHeapSizing y ajustable con -XX:ZGCIntensity. El recolector gestiona así su propio espacio dentro de casi toda la memoria física y aporta el heap inicial de 2 MB que necesita la mejora de arranque de JEP 545.",
+      "why_it_matters": "Reduce el tuning manual que exigía ZGC y puede mejorar el arranque de aplicaciones Java sin intervención del equipo.",
+      "url": "https://www.infoq.com/news/2026/12/jep-546-jdk-28",
+      "source": "InfoQ",
+      "social": {
+        "x": "ZGC deja de pedirte que le ajustes el heap a mano: en JDK 28 se lo gestiona él solo, con un parámetro para marcar la intensidad.\n\n#Java #ZGC #OpenJDK #JVM\nhttps://www.infoq.com/news/2026/12/jep-546-jdk-28",
+        "linkedin": "Llevamos años dando por hecho que el recolector de basura es algo que hay que afinar a mano.\n\nEl JEP 546 cambia eso en JDK 28: ZGC pasa a ajustar su propio heap con -XX:+ZAdaptiveHeapSizing y -XX:ZGCIntensity, se queda con casi toda la memoria física y de paso aporta el heap inicial de 2 MB que necesita la mejora de arranque de JEP 545. 𝗘𝗹 𝘁𝘂𝗻𝗶𝗻𝗴 𝗺𝗮𝗻𝘂𝗮𝗹 𝗱𝗲𝗹 𝗵𝗲𝗮𝗽 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘁𝘂 𝗽𝗿𝗼𝗯𝗹𝗲𝗺𝗮, y eso quita una de las excusas clásicas para seguir en G1 por defecto. A quien más le cambia el cálculo es a los equipos con servicios sensibles a latencia que ya cargan con media docena de flags heredados.\n\n#Java #ZGC #OpenJDK #JVM\n\nhttps://www.infoq.com/news/2026/12/jep-546-jdk-28"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "investigacion",
+      "title": "Un fallo del kernel de Linux permite a cualquier usuario secuestrar un puerto TCP",
+      "summary": "Un atajo de rendimiento en el código de bind TCP del kernel se salta la comprobación de conflictos y deja que un usuario sin privilegios se apropie de un puerto que otro programa está escuchando. El proceso víctima sigue vivo y no recibe ningún error, mientras sus clientes empiezan a hablar con el atacante.",
+      "why_it_matters": "Afecta a cualquier sistema Linux multiusuario o con aplicaciones en sandbox y obliga a revisar el aislamiento de red.",
+      "url": "https://agus.red/writeups/tcp-port-hijack",
+      "source": "Lobsters",
+      "social": {
+        "x": "Cualquier usuario sin privilegios en Linux puede quedarse con un puerto TCP que ya está en uso. El programa víctima no se enterará y sus clientes hablarán con el atacante.\n\n#Linux #Kernel #TCP #Seguridad\nhttps://agus.red/writeups/tcp-port-hijack",
+        "linkedin": "Un usuario sin privilegios puede apropiarse de un puerto TCP que ya está escuchando otro programa. Y el proceso víctima ni se entera.\n\nEl fallo está en un atajo de rendimiento del código de bind TCP del kernel: se salta la comprobación de conflictos, así que el programa original sigue vivo, sin recibir ningún error, mientras sus clientes empiezan a hablar con el atacante. En cualquier máquina multiusuario o con aplicaciones en sandbox, 𝗲𝗹 𝗮𝗶𝘀𝗹𝗮𝗺𝗶𝗲𝗻𝘁𝗼 𝗱𝗲 𝗿𝗲𝗱 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻𝗮 𝗴𝗮𝗿𝗮𝗻𝘁í𝗮 y pasa a ser una suposición. Toca revisar qué damos por hecho sobre los puertos antes de la próxima actualización.\n\n#Linux #Kernel #TCP #Seguridad\n\nhttps://agus.red/writeups/tcp-port-hijack"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "industria",
+      "title": "El robo de claves de release de HashiCorp pone en riesgo a usuarios de Terraform y Vault",
+      "summary": "Las credenciales de CI robadas a HashiCorp podrían permitir a un atacante firmar y publicar versiones de Terraform y Vault. De momento no se ha detectado ningún release malicioso, y la recomendación es congelar actualizaciones hasta que las claves se hayan rotado.",
+      "why_it_matters": "Terraform y Vault sostienen la infraestructura de media industria, y un compromiso en esa cadena de suministro tiene alcance global.",
+      "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+      "source": "Hacker News",
+      "social": {
+        "x": "Quien tenga las claves de firma de HashiCorp puede publicar un Terraform falso y que tu pipeline lo instale sin pestañear. Las han robado.\n\n#HashiCorp #Terraform #Vault #SupplyChain\nhttps://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+        "linkedin": "Las claves con las que HashiCorp firma Terraform y Vault ya no están solo en sus servidores.\nUnas credenciales de CI robadas permitirían a un atacante firmar y publicar una release con toda la apariencia de oficial. No se ha detectado ninguna maliciosa y la recomendación es congelar actualizaciones hasta que las claves se roten. Para quien tiene Terraform en el centro del despliegue, 𝗹𝗮 𝗰𝗼𝗻𝗳𝗶𝗮𝗻𝘇𝗮 𝗲𝗻 𝗹𝗮 𝗰𝗮𝗱𝗲𝗻𝗮 𝗱𝗲 𝘀𝘂𝗺𝗶𝗻𝗶𝘀𝘁𝗿𝗼 𝘆𝗮 𝗻𝗼 𝗽𝘂𝗲𝗱𝗲 𝗮𝗽𝗼𝘆𝗮𝗿𝘀𝗲 𝘀𝗼𝗹𝗼 𝗲𝗻 𝗹𝗮 𝗳𝗶𝗿𝗺𝗮 𝗱𝗲𝗹 𝗳𝗮𝗯𝗿𝗶𝗰𝗮𝗻𝘁𝗲: toca fijar versiones por hash y comprobar de dónde viene cada binario antes de aplicarlo.\n\n#HashiCorp #Terraform #Vault #SupplyChain\n\nhttps://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "industria",
+      "title": "La brecha de DoorDash afecta a más de 273 millones de personas",
+      "summary": "El robo de datos sufrido por DoorDash alcanza a más de 273 millones de personas, según las cifras que maneja Have I Been Pwned tras recibir una copia del lote. Los datos incluyen nombres, direcciones postales, correos electrónicos y números de teléfono.",
+      "why_it_matters": "Es una de las mayores filtraciones por volumen de los últimos años y conviene comprobar si la cuenta propia aparece en el listado.",
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses",
+      "source": "TechCrunch",
+      "social": {
+        "x": "273 millones de personas afectadas por el robo de datos de DoorDash. La cifra no la da la empresa: la da Have I Been Pwned. Y tu cuenta puede estar en esa lista.\n\n#DoorDash #HaveIBeenPwned #Ciberseguridad #Privacidad\nhttps://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses",
+        "linkedin": "Las filtraciones se cuentan en registros hasta que alguien las convierte en personas: el robo de datos de DoorDash afecta ya a 𝟮𝟳𝟯 𝗺𝗶𝗹𝗹𝗼𝗻𝗲𝘀 𝗱𝗲 𝗽𝗲𝗿𝘀𝗼𝗻𝗮𝘀, según las cifras de Have I Been Pwned.\n\nLo filtrado no son contraseñas ni tarjetas, sino nombres, direcciones postales, correos y números de teléfono. Ese cóctel es exactamente lo que necesita un phishing que suene creíble, así que el riesgo no se agota en cambiar la contraseña.\n\nComprobar si tu cuenta aparece en el listado lleva dos minutos, y es justo la parte que casi nadie hace. Si gestionas cuentas de clientes o de empleados, hoy toca avisar antes de que llegue el primer correo falso.\n\n#DoorDash #HaveIBeenPwned #Ciberseguridad #Privacidad\n\nhttps://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "investigacion",
+      "title": "Las primeras imágenes del telescopio Roman de la NASA llegan en forma de mosaico gigante",
+      "summary": "La NASA ha publicado las primeras imágenes del telescopio espacial Roman, entre ellas un mosaico de la Vía Láctea de 10.000 millones de píxeles. Algunos astrónomos han reaccionado con emoción ante el nivel de detalle alcanzado.",
+      "why_it_matters": "El Roman empieza a entregar datos y apunta a una nueva etapa de cartografiado del cielo a gran escala.",
+      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+      "source": "The Verge",
+      "social": {
+        "x": "10.000 millones de píxeles. La primera imagen del telescopio Roman es un mosaico de la Vía Láctea que ha puesto a los astrónomos a aplaudir delante de la pantalla.\n\n#NASA #TelescopioRoman #Astronomía\nhttps://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+        "linkedin": "10.000 millones de píxeles de cielo en una sola imagen. Eso es lo que acaba de publicar la NASA con el telescopio Roman, y no es solo una foto bonita: es la declaración de intenciones de una máquina diseñada para cartografiar el cielo a gran escala.\n\nEl detalle del mosaico de la Vía Láctea ha bastado para que varios astrónomos reaccionen con emoción en público, algo poco habitual en un sector acostumbrado a anuncios comedidos. Lo relevante no es la primera imagen, sino lo que viene detrás: 𝘃𝗼𝗹𝘂𝗺𝗲𝗻 𝗱𝗲 𝗱𝗮𝘁𝗼𝘀 𝗮 𝘂𝗻𝗮 𝗲𝘀𝗰𝗮𝗹𝗮 𝗾𝘂𝗲 𝗼𝗯𝗹𝗶𝗴𝗮 𝗮 𝗿𝗲𝗽𝗲𝗻𝘀𝗮𝗿 𝗰ó𝗺𝗼 𝘀𝗲 𝗽𝗿𝗼𝗰𝗲𝘀𝗮, 𝘀𝗲 𝗮𝗹𝗺𝗮𝗰𝗲𝗻𝗮 𝘆 𝘀𝗲 𝗰𝗼𝗺𝗽𝗮𝗿𝘁𝗲 𝗹𝗮 𝗮𝘀𝘁𝗿𝗼𝗻𝗼𝗺í𝗮. Y ahí el cuello de botella ya no está en el telescopio, sino en la infraestructura que hay que tener preparada antes de que lleguen los petabytes.\n\n#NASA #TelescopioRoman #Astronomía\n\nhttps://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "investigacion",
+      "title": "Retatrutide supera a tirzepatida en pérdida de peso en un ensayo cara a cara",
+      "summary": "El estudio confirma que retatrutide es el fármaco para la obesidad más potente hasta la fecha: quienes lo tomaron perdieron hasta un 29 % de peso, frente al 23,5 % de tirzepatida. Eli Lilly prevé presentarlo a la FDA a principios de 2027.",
+      "why_it_matters": "Marca un nuevo techo en el tratamiento farmacológico de la obesidad y presiona al resto del sector.",
+      "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head",
+      "source": "Ars Technica",
+      "social": {
+        "x": "Retatrutide bate a tirzepatida en el primer cara a cara: 29 % de peso perdido frente al 23,5 %. Eli Lilly lo llevará a la FDA en 2027.\n\n#EliLilly #Retatrutide #Tirzepatida #GLP1\nhttps://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head",
+        "linkedin": "Tirzepatida era la referencia. Un ensayo cara a cara acaba de bajarla del trono.\nRetatrutide, el compuesto de Eli Lilly, logró 𝗵𝗮𝘀𝘁𝗮 𝘂𝗻 𝟮𝟵 % 𝗱𝗲 𝗽é𝗿𝗱𝗶𝗱𝗮 𝗱𝗲 𝗽𝗲𝘀𝗼 𝗳𝗿𝗲𝗻𝘁𝗲 𝗮𝗹 𝟮𝟯,𝟱 % 𝗱𝗲 𝘁𝗶𝗿𝘇𝗲𝗽𝗮𝘁𝗶𝗱𝗮, y la compañía prevé presentarlo a la FDA a principios de 2027. El dato sube el techo de eficacia y presiona al resto del sector: a partir de ahora, competir sin comparación directa contra el líder será mucho más difícil. Para quien trabaja en acceso, precio o comunicación de estos tratamientos, la conversación deja de ser cuánto peso se pierde y pasa a ser con qué evidencia se demuestra.\n\n#EliLilly #Retatrutide #Tirzepatida #GLP1\n\nhttps://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head"
+      }
+    },
+    {
+      "rank": 19,
+      "category": "industria",
+      "title": "Paradox admite el uso de IA en Crusader Kings 3 tras las sospechas de los fans",
+      "summary": "El director de Crusader Kings 3 ha reconocido que se usó IA sin declararla en la escritura de contenido, después de que la comunidad detectara textos de baja calidad. El caso pone en entredicho las reglas de divulgación de IA de Steam, que dependen de lo que declare cada estudio.",
+      "why_it_matters": "Demuestra que las políticas de transparencia sobre IA en videojuegos no tienen forma práctica de verificarse.",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing",
+      "source": "Ars Technica",
+      "social": {
+        "x": "Paradox usó IA en Crusader Kings 3 y no lo dijo. Lo detectaron los fans, no Steam: la política de transparencia depende solo de la palabra del estudio.\n\n#CrusaderKings3 #Paradox #Steam\nhttps://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing",
+        "linkedin": "Los jugadores detectaron la IA antes que la plataforma.\n\n#CrusaderKings3 #Paradox #Steam\n\nhttps://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Motor de inferencia open source que reparte los modelos entre la GPU, la RAM y el SSD para que puedan correr en Macs y PCs de andar por casa. Funciona con Apple Silicon, NVIDIA, AMD, Intel o simplemente con CPU, así que es una vía muy directa para probar modelos en local sin depender de la nube.",
+      "language": "Rust",
+      "stars": 11713,
+      "social": {
+        "x": "Un motor en Rust reparte el modelo entre GPU, RAM y SSD para que corra en tu Mac o PC de andar por casa. 11,7k estrellas y cero dependencia de la nube.\n\n#Magnitude #Rust #OpenSource #LLM\nhttps://github.com/magnitudedev/magnitude",
+        "linkedin": "TU PORTÁTIL NO TIENE UNA RTX 4090. Y AUN ASÍ PUEDE MOVER MODELOS EN LOCAL.\n\nProbar modelos en local suele chocar con la misma pared: la VRAM. Si los pesos no caben, toca tirar de API, pagar cuota o directamente renunciar. Magnitude es un motor de inferencia open source escrito en Rust que ataca el problema por otro lado: 𝗿𝗲𝗽𝗮𝗿𝘁𝗲 𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼 𝗲𝗻𝘁𝗿𝗲 𝗚𝗣𝗨, 𝗥𝗔𝗠 𝘆 𝗦𝗦𝗗 para aprovechar lo que ya tienes montado.\n\n→ Trocea el modelo entre la GPU, la memoria RAM y el disco, así que no necesita que los pesos enteros quepan en VRAM.\n→ Corre en Apple Silicon, NVIDIA, AMD, Intel o simplemente con CPU, sin hardware exótico.\n→ Es una vía muy directa para probar modelos en local sin pasar por la nube.\n→ Va camino de las 12k estrellas en GitHub, con lo que eso significa de comunidad y ritmo de commits.\n\nSi trasteas con modelos en tu máquina, este repo te ahorra el paso de comprar hardware antes de saber si el modelo te sirve. Guárdate el post para tenerlo a mano la próxima vez que te quedes sin VRAM.\n\nEl enlace al repositorio, abajo.\n\n#Magnitude #Rust #OpenSource #LLM\n\nhttps://github.com/magnitudedev/magnitude"
+      }
+    },
+    {
+      "name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Convierte cualquier idea, plan o base de código en un diagrama interactivo o en una respuesta de una sola página. Es un Agent Skill para Claude Code, Codex, Cursor y similares, con diez tipos de diagrama, diagnóstico de arquitectura y recorridos de PR.",
+      "language": "JavaScript",
+      "stars": 105392,
+      "social": {
+        "x": "Le pasas una idea, un plan o un repo entero y te devuelve un diagrama interactivo. 105k estrellas y funciona dentro de Claude Code, Codex o Cursor.\n\n#archify #ClaudeCode #OpenSource #GitHub\nhttps://github.com/tt-a1i/archify",
+        "linkedin": "LE PASAS UN REPO Y TE DEVUELVE EL DIAGRAMA DE CÓMO ESTÁ MONTADO.\n\nEso hace archify, un Agent Skill que se enchufa a Claude Code, Codex o Cursor. Antes, cuando te tocaba entender una base de código heredada, había que abrir la herramienta de diagramas de turno y dibujar cajas a mano durante media tarde. Ahora el trabajo lo hace la conversación con el agente.\n\n→ Diez tipos de diagrama: arquitectura, flujo, secuencia y compañía.\n→ Diagnóstico de arquitectura, no solo el dibujo bonito.\n→ Recorridos de PR: qué toca cada cambio y por dónde pasa.\n→ Salida interactiva o en una respuesta de una sola página, según lo que necesites.\n→ Se queda donde ya trabajas, sin cambiar de aplicación.\n\nLo que me parece más interesante: 𝗲𝗹 𝗱𝗶𝗮𝗴𝗿𝗮𝗺𝗮 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻 𝗲𝗻𝘁𝗿𝗲𝗴𝗮𝗯𝗹𝗲 𝗮𝗽𝗮𝗿𝘁𝗲 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝗳𝗼𝗿𝗺𝗮𝗿 𝗽𝗮𝗿𝘁𝗲 𝗱𝗲 𝗹𝗮 𝗰𝗼𝗻𝘃𝗲𝗿𝘀𝗮𝗰𝗶ó𝗻 𝗰𝗼𝗻 𝗲𝗹 𝗮𝗴𝗲𝗻𝘁𝗲.\n\nGuárdate el post para la próxima vez que te toque un repo sin documentación. Tienes el enlace al repositorio justo abajo.\n\n#archify #ClaudeCode #OpenSource #GitHub\n\nhttps://github.com/tt-a1i/archify"
+      }
+    },
+    {
+      "name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Convierte cualquier web en una CLI y deja que un agente de IA use tu navegador con la sesión ya iniciada. Muy práctico para automatizar sitios que no ofrecen API o que exigen estar logueado.",
+      "language": "JavaScript",
+      "stars": 32174,
+      "social": {
+        "x": "Alguien ha convertido cualquier web en una CLI usando tu propio navegador, con la sesión ya iniciada. 32.000 estrellas y ni una API de por medio.\n\n#OpenCLI #JavaScript #OpenSource #CLI\nhttps://github.com/jackwener/OpenCLI",
+        "linkedin": "YA PUEDES CONVERTIR CUALQUIER WEB EN UNA CLI, CON TU SESIÓN YA INICIADA.\n\nLa mayoría de los sitios que nos interesa automatizar no tienen API, o la esconden detrás de un login que caduca cada dos semanas. OpenCLI ataca justo ese hueco: expone una web como si fuera un comando de terminal y deja que un agente de IA use tu navegador con las cookies que ya tienes.\n\n→ Convierte cualquier web en una CLI que se maneja desde la terminal\n→ Reutiliza la sesión del navegador, sin volver a autenticarte ni gestionar tokens\n→ Pensado para que un agente de IA ejecute la acción por ti\n→ Funciona con sitios sin API pública o con muro de login\n→ JavaScript, open source y más de 32.000 estrellas\n\n𝗟𝗮 𝗴𝗿𝗮𝗰𝗶𝗮 𝗻𝗼 𝗲𝘀 𝘀𝗰𝗿𝗮𝗽𝗲𝗮𝗿: 𝗲𝘀 𝗱𝗮𝗿𝗹𝗲 𝗮 𝘁𝘂 𝗮𝗴𝗲𝗻𝘁𝗲 𝗹𝗮 𝗺𝗶𝘀𝗺𝗮 𝘀𝗲𝘀𝗶ó𝗻 𝗾𝘂𝗲 𝘆𝗮 𝘂𝘀𝗮𝘀 𝘁ú.\n\nSi automatizas tareas a diario, guarda este post y échale un ojo al repo. Te lo dejo abajo.\n\n#OpenCLI #JavaScript #OpenSource #CLI\n\nhttps://github.com/jackwener/OpenCLI"
+      }
+    },
+    {
+      "name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Motor de inferencia local optimizado para las GPU NVIDIA Blackwell. Merece la pena si tienes hardware de esa generación y quieres sacarle partido a los modelos sin pasar por servicios externos.",
+      "language": "C++",
+      "stars": 4002,
+      "social": {
+        "x": "4.000 estrellas para un motor de inferencia en C++ escrito específicamente para GPU NVIDIA Blackwell. Modelos en local, sin API de pago ni cuota por token.\n\n#basalt #NVIDIA #OpenSource #GitHub\nhttps://github.com/jesdga95/basalt",
+        "linkedin": "TIENES UNA GPU BLACKWELL Y LA ESTÁS USANDO A MEDIO GAS.\n\nCasi todo el software de inferencia se escribió pensando en generaciones anteriores de hardware. Basalt es un motor en C++ pensado para la arquitectura Blackwell, y ya acumula 4.000 estrellas en GitHub.\n\nEl contraste con lo comercial es claro: las APIs de pago te cobran por token y te obligan a sacar los datos de tu máquina. Aquí 𝘁𝗼𝗱𝗼 𝗰𝗼𝗿𝗿𝗲 𝗲𝗻 𝘁𝘂 𝗽𝗿𝗼𝗽𝗶𝗼 𝗵𝗮𝗿𝗱𝘄𝗮𝗿𝗲, sin cuotas ni llamadas a servicios externos.\n\n→ Inferencia local, sin depender de ningún proveedor cloud\n→ C++ puro, optimizado para las GPU NVIDIA de nueva generación\n→ Tu modelo y tus prompts no salen de tu equipo\n→ 4.000 estrellas como señal de que al enfoque le queda recorrido\n\nSi tienes hardware de esa generación, la diferencia es grande: pasar de alquilar capacidad a tenerla en casa. Guarda el post, el repo está justo abajo.\n\n#basalt #NVIDIA #OpenSource #GitHub\n\nhttps://github.com/jesdga95/basalt"
+      }
+    },
+    {
+      "name": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Cliente de correo nativo escrito en Rust, con arranque instantáneo y unos 20 MB de memoria cuando está en reposo. Una opción ligera frente a los clientes de escritorio de toda la vida, que se han vuelto bastante pesados.",
+      "language": "Rust",
+      "stars": 2968,
+      "social": {
+        "x": "Tu cliente de correo ocupa gigas. Este está escrito en Rust, arranca al instante y respira con unos 20 MB en reposo. 2.968 estrellas ya.\n\n#Rust #OpenSource #GitHub #EmailClient\nhttps://github.com/flectar/mail",
+        "linkedin": "TU CLIENTE DE CORREO NO DEBERÍA PEDIRTE MEDIO GIGA DE RAM PARA LEER CUATRO EMAILS.\n\nLos clientes de escritorio de toda la vida empezaron siendo ligeros y hoy son casi un navegador dentro de otro navegador. Flectar/mail va en la dirección contraria: un cliente nativo escrito en Rust, con arranque instantáneo y un consumo en reposo de unos 20 MB. La clave no es solo el lenguaje, es 𝗹𝗮 𝗱𝗲𝗰𝗶𝘀𝗶ó𝗻 𝗱𝗲 𝗻𝗼 𝗰𝗮𝗿𝗴𝗮𝗿 𝘂𝗻 𝗺𝗼𝘁𝗼𝗿 𝘄𝗲𝗯 𝗲𝗻𝘁𝗲𝗿𝗼 𝗽𝗮𝗿𝗮 𝗽𝗶𝗻𝘁𝗮𝗿 𝘂𝗻𝗮 𝗯𝗮𝗻𝗱𝗲𝗷𝗮 𝗱𝗲 𝗲𝗻𝘁𝗿𝗮𝗱𝗮.\n\nLo que ofrece:\n\n→ Cliente nativo, sin Electron de por medio.\n→ Arranque instantáneo: lo abres y ya estás leyendo.\n→ Unos 20 MB de memoria en reposo, frente a los cientos de MB habituales.\n→ Escrito en Rust, con lo que eso implica en gestión de memoria y binarios.\n→ 2.968 estrellas en GitHub, sin ruedas de prensa ni ronda de inversión.\n\nSi tienes un portátil de 8 GB y el correo es lo primero que abres por la mañana, esta diferencia se nota en el ventilador, no en un benchmark.\n\nGuarda el post y pruébalo un lunes por la mañana, que es cuando de verdad se mide un cliente de correo. El repo está abajo.\n\n#Rust #OpenSource #GitHub #EmailClient\n\nhttps://github.com/flectar/mail"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "Por qué git blame no basta para rastrear un bug en producción",
+      "url": "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug",
+      "source": "Stack Overflow Blog",
+      "summary": "git blame solo dice quién tocó una línea por última vez, no qué provocó el fallo. La pieza explica cómo reconstruir la cadena de causas con histórico, trazas y datos de observabilidad, y por qué señalar al último que hizo commit suele alejarte del problema. Útil para cualquiera que haya perseguido un bug que no nace donde se cambió el código.",
+      "tema": "programacion"
+    },
+    {
+      "title": "Seis patrones de arquitectura para llevar la IA de la prueba de concepto a producción",
+      "url": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns",
+      "source": "Towards Data Science",
+      "summary": "Guía para equipos de plataforma que ya han superado la prueba de concepto y necesitan que sus agentes funcionen en producción. Repasa seis patrones concretos, como el failover entre modelos con LiteLLM, los catálogos de herramientas MCP o las reglas OPA Rego, pensados para que los agentes sigan siendo portables y auditables. Ayuda a decidir la arquitectura antes de que el sistema crezca sin control.",
+      "tema": "arquitectura"
+    },
+    {
+      "title": "Randomización estratificada: cómo evitar que tus tests A/B midan lo que no toca",
+      "url": "https://medium.com/@slavyolov/make-your-a-b-tests-more-reliable-with-stratified-randomization-e7c8bf6ca5a8",
+      "source": "Medium: Data Science",
+      "summary": "Explica por qué un modelo de recomendación puede parecer un éxito rotundo en un test A/B cuando en realidad está midiendo otro efecto. La propuesta es la randomización estratificada: repartir los grupos dentro de estratos homogéneos para reducir varianza y comparar de verdad lo que quieres comparar. Útil si diseñas experimentos y te preocupa sacar conclusiones falsas.",
+      "tema": "datos"
+    },
+    {
+      "title": "Qué ocurre en el segundo que va desde que escribes una URL hasta que ves la página",
+      "url": "https://medium.com/@naro7217/what-really-happens-in-the-1-second-after-you-open-a-website-b3e5dff48eaa",
+      "source": "Medium: Programming",
+      "summary": "Recorrido por todo lo que pasa entre pulsar Intro y ver la página: DHCP, DNS, ARP, NAT, TCP y TLS, contado como una sesión de depuración en una cafetería. Quien lo lee se queda con un mapa mental de la pila de red y con la costumbre de comprobar cada capa con la herramienta adecuada cuando algo falla. Sirve tanto para entrevistas como para diagnosticar problemas reales de conectividad.",
+      "tema": "web"
+    },
+    {
+      "title": "Qué es el machine unlearning y cómo se consigue que un modelo olvide",
+      "url": "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
+      "source": "ByteByteGo",
+      "summary": "Explicación conceptual del machine unlearning: qué significa que un modelo entrenado olvide datos concretos y por qué no basta con borrarlos del dataset. Repasa los enfoques que se usan para conseguirlo y las limitaciones que todavía tienen. Buena base para entender un tema cada vez más presente en la normativa de privacidad y en el mantenimiento de modelos.",
+      "tema": "ia"
+    },
+    {
+      "title": "Una estrategia de seguridad para organizaciones que van a recibir más hallazgos, no menos",
+      "url": "https://lethain.com/security-strategy",
+      "source": "Irrational Exuberance (Will Larson)",
+      "summary": "Will Larson sostiene que los hallazgos de seguridad van a ir a más en los próximos años y que cada organización de ingeniería necesita una estrategia, no solo parches puntuales. El texto resume cómo priorizar, qué procesos montar y cómo repartir responsabilidades para absorber ese volumen creciente sin frenar al equipo. Lectura de fondo para quien toma decisiones técnicas o de organización.",
+      "tema": "carrera"
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-08T23:31:05.103Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "lanzamientos",
+      "title": "Nano Banana 3: el nuevo modelo de imagen de Google llega con capas y transparencia",
+      "summary": "Google DeepMind ha presentado Nano Banana 3, un modelo de imagen que genera fondos transparentes, mantiene la consistencia de los personajes a lo largo de varias ediciones y divide una imagen terminada en hasta seis capas exportables en SVG. Admite resoluciones de hasta 8K y se despliega desde hoy en todos los servicios de Google, además de Adobe Firefly y Figma Weave, sin cambios de precio.",
+      "why_it_matters": "Con capas editables y exportación a SVG, el modelo se acerca al flujo de trabajo de herramientas profesionales de edición y deja de ser solo un generador de imágenes sueltas.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+      "source": "Hacker News",
+      "social": {
+        "x": "El generador de imágenes de Google ya no devuelve una imagen plana: Nano Banana 3 la parte en hasta seis capas y la exporta en SVG.\n\n#NanoBanana #GoogleDeepMind #Figma #AdobeFirefly\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+        "linkedin": "El generador de imágenes de Google ya no devuelve un archivo plano. Nano Banana 3 parte el resultado en hasta seis capas y lo exporta en SVG, así que llega a tu editor como algo que se puede abrir y tocar.\n\nA eso se suman fondos transparentes, consistencia del personaje a lo largo de varias ediciones y resoluciones de hasta 8K, disponible desde hoy en los servicios de Google y también en Adobe Firefly y Figma Weave sin cambios de precio. Para los equipos de diseño, 𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻 𝗴𝗲𝗻𝗲𝗿𝗮𝗱𝗼𝗿 𝗱𝗲 𝗶𝗺á𝗴𝗲𝗻𝗲𝘀 𝘀𝘂𝗲𝗹𝘁𝗮𝘀 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝘂𝗻𝗮 𝗽𝗶𝗲𝘇𝗮 𝗺á𝘀 𝗱𝗲𝗹 𝗳𝗹𝘂𝗷𝗼 𝗱𝗲 𝘁𝗿𝗮𝗯𝗮𝗷𝗼. La pregunta ya no es lo bien que queda el render, sino cuánto retoque manual desaparece por el camino.\n\n#NanoBanana #GoogleDeepMind #Figma #AdobeFirefly\n\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "lanzamientos",
+      "title": "GitHub presenta Copilot Fusion, que elige modelo y esfuerzo de razonamiento en cada turno",
+      "summary": "Copilot Fusion decide automáticamente qué modelo, qué flujo de trabajo y cuánto esfuerzo de razonamiento aplicar en cada turno de una tarea de programación agéntica. GitHub asegura que este enfoque logra resultados competitivos entre los agentes de código con un tercio del coste.",
+      "why_it_matters": "Automatizar la elección de modelo abarata las tareas agénticas largas sin obligar al desarrollador a decidir a mano qué modelo usar en cada paso.",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "source": "Hacker News",
+      "social": {
+        "x": "GitHub deja de obligarte a elegir modelo: Copilot Fusion decide en cada turno cuál usar y cuánto razonar. Y asegura que lo hace con un tercio del coste.\n\n#GitHub #Copilot #DesarrolloDeSoftware #AgentesDeCodigo\nhttps://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+        "linkedin": "El coste de un agente de código no está en el modelo, está en elegirlo mal en cada turno.\n\nCopilot Fusion asume esa decisión: qué modelo, qué flujo y cuánto esfuerzo de razonamiento aplicar en cada paso de una tarea agéntica. GitHub sostiene que así 𝗹𝗼𝗴𝗿𝗮 𝗿𝗲𝘀𝘂𝗹𝘁𝗮𝗱𝗼𝘀 𝗰𝗼𝗺𝗽𝗲𝘁𝗶𝘁𝗶𝘃𝗼𝘀 𝗰𝗼𝗻 𝘂𝗻 𝘁𝗲𝗿𝗰𝗶𝗼 𝗱𝗲𝗹 𝗰𝗼𝘀𝘁𝗲. Para quien ya tiene agentes propios montados a mano, la lectura es incómoda: esa capa de orquestación que tanto costó construir puede acabar viniendo de serie en la herramienta.\n\n#GitHub #Copilot #DesarrolloDeSoftware #AgentesDeCodigo\n\nhttps://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "lanzamientos",
+      "title": "Amazon publica Ergo, un modelo agéntico abierto de 1,1 billones de parámetros",
+      "summary": "Amazon ha presentado Ergo, un modelo de razonamiento agéntico con pesos abiertos y arquitectura de mezcla de expertos de 1,1 billones de parámetros. Según la compañía, supera al resto de modelos abiertos estadounidenses en siete pruebas de código y a todos los modelos abiertos en cuatro de ellas.",
+      "why_it_matters": "Es uno de los mayores modelos con pesos abiertos hasta la fecha y presiona al resto de laboratorios a publicar alternativas comparables fuera de sus API.",
+      "url": "https://www.infoq.com/news/2026/12/amazon-ergo",
+      "source": "InfoQ",
+      "social": {
+        "x": "1,1 billones de parámetros. Pesos abiertos. Amazon publica uno de los mayores modelos abiertos hasta la fecha y supera a los de EEUU en siete pruebas de código.\n\n#Amazon #Ergo #OpenSource #MoE\nhttps://www.infoq.com/news/2026/12/amazon-ergo",
+        "linkedin": "Amazon acaba de mover ficha justo donde más incomoda a los laboratorios cerrados: en los pesos abiertos.\n\nErgo llega con 1,1 billones de parámetros, mezcla de expertos y un enfoque agéntico, y según la compañía supera al resto de modelos abiertos estadounidenses en siete pruebas de código. 𝗘𝗹 𝗺𝗼𝘃𝗶𝗺𝗶𝗲𝗻𝘁𝗼 𝗽𝗿𝗲𝘀𝗶𝗼𝗻𝗮 𝗮𝗹 𝗿𝗲𝘀𝘁𝗼 𝗱𝗲 𝗹𝗮𝗯𝗼𝗿𝗮𝘁𝗼𝗿𝗶𝗼𝘀 𝗮 𝗽𝘂𝗯𝗹𝗶𝗰𝗮𝗿 𝗮𝗹𝘁𝗲𝗿𝗻𝗮𝘁𝗶𝘃𝗮𝘀 𝗰𝗼𝗺𝗽𝗮𝗿𝗮𝗯𝗹𝗲𝘀 𝗳𝘂𝗲𝗿𝗮 𝗱𝗲 𝘀𝘂𝘀 𝗔𝗣𝗜, que es donde está el problema real para muchos equipos: pueden probar el modelo, pero no desplegarlo en su propia infraestructura. Si tu arquitectura depende de endpoints ajenos, la lista de opciones acaba de crecer.\n\n#Amazon #Ergo #OpenSource #MoE\n\nhttps://www.infoq.com/news/2026/12/amazon-ergo"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "lanzamientos",
+      "title": "Gemini Decisions API responde cientos de preguntas sobre una misma entrada multimodal en milisegundos",
+      "summary": "Google DeepMind ha lanzado una API que, sobre una misma entrada multimodal, contesta hasta 1.000 preguntas de sí o no, de elección múltiple o de puntuación en una sola petición, devolviendo probabilidades calibradas. La compañía reporta una latencia mediana de 150 a 250 ms y un precio de 0,10 dólares por millón de tokens de entrada.",
+      "why_it_matters": "Permite usar un modelo multimodal como clasificador masivo sin generar texto, algo mucho más barato y rápido para tareas de filtrado y enrutado.",
+      "url": "https://www.infoq.com/news/2026/12/gemini-decisions-api",
+      "source": "InfoQ",
+      "social": {
+        "x": "Mil preguntas sobre una misma imagen en una sola petición, con 150 ms de latencia. Y Gemini no genera ni una palabra de texto.\n\n#Gemini #GoogleDeepMind #LLM #APIs\nhttps://www.infoq.com/news/2026/12/gemini-decisions-api",
+        "linkedin": "Gemini deja de escribir para empezar a clasificar. La nueva Decisions API de Google DeepMind resuelve hasta 1.000 preguntas de sí o no, de elección múltiple o de puntuación sobre una misma entrada multimodal en una única petición, con latencia mediana de 150 a 250 ms y 0,10 dólares por millón de tokens de entrada.\nEl movimiento tiene sentido: 𝗯𝘂𝗲𝗻𝗮 𝗽𝗮𝗿𝘁𝗲 𝗱𝗲𝗹 𝘁𝗿𝗮𝗯𝗮𝗷𝗼 𝗿𝗲𝗮𝗹 𝗱𝗲 𝘂𝗻 𝗺𝗼𝗱𝗲𝗹𝗼 𝗻𝗼 𝗲𝘀 𝗿𝗲𝗱𝗮𝗰𝘁𝗮𝗿, 𝘀𝗶𝗻𝗼 𝗱𝗲𝗰𝗶𝗱𝗶𝗿, ya sea filtrar, enrutar o etiquetar. Generar texto para eso era gastar tokens en algo que nadie iba a leer. Si tu pipeline usa un LLM como clasificador, el coste y la latencia que das por asumidos están a punto de dejar de serlo.\n\n#Gemini #GoogleDeepMind #LLM #APIs\n\nhttps://www.infoq.com/news/2026/12/gemini-decisions-api"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "lanzamientos",
+      "title": "Amazon Transcribe estrena una API síncrona que devuelve la transcripción en segundos",
+      "summary": "El nuevo endpoint TranscribeAudio recibe un archivo de audio completo en una sola petición y devuelve la transcripción entera en segundos, sin crear trabajos, sin consultar estados y sin mantener una conexión de streaming. La precisión es la misma que en el modo por lotes.",
+      "why_it_matters": "Elimina toda la maquinaria asíncrona que había que montar alrededor de Transcribe para casos de audio corto o mediano.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api",
+      "source": "AWS Machine Learning",
+      "social": {
+        "x": "Transcribir audio en AWS ya no exige crear trabajos ni consultar estados: una petición, y la transcripción vuelve en la misma respuesta.\n\n#AWS #AmazonTranscribe #SpeechToText #Serverless\nhttps://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api",
+        "linkedin": "Montar una cola, crear un trabajo, consultar el estado y recoger el resultado. Toda esa fontanería desaparece de Transcribe para audio corto y mediano.\n\nAmazon ha añadido un endpoint síncrono, TranscribeAudio, que recibe el archivo completo en una sola petición y devuelve el texto en segundos, con la misma precisión que el modo por lotes. 𝗟𝗮 𝗺𝗮𝗾𝘂𝗶𝗻𝗮𝗿𝗶𝗮 𝗮𝘀í𝗻𝗰𝗿𝗼𝗻𝗮 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝗲𝗹 𝗽𝗿𝗲𝗰𝗶𝗼 𝗱𝗲 𝗲𝗻𝘁𝗿𝗮𝗱𝗮 para integrar transcripción en un producto. Si tienes un backend pequeño o un flujo de notas de voz, esto te quita semanas de trabajo y varias piezas que mantener en producción.\n\n#AWS #AmazonTranscribe #SpeechToText #Serverless\n\nhttps://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "herramientas",
+      "title": "Earshot: transcripción de voz que no sale del dispositivo y corre en el navegador",
+      "summary": "Robert Wittams ha portado el modelo Cohere Transcript 2 Nano a ONNX y lo ha cuantizado a 4 bits, reduciendo su tamaño de 933 MB a unos 290 MB para que funcione en WebAssembly dentro del navegador. El resultado es Earshot, una herramienta de transcripción en tiempo real que procesa el audio en local.",
+      "why_it_matters": "Demuestra que la transcripción en tiempo real con buena calidad ya cabe en un navegador y sin enviar audio a ningún servidor.",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot",
+      "source": "Simon Willison",
+      "social": {
+        "x": "Un modelo de transcripción de 933 MB ahora ocupa 290 y corre dentro del navegador. El audio no sale de tu equipo en ningún momento.\n\n#WebAssembly #ONNX #Privacidad #OpenSource\nhttps://simonwillison.net/2026/Dec/8/earshot",
+        "linkedin": "Durante años, transcribir voz en tiempo real ha implicado mandar el audio a un servidor. Eso acaba de dejar de ser obligatorio.\n\nRobert Wittams ha portado Cohere Transcript 2 Nano a ONNX y lo ha cuantizado a 4 bits: de 933 MB a unos 290 MB, lo justo para correr en WebAssembly dentro del navegador. El resultado es Earshot, que procesa el audio en local y no lo envía a ninguna parte.\n\nLa consecuencia práctica es que 𝗹𝗮 𝘁𝗿𝗮𝗻𝘀𝗰𝗿𝗶𝗽𝗰𝗶ó𝗻 𝗲𝗻 𝗹𝗼𝗰𝗮𝗹 𝘆𝗮 𝗲𝘀 𝘂𝗻𝗮 𝗼𝗽𝗰𝗶ó𝗻 𝗱𝗲 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗼, 𝗻𝗼 𝘂𝗻 𝗲𝘅𝗽𝗲𝗿𝗶𝗺𝗲𝗻𝘁𝗼. Para quien hoy paga por minuto de API o lidia con el RGPD en cada función de voz, toca revisar qué parte de ese stack sigue teniendo sentido.\n\n#WebAssembly #ONNX #Privacidad #OpenSource\n\nhttps://simonwillison.net/2026/Dec/8/earshot"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "lanzamientos",
+      "title": "Google AI Studio genera apps Android completas con Firebase, datos y autenticación",
+      "summary": "Google ha ampliado su entorno de desarrollo Android en el navegador para que el agente de AI Studio genere aplicaciones Kotlin listas para producción, con persistencia de datos, autenticación de usuarios y funciones de IA. A partir de un prompt, el sistema escribe código Kotlin idiomático y configura los servicios de Google necesarios.",
+      "why_it_matters": "Baja el listón para prototipar una app Android funcional a partir de una descripción, sin montar el proyecto a mano.",
+      "url": "https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps",
+      "source": "InfoQ",
+      "social": {
+        "x": "Describes la app en una frase y Google AI Studio te devuelve el proyecto Android entero: Kotlin, login, persistencia de datos y funciones de IA.\n\n#GoogleAIStudio #Android #Kotlin #Firebase\nhttps://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps",
+        "linkedin": "El listón para tener una app Android funcionando acaba de bajar a la altura de una descripción escrita en una caja de texto.\n\nGoogle AI Studio ya genera proyectos Kotlin con autenticación, persistencia y funciones de IA, y configura por su cuenta los servicios de Firebase necesarios. 𝗘𝗹 𝗰𝘂𝗲𝗹𝗹𝗼 𝗱𝗲 𝗯𝗼𝘁𝗲𝗹𝗹𝗮 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝗺𝗼𝗻𝘁𝗮𝗿 𝗲𝗹 𝗽𝗿𝗼𝘆𝗲𝗰𝘁𝗼 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝘀𝗮𝗯𝗲𝗿 𝗾𝘂é 𝗰𝗼𝗻𝘀𝘁𝗿𝘂𝗶𝗿, que es donde de verdad se pierde el tiempo. Para quien prototipa o valida ideas con clientes, el orden de la conversación cambia: primero el problema, después el código.\n\n#GoogleAIStudio #Android #Kotlin #Firebase\n\nhttps://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "lanzamientos",
+      "title": "Canva lanza Cora, su asistente de IA para diseñar",
+      "summary": "Canva ha presentado Cora, un asistente de IA integrado en la plataforma que llega después de un periodo de despidos y de ralentización del crecimiento. La compañía confía en el asistente para atraer y retener usuarios.",
+      "why_it_matters": "Muestra cómo las herramientas de diseño intentan justificar la suscripción con IA conversacional ahora que el crecimiento se ha enfriado.",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth",
+      "source": "TechCrunch",
+      "social": {
+        "x": "Canva llama Cora a su próxima razón para seguir pagando la suscripción. Llega después de una ronda de despidos y con el crecimiento frenado.\n\n#Canva #Cora #SaaS #ProductDesign\nhttps://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth",
+        "linkedin": "Canva necesita una razón nueva para que sigas pagando y ha decidido que sea un asistente conversacional. Cora se integra en la plataforma para generar y ajustar diseños desde el chat, y aterriza justo después de un periodo de despidos y de crecimiento más lento. El movimiento dice bastante del momento que vivimos: 𝗹𝗮 𝗜𝗔 𝗰𝗼𝗻𝘃𝗲𝗿𝘀𝗮𝗰𝗶𝗼𝗻𝗮𝗹 𝘀𝗲 𝗵𝗮 𝗰𝗼𝗻𝘃𝗲𝗿𝘁𝗶𝗱𝗼 𝗲𝗻 𝗲𝗹 𝗮𝗿𝗴𝘂𝗺𝗲𝗻𝘁𝗼 𝗰𝗼𝗺𝗲𝗿𝗰𝗶𝗮𝗹 𝗽𝗼𝗿 𝗱𝗲𝗳𝗲𝗰𝘁𝗼 𝗰𝘂𝗮𝗻𝗱𝗼 𝗲𝗹 𝗰𝗿𝗲𝗰𝗶𝗺𝗶𝗲𝗻𝘁𝗼 𝘀𝗲 𝗲𝗻𝗳𝗿í𝗮. Para quien trabaja en producto, la pregunta ya no es si añadir un asistente, sino si ese asistente resuelve algo que la interfaz no resolvía ya.\n\n#Canva #Cora #SaaS #ProductDesign\n\nhttps://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "lanzamientos",
+      "title": "Roblox abre en Estados Unidos Build, su herramienta de creación de juegos con IA",
+      "summary": "Roblox lleva a Estados Unidos Build, la herramienta que genera juegos a partir de instrucciones en lenguaje natural. Según la compañía, más de 1,3 millones de jugadores la han usado y han creado más de 300.000 juegos.",
+      "why_it_matters": "Es uno de los despliegues más masivos de creación de contenido con IA y un banco de pruebas sobre qué pasa cuando millones de personas generan juegos.",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us",
+      "source": "TechCrunch",
+      "social": {
+        "x": "300.000 juegos creados por 1,3 millones de personas que no programan. Roblox lleva Build a Estados Unidos.\n\n#Roblox #GameDev #GenerativeAI\nhttps://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us",
+        "linkedin": "1,3 millones de personas ya han creado 300.000 juegos escribiendo una frase. Ninguna sabía programar.\n\nRoblox acaba de llevar Build a Estados Unidos, la herramienta que convierte una instrucción en lenguaje natural en un juego jugable. La cifra impresiona, pero lo relevante es otra cosa: es 𝗲𝗹 𝗺𝗮𝘆𝗼𝗿 𝗯𝗮𝗻𝗰𝗼 𝗱𝗲 𝗽𝗿𝘂𝗲𝗯𝗮𝘀 𝗮𝗯𝗶𝗲𝗿𝘁𝗼 𝘀𝗼𝗯𝗿𝗲 𝗾𝘂é 𝗽𝗮𝘀𝗮 𝗰𝘂𝗮𝗻𝗱𝗼 𝗺𝗶𝗹𝗹𝗼𝗻𝗲𝘀 𝗱𝗲 𝗽𝗲𝗿𝘀𝗼𝗻𝗮𝘀 𝗴𝗲𝗻𝗲𝗿𝗮𝗻 𝗰𝗼𝗻𝘁𝗲𝗻𝗶𝗱𝗼 𝗮 𝗹𝗮 𝘃𝗲𝘇. Para quien desarrolla videojuegos, el suelo se mueve: crear deja de ser el cuello de botella y el valor se desplaza al criterio, la curaduría y la capacidad de destacar entre 300.000 propuestas.\n\n#Roblox #GameDev #GenerativeAI\n\nhttps://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "herramientas",
+      "title": "Cualquiera con cuenta de YouTube puede activar la detección de deepfakes de su cara",
+      "summary": "YouTube ha abierto a todas las cuentas su función de detección de suplantación de identidad, que avisa cuando un vídeo contiene un clon generado por IA del rostro o la voz del usuario. La inscripción ya puede hacerse desde la app móvil.",
+      "why_it_matters": "Es una defensa práctica y gratuita contra los clones sintéticos, disponible para cualquier creador o particular con cuenta.",
+      "url": "https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature",
+      "source": "Engadget",
+      "social": {
+        "x": "Tu cara puede aparecer en un vídeo que nunca has grabado. YouTube acaba de darte una forma gratuita de enterarte.\n\n#YouTube #Deepfakes #Google\nhttps://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature",
+        "linkedin": "Tu cara puede acabar en un vídeo que no has grabado nunca. Y hasta ahora no había nada gratuito que te avisara.\n\nYouTube ha abierto a todas las cuentas su detección de suplantación de identidad: 𝗰𝘂𝗮𝗹𝗾𝘂𝗶𝗲𝗿𝗮 𝗽𝘂𝗲𝗱𝗲 𝗶𝗻𝘀𝗰𝗿𝗶𝗯𝗶𝗿𝘀𝗲 𝘆 𝗿𝗲𝗰𝗶𝗯𝗶𝗿 𝘂𝗻 𝗮𝘃𝗶𝘀𝗼 𝗰𝘂𝗮𝗻𝗱𝗼 𝘂𝗻 𝘃í𝗱𝗲𝗼 𝗰𝗼𝗻𝘁𝗲𝗻𝗴𝗮 𝘂𝗻 𝗰𝗹𝗼𝗻 𝗱𝗲 𝘀𝘂 𝗿𝗼𝘀𝘁𝗿𝗼 𝗼 𝘀𝘂 𝘃𝗼𝘇. No hace falta ser creador ni tener suscriptores, basta con una cuenta y hacerlo desde la app móvil. El movimiento importa porque cambia el suelo del sector: la verificación biométrica deja de ser un servicio premium de empresas especializadas y pasa a ser una función por defecto de una plataforma con más de dos mil millones de usuarios. La pregunta incómoda para el resto es cuánto tardan en copiarlo.\n\n#YouTube #Deepfakes #Google\n\nhttps://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "herramientas",
+      "title": "gh secure activa en un paso los ajustes de seguridad básicos de un repositorio",
+      "summary": "GitHub ha publicado gh secure, una extensión de línea de comandos gratuita que habilita de una sola pasada los ajustes de seguridad fundamentales de un repositorio público. La herramienta se instala como extensión de la CLI gh.",
+      "why_it_matters": "Convierte una tarea de configuración que se olvida con facilidad en un único comando repetible.",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+      "source": "GitHub Blog",
+      "social": {
+        "x": "El ajuste de seguridad que todo repo público debería tener y casi nadie activa ahora cabe en un solo comando. GitHub lanza gh secure.\n\n#GitHub #OpenSource #DevSecOps #CLI\nhttps://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+        "linkedin": "La seguridad de un repo público casi nunca falla por falta de herramientas, sino porque nadie se acuerda de activar los ajustes.\n\nGitHub publica gh secure, una extensión gratuita de su CLI que habilita de una sola pasada los ajustes de seguridad fundamentales de un repositorio público. Se instala como extensión de gh y 𝗰𝗼𝗻𝘃𝗶𝗲𝗿𝘁𝗲 𝘂𝗻𝗮 𝗰𝗵𝗲𝗰𝗸𝗹𝗶𝘀𝘁 𝗾𝘂𝗲 𝘀𝗲 𝗼𝗹𝘃𝗶𝗱𝗮 𝗲𝗻 𝘂𝗻 𝗰𝗼𝗺𝗮𝗻𝗱𝗼 𝗿𝗲𝗽𝗲𝘁𝗶𝗯𝗹𝗲, algo que para quien lleva diez repos sin equipo de seguridad marca la diferencia entre hacerlo y no hacerlo. Mi lectura: el valor no está en los ajustes en sí, sino en poder meterlos en el onboarding de cada proyecto nuevo y no volver a pensarlo.\n\n#GitHub #OpenSource #DevSecOps #CLI\n\nhttps://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "investigacion",
+      "title": "Google DeepMind libera CellGemma, un modelo que predice la respuesta de las células",
+      "summary": "CellGemma es un modelo biológico abierto que predice cómo cambia la expresión génica de una célula tras un fármaco, una edición genética, una señal inmune o un tratamiento clínico. Los pesos se publican con licencia Apache 2.0 sobre la arquitectura Gemma 4 E4B y caben en una sola GPU de estación de trabajo.",
+      "why_it_matters": "Permite hacer cribados virtuales masivos de compuestos sin clúster dedicado, algo que hasta ahora estaba reservado a grandes laboratorios.",
+      "url": "https://www.infoq.com/news/2026/12/cellgemma-google-deepmind",
+      "source": "InfoQ",
+      "social": {
+        "x": "DeepMind libera un modelo que predice cómo responderá una célula a un fármaco. Y cabe en una sola GPU de tu estación de trabajo.\n\n#CellGemma #DeepMind #Gemma #OpenSource\nhttps://www.infoq.com/news/2026/12/cellgemma-google-deepmind",
+        "linkedin": "Los cribados virtuales de fármacos acaban de salir del superordenador. DeepMind publica CellGemma con licencia Apache 2.0 y unos pesos que caben en una sola GPU de estación de trabajo: predice cómo cambia la expresión génica de una célula tras un fármaco, una edición genética o una señal inmune. 𝗛𝗮𝘀𝘁𝗮 𝗮𝗵𝗼𝗿𝗮 𝗲𝘀𝘁𝗼 𝗲𝘅𝗶𝗴í𝗮 𝘂𝗻 𝗰𝗹ú𝘀𝘁𝗲𝗿 𝗾𝘂𝗲 𝘀𝗼𝗹𝗼 𝘀𝗲 𝗽𝗼𝗱í𝗮𝗻 𝗽𝗲𝗿𝗺𝗶𝘁𝗶𝗿 𝗹𝗼𝘀 𝗴𝗿𝗮𝗻𝗱𝗲𝘀 𝗹𝗮𝗯𝗼𝗿𝗮𝘁𝗼𝗿𝗶𝗼𝘀, así que el cuello de botella deja de ser el hardware y pasa a ser la calidad de las preguntas que se planteen. Para grupos académicos y biotech pequeñas, es la primera vez que pueden competir en cribados masivos sin infraestructura dedicada.\n\n#CellGemma #DeepMind #Gemma #OpenSource\n\nhttps://www.infoq.com/news/2026/12/cellgemma-google-deepmind"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "investigacion",
+      "title": "SPECTER3: embeddings para búsqueda científica y recuperación de patentes",
+      "summary": "El Allen Institute for AI publica SPECTER3, una nueva generación de embeddings orientada a la búsqueda de literatura científica y a la recuperación de patentes. El modelo está disponible a través de Hugging Face.",
+      "why_it_matters": "Mejora la recuperación semántica en dominios técnicos donde los buscadores genéricos fallan, con aplicación directa en revisiones bibliográficas y vigilancia de patentes.",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face Blog",
+      "social": {
+        "x": "Los buscadores genéricos se pierden en cuanto entras en patentes o en papers. El Allen Institute for AI publica SPECTER3 para atacar justo ese punto.\n\n#SPECTER3 #HuggingFace #Embeddings #OpenSource\nhttps://huggingface.co/blog/allenai/specter3",
+        "linkedin": "Los buscadores genéricos fallan justo donde un error sale más caro: patentes y literatura científica.\n\nSPECTER3, del Allen Institute for AI, 𝗺𝗲𝗷𝗼𝗿𝗮 𝗹𝗮 𝗿𝗲𝗰𝘂𝗽𝗲𝗿𝗮𝗰𝗶ó𝗻 𝘀𝗲𝗺á𝗻𝘁𝗶𝗰𝗮 𝗲𝗻 𝗱𝗼𝗺𝗶𝗻𝗶𝗼𝘀 𝘁é𝗰𝗻𝗶𝗰𝗼𝘀 y está disponible en Hugging Face, así que se puede evaluar sin fricción. En revisiones bibliográficas y vigilancia de patentes, cada punto de recall ganado son horas de trabajo ahorradas. Si tu equipo mantiene un buscador interno sobre documentación técnica, esto entra directo en la lista de modelos a probar.\n\n#SPECTER3 #HuggingFace #Embeddings #OpenSource\n\nhttps://huggingface.co/blog/allenai/specter3"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "industria",
+      "title": "Anthropic prohíbe usar Claude para criptoanálisis sobre cifrado en uso",
+      "summary": "Anthropic ha actualizado su política de uso para vetar que Claude desarrolle métodos nuevos o mejorados para romper la criptografía que protege sistemas reales, como los bancos o internet. La empresa advierte de que sus filtros podrían bloquear también investigación legítima en teoría de números, después de que sus propios matemáticos anunciaran avances asistidos por IA.",
+      "why_it_matters": "Marca un precedente incómodo: un laboratorio limita por contrato la investigación que sus propios modelos hacen posible.",
+      "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory",
+      "source": "The Decoder",
+      "social": {
+        "x": "Anthropic acaba de prohibir por contrato que Claude investigue cómo romper el cifrado que protege bancos e internet. Sus propios matemáticos habían anunciado avances con IA.\n\n#Anthropic #Claude #Criptografía #Seguridad\nhttps://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory",
+        "linkedin": "Anthropic ha vetado una de las aplicaciones más obvias de sus propios modelos: romper cifrado.\n\nLa nueva política impide que Claude desarrolle métodos nuevos o mejorados para atacar la criptografía de sistemas reales. Lo incómodo es el momento: llega después de que sus propios matemáticos anunciaran avances asistidos por IA, y la empresa admite que sus filtros podrían bloquear investigación legítima en teoría de números. 𝗟𝗶𝗺𝗶𝘁𝗮𝗿 𝗽𝗼𝗿 𝗰𝗼𝗻𝘁𝗿𝗮𝘁𝗼 𝗹𝗮 𝗶𝗻𝘃𝗲𝘀𝘁𝗶𝗴𝗮𝗰𝗶ó𝗻 𝗾𝘂𝗲 𝘁𝘂 𝗽𝗿𝗼𝗽𝗶𝗼 𝗺𝗼𝗱𝗲𝗹𝗼 𝗵𝗮𝗰𝗲 𝗽𝗼𝘀𝗶𝗯𝗹𝗲 𝗲𝘀 𝗲𝗹 𝗽𝗿𝗲𝗰𝗲𝗱𝗲𝗻𝘁𝗲 𝗾𝘂𝗲 𝗲𝗹 𝗿𝗲𝘀𝘁𝗼 𝗱𝗲𝗹 𝘀𝗲𝗰𝘁𝗼𝗿 𝘃𝗮 𝗮 𝗰𝗼𝗽𝗶𝗮𝗿, y afecta de lleno a quien audita seguridad: la frontera entre ataque y auditoría la acaba decidiendo un filtro.\n\n#Anthropic #Claude #Criptografía #Seguridad\n\nhttps://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "industria",
+      "title": "Microsoft afirma que «la humanidad ha perdido el control» de la IA y pide legislar",
+      "summary": "Brad Smith, presidente de Microsoft, ha sostenido en Washington que la humanidad ha perdido colectivamente el control sobre la IA que ha creado, y ha reclamado acción legislativa rápida. Entre las medidas que plantea están las pruebas obligatorias antes del lanzamiento o la paralización de modelos considerados demasiado peligrosos.",
+      "why_it_matters": "Es un giro notable del discurso de uno de los grandes laboratorios, que pasa de autorregulación a pedir límites legales para el sector.",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "source": "The Verge",
+      "social": {
+        "x": "El presidente de Microsoft admite en Washington que la humanidad ha perdido el control de la IA. Su solución: pruebas obligatorias antes de lanzar un modelo.\n\n#Microsoft #BradSmith #Regulación #OpenAI\nhttps://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+        "linkedin": "Cuando el que vende el producto pide que le pongan límites legales, algo ha cambiado.\n\nBrad Smith, presidente de Microsoft, ha dicho en Washington que hemos perdido colectivamente el control de la IA y reclama legislación rápida: pruebas obligatorias antes del lanzamiento y la posibilidad de paralizar modelos demasiado peligrosos. Es 𝗲𝗹 𝗴𝗶𝗿𝗼 𝗱𝗲 𝗹𝗮 𝗮𝘂𝘁𝗼𝗿𝗿𝗲𝗴𝘂𝗹𝗮𝗰𝗶ó𝗻 𝗮 𝗽𝗲𝗱𝗶𝗿 𝗿𝗲𝗴𝗹𝗮𝘀 𝘃𝗶𝗻𝗰𝘂𝗹𝗮𝗻𝘁𝗲𝘀, y llega de uno de los laboratorios que más ha defendido el laissez faire. Para las empresas que están desplegando modelos en producción, esto anticipa un coste nuevo: cumplimiento y auditoría antes de publicar, no después.\n\n#Microsoft #BradSmith #Regulación #OpenAI\n\nhttps://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "industria",
+      "title": "Anthropic recomienda comprobar si basta con código simple antes de montar un agente",
+      "summary": "Anthropic ha publicado una guía práctica para llevar agentes de IA a producción basada en su trabajo con clientes. La compañía asegura que el prototipo se hace en días y que el verdadero esfuerzo está en los accesos a sistemas, las revisiones de seguridad y las aprobaciones, y propone un proceso en cinco fases que empieza por descartar que un programa convencional resuelva el problema.",
+      "why_it_matters": "Aterriza las expectativas sobre agentes: la mayoría del coste no es el modelo, sino la integración y los permisos.",
+      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent",
+      "source": "The Decoder",
+      "social": {
+        "x": "Antes de montar un agente de IA, Anthropic recomienda comprobar si un programa de siempre ya resuelve el problema. El prototipo se hace en días; lo que cuesta es la integración y los permisos.\n\n#Anthropic #Agentes #LLM\nhttps://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent",
+        "linkedin": "Antes de montar un agente de IA, Anthropic recomienda comprobar si un programa convencional ya resuelve el problema.\n\nEl prototipo se hace en días; el grueso del trabajo son los accesos a sistemas, las revisiones de seguridad y las aprobaciones. 𝗘𝗹 𝗰𝗼𝘀𝘁𝗲 𝗿𝗲𝗮𝗹 𝗱𝗲 𝘂𝗻 𝗮𝗴𝗲𝗻𝘁𝗲 𝗻𝗼 𝗲𝘀𝘁á 𝗲𝗻 𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼, 𝘀𝗶𝗻𝗼 𝗲𝗻 𝗹𝗮 𝗶𝗻𝘁𝗲𝗴𝗿𝗮𝗰𝗶ó𝗻 𝘆 𝗹𝗼𝘀 𝗽𝗲𝗿𝗺𝗶𝘀𝗼𝘀. Si tienes uno en la hoja de ruta para este trimestre, la guía de Anthropic propone cinco fases que empiezan por descartar la vía simple: hacerlo al revés es la forma más cara de descubrirlo.\n\n#Anthropic #Agentes #LLM\n\nhttps://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "investigacion",
+      "title": "Niantic Spatial presenta Vega, un modelo que reconstruye el mundo real en 3D",
+      "summary": "El spinout de Niantic, creador de Pokémon Go, ha presentado Vega, un modelo de IA que convierte fotos y datos de sensores en mapas tridimensionales precisos del entorno real mucho más rápido que los métodos anteriores. La empresa lo orienta a la navegación de máquinas en el mundo físico.",
+      "why_it_matters": "La cartografía 3D rápida y barata es una pieza clave para que robots y agentes físicos se orienten fuera de entornos controlados.",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
+      "source": "MIT Technology Review",
+      "social": {
+        "x": "Los creadores de Pokémon Go convierten fotos y sensores en mapas 3D del entorno mucho más rápido. Ahora quieren que los robots se orienten solos.\n\n#Niantic #ComputerVision #Robótica #SpatialComputing\nhttps://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
+        "linkedin": "Durante años, meter un robot en el mundo real ha exigido montarle un entorno a su medida. Niantic Spatial acaba de presentar Vega, un modelo que convierte fotos y datos de sensores en mapas 3D del entorno mucho más rápido que los métodos anteriores.\n\nLo interesante no es el mapa, es 𝗾𝘂𝗶é𝗻 𝗽𝘂𝗲𝗱𝗲 𝗽𝗲𝗿𝗺𝗶𝘁𝗶𝗿𝘀𝗲 𝗰𝗮𝗿𝘁𝗼𝗴𝗿𝗮𝗳𝗶𝗮𝗿 𝗲𝗻 𝟯𝗗. Si el coste y el tiempo caen, la navegación física deja de ser coto de los laboratorios con presupuesto y pasa a ser una capa más del stack. Para los equipos de robótica y de agentes físicos, la pregunta deja de ser si su máquina puede orientarse fuera de un almacén y pasa a ser cuánto tardan en desplegarlo.\n\n#Niantic #ComputerVision #Robótica #SpatialComputing\n\nhttps://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "industria",
+      "title": "The New York Times demanda a SpaceXAI por entrenar Grok con sus artículos",
+      "summary": "El diario acusa a Grok de reproducir contenido de The Times literalmente y de reconstruir noticias de última hora en tiempo real, y pide que se destruyan todos los modelos entrenados con su material. Es la enésima demanda por derechos de autor del periódico, que ya ha llevado a juicio a OpenAI, Microsoft y Perplexity.",
+      "why_it_matters": "El caso puede aclarar hasta qué punto es lícito entrenar y servir modelos con prensa ajena en tiempo real.",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work",
+      "source": "TechCrunch",
+      "social": {
+        "x": "The New York Times demanda a SpaceXAI y no pide solo dinero: quiere que se destruyan todos los modelos entrenados con sus artículos.\n\n#Grok #xAI #TheNewYorkTimes #Copyright\nhttps://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work",
+        "linkedin": "El New York Times ya no va solo a por la compensación económica: quiere que se destruyan los modelos.\n\nLa demanda contra SpaceXAI acusa a Grok de reproducir artículos del diario de forma literal y de reconstruir noticias de última hora en tiempo real. Es un paso más en la estrategia del periódico, que ya ha llevado a juicio a OpenAI, Microsoft y Perplexity. La diferencia aquí es que 𝗲𝗹 𝗱𝗲𝗯𝗮𝘁𝗲 𝘆𝗮 𝗻𝗼 𝗲𝘀𝘁á 𝗲𝗻 𝘀𝗶 𝘀𝗲 𝗽𝘂𝗲𝗱𝗲 𝗲𝗻𝘁𝗿𝗲𝗻𝗮𝗿 𝗰𝗼𝗻 𝗽𝗿𝗲𝗻𝘀𝗮 𝗮𝗷𝗲𝗻𝗮, 𝘀𝗶𝗻𝗼 𝗲𝗻 𝘀𝗶 𝘀𝗲 𝗽𝘂𝗲𝗱𝗲 𝘀𝗲𝗿𝘃𝗶𝗿 𝗹𝗮 𝗮𝗰𝘁𝘂𝗮𝗹𝗶𝗱𝗮𝗱 𝗱𝗲 𝗼𝘁𝗿𝗼 𝗰𝗼𝗺𝗼 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗼 𝗽𝗿𝗼𝗽𝗶𝗼 𝘆 𝗮𝗹 𝗺𝗶𝗻𝘂𝘁𝗼. Afecta a medios, claro, pero también a cualquier equipo que construya funciones de actualidad sobre contenido licenciado a medias.\n\n#Grok #xAI #TheNewYorkTimes #Copyright\n\nhttps://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work"
+      }
+    },
+    {
+      "rank": 19,
+      "category": "industria",
+      "title": "Un mapa interactivo traza la financiación circular del negocio de la IA",
+      "summary": "El sitio ai-circular-economy.com representa cada acuerdo del ecosistema de IA como una línea con dirección, de modo que se ve cómo el dinero de las grandes tecnológicas vuelve a ellas pasando por clientes, proveedores de cómputo y fondos de inversión. El mapa se actualizó el 4 de diciembre de 2026 e incluye compras de participaciones, contratos de cómputo y alianzas.",
+      "why_it_matters": "Pone encima de la mesa, de forma visual, el mecanismo que alimenta las dudas sobre una burbuja en el sector.",
+      "url": "https://ai-circular-economy.com",
+      "source": "Hacker News",
+      "social": {
+        "x": "Nvidia invierte en un cliente. El cliente compra cómputo. El dinero vuelve a Nvidia. Ahora hay un mapa que dibuja ese círculo acuerdo por acuerdo.\n\n#Nvidia #OpenAI #Microsoft #BurbujaIA\nhttps://ai-circular-economy.com",
+        "linkedin": "El dinero de la IA da vueltas y vuelve al mismo sitio. Y ahora se puede ver flecha a flecha.\n\nUn mapa interactivo actualizado este mes representa cada acuerdo del ecosistema como una línea con dirección: quién entra en el capital de quién, quién firma contratos de cómputo y con qué alianzas se cierra el circuito. Lo que aparece no es un mercado con muchos actores independientes, sino 𝘂𝗻 𝗰𝗶𝗿𝗰𝘂𝗶𝘁𝗼 𝗱𝗼𝗻𝗱𝗲 𝗹𝗮𝘀 𝗴𝗿𝗮𝗻𝗱𝗲𝘀 𝘁𝗲𝗰𝗻𝗼𝗹ó𝗴𝗶𝗰𝗮𝘀 𝘀𝗲 𝗳𝗶𝗻𝗮𝗻𝗰𝗶𝗮𝗻, 𝗲𝗻 𝗽𝗮𝗿𝘁𝗲, 𝗮 𝘁𝗿𝗮𝘃é𝘀 𝗱𝗲 𝘀𝘂𝘀 𝗽𝗿𝗼𝗽𝗶𝗼𝘀 𝗰𝗹𝗶𝗲𝗻𝘁𝗲𝘀 𝘆 𝗽𝗿𝗼𝘃𝗲𝗲𝗱𝗼𝗿𝗲𝘀. Para quien esté comprando infraestructura o evaluando proveedores, la pregunta deja de ser cuánto crece la IA y pasa a ser cuánto de ese crecimiento depende de que el círculo no se rompa.\n\n#Nvidia #OpenAI #Microsoft #BurbujaIA\n\nhttps://ai-circular-economy.com"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description": "Un framework para montar sistemas de agentes con IA: coordina varios agentes en paralelo, añade memoria adaptativa y RAG vectorial, y se integra con Claude Code, Codex y otros modelos. Merece la pena si quieres pasar de un prompt suelto a un flujo de trabajo multiagente de verdad.",
+      "language": "TypeScript",
+      "stars": 83381,
+      "social": {
+        "x": "83.381 estrellas y un objetivo claro: que dejes de pelearte con prompts sueltos y montes varios agentes trabajando en paralelo, con memoria y RAG.\n\n#ruflo #TypeScript #OpenSource #GitHub\nhttps://github.com/ruvnet/ruflo",
+        "linkedin": "UN PROMPT SUELTO NO ES UN SISTEMA. ESTE REPO LO CONVIERTE EN UN EQUIPO DE AGENTES.\n\nMontar algo multiagente de verdad suele acabar en cuatro scripts pegados con cinta aislante, memoria que se pierde entre llamadas y un RAG que nadie sabe por dónde entra. ruflo propone lo contrario: un framework en TypeScript donde la 𝗰𝗼𝗼𝗿𝗱𝗶𝗻𝗮𝗰𝗶ó𝗻 𝗱𝗲 𝘃𝗮𝗿𝗶𝗼𝘀 𝗮𝗴𝗲𝗻𝘁𝗲𝘀 𝗲𝗻 𝗽𝗮𝗿𝗮𝗹𝗲𝗹𝗼 es la base, no un parche que añades después.\n\nLo que trae:\n\n→ Varios agentes ejecutándose a la vez bajo una misma coordinación.\n→ Memoria adaptativa, para que el contexto sobreviva entre pasos.\n→ RAG vectorial de serie, sin montar la capa por tu cuenta.\n→ Integración con Claude Code, Codex y otros modelos.\n→ 83.381 estrellas y todo en TypeScript.\n\nLa diferencia práctica: pasas de lanzar un prompt y cruzar los dedos a tener un flujo de trabajo donde cada agente tiene su papel, su memoria y sus herramientas. Si ya estás tocando agentes, este repo te ahorra la fontanería.\n\nGuárdate el post y échale un ojo al repo, lo tienes justo abajo.\n\n#ruflo #TypeScript #OpenSource #GitHub\n\nhttps://github.com/ruvnet/ruflo"
+      }
+    },
+    {
+      "name": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description": "El gestor de paquetes de Kubernetes: empaqueta tus manifiestos en charts versionados y despliega aplicaciones complejas con un solo comando. Es un estándar de facto, así que tarde o temprano acabarás usándolo.",
+      "language": "Go",
+      "stars": 30715,
+      "social": {
+        "x": "Kubernetes sin Helm es un montón de YAML copiado a mano y esperando que el orden de aplicación salga bien. Con Helm es un comando. 30.715 estrellas lo avalan.\n\n#Helm #Kubernetes #OpenSource #GitHub\nhttps://github.com/helm/helm",
+        "linkedin": "HELM ES EL GESTOR DE PAQUETES QUE KUBERNETES NUNCA INCLUYÓ. Y SIGUE SIENDO OPEN SOURCE.\n\nSi has desplegado algo en un cluster, conoces el ritual: copiar manifiestos, cambiar el namespace a mano, repetir el proceso en cada entorno y rezar para que el orden de aplicación sea el correcto. Helm convierte todo eso en un chart versionado que se instala con un solo comando.\n\nEl contraste con lo comercial es sencillo: 𝘂𝗻 𝗰𝗵𝗮𝗿𝘁 𝗯𝗶𝗲𝗻 𝗵𝗲𝗰𝗵𝗼 𝗲𝘀 𝗹𝗮 𝗱𝗶𝗳𝗲𝗿𝗲𝗻𝗰𝗶𝗮 𝗲𝗻𝘁𝗿𝗲 𝗱𝗲𝘀𝗽𝗹𝗲𝗴𝗮𝗿 𝗲𝗻 𝘂𝗻 𝗺𝗶𝗻𝘂𝘁𝗼 𝗼 𝗲𝗻 𝘂𝗻𝗮 𝘁𝗮𝗿𝗱𝗲, y aquí no hay paywall de por medio.\n\n→ Empaqueta deployments, services, configmaps y secrets en un chart con versiones semánticas.\n→ Instala, actualiza y revierte con helm install, helm upgrade y helm rollback.\n→ Valores separados por entorno: el mismo chart para dev y para producción.\n→ Repositorios de charts para distribuir tu aplicación como un paquete más.\n→ Ecosistema enorme: casi todo lo que se instala hoy en Kubernetes se publica como chart.\n\n30.715 estrellas y respaldo de la CNCF. Es un estándar de facto, así que tarde o temprano acabarás usándolo, te guste más o menos el YAML.\n\nGuarda este post para cuando te toque montar el siguiente cluster.\n\n#Helm #Kubernetes #OpenSource #GitHub\n\nhttps://github.com/helm/helm"
+      }
+    },
+    {
+      "name": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "description": "El sistema de monitorización y base de datos de series temporales de referencia en el mundo cloud native. Recoge métricas, lanza alertas y encaja con prácticamente todo el ecosistema de Kubernetes.",
+      "language": "Go",
+      "stars": 68391,
+      "social": {
+        "x": "68k estrellas y ni una cuota mensual: Prometheus es el estándar open source para monitorizar tu infra. Si usas Kubernetes, ya deberías tenerlo corriendo.\n\n#Prometheus #Observability #Kubernetes #OpenSource\nhttps://github.com/prometheus/prometheus",
+        "linkedin": "NADIE TE COBRA POR MONITORIZAR TU INFRAESTRUCTURA, Y ESTE REPO ES LA RAZÓN.\n\nPrometheus se convirtió en el estándar de facto del cloud native: base de datos de series temporales, recogida de métricas y alertas dentro del mismo binario. Nació en SoundCloud y hoy es lo primero que se instala en cualquier clúster de Kubernetes. 68.391 estrellas y licencia Apache 2.0.\n\nLo que te llevas:\n→ Modelo pull: Prometheus va a buscar las métricas, no espera a que se las envíen.\n→ PromQL, un lenguaje de consultas para cruzar métricas con una expresividad que ya quisieran muchos dashboards.\n→ Alertmanager para agrupar, silenciar y enrutar alertas sin ahogarte en ruido.\n→ Service discovery nativo para Kubernetes, EC2, Consul y casi cualquier cosa con exporter.\n→ Un único binario en Go con su propia base de datos dentro, sin dependencias externas.\n\n𝗘𝗹 𝗱𝗲𝘁𝗮𝗹𝗹𝗲 𝗾𝘂𝗲 𝗰𝗮𝘀𝗶 𝗻𝗮𝗱𝗶𝗲 𝗮𝗽𝗿𝗼𝘃𝗲𝗰𝗵𝗮: 𝗹𝗮𝘀 𝗮𝗹𝗲𝗿𝘁𝗮𝘀 𝘀𝗲 𝗱𝗲𝗳𝗶𝗻𝗲𝗻 𝗰𝗼𝗺𝗼 𝗰ó𝗱𝗶𝗴𝗼 𝘆 𝘃𝗶𝘃𝗲𝗻 𝗲𝗻 𝗲𝗹 𝗿𝗲𝗽𝗼, 𝗮𝘀í 𝗾𝘂𝗲 𝘁𝘂 𝗺𝗼𝗻𝗶𝘁𝗼𝗿𝗶𝘇𝗮𝗰𝗶ó𝗻 𝗽𝗮𝘀𝗮 𝗽𝗼𝗿 𝗽𝘂𝗹𝗹 𝗿𝗲𝗾𝘂𝗲𝘀𝘁 𝗰𝗼𝗺𝗼 𝗲𝗹 𝗿𝗲𝘀𝘁𝗼 𝗱𝗲𝗹 𝘀𝗶𝘀𝘁𝗲𝗺𝗮.\n\nSi vienes de una solución de pago, la pregunta ya no es si Prometheus puede con ello, sino cuánto vas a tardar en migrar. Guarda el post: tienes el repo justo abajo.\n\n#Prometheus #Observability #Kubernetes #OpenSource\n\nhttps://github.com/prometheus/prometheus"
+      }
+    },
+    {
+      "name": "grafana/loki",
+      "url": "https://github.com/grafana/loki",
+      "description": "El sistema de logs de Grafana Labs, planteado como el Prometheus de los logs: indexa solo las etiquetas, resulta barato de operar y se consulta con LogQL desde Grafana. Muy útil si quieres centralizar logs sin montar un cluster de búsqueda enorme.",
+      "language": "Go",
+      "stars": 29509,
+      "social": {
+        "x": "Grafana tiene su propio Prometheus de los logs y es open source: solo indexa etiquetas, así que cuesta una fracción de un cluster de búsqueda. 29,5k estrellas.\n\n#Grafana #Loki #Observabilidad #OpenSource\nhttps://github.com/grafana/loki",
+        "linkedin": "EL «PROMETHEUS DE LOS LOGS» ES OPEN SOURCE Y NO NECESITA UN CLUSTER DE BÚSQUEDA ENORME.\n\nCentralizar logs suele acabar en un Elasticsearch caro de mantener: mucho índice, mucho disco y una factura que crece sola. Loki le da la vuelta: 𝗶𝗻𝗱𝗲𝘅𝗮 𝘀𝗼𝗹𝗼 𝗹𝗮𝘀 𝗲𝘁𝗶𝗾𝘂𝗲𝘁𝗮𝘀 𝘆 𝗴𝘂𝗮𝗿𝗱𝗮 𝗲𝗹 𝗰𝗼𝗻𝘁𝗲𝗻𝗶𝗱𝗼 𝗰𝗼𝗺𝗽𝗿𝗶𝗺𝗶𝗱𝗼 𝗲𝗻 𝗼𝗯𝗷𝗲𝗰𝘁 𝘀𝘁𝗼𝗿𝗮𝗴𝗲, así que operar sale muchísimo más barato.\n\n→ Consultas con LogQL desde Grafana, sin salir del panel que ya usas a diario.\n→ Promtail, Grafana Agent o Alloy para enviar logs desde Kubernetes, ficheros o systemd.\n→ Comparte etiquetas con Prometheus, así que correlacionar métricas y logs es inmediato.\n→ Self-hosted y open source, sin cuota por gigabyte ingerido.\n→ 29,5k estrellas y el respaldo de Grafana Labs detrás.\n\nSi tu equipo paga de más por observabilidad, este repo merece una prueba esta semana. Guarda el post y te dejo el enlace al repositorio abajo.\n\n#Grafana #Loki #Observabilidad #OpenSource\n\nhttps://github.com/grafana/loki"
+      }
+    },
+    {
+      "name": "goharbor/harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "description": "Registro de contenedores open source graduado en la CNCF, con control de acceso por roles, escaneo de vulnerabilidades y firma de imágenes. Es la opción self-hosted si quieres un registro propio serio en lugar de depender de un servicio externo.",
+      "language": "Go",
+      "stars": 30016,
+      "social": {
+        "x": "30k estrellas para el registro de contenedores que montas tú: escaneo de vulnerabilidades, firma de imágenes y roles. Open source y graduado en la CNCF.\n\n#Harbor #CNCF #Kubernetes #OpenSource\nhttps://github.com/goharbor/harbor",
+        "linkedin": "DEJA DE PAGAR POR GUARDAR TUS IMÁGENES DE CONTENEDOR.\n\nDocker Hub te limita las pulls, te cobra por repositorios privados y te obliga a confiar en su infraestructura. Harbor es la alternativa self-hosted que ya usa media industria: registro propio, en tu clúster, con las políticas de seguridad puestas por ti.\n\nLa clave no es que sea gratis, es que 𝗲𝗹 𝗿𝗲𝗴𝗶𝘀𝘁𝗿𝗼 𝘆 𝘀𝘂𝘀 𝗿𝗲𝗴𝗹𝗮𝘀 𝘃𝗶𝘃𝗲𝗻 𝗲𝗻 𝘁𝘂 𝗶𝗻𝗳𝗿𝗮𝗲𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗮, no en la de un tercero.\n\n→ Control de acceso por roles, con permisos por proyecto y no por capricho del proveedor.\n→ Escaneo de vulnerabilidades integrado sobre cada imagen que se sube.\n→ Firma de imágenes para que nadie ejecute lo que no ha pasado por tu pipeline.\n→ Replicación entre registros y políticas de retención para no acumular basura.\n→ Graduado en la CNCF, escrito en Go y con 30k estrellas detrás.\n\nSi ya tienes Kubernetes, montarlo es la tarde mejor invertida de la semana. Guarda este post y pásalo a quien todavía sube todo a un registro público sin pensarlo dos veces.\n\nEl repo lo tienes justo debajo.\n\n#Harbor #CNCF #Kubernetes #OpenSource\n\nhttps://github.com/goharbor/harbor"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "Cómo gestionar el contexto de agentes de IA que trabajan durante horas",
+      "url": "https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents",
+      "source": "freeCodeCamp",
+      "summary": "Cuando un agente encadena muchas pasos, su contexto se llena y acaba olvidando requisitos que ya le habías dado. El artículo repasa estrategias para resumir, priorizar y descartar información sin perder lo esencial. Resulta útil si estás construyendo agentes que deben mantener el rumbo en tareas largas.",
+      "tema": "ia"
+    },
+    {
+      "title": "Construye un container runtime en Go y entiende qué hace Docker por dentro",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go",
+      "source": "freeCodeCamp",
+      "summary": "Un tutorial que implementa desde cero un runtime capaz de aislar hostname, sistema de ficheros y PID usando namespaces y cgroups de Linux. Al terminarlo queda claro qué ocurre de verdad al ejecutar docker run y por qué un contenedor no es una máquina virtual. Es la mejor forma de dejar de tratar los contenedores como una caja negra.",
+      "tema": "programacion"
+    },
+    {
+      "title": "Federated learning para IA generativa: fine-tuning sin sacar los datos de su servidor",
+      "url": "https://towardsdatascience.com/federated-learning-for-generative-ai-explained",
+      "source": "Towards Data Science",
+      "summary": "Explica cómo hospitales y bancos pueden aplicar fine-tuning a modelos generativos manteniendo los datos en su propia infraestructura, combinando adaptadores LoRA, agregación segura y privacidad diferencial. Aclara qué garantiza cada pieza y dónde están sus límites. Útil si trabajas con datos sensibles que no pueden salir de casa.",
+      "tema": "datos"
+    },
+    {
+      "title": "Diseño para ingenieros: una guía práctica para quien diseña sin ser diseñador",
+      "url": "https://medium.com/design-bootcamp/design-101-for-engineers-72aea59c6ead",
+      "source": "Medium: Software Engineering",
+      "summary": "Cada vez más developers toman decisiones de diseño y no siempre saben por dónde empezar. La guía cubre jerarquía visual, espaciado, tipografía y contraste con criterios que se aplican sin formación previa. Sirve para que tus interfaces sean legibles y coherentes sin depender de una librería de componentes.",
+      "tema": "diseno"
+    },
+    {
+      "title": "Zot: cómo montar tu propio registro privado de contenedores",
+      "url": "https://medium.com/@george.benjamin.lopez/zot-self-hosting-a-private-docker-registry-e951cf78348c",
+      "source": "Medium: Software Engineering",
+      "summary": "Repasa qué es un registro de contenedores y qué problemas resuelve Zot frente a otras alternativas self-hosted, con los pasos para desplegarlo en tu infraestructura. Buen punto de partida si quieres dejar de depender de Docker Hub o necesitas un registro interno con control de acceso.",
+      "tema": "arquitectura"
+    },
+    {
+      "title": "Prepara la documentación de tu design system para que también la lean agentes de IA",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready",
+      "source": "Smashing Magazine",
+      "summary": "A partir de cerca de mil ejecuciones con agentes, el artículo muestra qué hacen con la documentación de un design system, dónde se atascan y qué cambios en la página mejoran sus resultados. Sirve para que esa documentación funcione igual de bien para personas y para asistentes automáticos.",
+      "tema": "web"
+    }
+  ]
+}

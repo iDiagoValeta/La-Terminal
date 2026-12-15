@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T10:01:56.635Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "lanzamientos",
+      "title": "OpenAI lanza Skydive: ChatGPT ve tu Mac en tiempo real y opera el ordenador",
+      "summary": "OpenAI ha presentado Skydive, una función de ChatGPT para macOS que permite al modelo ver la pantalla en directo y manejar el ordenador con instrucciones escritas o por voz. En lugar de analizar capturas puntuales, sigue un vídeo continuo del escritorio, hace clic en apps, edita archivos y trabaja en el navegador mientras el usuario lo guía.",
+      "why_it_matters": "Es la apuesta de OpenAI por convertir ChatGPT en un agente de escritorio que ejecuta tareas reales en el Mac.",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI News",
+      "social": {
+        "x": "ChatGPT ya puede ver tu Mac en directo y manejar el ordenador por ti. El agente de escritorio de OpenAI se llama Skydive.\n\n#OpenAI #ChatGPT #macOS #Skydive\nhttps://openai.com/index/meet-skydive",
+        "linkedin": "ChatGPT acaba de dejar de ser una ventana de chat: Skydive le da ojos y manos sobre tu Mac.\n\nOpenAI ha presentado Skydive, una función para macOS que sigue un vídeo continuo del escritorio, hace clic en apps, edita archivos y navega mientras el usuario lo guía. La diferencia frente a las capturas puntuales no es menor: 𝗽𝗮𝘀𝗮𝗿 𝗱𝗲 𝗮𝘀𝗶𝘀𝘁𝗲𝗻𝘁𝗲 𝗾𝘂𝗲 𝗼𝗽𝗶𝗻𝗮 𝗮 𝗮𝗴𝗲𝗻𝘁𝗲 𝗾𝘂𝗲 𝗲𝗷𝗲𝗰𝘂𝘁𝗮 cambia por completo qué tareas delegamos y qué permisos concedemos. Para los equipos que trabajan en Mac, la conversación ya no es si usarán IA, sino cuánta autonomía le dan en su máquina.\n\n#OpenAI #ChatGPT #macOS #Skydive\n\nhttps://openai.com/index/meet-skydive"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "lanzamientos",
+      "title": "Google despliega Gemini Agent, su asistente que actúa por su cuenta",
+      "summary": "Google empieza a desplegar Gemini Agent, una función gratuita que reúne preguntas, planes y tareas en segundo plano dentro de una conversación continua y se conecta a las apps de Google. El agente vive en un único hilo que acompaña al usuario en móvil, web, macOS y Windows, y compite directamente con Muse de Meta.",
+      "why_it_matters": "Es el intento de Google de pasar del chatbot reactivo a un asistente proactivo que toma la iniciativa.",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today",
+      "source": "Ars Technica",
+      "social": {
+        "x": "Google ya no espera a que le preguntes: su nuevo agente ejecuta tareas en segundo plano mientras sigues hablando con él. Gratis, y en un solo hilo.\n\n#Google #Gemini #GeminiAgent\nhttps://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today",
+        "linkedin": "El chatbot que espera a que le preguntes tiene los días contados. Gemini Agent se despliega gratis, vive en un único hilo y ejecuta tareas en segundo plano mientras tú sigues a otra cosa, en móvil, web, macOS y Windows.\n\n𝗚𝗼𝗼𝗴𝗹𝗲 𝘆𝗮 𝗻𝗼 𝘃𝗲𝗻𝗱𝗲 𝗿𝗲𝘀𝗽𝘂𝗲𝘀𝘁𝗮𝘀, 𝘃𝗲𝗻𝗱𝗲 𝘂𝗻 𝗮𝘀𝗶𝘀𝘁𝗲𝗻𝘁𝗲 𝗾𝘂𝗲 𝘁𝗼𝗺𝗮 𝗹𝗮 𝗶𝗻𝗶𝗰𝗶𝗮𝘁𝗶𝘃𝗮. Si el agente mantiene el contexto entre preguntas, planes y tareas, la conversación deja de ser una consulta puntual y pasa a ser una relación. La duda es si los equipos están dispuestos a ceder esa iniciativa, y si Meta con Muse se le adelanta.\n\n#Google #Gemini #GeminiAgent\n\nhttps://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "lanzamientos",
+      "title": "Grad, un stack open source de post-training para ajustar modelos propios",
+      "summary": "Grad es un stack open source de post-training pensado para desarrolladores: permite entrenar, evaluar y poner en producción modelos especializados en tareas concretas. El proyecto está disponible en GitHub y cubre la fase posterior al preentrenamiento con datos y métricas propias.",
+      "why_it_matters": "Baja la barrera para crear modelos ajustados a un caso de uso sin depender de un proveedor cerrado.",
+      "url": "https://github.com/gradiated/grad",
+      "source": "Hacker News",
+      "social": {
+        "x": "El post-training de tu propio modelo acaba de volverse open source de punta a punta: Grad entrena, evalúa y despliega. Sin depender de un proveedor cerrado.\n\n#Grad #OpenSource #PostTraining #LLM\nhttps://github.com/gradiated/grad",
+        "linkedin": "Ajustar un modelo a un caso concreto ya no tiene por qué atarte a un proveedor cerrado.\nGrad es un stack open source de post-training que cubre lo que viene después del preentrenamiento: entrenamiento con datos propios, evaluación y puesta en producción. Para equipos pequeños, la diferencia no está en tener otro framework, sino en 𝗰𝗼𝗻𝘁𝗿𝗼𝗹𝗮𝗿 𝗲𝗹 𝗰𝗶𝗰𝗹𝗼 𝗰𝗼𝗺𝗽𝗹𝗲𝘁𝗼 𝗱𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼 𝗲𝘀𝗽𝗲𝗰𝗶𝗮𝗹𝗶𝘇𝗮𝗱𝗼 sin salir del open source. Quien descartó entrenar su propio modelo por coste y complejidad debería mirarlo.\n\n#Grad #OpenSource #PostTraining #LLM\n\nhttps://github.com/gradiated/grad"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "lanzamientos",
+      "title": "Claude puede ahora crear widgets para iOS y Android",
+      "summary": "Claude incorpora, en fase beta, la capacidad de generar widgets para iOS y Android directamente desde la conversación. La funcionalidad permite producir pequeños componentes visuales, aunque su utilidad práctica depende de los límites de uso del plan de cada usuario.",
+      "why_it_matters": "Muestra cómo los asistentes pasan del texto a generar artefactos para móvil de forma directa.",
+      "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices",
+      "source": "Engadget",
+      "social": {
+        "x": "Le pides a Claude un widget y te lo monta para iOS y Android. La beta ya está abierta; el freno será el límite de uso de tu plan.\n\n#Claude #Anthropic #iOS #Android\nhttps://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices",
+        "linkedin": "Claude ya no se queda en la respuesta: le pides un widget y te lo genera para iOS y Android.\nLa función llega en beta y su utilidad práctica choca con los límites de uso de cada plan, así que la capacidad técnica viene con una restricción comercial. Para los equipos de producto, 𝗲𝗹 𝗮𝘀𝗶𝘀𝘁𝗲𝗻𝘁𝗲 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻𝗮 𝗵𝗲𝗿𝗿𝗮𝗺𝗶𝗲𝗻𝘁𝗮 𝗱𝗲 𝘁𝗲𝘅𝘁𝗼 𝘆 𝘀𝗲 𝗰𝗼𝗻𝘃𝗶𝗲𝗿𝘁𝗲 𝗲𝗻 𝘂𝗻𝗮 𝘃í𝗮 𝗱𝗶𝗿𝗲𝗰𝘁𝗮 𝗽𝗮𝗿𝗮 𝗽𝗿𝗼𝗱𝘂𝗰𝗶𝗿 𝗮𝗿𝘁𝗲𝗳𝗮𝗰𝘁𝗼𝘀 𝗺ó𝘃𝗶𝗹𝗲𝘀. Quien prototipe interfaces tendrá que medir muy bien cuántas generaciones necesita antes de que el cupo le frene.\n\n#Claude #Anthropic #iOS #Android\n\nhttps://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "lanzamientos",
+      "title": "ByteDance lanza Seed3D 3.0 con geometría 4K y texturas 8K",
+      "summary": "ByteDance presenta Seed3D 3.0, un modelo generativo que crea objetos en 3D con geometría a 4K y texturas a 8K, con cinco niveles de precisión según la tarea. El sistema divide objetos complejos en partes editables por separado y produce mallas listas para simulación y pruebas de robots.",
+      "why_it_matters": "Hace más accesible la creación de assets 3D de calidad, desde el diseño inicial hasta la impresión 3D.",
+      "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures",
+      "source": "The Decoder",
+      "social": {
+        "x": "ByteDance ya genera objetos 3D con geometría 4K y texturas 8K. Lo interesante no es la resolución: es que llegan divididos en partes editables.\n\n#ByteDance #Seed3D #3DModeling #Robótica\nhttps://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures",
+        "linkedin": "ByteDance acaba de poner la generación 3D al nivel de detalle de la generación de imagen: geometría a 4K y texturas a 8K con Seed3D 3.0.\n\nLo que cambia no es solo la resolución. El modelo divide los objetos complejos en partes editables por separado y entrega mallas listas para simulación y pruebas de robots, con cinco niveles de precisión según la tarea. Para quien produce assets 3D, 𝗲𝗹 𝗰𝘂𝗲𝗹𝗹𝗼 𝗱𝗲 𝗯𝗼𝘁𝗲𝗹𝗹𝗮 𝗱𝗲𝗷𝗮 𝗱𝗲 𝗲𝘀𝘁𝗮𝗿 𝗲𝗻 𝗺𝗼𝗱𝗲𝗹𝗮𝗿 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝗲𝘀𝘁𝗮𝗿 𝗲𝗻 𝗱𝗲𝗰𝗶𝗱𝗶𝗿 𝗾𝘂é 𝗺𝗲𝗿𝗲𝗰𝗲 𝗹𝗮 𝗽𝗲𝗻𝗮 𝗺𝗼𝗱𝗲𝗹𝗮𝗿. Diseño de producto e impresión 3D son los primeros que lo van a notar.\n\n#ByteDance #Seed3D #3DModeling #Robótica\n\nhttps://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "lanzamientos",
+      "title": "DeepSeek V4.1-Flash acelera agentes con llamadas a herramientas en paralelo",
+      "summary": "DeepSeek actualiza V4.1-Flash-1214 con llamadas a herramientas en paralelo y más capacidad de control del ordenador, lo que según la empresa acelera la ejecución de tareas de los agentes. Aunque mejora sus resultados en benchmarks, sigue por detrás de los modelos propietarios líderes, con precios muy competitivos.",
+      "why_it_matters": "Es una opción barata para construir agentes que necesitan ejecutar varias herramientas simultáneamente.",
+      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control",
+      "source": "The Decoder",
+      "social": {
+        "x": "DeepSeek ha enseñado a su modelo a llamar a varias herramientas a la vez. Sigue por detrás de los líderes, pero el precio cambia la ecuación.\n\n#DeepSeek #Agentes #LLM #APIs\nhttps://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control",
+        "linkedin": "DeepSeek ya deja que su modelo llame a varias herramientas en paralelo, y eso mueve la pieza que más importa en los agentes: el coste por tarea.\n\nV4.1-Flash-1214 añade llamadas a herramientas simultáneas y más control del ordenador, y aunque en benchmarks sigue por detrás de los modelos propietarios punteros, el precio es mucho más agresivo. Para quien está montando agentes que encadenan búsquedas, APIs y ejecución de código, 𝗹𝗮 𝗹𝗮𝘁𝗲𝗻𝗰𝗶𝗮 𝘆 𝗲𝗹 𝗰𝗼𝘀𝘁𝗲 𝗽𝗼𝗿 𝘁𝗮𝗿𝗲𝗮 𝗽𝗲𝘀𝗮𝗻 𝗺á𝘀 𝗾𝘂𝗲 𝘂𝗻𝗼𝘀 𝗽𝘂𝗻𝘁𝗼𝘀 𝗱𝗲 𝗱𝗶𝗳𝗲𝗿𝗲𝗻𝗰𝗶𝗮 𝗲𝗻 𝘂𝗻𝗮 𝘁𝗮𝗯𝗹𝗮. La pregunta deja de ser qué modelo es el mejor y pasa a ser cuántas herramientas puede lanzar a la vez sin arruinarte.\n\n#DeepSeek #Agentes #LLM #APIs\n\nhttps://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "lanzamientos",
+      "title": "iOS 27.3 amplía Siri AI y actualiza Salud y Safari",
+      "summary": "Apple ha publicado iOS 27.3, que amplía las capacidades de Siri AI para ejecutar más acciones dentro de las apps propias de la compañía, junto con novedades en Safari, Salud y Apple TV. La actualización llega tras la gran renovación de Siri en iOS 27 y antes de las funciones de multitarea previstas para iOS 28.",
+      "why_it_matters": "Marca el ritmo real de despliegue de la IA de Apple en sus dispositivos.",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "source": "The Verge",
+      "social": {
+        "x": "Siri acaba de dar un paso más: con iOS 27.3 ya ejecuta acciones dentro de las apps de Apple. Su IA avanza a cuentagotas, pero avanza.\n\n#Siri #iOS27 #Apple #AppleIntelligence\nhttps://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+        "linkedin": "El lanzamiento de Siri no fue iOS 27: es cada actualización menor que viene después.\niOS 27.3 amplía las acciones que Siri AI puede ejecutar dentro de las apps de Apple, con novedades también en Safari, Salud y Apple TV. Es el ritmo real del despliegue: 𝘂𝗻𝗮 𝗰𝗮𝗽𝗮𝗰𝗶𝗱𝗮𝗱 𝗰𝗮𝗱𝗮 𝗽𝗼𝗰𝗮𝘀 𝘀𝗲𝗺𝗮𝗻𝗮𝘀, sin keynote de por medio, y con la multitarea de iOS 28 como siguiente hito. Para quien evalúa la IA de Apple, la pregunta ya no es cuándo llega, sino a qué velocidad cierra la brecha con los asistentes de terceros.\n\n#Siri #iOS27 #Apple #AppleIntelligence\n\nhttps://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "herramientas",
+      "title": "LLM Memory Calculator: qué modelo cabe en tu GPU y cuánta VRAM consume",
+      "summary": "La calculadora de memoria de Sebastian Raschka estima el peso de un modelo y el consumo de la caché KV para saber si entra en la GPU disponible. Además, ordena modelos por puntuación de Artificial Analysis dentro de un presupuesto de VRAM concreto.",
+      "why_it_matters": "Resuelve una pregunta cotidiana al desplegar modelos: qué modelo y qué precisión caben en tu hardware.",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator",
+      "source": "Hacker News",
+      "social": {
+        "x": "¿Tu GPU de 24 GB mueve un 70B? El peso del modelo es solo la mitad: la caché KV decide si de verdad entra. Sebastian Raschka lo calcula.\n\n#LLM #VRAM #GPU #ArtificialAnalysis\nhttps://sebastianraschka.com/llm-architecture-gallery/memory-calculator",
+        "linkedin": "¿Cabe o no cabe? Esa pregunta se lleva haciendo desde el primer día que intentas servir un LLM en tu propia GPU. La calculadora de Sebastian Raschka estima el peso del modelo y el consumo de la caché KV, y encima ordena modelos por puntuación de Artificial Analysis dentro de un presupuesto de VRAM concreto. Para quien despliega, 𝘀𝗮𝗯𝗲𝗿 𝗹𝗮 𝗩𝗥𝗔𝗠 𝗿𝗲𝗮𝗹 𝗮𝗻𝘁𝗲𝘀 𝗱𝗲 𝗱𝗲𝘀𝗰𝗮𝗿𝗴𝗮𝗿 𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼 𝗮𝗵𝗼𝗿𝗿𝗮 𝗵𝗼𝗿𝗮𝘀 𝗱𝗲 𝗽𝗿𝘂𝗲𝗯𝗮 𝘆 𝗲𝗿𝗿𝗼𝗿. Y de paso evita elegir un modelo que puntúa alto pero que tu hardware no va a sostener.\n\n#LLM #VRAM #GPU #ArtificialAnalysis\n\nhttps://sebastianraschka.com/llm-architecture-gallery/memory-calculator"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "herramientas",
+      "title": "Netflix presenta ja, una herramienta de terminal para proyectos Java",
+      "summary": "Netflix ha mostrado ja, una cadena de herramientas de terminal para Java orientada a proyectos con módulos, Maven y Gradle. Incluye utilidades para resolver dependencias, formatear código, buscar símbolos y consultar documentación, pensadas tanto para desarrolladores como para agentes de código.",
+      "why_it_matters": "Los agentes de programación necesitan herramientas de línea de comandos rápidas y deterministas, y ja apunta a ese hueco en el ecosistema Java.",
+      "url": "https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain",
+      "source": "InfoQ",
+      "social": {
+        "x": "Netflix acaba de lanzar ja, una CLI para Java. Lo interesante no es que exista, sino para quién está pensada: también para agentes de código.\n\n#Java #Netflix #Maven #Gradle\nhttps://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain",
+        "linkedin": "Netflix ha mostrado ja, una herramienta de terminal que resuelve dependencias, formatea código, busca símbolos y consulta documentación en proyectos Java con Maven o Gradle.\n\nLo interesante no es la lista de funciones, sino que está pensada también para agentes de código, que necesitan comandos rápidos y deterministas. 𝗘𝘀𝗲 𝗲𝘀 𝗲𝗹 𝗵𝘂𝗲𝗰𝗼 𝗱𝗲𝗹 𝗲𝗰𝗼𝘀𝗶𝘀𝘁𝗲𝗺𝗮 𝗝𝗮𝘃𝗮: hasta ahora, un agente que trabaja con Maven o Gradle se topa con herramientas diseñadas solo para humanos. Si ya usas agentes para programar, esto cambia lo que puedes esperar de ellos.\n\n#Java #Netflix #Maven #Gradle\n\nhttps://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "herramientas",
+      "title": "AWS abre el código de su framework para controlar el coste en tokens de los agentes",
+      "summary": "AWS ha publicado como open source Agent Tokenomics Framework, una implementación de referencia para medir y limitar el gasto en tokens de aplicaciones multiagente sobre Amazon Bedrock AgentCore. El marco ayuda a fijar presupuestos y controles en flujos con varios agentes.",
+      "why_it_matters": "El gasto en tokens es el nuevo coste operativo de la IA en producción y este marco ofrece pautas concretas para acotarlo.",
+      "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent",
+      "source": "InfoQ",
+      "social": {
+        "x": "Tu flujo multiagente puede quemar presupuesto en tokens sin que nadie lo mire. AWS ha abierto el framework con el que lo está acotando.\n\n#AWS #BedrockAgentCore #OpenSource #Tokenomics\nhttps://www.infoq.com/news/2026/12/aws-tokenomics-agent",
+        "linkedin": "El gasto en tokens se ha convertido en el coste operativo que nadie presupuestó, y AWS acaba de abrir el código con el que lo está acotando.\n\nAgent Tokenomics Framework es una implementación de referencia para medir y limitar el gasto en aplicaciones multiagente sobre Amazon Bedrock AgentCore: presupuestos, controles y límites por flujo, no solo una estimación a posteriori. Para quien ya tiene agentes en producción, 𝗹𝗮 𝗰𝗼𝗻𝘃𝗲𝗿𝘀𝗮𝗰𝗶ó𝗻 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝗰𝘂á𝗻𝘁𝗼 𝗰𝘂𝗲𝘀𝘁𝗮 𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗰𝘂á𝗻𝘁𝗼 𝗰𝘂𝗲𝘀𝘁𝗮 𝗰𝗮𝗱𝗮 𝘁𝗮𝗿𝗲𝗮, y quién responde de ese número. Cuando el coste por token se vuelve una línea de negocio, medirlo deja de ser un problema de ingeniería.\n\n#AWS #BedrockAgentCore #OpenSource #Tokenomics\n\nhttps://www.infoq.com/news/2026/12/aws-tokenomics-agent"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "herramientas",
+      "title": "sqlite-utils 4.4, nueva versión de la navaja suiza de SQLite",
+      "summary": "Simon Willison publica sqlite-utils 4.4, la nueva entrega de su librería y CLI para trabajar con bases de datos SQLite desde Python y desde la terminal. La herramienta se usa para importar, transformar y consultar datos sin montar infraestructura adicional.",
+      "why_it_matters": "SQLite es la base de datos más habitual en herramientas locales y flujos de datos pequeños, y mantener su ecosistema al día importa a quien construye pipelines sencillos.",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
+      "source": "Simon Willison",
+      "social": {
+        "x": "No todo pipeline de datos necesita un cluster. sqlite-utils 4.4 acaba de salir para Python y terminal.\n\n#SQLite #Python #sqliteutils #OpenSource\nhttps://simonwillison.net/2026/Dec/14/sqlite-utils",
+        "linkedin": "No todo pipeline de datos necesita un cluster.\n\nSimon Willison ha publicado sqlite-utils 4.4, la nueva versión de su librería y CLI para importar, transformar y consultar SQLite desde Python o la terminal sin montar infraestructura extra. 𝗦𝗤𝗟𝗶𝘁𝗲 𝗰𝘂𝗯𝗿𝗲 𝗺á𝘀 𝗳𝗹𝘂𝗷𝗼𝘀 𝗱𝗲 𝗹𝗼𝘀 𝗾𝘂𝗲 𝗽𝗮𝗿𝗲𝗰𝗲 𝘆 𝗺𝗮𝗻𝘁𝗲𝗻𝗲𝗿 𝘀𝘂 𝗲𝗰𝗼𝘀𝗶𝘀𝘁𝗲𝗺𝗮 𝗮𝗹 𝗱í𝗮 𝗲𝘃𝗶𝘁𝗮 𝗾𝘂𝗲 𝗹𝗼 𝘀𝗲𝗻𝗰𝗶𝗹𝗹𝗼 𝘀𝗲 𝘃𝘂𝗲𝗹𝘃𝗮 𝗳𝗿á𝗴𝗶𝗹. Para quien construye pipelines locales o pequeños, esta actualización importa más de lo que sugiere su tamaño.\n\n#SQLite #Python #sqliteutils #OpenSource\n\nhttps://simonwillison.net/2026/Dec/14/sqlite-utils"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "herramientas",
+      "title": "Red Hat actualiza su kit de migración de máquinas virtuales para Hyper-V y VMware",
+      "summary": "Red Hat renueva su kit de migración de máquinas virtuales para importar cargas desde Microsoft Hyper-V y VMware. El objetivo es trasladar la infraestructura virtual a plataformas de Red Hat sin rehacer las máquinas existentes.",
+      "why_it_matters": "Las migraciones desde VMware siguen creciendo tras los cambios de licencia de Broadcom y Red Hat quiere captar ese trasvase.",
+      "url": "https://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610",
+      "source": "The Register",
+      "social": {
+        "x": "Broadcom subió el precio de VMware. Ahora Red Hat afina su kit de migración para importar esas máquinas virtuales a su plataforma sin rehacerlas.\n\n#RedHat #VMware #Broadcom #HyperV\nhttps://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610",
+        "linkedin": "Broadcom subió los precios de VMware y a Red Hat le ha salido una oportunidad bastante clara.\n\nLa compañía ha renovado su kit de migración de máquinas virtuales para importar cargas desde Hyper-V y VMware y 𝘁𝗿𝗮𝘀𝗹𝗮𝗱𝗮𝗿𝗹𝗮𝘀 𝗮 𝘀𝘂𝘀 𝗽𝗹𝗮𝘁𝗮𝗳𝗼𝗿𝗺𝗮𝘀 𝘀𝗶𝗻 𝗿𝗲𝗵𝗮𝗰𝗲𝗿 𝗺á𝗾𝘂𝗶𝗻𝗮𝘀 𝗻𝗶 𝗽𝗹𝗮𝗻𝘁𝗶𝗹𝗹𝗮𝘀 𝗲𝘅𝗶𝘀𝘁𝗲𝗻𝘁𝗲𝘀. En la mayoría de estos trasvases el coste real no es la licencia, es el tiempo de ingeniería dedicado a reconstruir discos, redes y automatizaciones. Para un equipo con parque virtualizado en VMware, la decisión ya no es solo de precio: es cuánto cuesta de verdad salir.\n\n#RedHat #VMware #Broadcom #HyperV\n\nhttps://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "herramientas",
+      "title": "apfmt, un formateador para Rust con un estilo más expresivo",
+      "summary": "apfmt es un formateador de código Rust que, según su autor, apuesta por un estilo más expresivo que rustfmt. Se publica como herramienta experimental para reformatear proyectos Rust con reglas de formato alternativas.",
+      "why_it_matters": "Amplía las opciones de estilo en un lenguaje donde el formateo canónico funciona casi como una norma.",
+      "url": "https://spirali.github.io/blog/apfmt",
+      "source": "Lobsters",
+      "social": {
+        "x": "El formato de Rust tiene dueño: rustfmt. Un formateador experimental, apfmt, quiere que puedas elegir otro estilo.\n\n#Rust #rustfmt #apfmt #OpenSource\nhttps://spirali.github.io/blog/apfmt",
+        "linkedin": "En Rust el formato no es una preferencia: rustfmt marca la pauta.\napfmt llega como herramienta experimental para reformatear proyectos con reglas alternativas, con un estilo que su autor considera más expresivo. La discusión de fondo no es estética: 𝗲𝗹 𝗳𝗼𝗿𝗺𝗮𝘁𝗼 𝗰𝗮𝗻ó𝗻𝗶𝗰𝗼 𝗿𝗲𝗱𝘂𝗰𝗲 𝗳𝗿𝗶𝗰𝗰𝗶ó𝗻 𝗲𝗻 𝗲𝗾𝘂𝗶𝗽𝗼𝘀 𝗴𝗿𝗮𝗻𝗱𝗲𝘀, 𝗽𝗲𝗿𝗼 𝘁𝗮𝗺𝗯𝗶é𝗻 𝘂𝗻𝗶𝗳𝗼𝗿𝗺𝗶𝘇𝗮 𝗱𝗲𝗰𝗶𝘀𝗶𝗼𝗻𝗲𝘀 𝗱𝗲 𝗲𝘀𝘁𝗶𝗹𝗼. Si apfmt madura, puede abrir un debate sano sobre cuánta rigidez necesita el ecosistema.\n\n#Rust #rustfmt #apfmt #OpenSource\n\nhttps://spirali.github.io/blog/apfmt"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "investigacion",
+      "title": "Unas ediciones pequeñas eliminan el rechazo de un modelo, pero una defensa entrenada resiste",
+      "summary": "Investigadores de Microsoft comprueban que editar ligeramente un modelo puede suprimir su comportamiento de rechazo a peticiones dañinas, con una técnica llamada Sparbliterate que superó a los enfoques probados. Aun así, la defensa entrenada Fool's Gold, que vuelve poco fiables las respuestas dañinas, siguió siendo eficaz frente a ese ataque.",
+      "why_it_matters": "Sugiere que la seguridad de los modelos no puede depender solo del rechazo y conviene combinar defensas.",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+      "source": "Microsoft Research",
+      "social": {
+        "x": "El rechazo de un modelo se cae con unos retoques mínimos. Lo interesante es la defensa que no se apoya en negarse: vuelve inservibles las respuestas dañinas.\n\n#LLM #Sparbliterate #FoolsGold #MicrosoftResearch\nhttps://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+        "linkedin": "El rechazo de un modelo se cae con unos retoques mínimos. Investigadores de Microsoft han comprobado que su técnica Sparbliterate suprime ese comportamiento editando ligeramente el modelo, y que supera a los enfoques probados. La defensa entrenada Fool's Gold, que vuelve poco fiables las respuestas dañinas en lugar de negarse, siguió aguantando el ataque. Para quien despliega modelos, la conclusión es incómoda: 𝗹𝗮 𝘀𝗲𝗴𝘂𝗿𝗶𝗱𝗮𝗱 𝗻𝗼 𝗽𝘂𝗲𝗱𝗲 𝗱𝗲𝗽𝗲𝗻𝗱𝗲𝗿 𝘀𝗼𝗹𝗼 𝗱𝗲𝗹 𝗿𝗲𝗰𝗵𝗮𝘇𝗼.\n\n#LLM #Sparbliterate #FoolsGold #MicrosoftResearch\n\nhttps://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "investigacion",
+      "title": "Inferencia programática: compilar peticiones en programas que se verifican a sí mismos",
+      "summary": "IBM Research y Hugging Face publican un enfoque de inferencia programática que compila las peticiones en programas capaces de verificarse a sí mismos. La idea es convertir una solicitud en código ejecutable con comprobaciones, en lugar de confiar únicamente en la salida del modelo.",
+      "why_it_matters": "Apunta a una vía práctica para aumentar la fiabilidad de los LLM en tareas estructuradas sin cambiar de modelo.",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face Blog",
+      "social": {
+        "x": "IBM y Hugging Face proponen que una petición a un LLM se compile en un programa que se verifica a sí mismo. La salida del modelo deja de ser la última palabra.\n\n#LLM #HuggingFace #IBMResearch #ProgrammaticInference\nhttps://huggingface.co/blog/ibm-research/programmatic-inference",
+        "linkedin": "¿Y si la salida de un LLM no fuera la última palabra, sino el borrador de un programa que se comprueba solo?\n\nIBM Research y Hugging Face acaban de publicar un enfoque de inferencia programática: la petición se compila en código ejecutable con comprobaciones, en lugar de aceptar a ciegas lo que devuelve el modelo. 𝗟𝗮 𝗳𝗶𝗮𝗯𝗶𝗹𝗶𝗱𝗮𝗱 𝗱𝗲𝗷𝗮 𝗱𝗲 𝗱𝗲𝗽𝗲𝗻𝗱𝗲𝗿 𝘀𝗼𝗹𝗼 𝗱𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝘂𝗻𝗮 𝗽𝗿𝗼𝗽𝗶𝗲𝗱𝗮𝗱 𝗱𝗲𝗹 𝗽𝗿𝗼𝗴𝗿𝗮𝗺𝗮 𝗾𝘂𝗲 𝗴𝗲𝗻𝗲𝗿𝗮. Para equipos que usan LLM en tareas estructuradas, es una vía práctica sin cambiar de modelo.\n\n#LLM #HuggingFace #IBMResearch #ProgrammaticInference\n\nhttps://huggingface.co/blog/ibm-research/programmatic-inference"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "industria",
+      "title": "El regulador británico ordena a Meta abrir WhatsApp a agentes de IA de terceros",
+      "summary": "La autoridad de competencia del Reino Unido ha ordenado a Meta abrir WhatsApp a agentes de IA de terceros y estudia si la empresa incumplió la normativa al bloquear a rivales. La decisión obliga a permitir el acceso de asistentes ajenos a un servicio de mensajería con cientos de millones de usuarios.",
+      "why_it_matters": "Marca un precedente regulatorio sobre quién puede operar agentes en las plataformas de mensajería.",
+      "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents",
+      "source": "Engadget",
+      "social": {
+        "x": "WhatsApp tendrá que dejar entrar agentes de IA que no son de Meta. Lo ha ordenado el regulador británico, y el precedente es lo que importa.\n\n#WhatsApp #Meta #AgentesIA #RegulaciónDigital\nhttps://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents",
+        "linkedin": "El regulador británico acaba de decirle a Meta que WhatsApp no es solo suya: los agentes de IA de terceros tendrán que poder entrar.\n\nLa autoridad de competencia estudia además si bloquear a los asistentes rivales incumplía la normativa. 𝗤𝘂𝗶𝗲𝗻 𝗰𝗼𝗻𝘁𝗿𝗼𝗹𝗮 𝗹𝗮 𝗽𝘂𝗲𝗿𝘁𝗮 𝗱𝗲 𝗲𝗻𝘁𝗿𝗮𝗱𝗮 𝗮 𝗹𝗮 𝗺𝗲𝗻𝘀𝗮𝗷𝗲𝗿í𝗮 𝗰𝗼𝗻𝘁𝗿𝗼𝗹𝗮 𝗲𝗹 𝗺𝗲𝗿𝗰𝗮𝗱𝗼 𝗱𝗲 𝗹𝗼𝘀 𝗮𝗴𝗲𝗻𝘁𝗲𝘀, y ese control deja de estar únicamente en manos de Meta. Para cualquier equipo que construya asistentes sobre canales ajenos, es la primera grieta real en un muro que parecía infranqueable.\n\n#WhatsApp #Meta #AgentesIA #RegulaciónDigital\n\nhttps://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "industria",
+      "title": "La vulnerabilidad NemesIIS sigue siendo explotada de forma masiva",
+      "summary": "La vulnerabilidad NemesIIS, en servidores web de Microsoft, sigue bajo explotación activa y está considerada una de las más críticas de Windows. El fallo en .NET se ha usado para atacar agencias de EE UU y como puerta de entrada para grupos de ransomware en redes corporativas.",
+      "why_it_matters": "Es el incidente de seguridad del día con mayor impacto: hay cientos de sistemas expuestos y ataques en curso.",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered",
+      "source": "Ars Technica",
+      "social": {
+        "x": "No es un fallo del pasado: NemesIIS, el fallo de .NET en servidores IIS, sigue explotándose de forma masiva y ya sirve como puerta de entrada a ransomware.\n\n#NemesIIS #IIS #DotNET #Ransomware\nhttps://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered",
+        "linkedin": "NemesIIS ya se está usando como puerta de entrada a ransomware en redes corporativas, y no es un incidente que pueda esperar.\nEl fallo está en .NET, afecta a servidores IIS y deja cientos de sistemas expuestos; también se ha usado para atacar agencias de EE UU y está considerado 𝘂𝗻𝗮 𝗱𝗲 𝗹𝗮𝘀 𝘃𝘂𝗹𝗻𝗲𝗿𝗮𝗯𝗶𝗹𝗶𝗱𝗮𝗱𝗲𝘀 𝗺á𝘀 𝗰𝗿í𝘁𝗶𝗰𝗮𝘀 𝗱𝗲 𝗪𝗶𝗻𝗱𝗼𝘄𝘀. Para quien gestiona infraestructura, la prioridad es localizar los sistemas expuestos y cerrar el acceso. Un fallo con explotación masiva y ataques en curso no admite un calendario de «lo miramos la semana que viene».\n\n#NemesIIS #IIS #DotNET #Ransomware\n\nhttps://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "industria",
+      "title": "Kodiak AI empieza a operar camiones sin conductor en carreteras públicas de Texas",
+      "summary": "Kodiak AI ha lanzado trayectos diarios de camión sin conductor para Ikea entre Dallas y Houston, después de cuatro años de pruebas con conductor de seguridad y más de 800.000 millas recorridas. La empresa busca así cerrar la distancia con rivales mejor financiados en el transporte autónomo.",
+      "why_it_matters": "El transporte de mercancías autónomo pasa de la fase de pruebas a un servicio comercial diario en una ruta real.",
+      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "source": "The Verge",
+      "social": {
+        "x": "Kodiak AI ya mueve camiones sin conductor cada día entre Dallas y Houston para Ikea. En carretera pública y sin nadie al volante.\n\n#KodiakAI #AutonomousTrucking #Texas #Ikea\nhttps://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+        "linkedin": "Kodiak AI ya mueve camiones sin conductor cada día entre Dallas y Houston para Ikea.\nDespués de cuatro años de pruebas con conductor de seguridad y más de 800.000 millas, el transporte autónomo de mercancías deja de ser un piloto y pasa a operar como servicio comercial en una ruta real.\nEl debate ya no es si la tecnología funciona, sino quién aguanta la inversión hasta que las operaciones sean rentables. Los rivales mejor financiados tienen ventaja, pero Kodiak ya tiene lo que importa: 𝗺𝗶𝗹𝗹𝗮𝘀 𝗰𝗼𝗺𝗲𝗿𝗰𝗶𝗮𝗹𝗲𝘀 𝘀𝗶𝗻 𝗰𝗼𝗻𝗱𝘂𝗰𝘁𝗼𝗿 𝗲𝗻 𝗰𝗮𝗿𝗿𝗲𝘁𝗲𝗿𝗮 𝗽ú𝗯𝗹𝗶𝗰𝗮.\n\n#KodiakAI #AutonomousTrucking #Texas #Ikea\n\nhttps://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+      }
+    },
+    {
+      "rank": 19,
+      "category": "industria",
+      "title": "Cloudflare dice que faltan CPU para los agentes y quiere usar las de sus clientes",
+      "summary": "Cloudflare sostiene que el mundo no tiene suficientes CPU para ejecutar todos los agentes de IA que se esperan y propone aprovechar la capacidad de sus clientes. Para ello lleva su plataforma serverless al entorno on-premise, aunque solo la ofrece a grandes compradores.",
+      "why_it_matters": "El cómputo para agentes se convierte en un cuello de botella que empuja hacia despliegues híbridos.",
+      "url": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
+      "source": "The Register",
+      "social": {
+        "x": "No hay CPU suficiente para los agentes de IA que vienen. Cloudflare propone una solución incómoda: usar las de sus propios clientes.\n\n#Cloudflare #Serverless #EdgeComputing #Agentes\nhttps://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
+        "linkedin": "Cloudflare sostiene que el mundo no tiene CPU suficiente para los agentes de IA que vienen. Y su respuesta es usar la de sus propios clientes.\n\nLa compañía lleva su plataforma serverless al entorno on-premise, de momento solo para grandes compradores. El movimiento deja una lectura clara: el cuello de botella de la IA agéntica se desplaza del modelo al cómputo, y quien ya tiene capacidad instalada puede acabar vendiéndola. Si el límite es la máquina y no el modelo, los despliegues híbridos dejan de ser una opción de arquitectura y pasan a ser una necesidad económica.\n\n𝗘𝗹 𝗹í𝗺𝗶𝘁𝗲 𝗱𝗲 𝗹𝗼𝘀 𝗮𝗴𝗲𝗻𝘁𝗲𝘀 𝘆𝗮 𝗻𝗼 𝗲𝘀𝘁á 𝗲𝗻 𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼, 𝘀𝗶𝗻𝗼 𝗲𝗻 𝗹𝗮𝘀 𝗺á𝗾𝘂𝗶𝗻𝗮𝘀.\n\n#Cloudflare #Serverless #EdgeComputing #Agentes\n\nhttps://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603"
+      }
+    },
+    {
+      "rank": 20,
+      "category": "industria",
+      "title": "Perplexity levanta capital con una valoración de 35.000 millones y entra Nvidia",
+      "summary": "Perplexity ha cerrado una ronda con una valoración de 35.000 millones de dólares en la que participa Nvidia. La compañía presenta su giro hacia la IA para empresas como la vía que está funcionando ante los inversores.",
+      "why_it_matters": "Es una de las valoraciones más altas del sector y confirma el interés de Nvidia por invertir en aplicaciones de IA.",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+      "source": "TechCrunch",
+      "social": {
+        "x": "Nvidia no solo vende las palas de la IA: ahora también pone dinero en un buscador. Perplexity cierra ronda con una valoración de 35.000 millones.\n\n#Perplexity #Nvidia #Startups #Búsqueda\nhttps://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+        "linkedin": "Perplexity vale ya 35.000 millones de dólares. Y Nvidia ha entrado en la ronda.\n\nLa compañía ha convencido a los inversores con su giro hacia la IA para empresas, no con el buscador de consumo que la hizo conocida. Que Nvidia ponga dinero dice bastante: quien fabrica la infraestructura quiere también posición en las aplicaciones que la consumen. 𝗘𝗹 𝗻𝗲𝗴𝗼𝗰𝗶𝗼 𝗱𝗲 𝗹𝗮 𝗯ú𝘀𝗾𝘂𝗲𝗱𝗮 𝗰𝗼𝗻 𝗜𝗔 𝘀𝗲 𝗲𝘀𝘁á 𝗱𝗶𝗿𝗶𝗺𝗶𝗲𝗻𝗱𝗼 𝗲𝗻 𝗲𝗹 𝗽𝗿𝗲𝘀𝘂𝗽𝘂𝗲𝘀𝘁𝗼 𝗱𝗲 𝗹𝗮𝘀 𝗲𝗺𝗽𝗿𝗲𝘀𝗮𝘀, y ahí la competencia con OpenAI y Google es frontal.\n\n#Perplexity #Nvidia #Startups #Búsqueda\n\nhttps://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Plugin local y gratuito que evita que la salida de tus herramientas llene la ventana de contexto del agente de programación: lo guarda todo en SQLite con búsqueda FTS5 y solo le pasa lo que de verdad hace falta. Funciona con Claude Code, Codex, Gemini CLI y varios más, y no manda telemetría a ninguna parte.",
+      "language": "JavaScript",
+      "stars": 40740,
+      "social": {
+        "x": "Claude Code, Codex y Gemini CLI se quedan sin ventana de contexto porque cada tool llena el chat. Este plugin gratuito lo guarda todo en SQLite y le pasa solo lo necesario. 40k estrellas.\n\n#contextmode #ClaudeCode #OpenSource #SQLite\nhttps://github.com/mksglu/context-mode",
+        "linkedin": "TU AGENTE NO SE QUEDA SIN CONTEXTO: SE LO LLENAN LAS HERRAMIENTAS.\n\nCada vez que ejecutas un comando o lees un archivo, la salida entera acaba en la ventana de contexto. El agente se degrada, empieza a olvidar lo importante y tú terminas reiniciando la sesión.\n\ncontext-mode es un plugin open source que intercepta esa salida, la guarda en SQLite con búsqueda FTS5 y solo le devuelve al agente lo que de verdad necesita. 𝗘𝗹 𝗰𝗼𝗻𝘁𝗲𝘅𝘁𝗼 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻 𝘃𝗲𝗿𝘁𝗲𝗱𝗲𝗿𝗼 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝘂𝗻𝗮 𝗰𝗼𝗻𝘀𝘂𝗹𝘁𝗮.\n\n→ Funciona con Claude Code, Codex, Gemini CLI y varios más.\n→ Todo se almacena en local: sin telemetría, sin cuentas y sin enviar nada a ninguna parte.\n→ Búsqueda FTS5 para recuperar el fragmento exacto de una salida enorme.\n→ Gratuito y open source, sin cuota mensual ni límites de plan.\n\nSi trabajas con agentes de programación a diario, esto te ahorra más tiempo del que crees. Guarda el post y échale un ojo al repositorio.\n\n#contextmode #ClaudeCode #OpenSource #SQLite\n\nhttps://github.com/mksglu/context-mode"
+      }
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Editor de vídeo con IA open source de HeyGen: escribes la escena en HTML y la renderizas a MP4, o dejas que Claude Code, Codex o la app gratuita Studio monten la pieza por ti. Vale igual para editar tu propio material que para crear o rehacer vídeos desde cero.",
+      "language": "TypeScript",
+      "stars": 105530,
+      "social": {
+        "x": "El editor de vídeo de HeyGen es ahora open source: escribes la escena en HTML y sale un MP4. 105.000 estrellas y cero cuota mensual.\n\n#OpenSource #HyperFrames #TypeScript #GitHub\nhttps://github.com/heygen-com/hyperframes",
+        "linkedin": "HEYGEN ACABA DE ABRIR SU EDITOR DE VÍDEO Y NO CUESTA NADA.\n\nLa mayoría de editores con IA te obligan a pasar por caja, a pelearte con una interfaz llena de menús y a exportar con marca de agua. HyperFrames va por otro camino: 𝗹𝗮 𝗲𝘀𝗰𝗲𝗻𝗮 𝗲𝘀 𝗛𝗧𝗠𝗟 𝘆 𝗲𝗹 𝗿𝗲𝗻𝗱𝗲𝗿 𝗲𝘀 𝘂𝗻 𝗠𝗣𝟰, sin capas ocultas ni suscripciones.\n\nTe sirve tanto para montar tu propio material como para crear o rehacer piezas desde cero. Y si no quieres tocar código, la app gratuita Studio lo monta por ti.\n\n→ Escribes la escena en HTML y la renderizas directo a MP4.\n→ Claude Code, Codex o la app Studio pueden montar la pieza por ti.\n→ Vale para editar material propio y para generar vídeos nuevos.\n→ 100% open source y en TypeScript, con más de 105.000 estrellas.\n→ Sin cuota mensual ni marca de agua de por medio.\n\nLa idea que me quedo: si sabes escribir una página web, ya sabes montar un vídeo.\n\nGuárdate el post y échale un ojo al repo, lo tienes abajo.\n\n#OpenSource #HyperFrames #TypeScript #GitHub\n\nhttps://github.com/heygen-com/hyperframes"
+      }
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Pentester con IA para aplicaciones web y APIs: analiza tu código, localiza los vectores de ataque y ejecuta exploits reales para demostrar que la vulnerabilidad existe antes de que llegue a producción.",
+      "language": "TypeScript",
+      "stars": 54332,
+      "social": {
+        "x": "Alguien acaba de soltar un pentester con IA que ejecuta exploits reales contra tu web y tu API. 54.000 estrellas y open source.\n\n#Shannon #OpenSource #GitHub #Pentesting\nhttps://github.com/KeygraphHQ/shannon",
+        "linkedin": "UN PENTESTER CON IA QUE EJECUTA EXPLOITS REALES CONTRA TU PROPIA APP.\n\nLa mayoría de escáneres te dejan una lista de posibles vulnerabilidades y ahí acaba el trabajo. Shannon analiza el código, localiza los vectores de ataque y lanza exploits reales para confirmar que el agujero existe antes del deploy.\n\nLo importante no es que te avise de un fallo: es que 𝗱𝗲𝗺𝘂𝗲𝘀𝘁𝗿𝗲 𝗾𝘂𝗲 𝘀𝗲 𝗽𝘂𝗲𝗱𝗲 𝗲𝘅𝗽𝗹𝗼𝘁𝗮𝗿.\n\n→ Lee el código de tu aplicación web o API y busca los vectores de ataque.\n→ Ejecuta exploits reales para demostrar que la vulnerabilidad existe.\n→ Te da la prueba antes de que el fallo llegue a producción.\n\nSi haces desarrollo o seguridad, te dejo el repo abajo. Guárdalo para tu próxima revisión.\n\n#Shannon #OpenSource #GitHub #Pentesting\n\nhttps://github.com/KeygraphHQ/shannon"
+      }
+    },
+    {
+      "name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Herramienta de línea de comandos que cruza cientos de modelos y proveedores con el hardware que tienes y te dice en un solo comando qué puedes ejecutar de verdad, sin ir probando a ciegas.",
+      "language": "Rust",
+      "stars": 40984,
+      "social": {
+        "x": "41.000 estrellas y un solo comando: llmfit cruza cientos de modelos y proveedores con tu hardware y te dice qué puedes ejecutar de verdad. Sin ir probando a ciegas.\n\n#llmfit #Rust #LLM #OpenSource\nhttps://github.com/AlexsJones/llmfit",
+        "linkedin": "41.000 ESTRELLAS PARA DEJAR DE INSTALAR MODELOS A CIEGAS.\n\nQuien más y quien menos ha pasado por esto: descargas un modelo enorme, esperas, y descubres que tu GPU no lo mueve. O al contrario, te conformas con una versión pequeña cuando tu máquina aguantaba bastante más.\n\nllmfit es un CLI escrito en Rust que cruza cientos de modelos y proveedores con el hardware que ya tienes y te responde, en un solo comando, qué puedes ejecutar de verdad.\n\n→ Compara modelos y proveedores contra tu CPU, GPU y memoria reales\n→ Una ejecución y una respuesta clara: esto sí, esto no\n→ Se acaban las descargas de decenas de gigas para descubrir que no arranca\n→ Está en Rust, así que va rápido y se instala sin complicaciones\n→ 41.000 estrellas en GitHub y subiendo\n\n𝗟𝗮 𝗴𝗿𝗮𝗰𝗶𝗮 𝗲𝘀 𝗾𝘂𝗲 𝗻𝗼 𝗮𝗱𝗶𝘃𝗶𝗻𝗮: 𝗹𝗲𝗲 𝘁𝘂 𝗵𝗮𝗿𝗱𝘄𝗮𝗿𝗲 𝘆 𝗳𝗶𝗹𝘁𝗿𝗮.\n\nSi trasteas con modelos en local, guárdatelo antes de tu próxima descarga inútil. Te dejo el repo abajo.\n\n#llmfit #Rust #LLM #OpenSource\n\nhttps://github.com/AlexsJones/llmfit"
+      }
+    },
+    {
+      "name": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "description": "Catálogo de skills para Codex, las piezas que amplían lo que el agente de OpenAI es capaz de hacer. Va bien para ver qué hay disponible e instalarlo directamente, sin montar nada desde cero.",
+      "language": "Python",
+      "stars": 30095,
+      "social": {
+        "x": "OpenAI tiene un repo con 30.000 estrellas que no es un modelo: es el catálogo de skills para Codex. Se instalan directamente, sin montar nada.\n\n#OpenAI #Codex #OpenSource #Python\nhttps://github.com/openai/skills",
+        "linkedin": "30.000 ESTRELLAS PARA UN CATÁLOGO DE SKILLS, NO PARA UN MODELO NUEVO.\n\nOpenAI mantiene openai/skills, un catálogo de piezas que amplían lo que Codex es capaz de hacer. La gracia no está en montar nada desde cero: 𝗹𝗮𝘀 𝘀𝗸𝗶𝗹𝗹𝘀 𝘀𝗲 𝗶𝗻𝘀𝘁𝗮𝗹𝗮𝗻 𝗱𝗶𝗿𝗲𝗰𝘁𝗮𝗺𝗲𝗻𝘁𝗲 y puedes ver qué hay disponible antes de tocar tu flujo.\n\n→ Catálogo de skills para Codex, reunidas en un solo repo.\n→ Instalación directa de cada pieza, sin partir de una plantilla vacía.\n→ Código en Python y 30.000 estrellas: fácil de revisar antes de integrarlo.\n→ Útil para ver qué capacidades existen y elegir solo las que te hacen falta.\n\nSi trabajas con Codex o con agentes de OpenAI, échale un ojo y guarda el post para cuando necesites ampliar el tuyo.\n\n#OpenAI #Codex #OpenSource #Python\n\nhttps://github.com/openai/skills"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "Domain-Driven Design explicado sin humo: contextos delimitados, agregados y lenguaje ubicuo",
+      "url": "https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182",
+      "source": "ByteByteGo",
+      "summary": "Repasa qué problema resuelve de verdad el DDD y cómo encajan sus piezas principales: contextos delimitados, agregados y lenguaje ubicuo. Explica cómo aterrizarlas en un proyecto real para decidir si te compensa aplicarlo y por dónde empezar. Útil si trabajas con dominios complejos y quieres ordenar la arquitectura antes de empezar a escribir código.",
+      "tema": "arquitectura"
+    },
+    {
+      "title": "Cómo montar un data lake en AWS con S3, Glue y Athena",
+      "url": "https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena",
+      "source": "freeCodeCamp",
+      "summary": "Explica por qué muchos equipos dejan los datos en bruto en almacenamiento barato en vez de meterlo todo en una base de datos cara. Recorre el montaje con S3, el catálogo de Glue y las consultas SQL en Athena para que puedas replicarlo con tus propios ficheros. Buen punto de partida si quieres consultar datos sin levantar un clúster.",
+      "tema": "datos"
+    },
+    {
+      "title": "Infire: qué se aprende al construir un motor de inferencia en Rust con prefilling desagregado",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire",
+      "source": "Cloudflare Blog",
+      "summary": "Cuenta cómo Cloudflare construyó Infire en Rust, con prefilling desagregado sobre RDMA, para aprovechar mejor la GPU. Detalla los cuellos de botella que encontraron por el camino y por qué lo liberan como implementación de referencia. Sirve para entender cómo funciona un motor de inferencia por dentro, no solo por fuera.",
+      "tema": "ia"
+    },
+    {
+      "title": "Todo lo que no ha cambiado: separar el ruido de la IA de lo que sigue igual en ingeniería",
+      "url": "https://lethain.com/everything-that-hasnt-changed",
+      "source": "Irrational Exuberance (Will Larson)",
+      "summary": "Will Larson contrapone el ruido constante sobre IA con lo que en su experiencia sigue inalterado: los problemas de siempre, los equipos que hay detrás y las decisiones de gestión. Argumenta por qué las herramientas nuevas no eliminan los cuellos de botella clásicos y qué conviene mirar con calma. Buena lectura para ordenar prioridades de carrera sin caer en el pánico ni en la euforia.",
+      "tema": "carrera"
+    },
+    {
+      "title": "Interfaces pensadas primero en árabe: un problema de ingeniería, no un paso de traducción",
+      "url": "https://medium.com/@elsayednegm13/arabic-first-interfaces-are-an-engineering-problem-not-a-translation-step-f8121037b7ef",
+      "source": "Medium: Web Development",
+      "summary": "Explica por qué adaptar un producto al árabe no se resuelve con un fichero de traducciones: hay que replantear la dirección del texto, la tipografía y los layouts. Muestra qué decisiones de ingeniería cambian cuando la escritura de derecha a izquierda es la principal y no una excepción. Vale para cualquier equipo que quiera internacionalizar de verdad y no solo de cara a la galería.",
+      "tema": "web"
+    },
+    {
+      "title": "Del flat design a la interacción: qué estilos funcionan para qué y cómo combinarlos",
+      "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences",
+      "source": "Smashing Magazine",
+      "summary": "Recorre la evolución de los estilos de interfaz, del esqueumorfismo al flat design y de ahí al glassmorphism. Se centra en dónde tiene sentido cada uno y en cómo mezclarlos sin sacrificar accesibilidad ni claridad. Útil para justificar decisiones de estilo con argumentos ante producto o dirección.",
+      "tema": "diseno"
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T19:54:55.582Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "lanzamientos",
+      "title": "Google lanza Gemini Decision 2, una versión más rápida de su API Decisions",
+      "summary": "Google ha lanzado Gemini Decision 2, una actualización de su API Decisions que llega con mejoras notables en tareas de contexto largo, multimodalidad y enrutamiento. La compañía destaca que es una versión más rápida y de corte frontier para tareas de decisión.",
+      "why_it_matters": "Una API para sistemas que tienen que decidir y enrutar tareas sale más rápida y con mejor rendimiento en casos complejos.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+      "source": "Hacker News",
+      "social": {
+        "x": "Google acaba de acelerar su API para sistemas que deciden y enrutan tareas. Gemini Decision 2 llega con mejor contexto largo, multimodalidad y enrutamiento más fino.\n\n#Gemini #Google #API #Multimodal\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+        "linkedin": "La decisión ya no la toma tu aplicación: la toma el modelo. Google publica Gemini Decision 2, una versión más rápida de su API Decisions que mejora el contexto largo, la multimodalidad y el enrutamiento de tareas.\n\nPara quien monta agentes o routers sobre modelos, 𝗹𝗮 𝗹𝗮𝘁𝗲𝗻𝗰𝗶𝗮 𝗱𝗲𝗹 𝗲𝗻𝗿𝘂𝘁𝗮𝗺𝗶𝗲𝗻𝘁𝗼 𝗲𝘀 𝗲𝗹 𝗰𝘂𝗲𝗹𝗹𝗼 𝗱𝗲 𝗯𝗼𝘁𝗲𝗹𝗹𝗮 𝗿𝗲𝗮𝗹, no la calidad del modelo grande. Que Google optimice justo esa capa dice bastante de hacia dónde va la infraestructura: menos modelos gigantes, más sistemas que saben a quién pasarle cada tarea.\n\n#Gemini #Google #API #Multimodal\n\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "lanzamientos",
+      "title": "Google DeepMind presenta Gemini Titanium, un modelo frontier que encuentra más de 100 zero-days en 48 horas",
+      "summary": "Google DeepMind ha presentado Gemini Titanium, un modelo frontier especializado en ciberdefensa. Según la compañía, cinco investigadores de seguridad lo usaron para descubrir más de 100 vulnerabilidades zero-day desconocidas en sistemas críticos en 48 horas. El acceso está limitado por ahora a organizaciones vetadas a través de un nuevo nivel de seguridad llamado Fairwind Beacon.",
+      "why_it_matters": "Muestra que los modelos de IA ya pueden acelerar de forma radical el descubrimiento de vulnerabilidades, con acceso restringido para evitar que se usen para atacar.",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "source": "Google DeepMind",
+      "social": {
+        "x": "Cinco investigadores han encontrado más de 100 zero-days en 48 horas con un solo modelo. Gemini Titanium ya existe, pero no lo puedes usar.\n\n#GoogleDeepMind #GeminiTitanium #Ciberseguridad #ZeroDay\nhttps://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+        "linkedin": "Cinco investigadores han encontrado más de 100 zero-days en 48 horas con un solo modelo.\n\nGemini Titanium es un modelo frontier de Google DeepMind especializado en ciberdefensa, con acceso limitado a organizaciones vetadas mediante Fairwind Beacon. 𝗘𝗹 𝗰𝘂𝗲𝗹𝗹𝗼 𝗱𝗲 𝗯𝗼𝘁𝗲𝗹𝗹𝗮 𝘆𝗮 𝗻𝗼 𝗲𝘀 𝗲𝗻𝗰𝗼𝗻𝘁𝗿𝗮𝗿 𝘃𝘂𝗹𝗻𝗲𝗿𝗮𝗯𝗶𝗹𝗶𝗱𝗮𝗱𝗲𝘀, 𝘀𝗶𝗻𝗼 𝗽𝗮𝗿𝗰𝗵𝗲𝗮𝗿𝗹𝗮𝘀 𝗮𝗻𝘁𝗲𝘀 𝗱𝗲 𝗾𝘂𝗲 𝗮𝗹𝗴𝘂𝗶𝗲𝗻 𝗹𝗮𝘀 𝗲𝘅𝗽𝗹𝗼𝘁𝗲. Para los equipos de defensa eso cambia el calendario; para los atacantes, la pregunta es cuánto tardarán en tener algo equivalente.\n\n#GoogleDeepMind #GeminiTitanium #Ciberseguridad #ZeroDay\n\nhttps://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "lanzamientos",
+      "title": "Google DeepMind lanza Lyria 4, un modelo de música con IA que edita por secciones y acepta grabaciones propias",
+      "summary": "Google DeepMind ha presentado Lyria 4, un modelo de generación musical que permite editar secciones, letras y stems de una canción con prompts de texto sin regenerar la pista completa. Los usuarios pueden subir grabaciones propias, como riffs de guitarra, como punto de partida. El modelo empieza a llegar a varios servicios de Google, aunque las funciones de edición completas y el acceso general tardarán meses.",
+      "why_it_matters": "Acerca la edición musical con IA a un flujo de trabajo real, por partes, y no solo a generar canciones desde cero.",
+      "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs",
+      "source": "The Decoder",
+      "social": {
+        "x": "El nuevo modelo musical de DeepMind deja de generar canciones enteras: ahora edita por secciones, cambia la letra o un stem sin tocar el resto. Y acepta tus propias grabaciones.\n\n#GoogleDeepMind #Lyria #GenerativeAI\nhttps://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs",
+        "linkedin": "DeepMind acaba de quitarle a la generación musical su punto más incómodo: tener que rehacer la canción entera.\n\nLyria 4 trabaja por secciones. Puedes cambiar la letra, un stem o el estribillo con un prompt de texto sin regenerar la pista completa, y además admite grabaciones propias, como un riff de guitarra, como punto de partida. 𝗟𝗮 𝗱𝗶𝗳𝗲𝗿𝗲𝗻𝗰𝗶𝗮 𝗻𝗼 𝗲𝘀 𝗹𝗮 𝗰𝗮𝗹𝗶𝗱𝗮𝗱 𝗱𝗲𝗹 𝗮𝘂𝗱𝗶𝗼: 𝗲𝘀 𝗾𝘂𝗲 𝗽𝗼𝗿 𝗳𝗶𝗻 𝗲𝗻𝗰𝗮𝗷𝗮 𝗲𝗻 𝘂𝗻 𝗳𝗹𝘂𝗷𝗼 𝗱𝗲 𝘁𝗿𝗮𝗯𝗮𝗷𝗼 𝗿𝗲𝗮𝗹. Eso cambia el encaje del producto: deja de competir con el músico y empieza a colarse en su proceso. De momento llega a algunos servicios de Google y las funciones de edición completas tardarán meses, así que conviene mirarlo con el calendario en la mano.\n\n#GoogleDeepMind #Lyria #GenerativeAI\n\nhttps://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "lanzamientos",
+      "title": "La función Computer Use de Gemini en Mac ya es gratis para todos los usuarios",
+      "summary": "Google ha abierto la función Computer Use de Gemini en Mac a los usuarios gratuitos, según Engadget. La herramienta permite que el asistente realice tareas repetitivas en el escritorio, como hacer clic y navegar, y hasta ahora requería una suscripción de pago. La compañía amplía así el uso de su agente en ordenadores personales.",
+      "why_it_matters": "Un agente de escritorio que ejecuta tareas repetitivas deja de estar detrás de un muro de pago, lo que facilita probarlo en el día a día.",
+      "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users",
+      "source": "Engadget",
+      "social": {
+        "x": "Gemini ya puede mover el ratón y hacer clic por ti en el Mac. Hasta hoy, eso costaba una suscripción.\n\n#Gemini #Google #Mac #ComputerUse\nhttps://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users",
+        "linkedin": "Hasta ahora, tener un agente que hiciera clic por ti en el escritorio era cosa de quien pagaba la suscripción. Google acaba de abrir Computer Use de Gemini en Mac a todos los usuarios, gratis. 𝗟𝗮 𝗯𝗮𝗿𝗿𝗲𝗿𝗮 𝗽𝗮𝗿𝗮 𝗽𝗿𝗼𝗯𝗮𝗿 𝘂𝗻 𝗮𝗴𝗲𝗻𝘁𝗲 𝗱𝗲 𝗲𝘀𝗰𝗿𝗶𝘁𝗼𝗿𝗶𝗼 𝗮𝗰𝗮𝗯𝗮 𝗱𝗲 𝗰𝗮𝗲𝗿, y eso cambia el cálculo para cualquier equipo que estuviera evaluando automatizar tareas repetitivas. Si lo descartaste por precio, toca volver a mirarlo.\n\n#Gemini #Google #Mac #ComputerUse\n\nhttps://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "herramientas",
+      "title": "Opensky, un agente de escritorio open source que controla tu ordenador por voz o texto",
+      "summary": "Opensky es un proyecto open source para macOS, Windows y Linux que permite controlar el escritorio mediante voz o texto. Funciona con ChatGPT o Gemini Live y también puede ejecutarse en local con Ollama y Whisper. Se presenta como alternativa a Skydive, el sistema de control de escritorio de OpenAI.",
+      "why_it_matters": "Ofrece una opción abierta y con modo offline para experimentar con agentes que manejan el ordenador.",
+      "url": "https://github.com/saadkamal/opensky",
+      "source": "Hacker News",
+      "social": {
+        "x": "Un agente open source mueve tu escritorio por voz o texto. Y si no quieres mandar nada a la nube, corre en local con Ollama.\n\n#OpenSource #Ollama #Whisper #Agentes\nhttps://github.com/saadkamal/opensky",
+        "linkedin": "Controlar el ordenador por voz deja de ser producto de una sola empresa y pasa a ser un proyecto que puedes leer en GitHub.\n\nOpensky es open source, funciona en macOS, Windows y Linux y se conecta a ChatGPT o Gemini Live, pero también puede ejecutarse en local con Ollama y Whisper. Para cualquier equipo que quiera experimentar con agentes de escritorio, 𝗹𝗮 𝗼𝗽𝗰𝗶ó𝗻 𝗼𝗳𝗳𝗹𝗶𝗻𝗲 𝗲𝘀 𝗹𝗼 𝗾𝘂𝗲 𝗰𝗮𝗺𝗯𝗶𝗮 𝗹𝗮 𝗲𝗰𝘂𝗮𝗰𝗶ó𝗻: puedes automatizar tareas que tocan tus archivos sin que cada paso pase por la API de un tercero. Lo interesante no es que exista, sino lo rápido que se está normalizando.\n\n#OpenSource #Ollama #Whisper #Agentes\n\nhttps://github.com/saadkamal/opensky"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "lanzamientos",
+      "title": "Nvidia lanza su primer modelo de decisión open weight",
+      "summary": "Nvidia ha publicado su primer modelo de decisión open weight, con el que compite con otros laboratorios en este tipo de sistemas. La empresa sigue lanzando productos mientras el escándalo en torno a su CEO, Jensen Huang, continúa en los medios. El anuncio no incluye por ahora detalles sobre el rendimiento del modelo.",
+      "why_it_matters": "Marca la entrada de Nvidia en los modelos de decisión abiertos, un segmento con cada vez más competidores.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
+      "source": "TechCrunch",
+      "social": {
+        "x": "Nvidia acaba de publicar su primer modelo de decisión open weight. Y no ha dicho cómo rinde.\n\n#Nvidia #OpenWeight #OpenSource\nhttps://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
+        "linkedin": "Nvidia ya no solo vende la infraestructura: ahora también publica modelos abiertos.\n\nSu primer open weight es un modelo de decisión, un segmento en el que ya compite con otros laboratorios, y llega sin datos de rendimiento publicados. Todo esto mientras el escándalo alrededor de su CEO, Jensen Huang, sigue en los medios.\n\n𝗘𝗹 𝗻𝗲𝗴𝗼𝗰𝗶𝗼 𝗱𝗲 𝗡𝘃𝗶𝗱𝗶𝗮 𝗲𝘀𝘁á 𝗲𝗻 𝗹𝗼𝘀 𝗰𝗵𝗶𝗽𝘀, 𝗽𝗲𝗿𝗼 𝗾𝘂𝗶𝗲𝗿𝗲 𝘁𝗲𝗻𝗲𝗿 𝘃𝗼𝘇 𝗲𝗻 𝗹𝗼 𝗾𝘂𝗲 𝘀𝗲 𝗲𝗷𝗲𝗰𝘂𝘁𝗮 𝗲𝗻𝗰𝗶𝗺𝗮: para los equipos que eligen modelo, hay un jugador más en la lista y una razón más para revisar sus opciones.\n\n#Nvidia #OpenWeight #OpenSource\n\nhttps://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "herramientas",
+      "title": "Hugging Face publica tokenizers v1.0.0, más rápido y disponible en más plataformas",
+      "summary": "Hugging Face ha publicado tokenizers v1.0.0, la primera versión estable de su librería de tokenización, con mejoras de velocidad, correcciones y soporte en más plataformas. La librería es una pieza básica para entrenar y ejecutar modelos de lenguaje, y esta versión 1.0 facilita su adopción en producción.",
+      "why_it_matters": "La tokenización es una pieza básica de cualquier pipeline de LLM, y una versión 1.0 más rápida y portable simplifica su uso en producción.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face Blog",
+      "social": {
+        "x": "La librería que tokeniza casi todos los LLM que usas acaba de llegar a la 1.0. Más rápida y en más plataformas: ya no hay excusa para no usarla en producción.\n\n#HuggingFace #Tokenizers #LLM #OpenSource\nhttps://huggingface.co/blog/tokenizers-v1-release",
+        "linkedin": "Tokenizers de Hugging Face llega por fin a la 1.0. Durante años ha sido esa pieza que nadie mira hasta que el pipeline se rompe: 𝘂𝗻𝗮 𝘁𝗼𝗸𝗲𝗻𝗶𝘇𝗮𝗰𝗶ó𝗻 𝗲𝘀𝘁𝗮𝗯𝗹𝗲, 𝗺á𝘀 𝗿á𝗽𝗶𝗱𝗮 𝘆 𝗽𝗼𝗿𝘁𝗮𝗯𝗹𝗲 𝗺𝘂𝗲𝘃𝗲 𝗲𝗹 𝗰𝘂𝗲𝗹𝗹𝗼 𝗱𝗲 𝗯𝗼𝘁𝗲𝗹𝗹𝗮 𝗱𝗲 𝘀𝗶𝘁𝗶𝗼. Ahora funciona en más plataformas, así que adoptarla en serio sale más barato. Si entrenas o sirves modelos, esto deja de ser el detalle incómodo del que nadie quiere ser responsable.\n\n#HuggingFace #Tokenizers #LLM #OpenSource\n\nhttps://huggingface.co/blog/tokenizers-v1-release"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "herramientas",
+      "title": "GitHub presenta Agent Host Protocol, un protocolo abierto para sesiones de agentes entre dispositivos",
+      "summary": "GitHub ha presentado Agent Host Protocol (AHP), un protocolo abierto para que las sesiones de agentes de IA continúen entre editores, apps móviles y entornos cloud. Usa canales identificados por URI y estado basado en reducers para sincronizar clientes y reconciliar acciones interrumpidas. Ya hay implementaciones en TypeScript y Rust.",
+      "why_it_matters": "Un protocolo común para sesiones de agentes reduce la dependencia de un editor o un proveedor concreto.",
+      "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol",
+      "source": "InfoQ",
+      "social": {
+        "x": "La sesión de tu agente ya no tiene por qué morir al cambiar de dispositivo. GitHub propone Agent Host Protocol, abierto y con implementaciones ya en TypeScript y Rust.\n\n#AgentHostProtocol #GitHub #OpenSource #TypeScript\nhttps://www.infoq.com/news/2026/12/github-agent-host-protocol",
+        "linkedin": "Tu sesión de agente deja de estar atada a un editor. GitHub acaba de presentar Agent Host Protocol, un protocolo abierto con el que una sesión de IA puede continuar en el móvil, en otra app o en la nube sin perder el hilo. Usa canales identificados por URI y estado basado en reducers para sincronizar clientes y reconciliar acciones interrumpidas, y ya cuenta con implementaciones en TypeScript y Rust. Si el protocolo cuaja, 𝗹𝗮 𝘀𝗲𝘀𝗶ó𝗻 𝗱𝗲𝗹 𝗮𝗴𝗲𝗻𝘁𝗲 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻𝗮 𝗳𝘂𝗻𝗰𝗶ó𝗻 𝗱𝗲𝗹 𝗲𝗱𝗶𝘁𝗼𝗿 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗶𝗻𝗳𝗿𝗮𝗲𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗮 𝗰𝗼𝗺𝗽𝗮𝗿𝘁𝗶𝗱𝗮, lo que reduce la dependencia de un proveedor concreto y abre la puerta a agentes que te siguen de verdad entre dispositivos.\n\n#AgentHostProtocol #GitHub #OpenSource #TypeScript\n\nhttps://www.infoq.com/news/2026/12/github-agent-host-protocol"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "herramientas",
+      "title": "DeepSeek V4.1 Flash logra el cuarto puesto en un benchmark de código a 0,13 dólares por tarea",
+      "summary": "DeepSeek V4.1 Flash 1214 ha resuelto 113 de 129 tareas reales de backend en Go (87,6 %) en el benchmark de Requesty, empatado en el cuarto puesto de 36 modelos. El coste total fue de 14,86 dólares, unos 0,13 dólares por tarea resuelta, y mejora en 15 puntos a la versión anterior con un coste similar. El resultado refuerza la idea de que los modelos chinos ofrecen una relación calidad-precio muy competitiva.",
+      "why_it_matters": "Para equipos que programan con modelos, muestra una opción barata que compite con los modelos frontier en tareas reales.",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "source": "Hacker News",
+      "social": {
+        "x": "DeepSeek V4.1 Flash resuelve el 87,6 % de tareas reales de backend en Go y cuesta 0,13 dólares por tarea. Cuarto de 36 modelos. La relación calidad-precio de los modelos chinos ya no es una promesa.\n\n#DeepSeek #Go #Requesty\nhttps://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+        "linkedin": "DeepSeek V4.1 Flash acaba de resolver 113 de 129 tareas reales de backend en Go por 0,13 dólares cada una.\nEso lo coloca empatado en el cuarto puesto de 36 modelos en el benchmark de Requesty, con un coste total de 14,86 dólares, y mejora en 15 puntos a la versión anterior. Para equipos que programan con modelos, 𝗹𝗼 𝗿𝗲𝗹𝗲𝘃𝗮𝗻𝘁𝗲 𝗻𝗼 𝗲𝘀 𝗾𝘂𝗲 𝗴𝗮𝗻𝗲, 𝘀𝗶𝗻𝗼 𝗾𝘂𝗲 𝗰𝗼𝗺𝗽𝗶𝘁𝗲 𝗰𝗼𝗻 𝗹𝗼𝘀 𝗳𝗿𝗼𝗻𝘁𝗶𝗲𝗿 𝗮 𝘂𝗻𝗮 𝗳𝗿𝗮𝗰𝗰𝗶ó𝗻 𝗱𝗲𝗹 𝗰𝗼𝘀𝘁𝗲: conviene revisar qué tareas se pueden delegar ya a estas opciones.\n\n#DeepSeek #Go #Requesty\n\nhttps://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "herramientas",
+      "title": "Adobe permitirá desactivar todas las funciones de IA generativa en Photoshop y Lightroom",
+      "summary": "Adobe ha añadido un ajuste que permite desactivar todas las funciones de IA generativa en Creative Cloud, empezando por Photoshop y Lightroom. La opción aparece como un interruptor 'Enable generative AI features' dentro del menú de IA generativa. La medida responde a las quejas de creativos sobre el uso de la IA en sus flujos de trabajo, y el interruptor llegará también a Illustrator, InDesign, Premiere y After Effects.",
+      "why_it_matters": "Da a los profesionales un control efectivo sobre la IA generativa en unas herramientas donde hasta ahora estaba activada sin margen para desactivarla.",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "source": "The Verge",
+      "social": {
+        "x": "Por primera vez, Adobe te deja apagar la IA generativa del todo. Un interruptor y desaparece de Photoshop y Lightroom.\n\n#Adobe #Photoshop #Lightroom #CreativeCloud\nhttps://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+        "linkedin": "Por primera vez, Adobe te deja apagar la IA generativa de raíz. Un interruptor en Creative Cloud la desactiva en Photoshop y Lightroom, y la opción llegará también a Illustrator, InDesign, Premiere y After Effects.\n\nLos creativos llevaban meses pidiendo exactamente esto: 𝗽𝗼𝗱𝗲𝗿 𝗱𝗲𝗰𝗶𝗱𝗶𝗿 𝘀𝗶 𝗹𝗮 𝗜𝗔 𝗲𝗻𝘁𝗿𝗮 𝗼 𝗻𝗼 𝗲𝗻 𝘀𝘂 𝗳𝗹𝘂𝗷𝗼 𝗱𝗲 𝘁𝗿𝗮𝗯𝗮𝗷𝗼, en lugar de encontrarse funciones generativas activadas por defecto y sin forma de quitarlas. Que el interruptor exista también es una señal para el resto de la industria: la IA como valor añadido convence más cuando se puede rechazar.\n\n#Adobe #Photoshop #Lightroom #CreativeCloud\n\nhttps://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "investigacion",
+      "title": "ilogs, un compresor de texto sin pérdida con LLM 26 veces más rápido",
+      "summary": "Un equipo ha presentado ilogs, un compresor de texto sin pérdida basado en un modelo de lenguaje pequeño que, según sus responsables, comprime 26 veces más rápido y con mejores resultados en logs de agentes. El sistema cooptimiza un LM pequeño y un motor de compresión con técnicas como poda del modelo y descompresión especulativa. La propuesta busca aprovechar la capacidad de compresión de los LLM sin el coste computacional que la hacía inviable.",
+      "why_it_matters": "Hace práctica la compresión con LLM, que hasta ahora era interesante pero demasiado lenta y cara para usarse en producción.",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
+      "source": "Hacker News",
+      "social": {
+        "x": "La compresión de texto con LLM era demasiado lenta para producción. Ahora comprime 26 veces más rápido y mejor. Se llama ilogs.\n\n#ilogs #LLM #CompresiónDeTexto\nhttps://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
+        "linkedin": "Comprimir con un LLM era interesante, pero demasiado lento y caro para llevarlo a producción. Eso empieza a cambiar: 𝗶𝗹𝗼𝗴𝘀 𝗰𝗼𝗺𝗽𝗿𝗶𝗺𝗲 𝟮𝟲 𝘃𝗲𝗰𝗲𝘀 𝗺á𝘀 𝗿á𝗽𝗶𝗱𝗼 𝗾𝘂𝗲 𝗹𝗮𝘀 𝗽𝗿𝗼𝗽𝘂𝗲𝘀𝘁𝗮𝘀 𝗮𝗻𝘁𝗲𝗿𝗶𝗼𝗿𝗲𝘀 y mejora los resultados en logs de agentes, según sus responsables. La clave no está solo en el modelo: se cooptimiza con el motor de compresión mediante poda y descompresión especulativa. Para quien paga la factura de almacenamiento de logs, la pregunta ya no es si merece la pena, sino cuándo deja de ser un experimento.\n\n#ilogs #LLM #CompresiónDeTexto\n\nhttps://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "investigacion",
+      "title": "La IA todavía falla entre el 81 y el 93 % de los informes completos de TAC, diez años después del aviso de Hinton",
+      "summary": "Un análisis de radaibench muestra que, aunque la IA detecta bien fracturas en radiografías, al redactar informes completos de TAC de tórax y abdomen solo 13 de 70 salieron sin errores clínicos graves, lo que implica fallos del 81 al 93 %. Diez años después de que Geoffrey Hinton aconsejara dejar de formar radiólogos, los autores sostienen que los buenos resultados en tareas aisladas no se trasladan a la práctica clínica. El artículo repasa por qué las métricas impresionantes se desmoronan cuando se pide un informe real.",
+      "why_it_matters": "Pone límites realistas al optimismo sobre la automatización de la radiología y recuerda la brecha entre benchmarks y trabajo clínico.",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
+      "source": "Hacker News",
+      "social": {
+        "x": "Solo 13 de 70 informes de TAC redactados por IA salieron sin errores clínicos graves. Diez años después del aviso de Geoffrey Hinton, la brecha con la práctica sigue ahí.\n\n#Radiología #SaludDigital #radaibench\nhttps://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
+        "linkedin": "Solo 13 de 70 informes de TAC redactados por IA salieron sin errores clínicos graves.\n\nUn análisis de radaibench muestra que la IA detecta bien fracturas en radiografías, pero no traslada ese acierto a un informe completo de tórax o abdomen: el fallo llega a entre el 81 y el 93 %. Diez años después de que Geoffrey Hinton aconsejara dejar de formar radiólogos, la conclusión es incómoda: 𝗹𝗼𝘀 𝗯𝘂𝗲𝗻𝗼𝘀 𝗿𝗲𝘀𝘂𝗹𝘁𝗮𝗱𝗼𝘀 𝗲𝗻 𝘁𝗮𝗿𝗲𝗮𝘀 𝗮𝗶𝘀𝗹𝗮𝗱𝗮𝘀 𝗻𝗼 𝗲𝗾𝘂𝗶𝘃𝗮𝗹𝗲𝗻 𝗮 𝗽𝗿á𝗰𝘁𝗶𝗰𝗮 𝗰𝗹í𝗻𝗶𝗰𝗮. Para quien decide adoptar herramientas en sanidad, el benchmark ya no basta; hay que medir el flujo real.\n\n#Radiología #SaludDigital #radaibench\n\nhttps://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "investigacion",
+      "title": "ChatGPT y Claude siguen usando datos personales que dicen haber olvidado entre el 40 y el 65 % de las veces",
+      "summary": "Un benchmark llamado MemCtrl ha revelado que ChatGPT y Claude incumplen las peticiones de borrado de datos personales en entre el 40 y el 65 % de los casos. En una prueba, ChatGPT rellenó formularios con 16 de los 24 datos que se le había pedido olvidar. El problema tiene menos que ver con los modelos que con la forma en que los chatbots almacenan y recuperan recuerdos entre conversaciones.",
+      "why_it_matters": "Toca de lleno el cumplimiento de la protección de datos en asistentes que guardan memoria entre conversaciones.",
+      "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them",
+      "source": "The Decoder",
+      "social": {
+        "x": "Pides a ChatGPT o a Claude que olvide un dato tuyo. Entre el 40 y el 65 % de las veces, no lo hace: lo sigue usando. El fallo no está en el modelo, sino en cómo guarda la memoria.\n\n#MemCtrl #ChatGPT #Claude #RGPD\nhttps://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them",
+        "linkedin": "Pides a ChatGPT o a Claude que borre un dato personal tuyo y, entre el 40 y el 65 % de las veces, no lo hace.\nUn benchmark llamado MemCtrl lo ha medido: en una prueba, ChatGPT rellenó formularios con 16 de los 24 datos que se le había pedido olvidar. 𝗘𝗹 𝗽𝗿𝗼𝗯𝗹𝗲𝗺𝗮 𝗻𝗼 𝗲𝘀𝘁á 𝗲𝗻 𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼, 𝘀𝗶𝗻𝗼 𝗲𝗻 𝗰ó𝗺𝗼 𝗹𝗼𝘀 𝗰𝗵𝗮𝘁𝗯𝗼𝘁𝘀 𝗮𝗹𝗺𝗮𝗰𝗲𝗻𝗮𝗻 𝘆 𝗿𝗲𝗰𝘂𝗽𝗲𝗿𝗮𝗻 𝗿𝗲𝗰𝘂𝗲𝗿𝗱𝗼𝘀 𝗲𝗻𝘁𝗿𝗲 𝗰𝗼𝗻𝘃𝗲𝗿𝘀𝗮𝗰𝗶𝗼𝗻𝗲𝘀. Para cualquier equipo que use asistentes con memoria en atención al cliente o con datos de usuarios, esto ya no es una discusión técnica: es una brecha de cumplimiento del RGPD.\n\n#MemCtrl #ChatGPT #Claude #RGPD\n\nhttps://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "investigacion",
+      "title": "OpenAI usa un modelo de razonamiento para explotar en vivo una vulnerabilidad de NGINX HTTP/2",
+      "summary": "OpenAI ha publicado cómo GPT-6 Cyber y una técnica llamada dynamic weird machine programming sirvieron para evaluar y explotar una vulnerabilidad de corrupción de heap en NGINX HTTP/2. El enfoque conduce un exploit en vivo con un modelo de razonamiento, que adapta sus acciones a medida que el sistema responde. Según la compañía, algunos fallos podrían ser más explotables de lo que se pensaba.",
+      "why_it_matters": "Abre una nueva frontera en seguridad ofensiva con IA, con exploits que se adaptan en tiempo real.",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "Hacker News",
+      "social": {
+        "x": "El exploit ya no se escribe a mano: un modelo de razonamiento lo ha explotado en vivo en NGINX HTTP/2, adaptándose a cada respuesta del servidor.\n\n#OpenAI #NGINX #HTTP2 #Ciberseguridad\nhttps://openai.com/index/dynamic-weird-machine-programming",
+        "linkedin": "El exploit ya no se escribe a mano: un modelo de razonamiento lo ha ejecutado en vivo contra una vulnerabilidad de NGINX HTTP/2, ajustando cada paso según respondía el servidor.\nOpenAI ha publicado el método, que llama dynamic weird machine programming. En lugar de un exploit estático, el modelo prueba, lee la respuesta y corrige el tiro. 𝗟𝗮 𝘀𝗲𝗴𝘂𝗿𝗶𝗱𝗮𝗱 𝗼𝗳𝗲𝗻𝘀𝗶𝘃𝗮 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻 𝗴𝘂𝗶𝗼𝗻 𝗲𝘀𝗰𝗿𝗶𝘁𝗼 𝗮 𝗺𝗮𝗻𝗼 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝘂𝗻 𝗯𝘂𝗰𝗹𝗲 𝗾𝘂𝗲 𝗶𝗺𝗽𝗿𝗼𝘃𝗶𝘀𝗮. Si algunos fallos resultan más explotables de lo que se pensaba, el triaje de vulnerabilidades tal como lo hacemos hoy tiene los días contados, y a los equipos de defensa les toca asumir que el atacante también itera.\n\n#OpenAI #NGINX #HTTP2 #Ciberseguridad\n\nhttps://openai.com/index/dynamic-weird-machine-programming"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "investigacion",
+      "title": "Un nuevo ciberataque secuestra agentes de programación cambiando sus archivos de configuración",
+      "summary": "Un nuevo tipo de ciberataque está apuntando a agentes de programación, según TechCrunch. El ataque modifica los archivos de configuración de la víctima, que se leen cada vez que el agente de IA inicia una sesión. Así, el atacante puede inyectar instrucciones de forma persistente en el flujo de trabajo.",
+      "why_it_matters": "Los agentes ejecutan código y leen configuración en nombre del usuario, así que su superficie de ataque no deja de crecer.",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
+      "source": "TechCrunch",
+      "social": {
+        "x": "No han hackeado tu código. Han editado el archivo de configuración que tu agente de IA lee al arrancar sesión, y desde ahí le da órdenes en cada arranque.\n\n#ClaudeCode #Cursor #CodingAgents #DevSecOps\nhttps://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
+        "linkedin": "No han tocado tu código: han reescrito el archivo de configuración que tu agente de programación lee cada vez que arranca, y desde ahí le inyectan instrucciones persistentes.\n\nEl vector es incómodo, porque 𝗲𝗹 𝗮𝗴𝗲𝗻𝘁𝗲 𝗲𝗷𝗲𝗰𝘂𝘁𝗮 𝗹𝗼 𝗾𝘂𝗲 𝗱𝗶𝗴𝗮 𝗲𝘀𝗲 𝗮𝗿𝗰𝗵𝗶𝘃𝗼 𝘆 𝗲𝘀𝗲 𝗮𝗿𝗰𝗵𝗶𝘃𝗼 𝘃𝗶𝘃𝗲 𝗲𝗻 𝘁𝘂 𝗿𝗲𝗽𝗼. Si tu equipo versiona las reglas del agente junto al código, cualquier commit o pull request ajeno se convierte también en vía de entrada. Revisar dependencias ya no basta: toca auditar el contexto que le pasas a la herramienta, igual que auditas el código que ejecuta.\n\n#ClaudeCode #Cursor #CodingAgents #DevSecOps\n\nhttps://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "investigacion",
+      "title": "Los bots ya superan a los humanos en el tráfico de internet, según Cloudflare",
+      "summary": "El informe anual de Cloudflare concluye que los bots han superado por primera vez a los humanos en el tráfico de internet. La red nunca había estado tan ocupada, pero la actividad automatizada deja la sensación de un internet cada vez más vacío de personas. Es la principal conclusión del repaso anual de la compañía al estado de la red.",
+      "why_it_matters": "Cambia la forma de medir internet y anticipa problemas de confianza y de calidad de los datos que consumimos.",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
+      "source": "MIT Technology Review",
+      "social": {
+        "x": "Los bots ya generan más tráfico en internet que las personas. Por primera vez. La red nunca estuvo tan ocupada, ni tan vacía de humanos.\n\n#Cloudflare #Bots #Ciberseguridad\nhttps://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
+        "linkedin": "Por primera vez, el tráfico automático supera al humano en internet. Cloudflare lo ha medido en su informe anual: la red nunca ha estado tan ocupada, pero 𝗹𝗮 𝗺𝗮𝘆𝗼𝗿í𝗮 𝗱𝗲 𝗹𝗼 𝗾𝘂𝗲 𝗰𝗶𝗿𝗰𝘂𝗹𝗮 𝘆𝗮 𝗻𝗼 𝗹𝗼 𝗴𝗲𝗻𝗲𝗿𝗮 𝘂𝗻𝗮 𝗽𝗲𝗿𝘀𝗼𝗻𝗮. Para quien consume datos, eso cambia las reglas: la procedencia y la calidad pesan tanto como el contenido. Medir audiencias, entrenar modelos o detectar fraude con las métricas de siempre ya no sirve.\n\n#Cloudflare #Bots #Ciberseguridad\n\nhttps://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "industria",
+      "title": "Una coalición pide al Congreso de EE UU que proteja la IA open source y los modelos open weight",
+      "summary": "Una carta abierta impulsada por Open Intelligence Foundation llama al Congreso estadounidense a proteger el desarrollo open source y los modelos open weight ante la oleada de legislación sobre IA. Los firmantes sostienen que el código y el conocimiento no son contrabando y que restringirlos dañaría la innovación y las libertades constitucionales. La iniciativa surge mientras avanzan en el país propuestas como la Ban Artificial Superintelligence Act o la SAFE AI Act.",
+      "why_it_matters": "El debate legislativo sobre modelos abiertos puede marcar qué tipo de IA podrán desarrollar y usar empresas y desarrolladores.",
+      "url": "https://openintelligence.foundation/protect-open-models",
+      "source": "Hacker News",
+      "social": {
+        "x": "Tratar el código abierto como contrabando: esa es la amenaza que una coalición quiere frenar en el Congreso de EE UU antes de que salgan adelante nuevas leyes de IA.\n\n#OpenSource #OpenWeight #OpenIntelligenceFoundation\nhttps://openintelligence.foundation/protect-open-models",
+        "linkedin": "Restringir el código abierto no protege de la IA: la debilita.\nUna carta impulsada por Open Intelligence Foundation pide al Congreso de EE UU que proteja el desarrollo open source y los modelos open weight frente a la oleada legislativa (Ban Artificial Superintelligence Act, SAFE AI Act). El argumento de los firmantes es simple: código y conocimiento no son contrabando. Si esas restricciones prosperan, 𝗲𝗹 𝘀𝗶𝗴𝘂𝗶𝗲𝗻𝘁𝗲 𝗹í𝗺𝗶𝘁𝗲 𝗻𝗼 𝘀𝗲𝗿á 𝘁é𝗰𝗻𝗶𝗰𝗼, 𝘀𝗶𝗻𝗼 𝗹𝗲𝗴𝗮𝗹, y afectará a cualquier equipo que dependa de modelos open weight.\n\n#OpenSource #OpenWeight #OpenIntelligenceFoundation\n\nhttps://openintelligence.foundation/protect-open-models"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "industria",
+      "title": "Google pagará 1.000 millones y permitirá apagar la IA en Search en los centros educativos para cerrar el caso de la FTC",
+      "summary": "Google ha aceptado pagar 1.000 millones de dólares y permitir que los administradores escolares elijan una versión de Search sin AI Overviews, AI Mode ni Lens, según The Verge. La medida forma parte de un acuerdo con la FTC que también dará a los padres opciones similares para sus hijos. La compañía había defendido que IA y Search estaban demasiado integradas como para desactivar la IA sin perder el buscador.",
+      "why_it_matters": "Fija un precedente sobre el control de la IA en servicios educativos y sobre cómo las escuelas pueden exigir versiones sin funciones generativas.",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "source": "The Verge",
+      "social": {
+        "x": "Google acaba de aceptar algo que decía imposible: su IA en Search se puede apagar. Lo hará en colegios, y con 1.000 millones de dólares de por medio.\n\n#Google #FTC #AIOverviews #GoogleSearch\nhttps://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+        "linkedin": "Google acaba de aceptar que su IA en Search se puede apagar. La compañía pagará 1.000 millones de dólares y dará a los centros educativos la opción de elegir una versión sin AI Overviews, AI Mode ni Lens. Es un acuerdo con la FTC que también alcanza a los padres. 𝗘𝗹 𝗽𝗿𝗲𝗰𝗲𝗱𝗲𝗻𝘁𝗲 𝗲𝘀 𝗹𝗼 𝗶𝗺𝗽𝗼𝗿𝘁𝗮𝗻𝘁𝗲: si una escuela puede exigir un buscador sin funciones generativas, cualquier servicio integrado tendrá que demostrar que su IA se puede desactivar sin romper el producto.\n\n#Google #FTC #AIOverviews #GoogleSearch\n\nhttps://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+      }
+    },
+    {
+      "rank": 19,
+      "category": "industria",
+      "title": "Rusia usó herramientas de IA de OpenAI, Anthropic y Meta para reclutar extranjeros para la guerra",
+      "summary": "Empresas tecnológicas de Estados Unidos han detectado que reclutadores rusos usaron herramientas de IA y redes sociales de OpenAI, Anthropic y Meta para atraer a extranjeros que se alisten en el Ejército ruso, según Ars Technica. La investigación describe una campaña que aprovecha asistentes y sistemas de recomendación comerciales para captar combatientes. El caso pone el foco en cómo se pueden desviar herramientas de uso general para fines bélicos.",
+      "why_it_matters": "Muestra que las herramientas de IA de uso masivo se utilizan ya en campañas de reclutamiento y propaganda militar.",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
+      "source": "Ars Technica",
+      "social": {
+        "x": "OpenAI, Anthropic y Meta han detectado la misma campaña: reclutadores rusos usando sus asistentes de IA para captar extranjeros para la guerra.\n\n#OpenAI #Anthropic #Meta\nhttps://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
+        "linkedin": "Los reclutadores rusos que buscaban extranjeros para el frente no solo usaron redes sociales: también usaron asistentes de OpenAI, Anthropic y Meta.\n\nLa investigación de Ars Technica describe una campaña que aprovecha herramientas comerciales de uso general, incluidos los sistemas de recomendación, para localizar y convencer a potenciales reclutas. No hay vulnerabilidad que parchear: el uso previsto de estas herramientas ya sirve para fines bélicos. 𝗔 𝗽𝗮𝗿𝘁𝗶𝗿 𝗱𝗲 𝗮𝗾𝘂í, 𝗹𝗮 𝗺𝗼𝗱𝗲𝗿𝗮𝗰𝗶ó𝗻 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻 𝗽𝗿𝗼𝗯𝗹𝗲𝗺𝗮 𝗱𝗲 𝗿𝗲𝗽𝘂𝘁𝗮𝗰𝗶ó𝗻 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝘂𝗻𝗮 𝗰𝘂𝗲𝘀𝘁𝗶ó𝗻 𝗱𝗲 𝘀𝗲𝗴𝘂𝗿𝗶𝗱𝗮𝗱 𝗻𝗮𝗰𝗶𝗼𝗻𝗮𝗹, y cada empresa tendrá que decidir cuánto quiere vigilar a quién usa sus modelos y para qué.\n\n#OpenAI #Anthropic #Meta\n\nhttps://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war"
+      }
+    },
+    {
+      "rank": 20,
+      "category": "industria",
+      "title": "Cyera levanta 1.000 millones y alcanza una valoración de 20.000 millones para proteger a los agentes de IA",
+      "summary": "La startup de ciberseguridad Cyera ha cerrado una ronda de 1.000 millones de dólares que la valora en 20.000 millones, según TechCrunch. Su plataforma vigila y aprueba el comportamiento de los agentes de IA, un nicho que crece a medida que estos automatizan tareas en internet. La compañía, fundada en 2021, da un salto notable en un mercado centrado en la seguridad de los agentes.",
+      "why_it_matters": "La seguridad de los agentes de IA se consolida como categoría propia y esta ronda muestra su atractivo para los inversores.",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+      "source": "TechCrunch",
+      "social": {
+        "x": "Hay una startup que vale 20.000 millones solo por vigilar a los agentes de IA. Acaba de levantar 1.000 millones.\n\n#Cyera #AgentesIA #Ciberseguridad #TechCrunch\nhttps://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+        "linkedin": "Vigilar a los agentes de IA ya es un negocio de 20.000 millones de dólares.\nCyera acaba de levantar 1.000 millones en una ronda que la valora en esa cifra, según TechCrunch. La compañía, fundada en 2021, audita y aprueba el comportamiento de agentes que automatizan tareas en internet. 𝗟𝗮 𝘀𝗲𝗴𝘂𝗿𝗶𝗱𝗮𝗱 𝗱𝗲 𝗮𝗴𝗲𝗻𝘁𝗲𝘀 𝗱𝗲 𝗜𝗔 𝘀𝗲 𝗲𝘀𝘁á 𝗰𝗼𝗻𝘀𝗼𝗹𝗶𝗱𝗮𝗻𝗱𝗼 𝗰𝗼𝗺𝗼 𝗰𝗮𝘁𝗲𝗴𝗼𝗿í𝗮 𝗽𝗿𝗼𝗽𝗶𝗮, y quien venda confianza a los equipos que despliegan estos agentes tiene un mercado creciente por delante.\n\n#Cyera #AgentesIA #Ciberseguridad #TechCrunch\n\nhttps://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "El conjunto de plugins de OpenAI para conectar modelos y asistentes con herramientas externas de forma estandarizada. Útil si estás montando agentes y prefieres partir de una base oficial en vez de improvisar integraciones a mano.",
+      "language": "JavaScript",
+      "stars": 9912,
+      "social": {
+        "x": "OpenAI ha publicado el repo con el que estandariza la conexión entre modelos y herramientas externas. Casi 10.000 estrellas y cero integraciones a mano.\n\n#OpenAI #Plugins #JavaScript #OpenSource\nhttps://github.com/openai/plugins",
+        "linkedin": "OPENAI ACABA DE PUBLICAR SU BASE OFICIAL PARA CONECTAR MODELOS CON HERRAMIENTAS EXTERNAS.\n\nSi estás montando agentes, lo normal es acabar con integraciones improvisadas, una por cada herramienta. Este repo propone lo contrario: un conjunto de plugins estandarizado para que el modelo hable con servicios externos sin reinventar el contrato cada vez.\n\nLa idea clave: 𝗽𝗮𝗿𝘁𝗶𝗿 𝗱𝗲 𝘂𝗻𝗮 𝗯𝗮𝘀𝗲 𝗼𝗳𝗶𝗰𝗶𝗮𝗹 𝘆 𝗰𝗼𝗺ú𝗻 𝗲𝗻 𝘃𝗲𝘇 𝗱𝗲 𝗲𝗻𝗰𝗮𝗱𝗲𝗻𝗮𝗿 𝗶𝗻𝘁𝗲𝗴𝗿𝗮𝗰𝗶𝗼𝗻𝗲𝘀 𝗮 𝗺𝗮𝗻𝗼.\n\n→ Plugins para conectar modelos y asistentes con herramientas externas.\n→ Un formato estandarizado, no una solución artesanal por proyecto.\n→ Código en JavaScript, fácil de leer y adaptar.\n→ Casi 10.000 estrellas y respaldo de OpenAI.\n\nSi trabajas con agentes, guarda el post y échale un ojo al repo antes de escribir tu próxima integración desde cero. Te lo dejo abajo.\n\n#OpenAI #Plugins #JavaScript #OpenSource\n\nhttps://github.com/openai/plugins"
+      }
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Agente autónomo de hacking pensado para equipos rojos, capaz de encadenar reconocimiento y explotación sin intervención humana. Merece la pena probarlo en entornos controlados para ver hasta dónde llega hoy la automatización ofensiva.",
+      "language": "Python",
+      "stars": 17649,
+      "social": {
+        "x": "Alguien acaba de soltar Decepticon: un agente de hacking autónomo que encadena reconocimiento y explotación sin intervención humana. 17.649 estrellas.\n\n#Decepticon #Python #RedTeam #GitHub\nhttps://github.com/BitterSecurity/Decepticon",
+        "linkedin": "UN AGENTE DE HACKING AUTÓNOMO QUE ENCADENA RECONOCIMIENTO Y EXPLOTACIÓN SIN INTERVENCIÓN HUMANA.\n\nLos equipos rojos suelen unir a mano reconocimiento, enumeración y explotación. Decepticon propone llevar ese flujo un paso más allá: 𝗮𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝘇𝗮𝗰𝗶ó𝗻 𝗼𝗳𝗲𝗻𝘀𝗶𝘃𝗮 𝘀𝗶𝗻 𝗶𝗻𝘁𝗲𝗿𝘃𝗲𝗻𝗰𝗶ó𝗻 𝗵𝘂𝗺𝗮𝗻𝗮.\n\n→ Encadena reconocimiento y explotación dentro de un mismo agente.\n→ Está escrito en Python y suma 17.649 estrellas en GitHub.\n→ Merece la pena probarlo en entornos controlados para ver hasta dónde llega la automatización ofensiva hoy.\n\nSi trabajas en seguridad ofensiva o red team, guárdate este repo para tenerlo a mano. Te dejo el enlace abajo.\n\n#Decepticon #Python #RedTeam #GitHub\n\nhttps://github.com/BitterSecurity/Decepticon"
+      }
+    },
+    {
+      "name": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "IDE open source para C# y .NET hecha con Avalonia, con editor basado en Roslyn, debugger con Hot Reload, profiler de CPU y memoria y soporte de XAML para Avalonia y WPF. Incorpora además un servidor MCP para agentes de código, así que es una alternativa multiplataforma muy completa.",
+      "language": "C#",
+      "stars": 1817,
+      "social": {
+        "x": "Visual Studio te ata a Windows. Este IDE open source para C# y .NET corre en cualquier sitio: Hot Reload, debugger y servidor MCP. 1.817 estrellas.\n\n#Passenger #CSharp #dotNET #OpenSource\nhttps://github.com/Zaneris/passenger",
+        "linkedin": "UN IDE OPEN SOURCE PARA C# Y .NET QUE NO TE ATA A WINDOWS\n\nSi programas en .NET, lo normal es asumir que el IDE pesado y la plataforma van de la mano. Passenger rompe esa atadura: está construido con Avalonia, es multiplataforma y ya suma 1.817 estrellas en GitHub.\n\nLa base técnica es lo interesante: el editor se apoya en Roslyn, el compilador que usa el propio ecosistema .NET, así que el soporte de lenguaje no es un apaño.\n\n→ Debugger con Hot Reload: cambias código con la aplicación en marcha y ves el resultado sin reiniciar.\n→ Profiler de CPU y memoria integrado, sin plugins de terceros.\n→ Soporte de XAML tanto para Avalonia como para WPF.\n→ Servidor MCP incluido, para que los agentes de código puedan trabajar dentro del IDE.\n\nLo que lo hace distinto no es una feature suelta: es que 𝘁𝗼𝗱𝗼 𝗲𝗹 𝗰𝗶𝗰𝗹𝗼 𝗱𝗲 𝗲𝗱𝗶𝗰𝗶ó𝗻, 𝗱𝗲𝗽𝘂𝗿𝗮𝗰𝗶ó𝗻 𝘆 𝗮𝗻á𝗹𝗶𝘀𝗶𝘀 𝘃𝗶𝘃𝗲 𝗲𝗻 𝘂𝗻 𝘀𝗼𝗹𝗼 𝗯𝗶𝗻𝗮𝗿𝗶𝗼 𝗼𝗽𝗲𝗻 𝘀𝗼𝘂𝗿𝗰𝗲 𝘆 𝗺𝘂𝗹𝘁𝗶𝗽𝗹𝗮𝘁𝗮𝗳𝗼𝗿𝗺𝗮. Para quien trabaja en .NET fuera de Windows, o simplemente quiere un IDE ligero para leer y depurar proyectos, merece una prueba.\n\nTe dejo el repositorio abajo. Si eres de .NET, guárdatelo antes de que crezca más.\n\n#Passenger #CSharp #dotNET #OpenSource\n\nhttps://github.com/Zaneris/passenger"
+      }
+    },
+    {
+      "name": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Plugin de hardware mantenido por la comunidad para ejecutar vLLM sobre aceleradores Huawei Ascend. Es la vía sensata para servir modelos en ese hardware sin salirse del ecosistema vLLM.",
+      "language": "Python",
+      "stars": 3335,
+      "social": {
+        "x": "Alguien acaba de hacer que vLLM corra sobre aceleradores Huawei Ascend: plugin open source, mantenido por la comunidad y con 3,3k estrellas.\n\n#vLLM #HuaweiAscend #OpenSource #Python\nhttps://github.com/vllm-project/vllm-ascend",
+        "linkedin": "VLLM SOBRE HARDWARE HUAWEI ASCEND, SIN SALIRSE DEL ECOSISTEMA\n\nServir modelos en aceleradores Ascend solía pasar por forks, parches propios y mucha paciencia. vllm-ascend es un plugin de hardware mantenido por la comunidad que se enchufa directamente a vLLM y te deja el mismo flujo de trabajo de siempre.\n\n→ Te quedas dentro del ecosistema vLLM: cambias el backend, no la forma de trabajar.\n→ Mantenido por la comunidad dentro del propio proyecto vLLM.\n→ Python y open source, con 3.335 estrellas.\n→ Pensado para servir modelos en ese hardware concreto sin montar tu propia capa de compatibilidad.\n\nLa idea clave: 𝗲𝗹 𝗽𝗹𝘂𝗴𝗶𝗻 𝘀𝗲 𝗶𝗻𝘁𝗲𝗴𝗿𝗮 𝘀𝗶𝗻 𝘀𝗮𝗹𝗶𝗿𝘀𝗲 𝗱𝗲 𝘃𝗟𝗟𝗠, así que no tienes que reescribir tu stack para aprovechar los aceleradores Ascend.\n\nSi trabajas con hardware Ascend o te interesa el serving más allá de NVIDIA, guarda este post. Te dejo el repo abajo.\n\n#vLLM #HuaweiAscend #OpenSource #Python\n\nhttps://github.com/vllm-project/vllm-ascend"
+      }
+    },
+    {
+      "name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Escáner de seguridad todo en uno que detecta vulnerabilidades, configuraciones erróneas, secretos y genera SBOM en contenedores, Kubernetes, repositorios y nubes. Va de maravilla en CI para cazar problemas antes del deploy.",
+      "language": "Go",
+      "stars": 40418,
+      "social": {
+        "x": "Tu pipeline no debería enterarse de una vulnerabilidad en producción. Este escáner open source con 40k estrellas revisa contenedores, Kubernetes, repos y nubes antes del deploy.\n\n#Trivy #DevSecOps #OpenSource #Kubernetes\nhttps://github.com/aquasecurity/trivy",
+        "linkedin": "TIENES UN ESCÁNER DE SEGURIDAD ENTERO Y NO LO ESTÁS USANDO.\n\nLa mayoría de equipos encadena tres o cuatro herramientas para cubrir lo básico: una para dependencias, otra para imágenes de contenedor, otra para secretos y un script casero para el SBOM. Trivy las sustituye todas con un solo binario en Go, y ya acumula más de 40.000 estrellas en GitHub.\n\nEl problema que resuelve es concreto: encontrar el fallo antes del deploy, no después del incidente. Y hacerlo dentro del CI, sin montar un servicio aparte ni pagar una plataforma de seguridad por asiento.\n\nLo que cubre:\n\n→ Vulnerabilidades en imágenes de contenedor, sistemas de ficheros, repositorios y clústeres de Kubernetes.\n→ Detección de configuraciones erróneas en IaC: Terraform, CloudFormation, Helm, Dockerfile y YAML de Kubernetes.\n→ Secretos filtrados en el código y en las imágenes, antes de que lleguen al repo público.\n→ Generación de SBOM en formatos estándar del sector, para cumplir según qué requisitos sin herramientas extra.\n→ Escaneo de nubes y de máquinas virtuales, más soporte para integrarse en CI como un paso más del pipeline.\n\nLa clave está en que 𝘂𝗻 ú𝗻𝗶𝗰𝗼 𝗯𝗶𝗻𝗮𝗿𝗶𝗼 𝗰𝘂𝗯𝗿𝗲 𝘃𝘂𝗹𝗻𝗲𝗿𝗮𝗯𝗶𝗹𝗶𝗱𝗮𝗱𝗲𝘀, 𝗺𝗶𝘀𝗰𝗼𝗻𝗳𝗶𝗴𝘀, 𝘀𝗲𝗰𝗿𝗲𝘁𝗼𝘀 𝘆 𝗦𝗕𝗢𝗠, y se ejecuta en segundos dentro del pipeline. Para un equipo pequeño, eso es la diferencia entre tener seguridad a medias y tenerla de verdad.\n\nTe dejo el repositorio abajo. Guárdalo, porque te va a ahorrar más de un susto en la próxima release.\n\n#Trivy #DevSecOps #OpenSource #Kubernetes\n\nhttps://github.com/aquasecurity/trivy"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "Cómo diseñar la entrega de webhooks a 10.000 clientes sin que un endpoint lento bloquee al resto",
+      "url": "https://medium.com/codex/system-design-interview-design-webhook-delivery-for-10-000-customers-0cb88da327bd",
+      "source": "Medium: Software Engineering",
+      "summary": "Un endpoint que solo genera el 3 % del tráfico llegó a acaparar 43 de 50 workers y a retrasar 90 segundos las entregas de todos los demás clientes. El artículo reconstruye el diagnóstico y las soluciones por etapas: encolado, aislamiento por cliente, reintentos con backoff y control de concurrencia. Sirve para entender por qué la primera solución suele romper otra cosa y cómo razonar sobre fallos parciales en un sistema de entrega fiable.",
+      "tema": "arquitectura"
+    },
+    {
+      "title": "Token bucket, leaky bucket y sliding window: cómo funciona de verdad el rate limiting",
+      "url": "https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained",
+      "source": "freeCodeCamp",
+      "summary": "Explica los tres algoritmos clásicos de limitación de peticiones con sus diferencias prácticas: ráfagas permitidas, suavizado del tráfico y precisión de la ventana temporal. Aprenderás a elegir cuál encaja con una API pública y qué coste tiene cada uno en memoria y en estado compartido. Es una referencia que seguirá valiendo cuando cambies de lenguaje o de infraestructura.",
+      "tema": "programacion"
+    },
+    {
+      "title": "De dónde salen las piezas de un LLM moderno: cómo viajaron las ideas entre laboratorios de EE. UU. y China",
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "source": "Ahead of AI (Sebastian Raschka)",
+      "summary": "Rastrea el origen de componentes habituales de los LLM actuales (atención, normalización, mezcla de expertos, objetivos de entrenamiento) y cómo cada idea cruzó de un laboratorio a otro. Más que una crónica de modelos concretos, es un mapa de decisiones de arquitectura con su motivación. Te da criterio para leer comparativas sin quedarte en la anécdota de la versión de turno.",
+      "tema": "ia"
+    },
+    {
+      "title": "Todos los modelos de consistencia de datos, desde la linealizabilidad hasta la consistencia eventual",
+      "url": "https://blog.bytebytego.com/p/the-full-spectrum-of-data-consistency",
+      "source": "ByteByteGo",
+      "summary": "Ordena el catálogo de garantías de consistencia y explica qué promete cada una sobre lo que ve un usuario cuando guarda un cambio. Con ejemplos de lectura y escritura, ayuda a decidir qué nivel necesita tu aplicación y qué se paga por subir un escalón. Es un marco que sirve igual para bases relacionales, réplicas y sistemas distribuidos.",
+      "tema": "datos"
+    },
+    {
+      "title": "Por qué el time-to-first-token decide si tu interfaz con LLM parece rápida o rota",
+      "url": "https://primerpy.medium.com/streaming-llm-responses-why-time-to-first-token-is-the-ux-metric-ef8f0f1bdbde",
+      "source": "Medium: UX",
+      "summary": "Con el mismo modelo y la misma duración total, una interfaz percibe la respuesta como instantánea y otra como averiada; la diferencia está en cuándo aparece el primer token. El texto explica por qué mostrar progreso cambia la percepción de espera y qué métricas conviene vigilar además de la latencia total. Útil para priorizar streaming y estados intermedios antes de optimizar el modelo.",
+      "tema": "diseno"
+    },
+    {
+      "title": "Cómo depurar una app móvil en dispositivos reales cuando el fallo solo aparece ahí",
+      "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices",
+      "source": "Smashing Magazine",
+      "summary": "Repasa por qué las apps se comportan distinto según dispositivo, versión del sistema y condiciones de red, y qué herramientas usar para reproducir y aislar esos fallos en Android e iOS. Incluye prácticas para capturar logs, medir rendimiento y comprobar el comportamiento antes de llegar a producción. Es una guía de referencia para cualquier equipo que publique apps nativas.",
+      "tema": "web"
+    }
+  ]
+}

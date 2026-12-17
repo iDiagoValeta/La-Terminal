@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T16:31:27.562Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "lanzamientos",
+      "title": "Google presenta Gemini Live 1 y Gemini Live Duplex 1 para conversación en tiempo real",
+      "summary": "Google DeepMind anuncia Gemini Live 1 y Gemini Live Duplex 1, dos modelos centrados en la conversación natural de audio y vídeo en tiempo real. La compañía los sitúa como un paso más en la frontera de la interacción hablada con la IA, con respuesta inmediata como principal argumento.",
+      "why_it_matters": "Es el siguiente movimiento de Google en asistentes de voz y vídeo en directo, el terreno donde se decide el uso diario de la IA.",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "source": "Google DeepMind",
+      "social": {
+        "x": "Google cree que el próximo campo de batalla de la IA no es el texto: es hablar con ella. Gemini Live 1 y Duplex 1 apuntan a audio y vídeo en tiempo real con respuesta inmediata.\n\n#GoogleDeepMind #Gemini #GeminiLive #AsistentesDeVoz\nhttps://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+        "linkedin": "Google ha decidido que la batalla de la IA se libra en la conversación, no en el prompt escrito. Gemini Live 1 y Gemini Live Duplex 1 prometen audio y vídeo en tiempo real con respuesta inmediata, y eso cambia lo que entendemos por asistente. Para cualquier equipo que construya producto, 𝗹𝗮 𝗹𝗮𝘁𝗲𝗻𝗰𝗶𝗮 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗹𝗮 𝗰𝗮𝗿𝗮𝗰𝘁𝗲𝗿í𝘀𝘁𝗶𝗰𝗮, 𝗻𝗼 𝘂𝗻 𝗱𝗲𝘁𝗮𝗹𝗹𝗲 𝘁é𝗰𝗻𝗶𝗰𝗼: si la conversación fluye, el uso diario se vuelve natural; si tropieza, nadie vuelve a intentarlo. El terreno lleva años decidiéndose en los asistentes de voz, y ahora se juega en directo.\n\n#GoogleDeepMind #Gemini #GeminiLive #AsistentesDeVoz\n\nhttps://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "lanzamientos",
+      "title": "OpenCode abandona Electron y pasa a Rust nativo: hasta 100 veces más rápido y 40 MB de RAM",
+      "summary": "La versión 2.6.0 de OpenCode reescribe su cliente en Rust sobre Rune en lugar de Electron. La compañía cifra mejoras de hasta 100 veces en velocidad, un consumo de 40 MB de CPU y 90 MB de GPU en el Administrador de tareas de Windows, e instaladores hasta un 40% más pequeños.",
+      "why_it_matters": "Es un caso claro de cómo prescindir de Electron reduce peso y consumo en herramientas de desarrollo que se usan todo el día.",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "source": "Hacker News",
+      "social": {
+        "x": "OpenCode ha dejado Electron por Rust: hasta 100 veces más rápido y 40 MB de RAM. El escritorio pesado se queda sin argumentos.\n\n#OpenCode #Rust #Electron #Rune\nhttps://opencode.ai/changelog/v2.6.0",
+        "linkedin": "OpenCode acaba de demostrar que un cliente de escritorio no tenía por qué pesar tanto.\n\nLa versión 2.6.0 reescribe el cliente en Rust sobre Rune y deja atrás Electron: hasta 100 veces más rápido, 40 MB de RAM y 90 MB de GPU en Windows, con instaladores un 40 % más pequeños. Para herramientas que se usan todo el día, 𝗲𝗹 𝗿𝗲𝗻𝗱𝗶𝗺𝗶𝗲𝗻𝘁𝗼 𝘆 𝗲𝗹 𝗰𝗼𝗻𝘀𝘂𝗺𝗼 𝘀𝗼𝗻 𝗳𝘂𝗻𝗰𝗶𝗼𝗻𝗮𝗹𝗶𝗱𝗮𝗱, 𝗻𝗼 𝘂𝗻 𝗱𝗲𝘁𝗮𝗹𝗹𝗲; los equipos que siguen apostando por Electron deberían revisar si su base lo justifica.\n\n#OpenCode #Rust #Electron #Rune\n\nhttps://opencode.ai/changelog/v2.6.0"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "lanzamientos",
+      "title": "Meta lanza Muse Ember 1.1, su modelo multimodal más pequeño y barato para agentes",
+      "summary": "Muse Ember 1.1 es el modelo multimodal más pequeño y económico de Meta, pensado para flujos agénticos de alto volumen: subtareas de código, llamadas a herramientas y extracción de documentos. Funciona de forma nativa con texto e imágenes y está diseñado para ejecutar muchas tareas en paralelo sin degradarse.",
+      "why_it_matters": "Abre la puerta a agentes más baratos y masivos, donde el coste por llamada manda.",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "source": "Hacker News",
+      "social": {
+        "x": "El modelo más barato de Meta no compite en los benchmarks. Compite en cuántas veces puedes llamarlo sin arruinarte.\n\n#Meta #MuseEmber #Multimodal #Agentes\nhttps://dev.meta.ai/models/muse-ember",
+        "linkedin": "El modelo más barato de Meta no aspira a ganar ningún benchmark: aspira a que puedas llamarlo mil veces sin que la factura duela.\n\nMuse Ember 1.1 es multimodal, funciona con texto e imágenes y está pensado para subtareas de código, llamadas a herramientas y extracción de documentos, aguantando mucho volumen en paralelo sin degradarse. La consecuencia es que 𝗲𝗹 𝗰𝗼𝘀𝘁𝗲 𝗽𝗼𝗿 𝗹𝗹𝗮𝗺𝗮𝗱𝗮 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗲𝗹 𝗰𝗿𝗶𝘁𝗲𝗿𝗶𝗼 𝗱𝗲 𝗱𝗶𝘀𝗲ñ𝗼 de cualquier flujo agéntico: equipos que hasta ahora descartaban agentes por precio pueden plantearse tiradas masivas. La pregunta ya no es qué modelo es mejor, sino cuántas veces te lo puedes permitir.\n\n#Meta #MuseEmber #Multimodal #Agentes\n\nhttps://dev.meta.ai/models/muse-ember"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "lanzamientos",
+      "title": "DeepSeek V4.1 Flash 1214 se cuela entre los mejores en un benchmark de código real",
+      "summary": "En el benchmark de Requesty con 129 tareas reales de backend en Go, DeepSeek V4.1 Flash 1214 resolvió 113 (87,6%), empatando en el puesto 4 de 36 modelos con 14,86 dólares de coste total. La firma destaca que supera en 15 puntos a la versión de 1017 con un coste por tarea resuelta similar y unos 0,13 dólares por tarea.",
+      "why_it_matters": "Un modelo barato de DeepSeek compitiendo con los grandes en programación real cambia la ecuación de coste para quien usa coding agents.",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "source": "Hacker News",
+      "social": {
+        "x": "DeepSeek V4.1 Flash resuelve 113 de 129 tareas reales de backend en Go y cuesta 0,13 dólares por tarea. Empata en el puesto 4 de 36 modelos.\n\n#DeepSeek #CodingAgents #Go\nhttps://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+        "linkedin": "DeepSeek V4.1 Flash ha resuelto 113 de las 129 tareas reales de backend de un benchmark de Requesty y se planta en el puesto 4 de 36 modelos, con 14,86 dólares de coste total.\n\nLa versión de 1017 resolvía 15 puntos menos con un coste por tarea resuelta parecido, así que la mejora no viene de gastar más. Para quien monta coding agents, 𝗹𝗮 𝗺é𝘁𝗿𝗶𝗰𝗮 𝗾𝘂𝗲 𝗱𝗲𝗰𝗶𝗱𝗲 𝘆𝗮 𝗲𝘀 𝗲𝗹 𝗰𝗼𝘀𝘁𝗲 𝗽𝗼𝗿 𝘁𝗮𝗿𝗲𝗮 𝗿𝗲𝘀𝘂𝗲𝗹𝘁𝗮, no el puesto en la tabla. Un modelo barato codeando al nivel de los grandes obliga a revisar cuánto se está pagando de más en el resto del stack.\n\n#DeepSeek #CodingAgents #Go\n\nhttps://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "herramientas",
+      "title": "Un desarrollador de 80 años lanza Wisdom Table, un 'parque de juegos' de sabiduría con IA",
+      "summary": "Wisdom Table es una aplicación web donde se lanzan preguntas a un panel de pensadores históricos y arquetipos que responden con IA, cada uno con su voz y su enfoque. Su autor, de 80 años, la presenta como un espacio para las grandes preguntas más que para respuestas rápidas.",
+      "why_it_matters": "Es un ejemplo de cómo un desarrollador veterano usa los LLM para crear un producto conversacional con personalidad propia.",
+      "url": "https://wisdomtable.ai",
+      "source": "Hacker News",
+      "social": {
+        "x": "Tiene 80 años y acaba de lanzar su propia app de IA: un panel de pensadores históricos que responde a tus preguntas.\n\n#LLM #WisdomTable #HackerNews\nhttps://wisdomtable.ai",
+        "linkedin": "Tiene 80 años y acaba de lanzar una aplicación de IA. Y no es un juguete: es un «parque de juegos» de sabiduría.\n\nWisdom Table lanza preguntas a un panel de pensadores históricos y arquetipos, y cada uno responde con IA manteniendo su propia voz y su enfoque. El interés no está en el modelo, sino en 𝗹𝗮 𝗰𝗮𝗽𝗮 𝗱𝗲 𝗽𝗲𝗿𝘀𝗼𝗻𝗮𝗹𝗶𝗱𝗮𝗱 𝘆 𝗰𝗼𝗻𝘁𝗲𝘅𝘁𝗼 𝗾𝘂𝗲 𝗵𝗮𝗰𝗲 𝗾𝘂𝗲 𝗰𝗮𝗱𝗮 𝗿𝗲𝘀𝗽𝘂𝗲𝘀𝘁𝗮 𝘀𝘂𝗲𝗻𝗲 𝗮 𝗮𝗹𝗴𝘂𝗶𝗲𝗻 𝗰𝗼𝗻𝗰𝗿𝗲𝘁𝗼. Para quien construye producto conversacional, la lección es clara: el carácter y la selección de fuentes pesan más que perseguir el último benchmark.\n\n#LLM #WisdomTable #HackerNews\n\nhttps://wisdomtable.ai"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "lanzamientos",
+      "title": "Amazon SageMaker AI optimizer usa un agente para llevar tu modelo de la línea base al mejor resultado",
+      "summary": "SageMaker AI optimizer es una experiencia agéntica integrada en SageMaker AI: se describe la tarea y el nivel de calidad exigido y un agente propone un plan, prueba modelos ya disponibles y ejecuta experimentos, desde la optimización de prompts hasta el fine-tuning. El post de AWS recorre sus funciones de fine-tuning, tabla comparativa y hosting con un caso de clasificación de intenciones.",
+      "why_it_matters": "Convierte el ajuste de modelos en un proceso guiado por agente, útil para equipos sin especialistas en machine learning.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer",
+      "source": "AWS Machine Learning",
+      "social": {
+        "x": "Le cuentas a SageMaker qué necesitas y un agente se encarga del resto: prueba modelos, optimiza prompts y hace fine-tuning hasta dar con el mejor resultado.\n\n#SageMaker #AWS #MachineLearning #FineTuning\nhttps://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer",
+        "linkedin": "El ajuste de modelos en SageMaker deja de ser artesanal: ahora lo pilota un agente.\n\nLe describes la tarea y el nivel de calidad que exiges, y el agente propone un plan, prueba los modelos disponibles, lanza experimentos de optimización de prompts y fine-tuning y se queda con la mejor configuración, hosting incluido. 𝗟𝗮 𝗯𝗮𝗿𝗿𝗲𝗿𝗮 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝗲𝗹 𝗰𝗼𝗻𝗼𝗰𝗶𝗺𝗶𝗲𝗻𝘁𝗼 𝘁é𝗰𝗻𝗶𝗰𝗼 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝘁𝗲𝗻𝗲𝗿 𝗰𝗹𝗮𝗿𝗼 𝗾𝘂é 𝗽𝗿𝗼𝗯𝗹𝗲𝗺𝗮 𝗾𝘂𝗶𝗲𝗿𝗲𝘀 𝗿𝗲𝘀𝗼𝗹𝘃𝗲𝗿. Para equipos sin especialistas de machine learning, cambia bastante lo que se puede abordar sin depender de ayuda externa.\n\n#SageMaker #AWS #MachineLearning #FineTuning\n\nhttps://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "lanzamientos",
+      "title": "TanStack Start 1.0 llega estable con APIs explícitas y 5,5 veces más rendimiento SSR",
+      "summary": "El framework full-stack para React y Solid alcanzó su versión estable 1.0 el 13 de octubre de 2026, con Vite 8 como requisito y cambios de ruptura frente a la release candidate, como la eliminación de useSession. Los React Server Components siguen siendo experimentales.",
+      "why_it_matters": "Es una alternativa consolidada para proyectos con React y Solid que ya se puede usar en producción.",
+      "url": "https://www.infoq.com/news/2026/12/tanstack-start-v1-stable",
+      "source": "InfoQ",
+      "social": {
+        "x": "TanStack Start llega a la 1.0 con 5,5 veces más rendimiento SSR. Ya es una alternativa seria a Next.js para React y Solid, pero con breaking changes.\n\n#TanStack #React #SolidJS #Vite\nhttps://www.infoq.com/news/2026/12/tanstack-start-v1-stable",
+        "linkedin": "TanStack Start ya no es una promesa: ha llegado a la 1.0 con 𝟱,𝟱 𝘃𝗲𝗰𝗲𝘀 𝗺á𝘀 𝗿𝗲𝗻𝗱𝗶𝗺𝗶𝗲𝗻𝘁𝗼 𝗦𝗦𝗥 y Vite 8 como requisito.\n\nEl framework full-stack para React y Solid se consolida como alternativa real para producción, aunque quien venga de la release candidate tendrá que revisar cambios como la eliminación de useSession. Los React Server Components siguen siendo experimentales, así que conviene separar lo que ya es estable de lo que aún no. Para equipos que quieren APIs explícitas y control sobre su stack, es el momento de hacer una prueba en serio.\n\n#TanStack #React #SolidJS #Vite\n\nhttps://www.infoq.com/news/2026/12/tanstack-start-v1-stable"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "herramientas",
+      "title": "Rust Anything automatiza migraciones a Rust grabando y reproduciendo el comportamiento del código",
+      "summary": "Rust Anything es un harness open source con servidor MCP que guía a agentes de código en la migración de aplicaciones a Rust. Graba el comportamiento de la aplicación original y bloquea el deploy hasta que la versión en Rust reproduce todos los casos registrados, con aceleraciones notables en CLI y servidores.",
+      "why_it_matters": "Aporta una red de seguridad verificable a las migraciones a Rust asistidas por agentes, que hasta ahora dependían demasiado de la confianza.",
+      "url": "https://www.infoq.com/news/2026/12/automated-rust-transcoding",
+      "source": "InfoQ",
+      "social": {
+        "x": "El problema de migrar a Rust con agentes no era el código: era confiar. Rust Anything graba lo que hacía tu app y bloquea el deploy hasta que la versión en Rust lo reproduce todo.\n\n#Rust #OpenSource #MCP\nhttps://www.infoq.com/news/2026/12/automated-rust-transcoding",
+        "linkedin": "El cuello de botella de las migraciones a Rust no era escribir código, era poder demostrar que lo nuevo hace exactamente lo mismo que lo viejo.\n\nRust Anything es un harness open source con servidor MCP que graba el comportamiento de la app original y bloquea el deploy hasta que la versión en Rust reproduce todos los casos registrados. Para cualquier equipo que ya delegue trabajo en agentes de código, el cambio es de fondo: 𝗹𝗮 𝗰𝗼𝗻𝗳𝗶𝗮𝗻𝘇𝗮 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻𝗮 𝗽𝗿𝗼𝗺𝗲𝘀𝗮 𝗱𝗲𝗹 𝗮𝗴𝗲𝗻𝘁𝗲 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝘂𝗻 𝘁𝗲𝘀𝘁 𝗾𝘂𝗲 𝘀𝗲 𝗲𝗷𝗲𝗰𝘂𝘁𝗮. Lo que antes se revisaba a ojo, ahora se comprueba o no pasa.\n\n#Rust #OpenSource #MCP\n\nhttps://www.infoq.com/news/2026/12/automated-rust-transcoding"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "lanzamientos",
+      "title": "Cisco y OpenAI lanzan Shirudo, protección de vulnerabilidades en tiempo de ejecución para Linux",
+      "summary": "Shirudo es una plataforma de seguridad open source que ofrece protecciones en tiempo de ejecución para sistemas Linux, impulsada por Cisco y OpenAI. El proyecto apunta al hueco entre la velocidad de los ataques asistidos por IA y el tiempo que tarda en desplegarse un parche en producción.",
+      "why_it_matters": "Es una respuesta práctica a la asimetría de tiempos entre atacantes con IA y equipos que parchean.",
+      "url": "https://www.infoq.com/news/2026/12/cisco-openai-shirudo",
+      "source": "InfoQ",
+      "social": {
+        "x": "El parche tarda días. El ataque asistido por IA, minutos. Cisco y OpenAI acaban de liberar Shirudo, protección open source para Linux en tiempo de ejecución.\n\n#Shirudo #Cisco #OpenAI #Linux\nhttps://www.infoq.com/news/2026/12/cisco-openai-shirudo",
+        "linkedin": "El parche tarda días en llegar a producción. Un ataque asistido por IA tarda minutos.\n\nCisco y OpenAI han liberado Shirudo, una plataforma open source de protección en tiempo de ejecución para Linux que 𝗮𝗽𝘂𝗻𝘁𝗮 𝗮 𝗲𝘀𝗮 𝗮𝘀𝗶𝗺𝗲𝘁𝗿í𝗮 𝗱𝗲 𝘁𝗶𝗲𝗺𝗽𝗼𝘀 𝗲𝗻𝘁𝗿𝗲 𝗾𝘂𝗶𝗲𝗻 𝗮𝘁𝗮𝗰𝗮 𝘆 𝗾𝘂𝗶𝗲𝗻 𝗽𝗮𝗿𝗰𝗵𝗲𝗮. La propuesta es no esperar al parche: vigilar el proceso en marcha y cortar el exploit ahí. Para los equipos de plataforma que llevan años parcheando a contrarreloj, cambia el punto de partida.\n\n#Shirudo #Cisco #OpenAI #Linux\n\nhttps://www.infoq.com/news/2026/12/cisco-openai-shirudo"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "lanzamientos",
+      "title": "Google lanza Titanium, su primer modelo de ciberseguridad de frontera",
+      "summary": "Google ha presentado Titanium, su primer modelo dedicado en exclusiva a ciberseguridad, con capacidades destacadas según la empresa. La compañía asegura que se ha usado para ayudar a investigadores a encontrar vulnerabilidades zero-day en sistemas críticos.",
+      "why_it_matters": "Los modelos especializados en ciberseguridad se están convirtiendo en una nueva categoría de producto dentro de los laboratorios de frontera.",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+      "source": "TechCrunch",
+      "social": {
+        "x": "El nuevo modelo de frontera de Google no está pensado para chatbots: busca zero-days. Se llama Titanium y, según la empresa, ya ha ayudado a encontrarlos en sistemas críticos.\n\n#Google #Titanium #ZeroDay #Ciberseguridad\nhttps://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+        "linkedin": "El primer modelo de frontera de Google no es un chatbot: es un buscador de zero-days.\n\nSe llama Titanium y, según la compañía, ya ha ayudado a investigadores a encontrar vulnerabilidades zero-day en sistemas críticos. 𝗟𝗮 𝗰𝗶𝗯𝗲𝗿𝘀𝗲𝗴𝘂𝗿𝗶𝗱𝗮𝗱 𝘀𝗲 𝗲𝘀𝘁á 𝗰𝗼𝗻𝘃𝗶𝗿𝘁𝗶𝗲𝗻𝗱𝗼 𝗲𝗻 𝘂𝗻𝗮 𝗰𝗮𝘁𝗲𝗴𝗼𝗿í𝗮 𝗱𝗲 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗼 𝗽𝗿𝗼𝗽𝗶𝗮 𝗱𝗲𝗻𝘁𝗿𝗼 𝗱𝗲 𝗹𝗼𝘀 𝗹𝗮𝗯𝗼𝗿𝗮𝘁𝗼𝗿𝗶𝗼𝘀 𝗱𝗲 𝗳𝗿𝗼𝗻𝘁𝗲𝗿𝗮: para los equipos de seguridad, estos modelos se evaluarán como se evalúa a un analista, no como se evalúa a un asistente.\n\n#Google #Titanium #ZeroDay #Ciberseguridad\n\nhttps://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "lanzamientos",
+      "title": "El agente Muse de Meta ya genera imágenes y vídeos y los comparte entre sus apps",
+      "summary": "El agente Muse de Meta puede ahora generar imágenes y vídeos y compartirlos en las distintas aplicaciones de la compañía. La función llega con la vista puesta en las fiestas navideñas, según TechCrunch.",
+      "why_it_matters": "Confirma que los agentes de Meta se están convirtiendo en una capa de creación de contenido integrada en sus redes.",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
+      "source": "TechCrunch",
+      "social": {
+        "x": "El agente Muse de Meta ya genera imágenes y vídeos y los comparte entre sus apps. Meta quiere que crear contenido deje de ser cosa tuya.\n\n#Meta #Muse #Instagram #WhatsApp\nhttps://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
+        "linkedin": "Meta ya no quiere que uses su agente solo para preguntar: quiere que te genere la imagen, el vídeo y te lo comparta entre sus apps.\n\nMuse ha sumado generación de imágenes y vídeo con la vista puesta en las fiestas navideñas, y el movimiento deja clara la dirección: 𝗲𝗹 𝗮𝗴𝗲𝗻𝘁𝗲 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻 𝗮𝘀𝗶𝘀𝘁𝗲𝗻𝘁𝗲 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗹𝗮 𝗰𝗮𝗽𝗮 𝗱𝗲 𝗰𝗿𝗲𝗮𝗰𝗶ó𝗻 𝗱𝗲 𝗰𝗼𝗻𝘁𝗲𝗻𝗶𝗱𝗼 𝗱𝗲 𝘁𝗼𝗱𝗼 𝗲𝗹 𝗲𝗰𝗼𝘀𝗶𝘀𝘁𝗲𝗺𝗮. Para quien publica en Instagram o WhatsApp, la barrera de entrada al formato desaparece, y lo escaso pasa a ser el criterio. La pregunta ya no es si vas a poder publicar a diario, sino si tendrás algo que merezca la pena decir.\n\n#Meta #Muse #Instagram #WhatsApp\n\nhttps://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "herramientas",
+      "title": "Cómo usar evals para mejorar GitHub Copilot en el trabajo diario",
+      "summary": "El blog de GitHub publica una guía paso a paso para crear y mejorar las skills que se usan cada día con evals. La idea es medir de forma sistemática si un cambio en las instrucciones o en las skills mejora de verdad las respuestas del asistente.",
+      "why_it_matters": "Aporta un método concreto para sacar más partido a Copilot sin depender de la intuición.",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+      "source": "GitHub Blog",
+      "social": {
+        "x": "¿Tu prompt de Copilot funciona o solo lo parece? GitHub propone medir con evals si cada cambio en las instrucciones mejora de verdad.\n\n#GitHubCopilot #Evals #GitHub\nhttps://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+        "linkedin": "¿Tu prompt de Copilot funciona o solo lo parece?\n\nGitHub acaba de publicar una guía para crear y mejorar las skills que usas a diario con evals: 𝗺𝗲𝗱𝗶𝗿 𝗱𝗲 𝗳𝗼𝗿𝗺𝗮 𝘀𝗶𝘀𝘁𝗲𝗺á𝘁𝗶𝗰𝗮 𝘀𝗶 𝗰𝗮𝗱𝗮 𝗰𝗮𝗺𝗯𝗶𝗼 𝗲𝗻 𝗹𝗮𝘀 𝗶𝗻𝘀𝘁𝗿𝘂𝗰𝗰𝗶𝗼𝗻𝗲𝘀 𝗺𝗲𝗷𝗼𝗿𝗮 𝗱𝗲 𝘃𝗲𝗿𝗱𝗮𝗱 𝗹𝗮𝘀 𝗿𝗲𝘀𝗽𝘂𝗲𝘀𝘁𝗮𝘀 del asistente. Para equipos que ya usan Copilot en el día a día, esto cambia la conversación: deja de ser cuestión de intuición y pasa a ser un proceso con evidencia. Si nadie mide el efecto de un cambio, no sabes si estás mejorando el flujo o solo reescribiendo prompts.\n\n#GitHubCopilot #Evals #GitHub\n\nhttps://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "herramientas",
+      "title": "Datasette Enrichments: ejecutar procesos sobre los datos de una base desde Datasette",
+      "summary": "Simon Willison dedica la decimosexta entrada de su calendario de Adviento sobre Datasette a Datasette Enrichments, el mecanismo que permite lanzar enriquecimientos sobre los datos de una base de Datasette. El post explica cómo aplicar estos procesos a filas y columnas concretas.",
+      "why_it_matters": "Los enriquecimientos abren la puerta a combinar datos propios con modelos y APIs sin salir de Datasette.",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
+      "source": "Simon Willison",
+      "social": {
+        "x": "Datasette ya no solo enseña tus datos: ahora ejecuta procesos sobre ellos. Enrichments cruza filas y columnas con modelos y APIs sin salir de la herramienta.\n\n#Datasette #SimonWillison #SQLite #OpenSource\nhttps://simonwillison.net/2026/Dec/16/datasette-enrichments",
+        "linkedin": "Datasette ya no se limita a enseñar tus datos: ahora puede ejecutar procesos sobre ellos.\n\nSimon Willison dedica la decimosexta entrada de su calendario de Adviento a Datasette Enrichments, el mecanismo que permite lanzar enriquecimientos sobre filas y columnas concretas de una base y cruzarlas con modelos y APIs. 𝗟𝗮 𝗴𝗿𝗮𝗰𝗶𝗮 𝗲𝘀 𝗾𝘂𝗲 𝗻𝗼 𝗵𝗮𝗰𝗲 𝗳𝗮𝗹𝘁𝗮 𝘀𝗮𝗰𝗮𝗿 𝗹𝗼𝘀 𝗱𝗮𝘁𝗼𝘀 𝗱𝗲 𝗹𝗮 𝗵𝗲𝗿𝗿𝗮𝗺𝗶𝗲𝗻𝘁𝗮 para pasarles un modelo por encima. Para quien tiene datos propios en SQLite y venía tirando de scripts sueltos, esto recorta bastante el pipeline.\n\n#Datasette #SimonWillison #SQLite #OpenSource\n\nhttps://simonwillison.net/2026/Dec/16/datasette-enrichments"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "investigacion",
+      "title": "SmolSwarm: pequeños modelos que aprenden a colaborar mediante autodestilación",
+      "summary": "Hugging Face publica SmolSwarm, un trabajo sobre cómo varios modelos pequeños pueden aprender a colaborar entre ellos mediante autodestilación. La propuesta apunta a obtener capacidades de equipo sin depender de un único modelo grande.",
+      "why_it_matters": "Explora una vía práctica para construir sistemas multiagente con modelos ligeros y económicos.",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face Blog",
+      "social": {
+        "x": "Hugging Face ha enseñado a varios modelos pequeños a colaborar entre ellos. El resultado: capacidades de equipo sin depender de un modelo grande.\n\n#HuggingFace #SmolSwarm #OpenSource #LLM\nhttps://huggingface.co/blog/smolswarm",
+        "linkedin": "Un equipo de modelos pequeños puede rendir como uno grande sin necesitar uno grande detrás. Hugging Face acaba de publicar SmolSwarm, un trabajo sobre cómo varios modelos ligeros aprenden a colaborar mediante autodestilación. La propuesta no busca un modelo único más potente, sino 𝗰𝗼𝗻𝘃𝗲𝗿𝘁𝗶𝗿 𝗹𝗮 𝗰𝗼𝗼𝗿𝗱𝗶𝗻𝗮𝗰𝗶ó𝗻 𝗲𝗻𝘁𝗿𝗲 𝗺𝗼𝗱𝗲𝗹𝗼𝘀 𝗽𝗲𝗾𝘂𝗲ñ𝗼𝘀 𝗲𝗻 𝘂𝗻𝗮 𝗰𝗮𝗽𝗮𝗰𝗶𝗱𝗮𝗱 𝗱𝗲 𝗲𝗾𝘂𝗶𝗽𝗼. Para quien construye sistemas multiagente, es una vía práctica para reducir costes sin renunciar a prestaciones.\n\n#HuggingFace #SmolSwarm #OpenSource #LLM\n\nhttps://huggingface.co/blog/smolswarm"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "investigacion",
+      "title": "Google Research presenta Earth AI para reforzar la vigilancia de brotes de enfermedades",
+      "summary": "Google Research detalla en su blog cómo Earth AI se aplica a la resiliencia frente a brotes de enfermedades. El proyecto se enmarca en las iniciativas de la compañía para usar IA en problemas de alcance planetario.",
+      "why_it_matters": "La detección temprana de brotes es uno de los usos de IA con impacto directo en salud pública.",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
+      "source": "Google Research",
+      "social": {
+        "x": "El próximo brote de enfermedad podría detectarse antes de que llegue a los hospitales. Google Research ya tiene nombre para su apuesta: Earth AI.\n\n#GoogleResearch #EarthAI #Epidemiología\nhttps://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
+        "linkedin": "El próximo brote de enfermedad podría detectarse antes de que llegue a los hospitales.\nEarth AI es el proyecto con el que Google Research quiere reforzar la vigilancia de brotes, dentro de sus iniciativas para aplicar IA a problemas de alcance planetario. La detección temprana es uno de los usos con impacto más directo en salud pública: 𝘂𝗻𝗼𝘀 𝗱í𝗮𝘀 𝗱𝗲 𝘃𝗲𝗻𝘁𝗮𝗷𝗮 𝗽𝘂𝗲𝗱𝗲𝗻 𝗰𝗮𝗺𝗯𝗶𝗮𝗿 𝗽𝗼𝗿 𝗰𝗼𝗺𝗽𝗹𝗲𝘁𝗼 𝗹𝗮 𝗿𝗲𝘀𝗽𝘂𝗲𝘀𝘁𝗮. Para los equipos de salud pública, el reto no es solo recibir alertas, sino validarlas y convertirlas en decisiones.\n\n#GoogleResearch #EarthAI #Epidemiología\n\nhttps://research.google/blog/building-planetary-resilience-against-disease-outbreaks"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "herramientas",
+      "title": "Dónde partir un modelo grande entre nodos con GPU: guía de AWS para entrenamiento",
+      "summary": "AWS publica la primera parte de una guía sobre cómo repartir modelos grandes entre varias GPU sin perder rendimiento por la red, con Amazon EKS y SageMaker HyperPod. El post cubre la verificación del transporte EFA, la lectura de la topología de red, la elección del reparto y la ordenación de rangos.",
+      "why_it_matters": "Un reparto mal hecho puede costar casi la mitad del throughput de un entrenamiento, así que el método tiene aplicación inmediata.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training",
+      "source": "AWS Machine Learning",
+      "social": {
+        "x": "Un reparto mal hecho entre GPUs puede costar casi la mitad del throughput de un entrenamiento. AWS publica el método para no perderlo.\n\n#AWS #AmazonEKS #SageMaker #EFA\nhttps://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training",
+        "linkedin": "Un reparto mal hecho entre GPUs puede costar casi la mitad del throughput de un entrenamiento.\n\nAWS ha publicado la primera parte de una guía para repartir modelos grandes entre varios nodos sin que la red se coma el rendimiento: verificación del transporte EFA, lectura de la topología, elección del reparto y ordenación de rangos, con Amazon EKS y SageMaker HyperPod de fondo. 𝗟𝗮 𝘁𝗼𝗽𝗼𝗹𝗼𝗴í𝗮 𝗱𝗲 𝗿𝗲𝗱 𝗻𝗼 𝗲𝘀 𝘂𝗻 𝗱𝗲𝘁𝗮𝗹𝗹𝗲 𝗱𝗲 𝗶𝗻𝗳𝗿𝗮𝗲𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗮: 𝗱𝗲𝗰𝗶𝗱𝗲 𝗰𝘂á𝗻𝘁𝗼 𝗱𝗲 𝘁𝘂 𝗰𝗹ú𝘀𝘁𝗲𝗿 𝗲𝘀𝘁á𝘀 𝗱𝗲𝘀𝗽𝗲𝗿𝗱𝗶𝗰𝗶𝗮𝗻𝗱𝗼. Si entrenas modelos grandes, conviene leer esto antes de lanzar el job, no después.\n\n#AWS #AmazonEKS #SageMaker #EFA\n\nhttps://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "investigacion",
+      "title": "CVE-2026-145930, 'Dirty Wrap': escalada de privilegios en Linux en todos los kernels desde 2018",
+      "summary": "La lista oss-sec publica el CVE-2026-145930, bautizado como Dirty Wrap, una escalada de privilegios local que afecta a los kernels de Linux desde la versión 4.20 (2018) hasta la v7.4-rc6. El fallo afecta a un rango enorme de versiones en producción.",
+      "why_it_matters": "Afecta a prácticamente cualquier servidor Linux actualizado, lo que lo convierte en un parche urgente.",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "source": "Lobsters",
+      "social": {
+        "x": "Casi cualquier servidor Linux que tengas en producción es vulnerable a Dirty Wrap: escalada de privilegios local en kernels desde 2018. Parchea hoy.\n\n#Linux #DirtyWrap #CVE2026145930\nhttps://seclists.org/oss-sec/2026/q4/1214",
+        "linkedin": "Si tu servidor Linux está parcheado, probablemente siga siendo vulnerable.\n\nEl CVE-2026-145930, bautizado Dirty Wrap, es una escalada de privilegios local que afecta a los kernels desde la versión 4.20 (2018) hasta la 7.4-rc6. 𝗨𝗻 𝗳𝗮𝗹𝗹𝗼 𝗰𝗼𝗻 𝗲𝘀𝘁𝗲 𝗮𝗹𝗰𝗮𝗻𝗰𝗲 𝗻𝗼 𝗮𝗱𝗺𝗶𝘁𝗲 𝗲𝘀𝗽𝗲𝗿𝗮𝗿 𝗮 𝗹𝗮 𝗽𝗿ó𝘅𝗶𝗺𝗮 𝘃𝗲𝗻𝘁𝗮𝗻𝗮 𝗱𝗲 𝗺𝗮𝗻𝘁𝗲𝗻𝗶𝗺𝗶𝗲𝗻𝘁𝗼. Cualquier equipo con Linux en producción debería revisar su versión y priorizar la actualización.\n\n#Linux #DirtyWrap #CVE2026145930\n\nhttps://seclists.org/oss-sec/2026/q4/1214"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "industria",
+      "title": "Bruselas multa a TikTok con 1.910 millones de euros por su diseño adictivo",
+      "summary": "La Comisión Europea ha impuesto a TikTok una multa récord de 1.910 millones de euros por incumplir la Ley de Servicios Digitales con un diseño que fomenta el uso excesivo y compulsivo. Bruselas exige cambios en funciones como el scroll infinito y la reproducción automática, incluida la desactivación de los elementos adictivos.",
+      "why_it_matters": "Marca un precedente sobre cómo la DSA puede obligar a cambiar el diseño de producto de una gran plataforma.",
+      "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+      "source": "The Verge",
+      "social": {
+        "x": "1.910 millones de euros. Es lo que le cuesta a TikTok haber diseñado el scroll infinito para que no puedas parar.\n\n#TikTok #DSA #Bruselas #DiseñoDeProducto\nhttps://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+        "linkedin": "Bruselas acaba de poner precio al scroll infinito: 1.910 millones de euros.\n\nLa Comisión Europea considera que el diseño de TikTok incumple la Ley de Servicios Digitales porque fomenta el uso compulsivo, y le exige cambios concretos: desactivar la reproducción automática y los elementos adictivos. 𝗘𝘀 𝗲𝗹 𝗽𝗿𝗶𝗺𝗲𝗿 𝗽𝗿𝗲𝗰𝗲𝗱𝗲𝗻𝘁𝗲 𝘀𝗲𝗿𝗶𝗼 𝗱𝗲 𝗾𝘂𝗲 𝗹𝗮 𝗗𝗦𝗔 𝗽𝘂𝗲𝗱𝗲 𝗼𝗯𝗹𝗶𝗴𝗮𝗿 𝗮 𝗿𝗲𝗱𝗶𝘀𝗲ñ𝗮𝗿 𝘂𝗻 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗼, 𝗻𝗼 𝘀𝗼𝗹𝗼 𝗮 𝗺𝗼𝗱𝗲𝗿𝗮𝗿 𝗰𝗼𝗻𝘁𝗲𝗻𝗶𝗱𝗼𝘀. Para cualquier equipo de producto que siga midiendo el éxito en tiempo de permanencia, la pregunta ya no es si esto es ético, sino si es legal.\n\n#TikTok #DSA #Bruselas #DiseñoDeProducto\n\nhttps://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features"
+      }
+    },
+    {
+      "rank": 19,
+      "category": "industria",
+      "title": "Google limita los resultados de búsqueda a quien no tiene sesión iniciada",
+      "summary": "Google Search restringe ahora el acceso a los resultados para usuarios sin sesión: solo se pueden ver las tres primeras páginas (unos 30 enlaces) antes de que el buscador pida iniciar sesión. La limitación se aplica por página, según comprobaciones de The Verge, y de momento afecta al escritorio.",
+      "why_it_matters": "Refuerza la tendencia a exigir cuenta para usar los servicios de Google y reduce el acceso anónimo a la web.",
+      "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "source": "The Verge",
+      "social": {
+        "x": "Google corta la búsqueda en la tercera página si no inicias sesión: unos 30 enlaces y adiós. El acceso anónimo a la web se encoge otro paso.\n\n#Google #GoogleSearch #Privacidad #OpenWeb\nhttps://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+        "linkedin": "Google acaba de poner un muro donde antes había una página en blanco: sin sesión iniciada, la búsqueda se corta en la tercera página.\n\nSegún las comprobaciones de The Verge, el límite son unos 30 enlaces en escritorio, y llega por página. No es una caída ni un error: es otra pieza de la misma estrategia que ya vimos con YouTube o Maps, y 𝗰𝗼𝗻𝘃𝗶𝗲𝗿𝘁𝗲 𝗹𝗮 𝗰𝘂𝗲𝗻𝘁𝗮 𝗱𝗲 𝗚𝗼𝗼𝗴𝗹𝗲 𝗲𝗻 𝗽𝗲𝗮𝗷𝗲 𝗽𝗮𝗿𝗮 𝗰𝗼𝗻𝘀𝘂𝗹𝘁𝗮𝗿 𝗹𝗮 𝘄𝗲𝗯 𝗮𝗯𝗶𝗲𝗿𝘁𝗮. Para quien investiga, hace SEO o depende de resultados poco frecuentes, el mensaje es claro: el rastreo anónimo tiene fecha de caducidad.\n\n#Google #GoogleSearch #Privacidad #OpenWeb\n\nhttps://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in"
+      }
+    },
+    {
+      "rank": 20,
+      "category": "herramientas",
+      "title": "Halide acelera la captura de fotos sin procesado por IA",
+      "summary": "La app de cámara Halide ha recibido una actualización, la Mark III, que acelera la captura de imágenes con Process Zero, su modo sin procesado por IA. El objetivo es disparar más rápido manteniendo el aspecto fotográfico natural que caracteriza a la app.",
+      "why_it_matters": "Demuestra que hay demanda de cámaras que apuestan por la foto sin retoques algorítmicos.",
+      "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
+      "source": "The Verge",
+      "social": {
+        "x": "Hacer fotos sin que la IA las reinvente ya no tiene por qué ser lento. Halide acaba de acelerar su modo Process Zero.\n\n#Halide #ProcessZero #iOS\nhttps://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
+        "linkedin": "La foto sin retoques algorítmicos acaba de dejar de ser el modo lento de la cámara.\n\nHalide ha publicado la Mark III, una actualización que acelera la captura en Process Zero, su modo sin procesado por IA, sin renunciar al aspecto natural que define a la app. 𝗤𝘂𝗲 𝗲𝘅𝗶𝘀𝘁𝗮 𝗱𝗲𝗺𝗮𝗻𝗱𝗮 𝗽𝗮𝗿𝗮 𝘂𝗻𝗮 𝗰á𝗺𝗮𝗿𝗮 𝗾𝘂𝗲 𝗻𝗼 𝗿𝗲𝗶𝗻𝘁𝗲𝗿𝗽𝗿𝗲𝘁𝗮 𝗹𝗮 𝗲𝘀𝗰𝗲𝗻𝗮 𝗲𝘀 𝘂𝗻𝗮 𝘀𝗲ñ𝗮𝗹 𝗰𝗹𝗮𝗿𝗮 𝗽𝗮𝗿𝗮 𝗲𝗹 𝘀𝗲𝗰𝘁𝗼𝗿: no todo usuario quiere que un modelo decida cómo debe verse su foto. Para quien trabaja con imagen, es una buena razón para revisar cuánto de su flujo depende de un procesado que no controla.\n\n#Halide #ProcessZero #iOS\n\nhttps://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "Un framework de skills para agentes de IA que propone una metodología de desarrollo práctica, pensado para llevar el coding con agentes a un flujo de trabajo reproducible.",
+      "language": "Shell",
+      "stars": 339593,
+      "social": {
+        "x": "339.593 estrellas y solo Shell. Superpowers convierte el coding con agentes de IA en un flujo reproducible con skills reutilizables.\n\n#Superpowers #OpenSource #GitHub #Shell\nhttps://github.com/obra/superpowers",
+        "linkedin": "339.593 ESTRELLAS PARA UN FRAMEWORK DE SKILLS ESCRITO EN SHELL.\n\nLa mayoría de equipos usa agentes de IA con prompts sueltos y resultados difíciles de repetir. Superpowers propone una metodología de desarrollo práctica basada en 𝘀𝗸𝗶𝗹𝗹𝘀 𝗿𝗲𝘂𝘁𝗶𝗹𝗶𝘇𝗮𝗯𝗹𝗲𝘀 𝗽𝗮𝗿𝗮 𝘂𝗻 𝗳𝗹𝘂𝗷𝗼 𝗱𝗲 𝘁𝗿𝗮𝗯𝗮𝗷𝗼 𝗿𝗲𝗽𝗿𝗼𝗱𝘂𝗰𝗶𝗯𝗹𝗲.\n\n→ Framework de skills para agentes de IA.\n→ Metodología de desarrollo práctica, pensada para el día a día.\n→ Flujo de trabajo reproducible: menos improvisación con prompts.\n→ Implementado en Shell y con 339.593 estrellas en GitHub.\n\nSi trabajas con agentes de IA, échale un ojo y guárdalo para tu próximo proyecto. Te dejo el repo abajo.\n\n#Superpowers #OpenSource #GitHub #Shell\n\nhttps://github.com/obra/superpowers"
+      }
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Colección de skills para ingenieros extraídas directamente del directorio .agents del autor. Útil para reutilizar instrucciones y flujos de trabajo con agentes de código.",
+      "language": "Shell",
+      "stars": 350530,
+      "social": {
+        "x": "Matt Pocock acaba de abrir su carpeta .agents: las instrucciones y flujos con los que dirige a sus agentes de código. 350.000 estrellas y ni un paywall.\n\n#MattPocock #AgentesDeCodigo #OpenSource #GitHub\nhttps://github.com/mattpocock/skills",
+        "linkedin": "EL REPO CON EL QUE MATT POCOCK DIRIGE A SUS AGENTES DE CÓDIGO, ABIERTO.\n\nMatt Pocock ha publicado su directorio .agents: la colección de skills que usa para trabajar con agentes de código. No es un framework nuevo ni un producto de pago, es la capa de instrucciones que convierte un asistente genérico en uno que sigue tus flujos.\n\n→ Skills listas para reutilizar en tus propios proyectos, sin montar el sistema desde cero.\n→ Instrucciones y flujos de trabajo pensados para agentes de código, no prompts sueltos.\n→ Repositorio en Shell, fácil de copiar, adaptar y versionar con tu equipo.\n\n𝗟𝗮 𝗱𝗶𝗳𝗲𝗿𝗲𝗻𝗰𝗶𝗮 𝗲𝗻𝘁𝗿𝗲 𝘂𝗻 𝗮𝗴𝗲𝗻𝘁𝗲 𝗾𝘂𝗲 𝗶𝗺𝗽𝗿𝗼𝘃𝗶𝘀𝗮 𝘆 𝘂𝗻𝗼 𝗾𝘂𝗲 𝗲𝗷𝗲𝗰𝘂𝘁𝗮 𝘁𝘂 𝗰𝗿𝗶𝘁𝗲𝗿𝗶𝗼 𝗲𝘀𝘁á 𝗲𝗻 𝗹𝗮𝘀 𝗶𝗻𝘀𝘁𝗿𝘂𝗰𝗰𝗶𝗼𝗻𝗲𝘀 𝗾𝘂𝗲 𝗹𝗲 𝗱𝗮𝘀.\n\nSi trabajas con agentes de código a diario, guarda este post: el enlace al repo está abajo.\n\n#MattPocock #AgentesDeCodigo #OpenSource #GitHub\n\nhttps://github.com/mattpocock/skills"
+      }
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills oficiales de Google para trabajar con la API y el SDK de Gemini, incluidas interacciones con modelos y agentes. Sirven para acelerar la creación de aplicaciones con IA usando ejemplos y patrones listos para usar.",
+      "language": "Python",
+      "stars": 5789,
+      "social": {
+        "x": "Google acaba de soltar sus skills oficiales para Gemini: ejemplos y patrones listos para copiar en tu app. 5.789 estrellas y ni un paywall.\n\n#Gemini #GoogleGemini #OpenSource #Python\nhttps://github.com/google-gemini/gemini-skills",
+        "linkedin": "GOOGLE ACABA DE ABRIR SUS SKILLS OFICIALES PARA GEMINI.\n\nEl repositorio no es una demo a medias: reúne ejemplos y patrones listos para usar con la API y el SDK de Gemini, incluidas interacciones con modelos y agentes. Es 𝘂𝗻 𝗮𝘁𝗮𝗷𝗼 𝗼𝗳𝗶𝗰𝗶𝗮𝗹 𝗽𝗮𝗿𝗮 𝗻𝗼 𝗲𝗺𝗽𝗲𝘇𝗮𝗿 𝗱𝗲 𝗰𝗲𝗿𝗼 cuando estás construyendo con IA.\n\n→ Ejemplos prácticos para copiar y adaptar en tu proyecto.\n→ Cobertura de la API y del SDK de Gemini.\n→ Patrones para interacciones con modelos y agentes.\n→ Python como lenguaje principal y ya 5.789 estrellas en GitHub.\n\nSi trabajas con Gemini, te dejo el repo abajo. Guárdalo para la próxima integración que tengas que acelerar.\n\n#Gemini #GoogleGemini #OpenSource #Python\n\nhttps://github.com/google-gemini/gemini-skills"
+      }
+    },
+    {
+      "name": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "Framework web para Go inspirado en Express, rápido y con una API sencilla. Una opción práctica para montar APIs y servicios backend con buen rendimiento.",
+      "language": "Go",
+      "stars": 40888,
+      "social": {
+        "x": "40.888 estrellas y una API que ya conoces: Fiber es el framework web de Go inspirado en Express. Rápido, sencillo y open source.\n\n#Go #Fiber #OpenSource #GitHub\nhttps://github.com/gofiber/fiber",
+        "linkedin": "40.888 ESTRELLAS PARA EL FRAMEWORK WEB DE GO QUE SE INSPIRA EN EXPRESS.\n\nMontar APIs y servicios backend en Go suele asociarse a más ceremonia de la necesaria. Fiber propone otra cosa: 𝘂𝗻𝗮 𝗔𝗣𝗜 𝘀𝗲𝗻𝗰𝗶𝗹𝗹𝗮 𝗶𝗻𝘀𝗽𝗶𝗿𝗮𝗱𝗮 𝗲𝗻 𝗘𝘅𝗽𝗿𝗲𝘀𝘀 𝗽𝗮𝗿𝗮 𝗺𝗼𝗻𝘁𝗮𝗿 𝗯𝗮𝗰𝗸𝗲𝗻𝗱𝘀 𝗲𝗻 𝗚𝗼, con buen rendimiento y sin complicar el arranque.\n\nLo que ofrece:\n→ Sintaxis familiar para quien viene de Express.\n→ API sencilla para construir APIs y servicios backend.\n→ Buen rendimiento en Go.\n→ 40.888 estrellas en GitHub y una comunidad open source detrás.\n\nSi estás montando backend en Go, guárdate este post para probarlo en tu próximo proyecto. El repo lo tienes debajo.\n\n#Go #Fiber #OpenSource #GitHub\n\nhttps://github.com/gofiber/fiber"
+      }
+    },
+    {
+      "name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "Sistema operativo para robótica que mejora la asistencia a la conducción en más de 300 coches compatibles. Un proyecto open source muy interesante para quien sigue la aplicación real de la IA en vehículos.",
+      "language": "Python",
+      "stars": 65109,
+      "social": {
+        "x": "65.109 estrellas y más de 300 coches compatibles: openpilot es un sistema operativo para robótica que mejora la asistencia a la conducción. Open source y en Python.\n\n#openpilot #Python #OpenSource #ConducciónAsistida\nhttps://github.com/commaai/openpilot",
+        "linkedin": "65.109 ESTRELLAS Y MÁS DE 300 COCHES COMPATIBLES: OPENPILOT ES EL SISTEMA OPEN SOURCE PARA LA ASISTENCIA A LA CONDUCCIÓN QUE NO VIENE CERRADO DE FÁBRICA.\n\nLa asistencia a la conducción suele estar atada al fabricante y a sus paquetes. openpilot propone otra cosa: un sistema operativo para robótica que mejora la asistencia a la conducción en más de 300 coches compatibles. Y el código está en abierto.\n\n→ Sistema operativo para robótica pensado para mejorar la asistencia a la conducción.\n→ Compatible con más de 300 coches.\n→ Escrito en Python y con código open source para que cualquiera pueda leerlo.\n→ 65.109 estrellas en GitHub, una señal de que el proyecto interesa de verdad.\n\n𝗟𝗮 𝗮𝘀𝗶𝘀𝘁𝗲𝗻𝗰𝗶𝗮 𝗮 𝗹𝗮 𝗰𝗼𝗻𝗱𝘂𝗰𝗰𝗶ó𝗻 𝗻𝗼 𝘁𝗶𝗲𝗻𝗲 𝗽𝗼𝗿 𝗾𝘂é 𝘃𝗲𝗻𝗶𝗿 𝗰𝗲𝗿𝗿𝗮𝗱𝗮 𝗱𝗲 𝗳á𝗯𝗿𝗶𝗰𝗮.\n\nSi te interesa la aplicación real de la inteligencia artificial en vehículos, guarda este post. El enlace al repo está abajo.\n\n#openpilot #Python #OpenSource #ConducciónAsistida\n\nhttps://github.com/commaai/openpilot"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "La deuda de accesibilidad que deja el vibe coding (y cómo evitarla)",
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding",
+      "source": "Smashing Magazine",
+      "summary": "Explica por qué las herramientas de vibe coding reproducen patrones de diseño inaccesibles y cómo esa deuda se acumula sin que nadie la mida. Detalla qué pueden detectar los test automáticos y qué se les escapa, y propone integrar la accesibilidad en cada fase del flujo de trabajo. Útil para equipos que ya usan IA para programar y no quieren que la accesibilidad llegue tarde y cara.",
+      "tema": "web"
+    },
+    {
+      "title": "Fan-out y fan-in: las dos formas de repartir el trabajo en un sistema distribuido",
+      "url": "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution",
+      "source": "ByteByteGo",
+      "summary": "Repasa los patrones fan-out y fan-in y explica cuándo conviene repartir el trabajo entre varios componentes y cuándo volver a unirlo. La lectura ayuda a razonar sobre puntos únicos de fallo, latencia y coordinación antes de añadir complejidad. Complementa bien cualquier diseño de servicios o procesos en paralelo.",
+      "tema": "arquitectura"
+    },
+    {
+      "title": "Cómo sirve inferencias Netflix: del machine learning clásico a los LLM",
+      "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+      "source": "Netflix Tech Blog",
+      "summary": "Cuenta cómo ha ido adaptando su plataforma de serving de modelos para atender desde modelos clásicos de machine learning hasta LLM. Lo interesante es la evolución de la arquitectura y las decisiones de ingeniería detrás, más que la tecnología de moda en cada momento. Sirve para entender qué problemas aparecen cuando la inferencia se convierte en una carga pesada y variada.",
+      "tema": "ia"
+    },
+    {
+      "title": "La historia es tuya, las visuales déjalas a la IA",
+      "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+      "source": "Martin Fowler",
+      "summary": "Defiende que la narración la escriba quien presenta y que la IA se encargue después de diapositivas y vídeos. Si el guion está bien cerrado, la IA tiene una especificación clara contra la que diseñar en vez de improvisar. Ayuda a evitar presentaciones genéricas y prolijas, y a entender que la disciplina en el mensaje es lo que hace útil a la herramienta.",
+      "tema": "diseno"
+    },
+    {
+      "title": "DuckDB frente a Athena v3: 316 GB de Parquet en TPC-DS con un banco de pruebas reproducible",
+      "url": "https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested",
+      "source": "Towards Data Science",
+      "summary": "Compara el motor de Athena con el de DuckDB sobre 1.837 ficheros Parquet de TPC-DS y detalla la metodología para reproducir la prueba. Lo más aprovechable no es el veredicto, sino el arnés de pruebas y las variables que conviene controlar al medir tiempos y costes en un lakehouse. Útil para quien debe decidir dónde ejecutar consultas analíticas sin fiarse de cifras de marketing.",
+      "tema": "datos"
+    },
+    {
+      "title": "¿Qué pasaría si el cifrado RSA dejara de ser seguro?",
+      "url": "https://www.freecodecamp.org/news/what-happens-when-rsa-encryption-actually-breaks",
+      "source": "freeCodeCamp",
+      "summary": "Parte de la factorización de números enteros para explicar por qué RSA-2048 sostiene buena parte de la seguridad de internet y qué significaría que dejar de ser difícil factorizar. Describe las consecuencias prácticas y las migraciones que exigiría, sin alarmismo. Una explicación de fondo que ayuda a entender la amenaza sin depender de la noticia de turno.",
+      "tema": "programacion"
+    }
+  ]
+}

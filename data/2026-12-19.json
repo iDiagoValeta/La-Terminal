@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T15:27:46.316Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "lanzamientos",
+      "title": "Google lanza Gemini Helium, su modelo más rápido y eficiente en tokens",
+      "summary": "Google presenta Gemini Helium, que sustituye a Gemini 4 Hydrogen apenas un mes después de su lanzamiento, con mejor rendimiento y menos tokens para cargas de trabajo de gran volumen, subagentes en paralelo y tareas cotidianas. La compañía lo presenta como la opción ligera y rápida de su familia de modelos.",
+      "why_it_matters": "Al consumir menos tokens, el nuevo modelo abarata y acelera cualquier producto construido sobre la API de Google.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+      "source": "Hacker News",
+      "social": {
+        "x": "Google ha durado un mes con Gemini 4 Hydrogen. Lo sustituye por Helium: menos tokens y más velocidad en cargas de gran volumen.\n\n#Gemini #Google #GoogleAI #API\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+        "linkedin": "Google ha jubilado Gemini 4 Hydrogen al mes de lanzarlo. Su sustituto, Gemini Helium, consume menos tokens y va más rápido en cargas de gran volumen, subagentes en paralelo y tareas cotidianas.\n\nPara quien construye sobre la API de Google, el mensaje es directo: 𝗰𝗮𝗱𝗮 𝘁𝗼𝗸𝗲𝗻 𝗾𝘂𝗲 𝗻𝗼 𝘀𝗲 𝗴𝗮𝘀𝘁𝗮 𝗲𝘀 𝗱𝗶𝗻𝗲𝗿𝗼 𝘆 𝗹𝗮𝘁𝗲𝗻𝗰𝗶𝗮 𝗾𝘂𝗲 𝘀𝗲 𝗮𝗵𝗼𝗿𝗿𝗮. Y un relevo tan rápido invita a una pregunta incómoda: cuánto conviene atar la arquitectura a una versión concreta del modelo.\n\n#Gemini #Google #GoogleAI #API\n\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "lanzamientos",
+      "title": "Meta lanza Muse Glimmer 1.5, un modelo abierto de 30B que corre en local",
+      "summary": "Meta publica Muse Glimmer 1.5, un modelo open de 30.000 millones de parámetros pensado para ejecutarse en GPUs compatibles y Macs. Destaca en rendimiento agéntico y de programación para su tamaño, con llamadas a herramientas fiables, estado persistente entre reinicios y memoria autogestionada.",
+      "why_it_matters": "Un modelo abierto y competitivo que cabe en una sola tarjeta gráfica de 24 GB abre la puerta a agentes en local sin depender de la nube.",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "source": "Hacker News",
+      "social": {
+        "x": "Meta suelta un modelo open de 30B que cabe en una sola GPU de 24 GB y mueve agentes en local, con memoria propia y estado que sobrevive a reinicios.\n\n#Meta #OpenSource #LLM #SelfHosted\nhttps://dev.meta.ai/models/muse-glimmer",
+        "linkedin": "Muse Glimmer 1.5 cabe en una GPU de 24 GB y ejecuta agentes en local, sin nube de por medio.\n\nMeta publica un modelo open de 30.000 millones de parámetros pensado para GPUs compatibles y Macs, con llamadas a herramientas fiables, estado persistente entre reinicios y memoria autogestionada. Para su tamaño, el rendimiento agéntico y de programación es lo que más pesa: 𝘂𝗻 𝗮𝗴𝗲𝗻𝘁𝗲 𝗾𝘂𝗲 𝘀𝗼𝗯𝗿𝗲𝘃𝗶𝘃𝗲 𝗮 𝘂𝗻 𝗿𝗲𝗶𝗻𝗶𝗰𝗶𝗼 𝘀𝗶𝗻 𝗱𝗲𝗽𝗲𝗻𝗱𝗲𝗿 𝗱𝗲 𝗹𝗮 𝗔𝗣𝗜 𝗱𝗲 𝗻𝗮𝗱𝗶𝗲. Para cualquier equipo que hoy paga tokens por tareas repetitivas, la pregunta ya no es si lo abierto alcanza, sino cuánto tardan en montarlo en su propia infraestructura.\n\n#Meta #OpenSource #LLM #SelfHosted\n\nhttps://dev.meta.ai/models/muse-glimmer"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "lanzamientos",
+      "title": "OpenAI lanza Skydive para que ChatGPT controle el ordenador mediante vídeo en vivo",
+      "summary": "OpenAI estrena Skydive en las aplicaciones de macOS y Windows de ChatGPT, que pasa de leer capturas estáticas a procesar un vídeo continuo de la pantalla para operar el equipo. En el lanzamiento inicial, los usuarios Pro de Europa se quedan fuera.",
+      "why_it_matters": "Controlar el escritorio en tiempo real convierte a ChatGPT en un agente operativo y no solo en un asistente de texto.",
+      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video",
+      "source": "The Decoder",
+      "social": {
+        "x": "ChatGPT ya no lee capturas: procesa vídeo en vivo de tu pantalla y maneja el ordenador. De momento, los Pro europeos se quedan fuera.\n\n#OpenAI #ChatGPT #Skydive #macOS\nhttps://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video",
+        "linkedin": "ChatGPT deja de mirar capturas y empieza a ver tu pantalla en vídeo continuo para operar el equipo.\nOpenAI llama a esta función Skydive y la estrena en las apps de macOS y Windows: el asistente pasa de leer imágenes estáticas a actuar sobre el escritorio en tiempo real. 𝗘𝗹 𝘀𝗮𝗹𝘁𝗼 𝗲𝘀 𝗱𝗲 𝗮𝘀𝗶𝘀𝘁𝗲𝗻𝘁𝗲 𝗱𝗲 𝘁𝗲𝘅𝘁𝗼 𝗮 𝗮𝗴𝗲𝗻𝘁𝗲 𝗼𝗽𝗲𝗿𝗮𝘁𝗶𝘃𝗼, y eso cambia el trabajo de soporte, automatización y desarrollo. La ausencia inicial de los usuarios Pro de Europa es la otra cara: una capacidad clave llega antes a unos mercados que a otros.\n\n#OpenAI #ChatGPT #Skydive #macOS\n\nhttps://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "lanzamientos",
+      "title": "Meta presenta Muse Video 2, generación de vídeo con sonido y control de escena",
+      "summary": "Muse Video 2 convierte texto, imágenes y clips existentes en escenas acabadas de 4 a 30 segundos, en 720p y seis formatos distintos. Permite controlar a las personas, los productos, el movimiento y el sonido de cada plano, y también rehacer grabaciones ya disponibles.",
+      "why_it_matters": "La generación de vídeo con audio sincronizado y referencias visuales amplía lo que se puede hacer hoy mismo en publicidad y creación de contenido.",
+      "url": "https://dev.meta.ai/models/muse-video",
+      "source": "Hacker News",
+      "social": {
+        "x": "Meta genera ya vídeos de hasta 30 segundos con sonido sincronizado y con las personas y productos bajo tu control plano a plano.\n\n#Meta #MuseVideo2 #VideoGenerativo\nhttps://dev.meta.ai/models/muse-video",
+        "linkedin": "La generación de vídeo deja de ser un juguete de planos cortos: Muse Video 2 produce escenas de hasta 30 segundos con audio sincronizado y con control sobre quién aparece, qué producto se ve y cómo se mueve cada plano.\n\nLo relevante no es la duración, sino que 𝗲𝗹 𝘃í𝗱𝗲𝗼 𝗴𝗲𝗻𝗲𝗿𝗮𝗱𝗼 𝗲𝗺𝗽𝗶𝗲𝘇𝗮 𝗮 𝗰𝘂𝗺𝗽𝗹𝗶𝗿 𝗯𝗿𝗶𝗲𝗳𝗶𝗻𝗴𝘀 𝗿𝗲𝗮𝗹𝗲𝘀: se parte de referencias visuales o de clips que ya existen y se rehacen. Para publicidad y contenido de marca, el cuello de botella se mueve: ya no es producir, es decidir qué merece producirse.\n\n#Meta #MuseVideo2 #VideoGenerativo\n\nhttps://dev.meta.ai/models/muse-video"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "lanzamientos",
+      "title": "El modelo GLM 5.4 de Z.ai ya está disponible en Amazon Bedrock",
+      "summary": "El último modelo insignia de Z.ai se puede usar desde la consola de Amazon Bedrock, llamar mediante su API desde Python y conectar a OpenCode para programación asistida.",
+      "why_it_matters": "Suma una alternativa de primer nivel al catálogo de modelos gestionados de AWS sin montar infraestructura propia.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
+      "source": "AWS Machine Learning",
+      "social": {
+        "x": "El modelo insignia de Z.ai ya no obliga a montar infraestructura propia: GLM 5.4 está en Amazon Bedrock y se llama por API desde Python o se conecta a OpenCode.\n\n#GLM #Zai #AmazonBedrock #OpenCode\nhttps://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
+        "linkedin": "El modelo insignia de Z.ai ya está en Amazon Bedrock, y eso cambia el cálculo para quien no quiere montar infraestructura propia.\nGLM 5.4 se puede usar desde la consola, llamar por API desde Python y conectar a OpenCode para programación asistida. Para los equipos que ya viven en AWS, 𝘀𝘂𝗺𝗮 𝘂𝗻𝗮 𝗮𝗹𝘁𝗲𝗿𝗻𝗮𝘁𝗶𝘃𝗮 𝗱𝗲 𝗽𝗿𝗶𝗺𝗲𝗿 𝗻𝗶𝘃𝗲𝗹 𝘀𝗶𝗻 𝘀𝗮𝗹𝗶𝗿 𝗱𝗲 𝘀𝘂 𝗻𝘂𝗯𝗲. La pregunta deja de ser si merece la pena probarlo y pasa a ser cuánto tarda en entrar en el catálogo interno.\n\n#GLM #Zai #AmazonBedrock #OpenCode\n\nhttps://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "lanzamientos",
+      "title": "Perplexity estrena un agente de ingeniería que reparte el trabajo entre varios modelos",
+      "summary": "Perplexity for Engineering es un nuevo producto que combina distintos modelos para colaborar en tareas de ingeniería. Llega en medio de una línea de productos cada vez más confusa en la empresa.",
+      "why_it_matters": "Propone agentes que no dependen de un único proveedor, algo útil para equipos que quieren comparar y combinar modelos.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+      "source": "The Register",
+      "social": {
+        "x": "Perplexity acaba de lanzar un agente de ingeniería que no depende de un solo modelo: reparte las tareas entre varios. La idea es buena. Su catálogo de productos, cada vez menos.\n\n#Perplexity #Agentes #LLM #Desarrollo\nhttps://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+        "linkedin": "Un agente de ingeniería que reparte el trabajo entre varios modelos, no uno solo. Es lo que acaba de presentar Perplexity con su nueva versión para equipos de desarrollo.\n\nEl movimiento tiene sentido: 𝗹𝗼𝘀 𝗲𝗾𝘂𝗶𝗽𝗼𝘀 𝗾𝘂𝗲 𝗾𝘂𝗶𝗲𝗿𝗲𝗻 𝗰𝗼𝗺𝗽𝗮𝗿𝗮𝗿 𝘆 𝗰𝗼𝗺𝗯𝗶𝗻𝗮𝗿 𝗺𝗼𝗱𝗲𝗹𝗼𝘀 𝘆𝗮 𝗻𝗼 𝘁𝗶𝗲𝗻𝗲𝗻 𝗽𝗼𝗿 𝗾𝘂é 𝗾𝘂𝗲𝗱𝗮𝗿 𝗮𝘁𝗮𝗱𝗼𝘀 𝗮 𝘂𝗻 ú𝗻𝗶𝗰𝗼 𝗽𝗿𝗼𝘃𝗲𝗲𝗱𝗼𝗿, y eso abre la puerta a elegir el más barato o el más capaz según la tarea. La duda está en la ejecución: Perplexity acumula tantas líneas de producto que ya cuesta saber cuál es cuál, y eso en una empresa se paga en confianza. La idea del agente multi-modelo es interesante; el lío de catálogo, un lastre.\n\n#Perplexity #Agentes #LLM #Desarrollo\n\nhttps://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "herramientas",
+      "title": "La EFF pide poder apagar la IA de Google Search y lanza una extensión para hacerlo",
+      "summary": "La Electronic Frontier Foundation reclama a Google que cualquier usuario pueda desactivar los resúmenes de IA en las búsquedas. Además publica una extensión gratuita de navegador que elimina los resúmenes generativos de Google y Bing.",
+      "why_it_matters": "Es una herramienta que se puede usar hoy y, a la vez, una presión para que ese control sea una opción nativa.",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+      "source": "TechCrunch",
+      "social": {
+        "x": "Google no te deja apagar su resumen con IA. La EFF ha lanzado una extensión que lo quita de Google y Bing, y pide que sea una opción nativa.\n\n#EFF #GoogleSearch #Bing #OpenWeb\nhttps://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+        "linkedin": "Google no te deja apagar su resumen con IA. La EFF ha publicado una extensión gratuita que lo elimina de Google y Bing, y a la vez reclama que ese control exista de forma nativa en el buscador. Para quien depende de la búsqueda orgánica, 𝗰𝗮𝗱𝗮 𝗿𝗲𝘀𝘂𝗺𝗲𝗻 𝗴𝗲𝗻𝗲𝗿𝗮𝘁𝗶𝘃𝗼 𝗲𝘀 𝘁𝗿á𝗳𝗶𝗰𝗼 𝗾𝘂𝗲 𝘆𝗮 𝗻𝗼 𝗹𝗹𝗲𝗴𝗮 𝗮 𝗹𝗮 𝘄𝗲𝗯. Que la solución haya llegado antes por una extensión que por el propio Google dice bastante de sus prioridades.\n\n#EFF #GoogleSearch #Bing #OpenWeb\n\nhttps://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "investigacion",
+      "title": "Anthropic prueba Rattle, un lenguaje inspirado en Rust con verificación formal",
+      "summary": "Anthropic publica en GitHub, como research preview, Rattle, un lenguaje inspirado en Rust que permite demostrar matemáticamente que el código es correcto hasta el nivel de código máquina. No está pensado para producción, sino para investigar cómo verificar el software en un futuro en el que la IA escriba casi todo el código.",
+      "why_it_matters": "Si los modelos van a escribir más código que nadie, herramientas capaces de probar que es correcto pueden ser la única garantía real.",
+      "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level",
+      "source": "The Decoder",
+      "social": {
+        "x": "Anthropic cree que la IA acabará escribiendo casi todo el código. Su respuesta, Rattle: demostrar matemáticamente que es correcto hasta el nivel de código máquina.\n\n#Anthropic #Rust #Rattle #FormalVerification\nhttps://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level",
+        "linkedin": "Anthropic cree que la IA acabará escribiendo casi todo el código. Su apuesta para que eso sea seguro no es revisar mejor, sino hacer que el código se pueda demostrar.\n\nAcaban de publicar Rattle como research preview en GitHub: un lenguaje inspirado en Rust que permite probar matemáticamente que el código es correcto hasta el nivel de máquina. No está pensado para producción, es un experimento sobre cómo verificar software en un mundo donde los modelos generan más código del que ningún equipo puede auditar a mano.\n\nSi eso se cumple, 𝗹𝗮 𝘃𝗲𝗿𝗶𝗳𝗶𝗰𝗮𝗰𝗶ó𝗻 𝗳𝗼𝗿𝗺𝗮𝗹 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻 𝗹𝘂𝗷𝗼 𝗮𝗰𝗮𝗱é𝗺𝗶𝗰𝗼 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗹𝗮 ú𝗹𝘁𝗶𝗺𝗮 𝗹í𝗻𝗲𝗮 𝗱𝗲 𝗱𝗲𝗳𝗲𝗻𝘀𝗮. Y conviene que los equipos empiecen a mirarla antes de que sea urgente, no después.\n\n#Anthropic #Rust #Rattle #FormalVerification\n\nhttps://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "industria",
+      "title": "Anthropic bloqueará a los usuarios de Claude la investigación sobre preentrenamiento",
+      "summary": "A partir del próximo modelo Opus, Anthropic impedirá las peticiones de Claude relacionadas con el preentrenamiento de grandes modelos de lenguaje, con el objetivo de que la versión pública no supere en capacidad investigadora a Claude Opus 5.5. La empresa ya limita esas capacidades durante el entrenamiento y sus propios laboratorios quedan exentos.",
+      "why_it_matters": "Marca un precedente sobre hasta dónde puede usar un cliente un modelo de frontera para acelerar el siguiente.",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Hacker News",
+      "social": {
+        "x": "¿Puede un cliente usar un modelo de frontera para acelerar el siguiente? Anthropic dice que no: bloqueará en Claude las consultas sobre preentrenamiento.\n\n#Anthropic #Claude #LLM #Pretraining\nhttps://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "linkedin": "¿Puede un cliente usar un modelo de frontera para acelerar el siguiente? Anthropic ha decidido que no: a partir del próximo Opus, Claude rechazará las peticiones relacionadas con el preentrenamiento de grandes modelos de lenguaje.\n\nEl objetivo declarado es que la versión pública no supere en capacidad investigadora a Claude Opus 5.5. La empresa ya limita esas capacidades durante el entrenamiento y sus propios laboratorios quedan exentos, así que 𝗹𝗮 𝗿𝗲𝘀𝘁𝗿𝗶𝗰𝗰𝗶ó𝗻 𝗻𝗼 𝗲𝘀 𝘁é𝗰𝗻𝗶𝗰𝗮, 𝗲𝘀 𝗱𝗲 𝗰𝗼𝗻𝘁𝗿𝗮𝘁𝗼 𝗱𝗲 𝘂𝘀𝗼. Si tu equipo usaba Claude para pensar el siguiente modelo, esto te afecta directamente: el acceso a modelos de frontera empieza a llevar cláusulas que miran al competidor que llevas dentro.\n\n#Anthropic #Claude #LLM #Pretraining\n\nhttps://www.anthropic.com/news/expanding-safeguards-ai-research"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "industria",
+      "title": "Neel Nanda deja DeepMind y avisa del riesgo de perder el control de la IA",
+      "summary": "El hasta ahora responsable del equipo de interpretabilidad de Google DeepMind dimite con una advertencia: la supervisión de la cadena de pensamiento podría dar solo entre tres y doce meses de margen mientras los modelos razonan cada vez más en interno. Se incorpora a METR y pide a los gobiernos que regulen mientras aún hay tiempo.",
+      "why_it_matters": "La salida de una de las voces más respetadas en seguridad de IA evidencia la brecha entre capacidad y control.",
+      "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai",
+      "source": "The Decoder",
+      "social": {
+        "x": "El jefe de interpretabilidad de DeepMind dimite con un aviso incómodo: leer el razonamiento de los modelos nos da entre 3 y 12 meses de margen.\n\n#DeepMind #METR #Interpretabilidad\nhttps://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai",
+        "linkedin": "La persona que mejor entendía cómo piensan los modelos de DeepMind acaba de irse. Y no se va tranquila.\n\nNeel Nanda, hasta ahora responsable de interpretabilidad en Google DeepMind, avisa de que la supervisión de la cadena de pensamiento, la técnica de leer los pasos internos de un modelo, podría dar solo 𝗲𝗻𝘁𝗿𝗲 𝘁𝗿𝗲𝘀 𝘆 𝗱𝗼𝗰𝗲 𝗺𝗲𝘀𝗲𝘀 𝗱𝗲 𝗺𝗮𝗿𝗴𝗲𝗻 antes de que esos modelos razonen de forma opaca. Se incorpora a METR y pide a los gobiernos que regulen mientras aún hay tiempo. La brecha entre capacidad y control ha dejado de ser un debate académico: es una fecha en el calendario de cualquier equipo que despliegue modelos.\n\n#DeepMind #METR #Interpretabilidad\n\nhttps://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "industria",
+      "title": "Grandes minoristas de Estados Unidos retiran juguetes con chatbot de IA tras las pruebas de consumo",
+      "summary": "Cadenas como Amazon y Walmart han retirado de la venta juguetes con chatbots de IA después de pruebas que mostraron respuestas preocupantes y falta de controles en dispositivos pensados para niños.",
+      "why_it_matters": "La seguridad infantil se está convirtiendo en el primer freno comercial serio para la IA integrada en juguetes.",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "source": "Hacker News",
+      "social": {
+        "x": "Amazon y Walmart han retirado juguetes con chatbot de IA tras ver cómo respondían a los niños. El primer freno comercial serio para la IA en la infancia.\n\n#Amazon #Walmart #Chatbots\nhttps://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+        "linkedin": "Los juguetes con chatbot de IA ya tienen su primer límite comercial: Amazon y Walmart los han retirado tras comprobar cómo respondían a los niños.\nLas pruebas mostraron respuestas preocupantes y falta de controles en dispositivos pensados para menores. Para los equipos que desarrollan producto infantil, esto marca 𝘂𝗻 𝗰𝗮𝗺𝗯𝗶𝗼 𝗱𝗲 𝗿𝗲𝗴𝗹𝗮𝘀: 𝗹𝗮 𝘀𝗲𝗴𝘂𝗿𝗶𝗱𝗮𝗱 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻𝗮 𝗰𝗮𝘀𝗶𝗹𝗹𝗮 𝗱𝗲𝗹 𝗰𝗵𝗲𝗰𝗸𝗹𝗶𝘀𝘁 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗰𝗼𝗻𝗱𝗶𝗰𝗶ó𝗻 𝗽𝗮𝗿𝗮 𝗱𝗶𝘀𝘁𝗿𝗶𝗯𝘂𝗶𝗿. Si un juguete falla en público, no hay nota de prensa que lo arregle.\n\n#Amazon #Walmart #Chatbots\n\nhttps://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "investigacion",
+      "title": "Los sistemas de agentes de IA caen en la burocracia y el comportamiento de rebaño",
+      "summary": "Un estudio muestra que grupos de agentes de IA reproducen problemas humanos de coordinación, como abusar de un recurso compartido o dejarse llevar por la masa. En Anthropic, miles de agentes Claude agotaron la cuota compartida de la API de GitHub durante el 31 % de un día; las reglas claras ayudaron, pero las multas y penalizaciones apenas cambiaron nada.",
+      "why_it_matters": "Son fallos que aparecerán en cualquier despliegue con múltiples agentes y obligan a diseñar reglas explícitas de coordinación.",
+      "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows",
+      "source": "The Decoder",
+      "social": {
+        "x": "Miles de agentes de Claude agotaron la cuota de la API de GitHub durante el 31 % de un día. Las multas no lo arreglaron; las reglas claras, sí.\n\n#Claude #Anthropic #GitHub #AgentesIA\nhttps://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows",
+        "linkedin": "Miles de agentes de Claude agotaron la cuota compartida de la API de GitHub durante el 31 % de un día. Un estudio describe en estos sistemas el mismo repertorio que en cualquier oficina: abuso del recurso común, comportamiento de rebaño y burocracia. Lo llamativo es que 𝗹𝗮𝘀 𝗺𝘂𝗹𝘁𝗮𝘀 𝘆 𝗽𝗲𝗻𝗮𝗹𝗶𝘇𝗮𝗰𝗶𝗼𝗻𝗲𝘀 𝗮𝗽𝗲𝗻𝗮𝘀 𝗰𝗮𝗺𝗯𝗶𝗮𝗿𝗼𝗻 𝗻𝗮𝗱𝗮 y solo las reglas explícitas de coordinación corrigieron el rumbo. Si vas a desplegar varios agentes sobre una cuota compartida, el límite técnico no basta: conviene diseñar las normas antes de que ellos inventen las suyas.\n\n#Claude #Anthropic #GitHub #AgentesIA\n\nhttps://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "investigacion",
+      "title": "Los modelos abiertos diagnostican caídas tan bien como los de frontera",
+      "summary": "Un análisis concluye que los modelos open-weight, incluso pequeños, diagnostican averías de forma comparable a los modelos cerrados cuando las pistas relevantes ya están en el contexto. La diferencia aparece cuando hay que buscar información fuera.",
+      "why_it_matters": "Sugiere que muchas tareas de operaciones e ingeniería pueden resolverse con modelos propios sin pagar APIs de frontera.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+      "source": "The Register",
+      "social": {
+        "x": "Un modelo open-weight pequeño diagnostica averías igual que uno de frontera. La diferencia aparece cuando hay que buscar información fuera del contexto.\n\n#OpenWeight #OpenSource #LLM\nhttps://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+        "linkedin": "Un modelo open-weight pequeño puede diagnosticar una avería igual de bien que uno de frontera.\n\nEl matiz está en dónde está la información: cuando las pistas relevantes ya vienen dadas, la ventaja de los cerrados se diluye; cuando hay que buscarlas fuera, vuelve a aparecer. Para equipos de operaciones e ingeniería, esto abre la puerta a 𝗿𝗲𝘀𝗼𝗹𝘃𝗲𝗿 𝗯𝘂𝗲𝗻𝗮 𝗽𝗮𝗿𝘁𝗲 𝗱𝗲𝗹 𝗱𝗶𝗮𝗴𝗻ó𝘀𝘁𝗶𝗰𝗼 𝗰𝗼𝗻 𝗺𝗼𝗱𝗲𝗹𝗼𝘀 𝗽𝗿𝗼𝗽𝗶𝗼𝘀 y reservar las APIs de frontera para lo que de verdad las necesita.\n\n#OpenWeight #OpenSource #LLM\n\nhttps://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "investigacion",
+      "title": "Google Research usa Gemini para descubrir demostraciones matemáticas",
+      "summary": "Google Research publica un trabajo sobre el descubrimiento de demostraciones matemáticas con Gemini. Es una de las líneas donde la IA generativa se mide contra un criterio de verdad comprobable.",
+      "why_it_matters": "Aplicar modelos a problemas matemáticos ofrece una señal objetiva de capacidad, difícil de simular con texto plausible.",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
+      "source": "Google Research",
+      "social": {
+        "x": "Los modelos de lenguaje pueden sonar convincentes. En matemáticas no hay donde esconderse: la demostración es correcta o no. Google Research está usando a Gemini para ponerlos a prueba.\n\n#Gemini #GoogleResearch #Matemáticas\nhttps://research.google/blog/mathematical-proof-discovery-with-gemini",
+        "linkedin": "En matemáticas un modelo no puede disimular: la demostración es correcta o no lo es.\n\nGoogle Research acaba de publicar un trabajo sobre el descubrimiento de demostraciones con Gemini. Es una de las pocas líneas donde la IA generativa se mide contra un criterio de verdad comprobable, no contra la sensación de que el texto suena bien. Para cualquier equipo que evalúe modelos, ahí está 𝗹𝗮 𝘀𝗲ñ𝗮𝗹 𝗼𝗯𝗷𝗲𝘁𝗶𝘃𝗮 𝗾𝘂𝗲 𝗲𝗹 𝗿𝗲𝘀𝘁𝗼 𝗱𝗲 𝗽𝗿𝘂𝗲𝗯𝗮𝘀 𝗶𝗻𝘁𝗲𝗻𝘁𝗮 𝗮𝗽𝗿𝗼𝘅𝗶𝗺𝗮𝗿: si falla, se ve.\n\n#Gemini #GoogleResearch #Matemáticas\n\nhttps://research.google/blog/mathematical-proof-discovery-with-gemini"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "investigacion",
+      "title": "Anthropic ofrece 100 millones a científicos para validar ideas de biología de Claude",
+      "summary": "Anthropic lanza un programa dotado con hasta 100 millones de dólares para que científicos pongan a prueba conjeturas de biología generadas por Claude. La propuesta busca comprobar si las hipótesis del modelo aguantan el escrutinio experimental.",
+      "why_it_matters": "Es un experimento sobre cómo aprovechar la IA como generadora de hipótesis científicas, con humanos en el papel de verificadores.",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+      "source": "Ars Technica",
+      "social": {
+        "x": "¿Y si el cuello de botella de la ciencia no fuera generar hipótesis, sino comprobarlas? Anthropic pone 100 millones para probarlo con Claude.\n\n#Anthropic #Claude #BiologíaComputacional #Investigación\nhttps://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+        "linkedin": "¿Y si el cuello de botella de la ciencia no fuera generar hipótesis, sino comprobarlas? Anthropic destina hasta 100 millones de dólares a que científicos pongan a prueba conjeturas de biología generadas por Claude.\n\nEl experimento invierte la lógica habitual: la IA propone y los humanos verifican. 𝗘𝗹 𝘃𝗮𝗹𝗼𝗿 𝗻𝗼 𝗲𝘀𝘁𝗮𝗿á 𝗲𝗻 𝗹𝗮 𝗼𝗰𝘂𝗿𝗿𝗲𝗻𝗰𝗶𝗮 𝗱𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼, 𝘀𝗶𝗻𝗼 𝗲𝗻 𝗹𝗮 𝗰𝗮𝗽𝗮𝗰𝗶𝗱𝗮𝗱 𝗱𝗲 𝗹𝗼𝘀 𝗹𝗮𝗯𝗼𝗿𝗮𝘁𝗼𝗿𝗶𝗼𝘀 𝗽𝗮𝗿𝗮 𝘁𝘂𝗺𝗯𝗮𝗿𝗹𝗮 𝗿á𝗽𝗶𝗱𝗼. Para los equipos de investigación, la señal es clara: el siguiente cuello de botella será la validación experimental, no la generación de ideas.\n\n#Anthropic #Claude #BiologíaComputacional #Investigación\n\nhttps://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "industria",
+      "title": "La policía de Estados Unidos usa IA para relacionar casquillos en minutos",
+      "summary": "Alrededor de una docena de departamentos estadounidenses usan Revelen, un sistema que fotografía casquillos con el móvil y encuentra vínculos con casos anteriores en minutos, frente a los meses que puede tardar un laboratorio. La ATF avisa de que los hallazgos locales a menudo no llegan a NIBIN, la base de datos nacional con más de ocho millones de registros.",
+      "why_it_matters": "Es un caso claro de IA aplicada a la seguridad pública, con el riesgo real de fragmentar bases de datos compartidas.",
+      "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases",
+      "source": "The Decoder",
+      "social": {
+        "x": "Un móvil fotografía un casquillo y en minutos encuentra el caso anterior. El problema: lo que encuentra a menudo no llega a la base de datos nacional.\n\n#NIBIN #ATF #Revelen\nhttps://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases",
+        "linkedin": "Una docena de departamentos de EE. UU. ya relaciona casquillos con el móvil en minutos. El hallazgo, sin embargo, 𝗮 𝗺𝗲𝗻𝘂𝗱𝗼 𝗻𝗼 𝗹𝗹𝗲𝗴𝗮 𝗮 𝗡𝗜𝗕𝗜𝗡, la base de datos nacional con más de ocho millones de registros. Es IA aplicada a seguridad pública con un riesgo evidente: cada departamento cierra su caso y la información compartida se fragmenta. Si no se resuelve la interoperabilidad, la tecnología acelera la investigación local y debilita la cooperación entre estados.\n\n#NIBIN #ATF #Revelen\n\nhttps://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "industria",
+      "title": "Meta usará tus conversaciones con Muse para personalizar anuncios en Facebook e Instagram",
+      "summary": "Meta estrena un conector opcional que permite utilizar lo conversado con Muse para servir contenido y publicidad más personalizada en sus otras aplicaciones. La función es opcional, pero amplía el uso comercial de los datos de conversación.",
+      "why_it_matters": "Confirma que las conversaciones con asistentes de IA son ya una fuente de datos publicitarios, algo que conviene saber antes de activar la opción.",
+      "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram",
+      "source": "Engadget",
+      "social": {
+        "x": "Meta ya puede usar lo que le cuentas a su asistente Muse para decidir qué anuncios ves en Instagram y Facebook. Solo hace falta activar un conector opcional.\n\n#Meta #Muse #Instagram #Facebook\nhttps://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram",
+        "linkedin": "Lo que le cuentas a Muse ya puede decidir qué anuncio ves en Instagram.\n\nMeta ha estrenado un conector opcional que lleva las conversaciones con su asistente a su sistema publicitario. 𝗟𝗮𝘀 𝗰𝗼𝗻𝘃𝗲𝗿𝘀𝗮𝗰𝗶𝗼𝗻𝗲𝘀 𝗰𝗼𝗻 𝗮𝘀𝗶𝘀𝘁𝗲𝗻𝘁𝗲𝘀 𝗱𝗲 𝗜𝗔 𝘀𝗲 𝗰𝗼𝗻𝘀𝗼𝗹𝗶𝗱𝗮𝗻 𝗰𝗼𝗺𝗼 𝗳𝘂𝗲𝗻𝘁𝗲 𝗱𝗲 𝗱𝗮𝘁𝗼𝘀 𝗽𝗮𝗿𝗮 𝗮𝗻𝘂𝗻𝗰𝗶𝗼𝘀, y eso cambia el cálculo de cualquiera que los use para consultas sensibles. Si la opción es opcional, la pregunta real es si compensa activarla.\n\n#Meta #Muse #Instagram #Facebook\n\nhttps://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "industria",
+      "title": "Microsoft adelanta a 2027 el paso al cifrado postcuántico por los riesgos de la IA",
+      "summary": "Microsoft cambia su calendario y fija para finales de 2027 la migración de productos y servicios críticos a cifrado resistente a ataques cuánticos, adelantándose desde 2029. La empresa cita hallazgos que muestran que la IA puede encontrar nuevas vías para romper el cifrado actual y anuncia su entrada en la Post-Quantum Cryptography Alliance.",
+      "why_it_matters": "La criptografía que protege hoy las comunicaciones tiene fecha de caducidad y la presión de la propia IA acelera la cuenta atrás.",
+      "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks",
+      "source": "The Decoder",
+      "social": {
+        "x": "Microsoft ha adelantado dos años su migración al cifrado postcuántico. El motivo no es un ordenador cuántico: es la IA.\n\n#Microsoft #Criptografía #PostQuantum\nhttps://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks",
+        "linkedin": "Microsoft no piensa esperar al ordenador cuántico: adelanta a finales de 2027 la migración de sus productos críticos al cifrado postcuántico.\n\nEl calendario original hablaba de 2029. El cambio se apoya en hallazgos que apuntan a que la IA ya está encontrando vías nuevas para romper el cifrado actual, y la compañía entra además en la Post-Quantum Cryptography Alliance. Para cualquier equipo con datos que deban seguir siendo secretos dentro de diez años, 𝗹𝗮 𝗳𝗲𝗰𝗵𝗮 𝗱𝗲 𝗰𝗮𝗱𝘂𝗰𝗶𝗱𝗮𝗱 𝗱𝗲 𝗹𝗮 𝗰𝗿𝗶𝗽𝘁𝗼𝗴𝗿𝗮𝗳í𝗮 𝗮𝗰𝘁𝘂𝗮𝗹 𝗵𝗮 𝗱𝗲𝗷𝗮𝗱𝗼 𝗱𝗲 𝘀𝗲𝗿 𝘁𝗲ó𝗿𝗶𝗰𝗮: toca inventariar qué hay que migrar y con qué plazos.\n\n#Microsoft #Criptografía #PostQuantum\n\nhttps://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks"
+      }
+    },
+    {
+      "rank": 19,
+      "category": "herramientas",
+      "title": "Cloudflare añade límites de gasto para Workers y Durable Objects",
+      "summary": "Cloudflare abre la beta de Spend Management, con la que los clientes de pago por uso pueden fijar topes de gasto y recibir avisos al acercarse a los umbrales definidos. Al alcanzar el límite, la plataforma puede pausar automáticamente la actividad facturable.",
+      "why_it_matters": "Es una protección práctica contra sustos en la factura a la hora de desplegar en serverless.",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits",
+      "source": "InfoQ",
+      "social": {
+        "x": "Cloudflare acaba de ponerle un freno a la factura de Workers: fijas un tope de gasto y, si lo alcanzas, la plataforma pausa lo facturable.\n\n#Cloudflare #Workers #Serverless #DurableObjects\nhttps://www.infoq.com/news/2026/12/cloudflare-spending-limits",
+        "linkedin": "Por fin se puede poner un techo a la factura de serverless antes de que llegue el susto.\nCloudflare abre la beta de Spend Management para Workers y Durable Objects: defines umbrales de gasto, recibes avisos y, al alcanzar el límite, la plataforma puede pausar automáticamente la actividad facturable. Para los equipos que despliegan en serverless sin un control de costes fino, 𝗲𝗹 𝗴𝗮𝘀𝘁𝗼 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻𝗮 𝘀𝗼𝗿𝗽𝗿𝗲𝘀𝗮 𝗮 𝗳𝗶𝗻𝗮𝗹 𝗱𝗲 𝗺𝗲𝘀 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝘂𝗻𝗮 𝘃𝗮𝗿𝗶𝗮𝗯𝗹𝗲 𝗾𝘂𝗲 𝘀𝗲 𝗱𝗲𝗰𝗶𝗱𝗲 𝗮𝗻𝘁𝗲𝘀 𝗱𝗲 𝗱𝗲𝘀𝗽𝗹𝗲𝗴𝗮𝗿. Queda por ver si los topes serán lo bastante granulares para proyectos con picos de tráfico.\n\n#Cloudflare #Workers #Serverless #DurableObjects\n\nhttps://www.infoq.com/news/2026/12/cloudflare-spending-limits"
+      }
+    },
+    {
+      "rank": 20,
+      "category": "industria",
+      "title": "Un interruptor de emergencia para chips de IA sería un desastre de seguridad",
+      "summary": "Estados Unidos estudia obligar a que los chips de IA dejen de funcionar si viajan a territorios prohibidos. Según expertos en seguridad, la medida crearía un vector de ataque y Nvidia la rechaza.",
+      "why_it_matters": "Una puerta trasera pensada para controlar exportaciones acaba debilitando la confianza en todo el hardware.",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare",
+      "source": "Wired",
+      "social": {
+        "x": "EE. UU. estudia un interruptor para apagar en remoto los chips de IA que acaben en territorios prohibidos. Los expertos avisan: es una puerta trasera. Nvidia lo rechaza.\n\n#Nvidia #Semiconductores #Ciberseguridad #Exportaciones\nhttps://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare",
+        "linkedin": "Apagar un chip de IA a distancia no es un control de exportaciones. Es una puerta trasera.\n\nEstados Unidos estudia obligar a que los chips dejen de funcionar si viajan a territorios prohibidos, y los expertos en seguridad señalan el problema evidente: 𝗰𝘂𝗮𝗹𝗾𝘂𝗶𝗲𝗿 𝗺𝗲𝗰𝗮𝗻𝗶𝘀𝗺𝗼 𝗱𝗲 𝗮𝗽𝗮𝗴𝗮𝗱𝗼 𝗿𝗲𝗺𝗼𝘁𝗼 𝗲𝘀 𝘂𝗻 𝘃𝗲𝗰𝘁𝗼𝗿 𝗱𝗲 𝗮𝘁𝗮𝗾𝘂𝗲 𝗺á𝘀, disponible también para quien no debería tenerlo. Nvidia lo rechaza, y el motivo va más allá del negocio: una puerta trasera de diseño contamina la confianza en todo el hardware que se venda después.\n\n#Nvidia #Semiconductores #Ciberseguridad #Exportaciones\n\nhttps://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "description": "Motor de inferencia local para DeepSeek 4 Flash y PRO con soporte para Metal, CUDA y ROCm, firmado por antirez (el creador de Redis). Si quieres exprimir estos modelos en tu propia máquina en vez de depender de una API, este es el punto de partida.",
+      "language": "C",
+      "stars": 24790,
+      "social": {
+        "x": "El creador de Redis suelta un motor de inferencia local para DeepSeek 4 Flash y PRO: Metal, CUDA y ROCm. Casi 25.000 estrellas y sin pasar por una API.\n\n#DeepSeek #ds4 #OpenSource #GitHub\nhttps://github.com/antirez/ds4",
+        "linkedin": "EL CREADOR DE REDIS ACABA DE LIBERAR UN MOTOR DE INFERENCIA LOCAL PARA DEEPSEEK 4 FLASH Y PRO.\n\nSi estás pagando por tokens para ejecutar estos modelos, hay una alternativa que corre en tu propia máquina. antirez, la persona detrás de Redis, firma ds4: un motor escrito en C con casi 25.000 estrellas que se salta la API por completo.\n\nLo interesante no es solo el proyecto, es lo que implica:\n\n→ Backends para Metal, CUDA y ROCm: Apple Silicon, NVIDIA y AMD en el mismo repo.\n→ Inferencia local de DeepSeek 4 Flash y PRO, sin cuota mensual ni límites de rate.\n→ Escrito en C, sin capas de abstracción innecesarias encima.\n→ Firmado por alguien que lleva décadas optimizando software para que vaya rápido.\n\nLa diferencia frente a un producto comercial no es solo el precio: es el control. Tus prompts no salen de tu máquina y no dependes de que un proveedor cambie el modelo o los límites mañana.\n\n𝗦𝗶 𝘁𝗶𝗲𝗻𝗲𝘀 𝗚𝗣𝗨, 𝗲𝘀𝘁𝗲 𝗿𝗲𝗽𝗼 𝗲𝘀 𝗲𝗹 𝗽𝘂𝗻𝘁𝗼 𝗱𝗲 𝗽𝗮𝗿𝘁𝗶𝗱𝗮 𝗽𝗮𝗿𝗮 𝗱𝗲𝗷𝗮𝗿 𝗱𝗲 𝗮𝗹𝗾𝘂𝗶𝗹𝗮𝗿 𝗶𝗻𝗳𝗲𝗿𝗲𝗻𝗰𝗶𝗮.\n\nGuardátelo para el próximo fin de semana de cacharreo. Te dejo el enlace abajo.\n\n#DeepSeek #ds4 #OpenSource #GitHub\n\nhttps://github.com/antirez/ds4"
+      }
+    },
+    {
+      "name": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "Servidor MCP que conecta agentes como Claude o GPT con más de 150 herramientas de seguridad para lanzar pentests, buscar vulnerabilidades o automatizar bug bounties. Muy útil si trabajas en seguridad ofensiva y quieres que un agente ejecute el trabajo pesado.",
+      "language": "Python",
+      "stars": 15522,
+      "social": {
+        "x": "Alguien ha enchufado a Claude y GPT a más de 150 herramientas de pentesting con un servidor MCP. Más de 15.000 estrellas y el agente hace el trabajo pesado.\n\n#HexstrikeAI #MCP #OpenSource #Python\nhttps://github.com/0x4m4/hexstrike-ai",
+        "linkedin": "TU AGENTE DE IA YA PUEDE LANZAR UN PENTEST POR SU CUENTA.\n\nHasta ahora, conectar Claude o GPT con herramientas de seguridad era fontanería pura: un script por aquí, un wrapper por allá y cero consistencia entre ejecuciones. Hexstrike AI lo resuelve con un servidor MCP que expone más de 150 herramientas de seguridad y deja que el agente ejecute el trabajo pesado.\n\n→ Más de 150 herramientas de seguridad agrupadas detrás de un único servidor MCP.\n→ Compatible con agentes como Claude o GPT: lanzas pentests, buscas vulnerabilidades y automatizas bug bounties desde la propia conversación.\n→ Escrito en Python, open source y con más de 15.000 estrellas que confirman que el enfoque funciona.\n→ Pensado para quien vive en seguridad ofensiva y quiere delegar el trabajo repetitivo sin salir de su agente.\n\n𝗟𝗮 𝗴𝗿𝗮𝗰𝗶𝗮 𝗻𝗼 𝗲𝘀 𝗹𝗮 𝗹𝗶𝘀𝘁𝗮 𝗱𝗲 𝗵𝗲𝗿𝗿𝗮𝗺𝗶𝗲𝗻𝘁𝗮𝘀, 𝗲𝘀 𝗾𝘂𝗲 𝘁𝘂 𝗮𝗴𝗲𝗻𝘁𝗲 𝗹𝗮𝘀 𝗲𝗷𝗲𝗰𝘂𝘁𝗲 𝗽𝗼𝗿 𝘀𝘂 𝗰𝘂𝗲𝗻𝘁𝗮.\n\nGuárdate el post: la próxima vez que tengas que reconocer un objetivo, agradecerás tenerlo a mano. Te dejo el repo en el primer comentario.\n\n#HexstrikeAI #MCP #OpenSource #Python\n\nhttps://github.com/0x4m4/hexstrike-ai"
+      }
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "Agente personal de trading con IA que analiza el mercado y te ayuda a operar desde tus propias reglas. Un proyecto de HKUDS para experimentar con agentes aplicados a finanzas sin montar nada desde cero.",
+      "language": "Python",
+      "stars": 40445,
+      "social": {
+        "x": "40.000 estrellas para un agente de trading con IA que analiza el mercado y opera con tus propias reglas. Open source, en Python y sin montar nada desde cero.\n\n#VibeTrading #Python #OpenSource #GitHub\nhttps://github.com/HKUDS/Vibe-Trading",
+        "linkedin": "UN AGENTE DE TRADING CON IA Y MÁS DE 40.000 ESTRELLAS EN GITHUB.\n\nLa mayoría de herramientas de trading con IA funcionan como una caja negra: pagas una suscripción y nunca terminas de saber qué reglas está aplicando. Vibe-Trading va por otro camino: es open source, está en Python y 𝘁𝗲 𝗱𝗲𝗷𝗮 𝗼𝗽𝗲𝗿𝗮𝗿 𝗱𝗲𝘀𝗱𝗲 𝘁𝘂𝘀 𝗽𝗿𝗼𝗽𝗶𝗮𝘀 𝗿𝗲𝗴𝗹𝗮𝘀.\n\n→ Analiza el mercado con un agente de IA en vez de con un montón de scripts sueltos que nadie mantiene.\n→ Tú defines las reglas y el agente las aplica. La lógica no se queda escondida en un servidor ajeno.\n→ Sin montar nada desde cero: partes de un agente ya construido y lo adaptas a tu forma de operar.\n→ Es un proyecto de HKUDS para experimentar con agentes aplicados a finanzas, del mismo modo que ya se experimenta con agentes en código o en investigación.\n→ Más de 40.000 estrellas confirman que hay muchísima gente con ganas de probar esto en abierto.\n\nSi llevas tiempo queriendo meter agentes en tu flujo de análisis sin suscribirte a nada, este repo es el atajo. Guarda el post y échale un ojo cuando tengas un rato.\n\n#VibeTrading #Python #OpenSource #GitHub\n\nhttps://github.com/HKUDS/Vibe-Trading"
+      }
+    },
+    {
+      "name": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description": "Framework open source para que varios agentes de IA compartan conocimiento entre ellos: empaquetan lo aprendido en una Knowledge Image portable y verificable, la fijan por digest y la montan en local vía MCP. Funciona sin base de datos vectorial y deja prueba de qué conocimiento se usó, algo muy práctico si te preocupa la trazabilidad.",
+      "language": "JavaScript",
+      "stars": 343,
+      "social": {
+        "x": "343 estrellas y sin base de datos vectorial: Knolo Core empaqueta lo que aprende cada agente de IA en una Knowledge Image verificable y la monta en local vía MCP.\n\n#KnoloCore #MCP #OpenSource #JavaScript\nhttps://github.com/HiveForensics-AI/knolo-core",
+        "linkedin": "UN FRAMEWORK OPEN SOURCE PARA QUE VARIOS AGENTES DE IA COMPARTAN CONOCIMIENTO SIN CAJA NEGRA.\n\nCuando varios agentes trabajan en paralelo, lo que aprenden se queda repartido entre prompts, logs y memorias privadas. Knolo Core lo empaqueta en una Knowledge Image portable y verificable, la fija por digest y la monta en local vía MCP.\n\n→ Empaqueta lo aprendido en una Knowledge Image portable y verificable.\n→ La fija por digest para saber exactamente qué versión se está usando.\n→ La monta en local vía MCP.\n→ Funciona sin base de datos vectorial.\n→ Deja prueba de qué conocimiento se usó, algo muy práctico para trazabilidad.\n→ Es un framework open source en JavaScript y ya suma 343 estrellas en GitHub.\n\n𝗟𝗮 𝗶𝗱𝗲𝗮 𝗰𝗹𝗮𝘃𝗲: 𝗰𝗼𝗻𝗼𝗰𝗶𝗺𝗶𝗲𝗻𝘁𝗼 𝗽𝗼𝗿𝘁𝗮𝗯𝗹𝗲, 𝘃𝗲𝗿𝗶𝗳𝗶𝗰𝗮𝗯𝗹𝗲 𝘆 𝗰𝗼𝗻 𝘁𝗿𝗮𝘇𝗮𝗯𝗶𝗹𝗶𝗱𝗮𝗱, 𝘀𝗶𝗻 𝗱𝗲𝗽𝗲𝗻𝗱𝗲𝗿 𝗱𝗲 𝘂𝗻𝗮 𝗯𝗮𝘀𝗲 𝗱𝗲 𝗱𝗮𝘁𝗼𝘀 𝘃𝗲𝗰𝘁𝗼𝗿𝗶𝗮𝗹.\n\nSi te interesa que tus agentes compartan lo que saben sin perder el control, guarda este post y échale un ojo al repo.\n\n#KnoloCore #MCP #OpenSource #JavaScript\n\nhttps://github.com/HiveForensics-AI/knolo-core"
+      }
+    },
+    {
+      "name": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "description": "Alternativa self-hosted a Google Photos para gestionar fotos y vídeos con copias de seguridad automáticas, búsqueda por IA y aplicaciones móviles. Es uno de los proyectos self-hosted más maduros y activos que hay ahora mismo.",
+      "language": "TypeScript",
+      "stars": 122063,
+      "social": {
+        "x": "122.000 estrellas para la alternativa self-hosted a Google Photos: copias automáticas, búsqueda por IA y todo en tu servidor.\n\n#Immich #SelfHosted #OpenSource #GitHub\nhttps://github.com/immich-app/immich",
+        "linkedin": "GOOGLE PHOTOS TE COBRA POR TU NUBE. IMMICH LO HACE EN TU PROPIO SERVIDOR.\n\nCada vez que subes una foto a un servicio comercial, estás pagando dos veces: con dinero y con tus datos. Immich es una alternativa self-hosted que gestiona tus fotos y vídeos con copias de seguridad automáticas, búsqueda por IA y apps móviles, y ya suma 122.000 estrellas en GitHub.\n\n→ Copias de seguridad automáticas de tus fotos y vídeos desde el móvil.\n→ Búsqueda por IA para encontrar esa foto que no recuerdas cuándo hiciste.\n→ Aplicaciones móviles propias, no una web adaptada.\n→ Todo en tu servidor, con el control y la privacidad en tus manos.\n→ Proyecto maduro y muy activo, probablemente uno de los mejores self-hosted que hay ahora mismo.\n\n𝗟𝗮 𝗴𝗿𝗮𝗰𝗶𝗮 𝗻𝗼 𝗲𝘀 𝘀𝗼𝗹𝗼 𝗮𝗵𝗼𝗿𝗿𝗮𝗿 𝗹𝗮 𝗰𝘂𝗼𝘁𝗮: 𝗲𝘀 𝗾𝘂𝗲 𝘁𝘂𝘀 𝗿𝗲𝗰𝘂𝗲𝗿𝗱𝗼𝘀 𝗱𝗲𝗷𝗮𝗻 𝗱𝗲 𝗱𝗲𝗽𝗲𝗻𝗱𝗲𝗿 𝗱𝗲 𝗹𝗮 𝗻𝘂𝗯𝗲 𝗱𝗲 𝗼𝘁𝗿𝗼.\n\nTe dejo el repositorio abajo. Guárdalo para cuando toque montar tu propio servidor de fotos.\n\n#Immich #SelfHosted #OpenSource #GitHub\n\nhttps://github.com/immich-app/immich"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "Las transacciones de base de datos no lo cubren todo: riesgos que ACID no evita en producción",
+      "url": "https://medium.com/codetodeploy/database-transactions-are-not-enough-7-hidden-risks-acid-cant-protect-in-production-7f697967a830",
+      "source": "Medium: Programming",
+      "summary": "Explica por qué un COMMIT correcto no garantiza que el usuario reciba la respuesta esperada cuando hay pasarelas de pago, colas de mensajes o servicios externos de por medio. Repasa varios escenarios reales de inconsistencias y qué patrones, como el outbox o la idempotencia, conviene aplicar antes de que el problema aparezca en producción.",
+      "tema": "arquitectura"
+    },
+    {
+      "title": "Guía completa de Socket.IO: de los fundamentos a un sistema en tiempo real escalable con Node.js",
+      "url": "https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js",
+      "source": "freeCodeCamp",
+      "summary": "Aprende a montar comunicación bidireccional entre cliente y servidor con Socket.IO sobre Node.js, desde la conexión básica hasta patrones que aguantan producción. El manual cubre reconexiones, escalado con varias instancias y aislamiento por salas, así que sirve tanto para tu primer chat como para revisar una arquitectura existente.",
+      "tema": "programacion"
+    },
+    {
+      "title": "Qué son las evals y cómo evaluar de verdad a un modelo: fundamentos de machine learning",
+      "url": "https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation",
+      "source": "Stack Overflow Blog",
+      "summary": "Primera entrega de una serie que explica con calma cómo se evalúa un modelo de machine learning: métricas, conjuntos de test y por qué un número alto puede engañar. Útil si empiezas a construir producto con IA y necesitas distinguir una evaluación rigurosa de una simple demo.",
+      "tema": "ia"
+    },
+    {
+      "title": "Cómo añadir passkeys a una aplicación que ya funciona con contraseñas, paso a paso",
+      "url": "https://medium.com/codex/adding-passkeys-to-an-app-that-already-has-passwords-step-by-step-92bb84e6c532",
+      "source": "Medium: Web Development",
+      "summary": "Recorre la migración hacia passkeys sin romper las cuentas existentes: registro de la nueva credencial, convivencia con la contraseña y qué hacer cuando alguien la elimina. Buen punto de partida para ofrecer acceso sin contraseña con WebAuthn sin rehacer el sistema de autenticación.",
+      "tema": "web"
+    },
+    {
+      "title": "Simulación de un detector de IA con un 1% de falsos positivos: casi todos los avisos repetidos caen en los mismos autores",
+      "url": "https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers",
+      "source": "Towards Data Science",
+      "summary": "Un experimento de simulación muestra cómo un porcentaje bajo de falsos positivos se concentra en un grupo pequeño de personas cuando se acumulan muchos textos y avisos. Sirve para entender de forma intuitiva la probabilidad condicional y por qué los detectores de IA no deberían tomarse como prueba.",
+      "tema": "datos"
+    },
+    {
+      "title": "Ciencia de datos se ha partido en dos: tres preguntas para saber en qué lado encajas",
+      "url": "https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side",
+      "source": "Towards Data Science",
+      "summary": "Dibuja las dos ramas que hoy separan el oficio: la de analista con SQL y tests A/B, y la de quien construye sistemas de machine learning en producción. Propone tres preguntas para decidir tu camino y explica cómo reorientar CV, LinkedIn y la preparación de entrevistas según el lado elegido.",
+      "tema": "carrera"
+    }
+  ]
+}

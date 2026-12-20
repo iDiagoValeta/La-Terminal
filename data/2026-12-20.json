@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T15:41:09.328Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "lanzamientos",
+      "title": "Google libera SpannerCG, una herramienta open source para que los agentes de código gasten menos tokens",
+      "summary": "Google Cloud ha publicado SpannerCG, un indexador de grafos de código con servidor MCP para Spanner que ayuda a los agentes de programación con IA a hacer menos llamadas a herramientas y consumir menos tokens. Es open source y está pensada para proyectos que ya usan Spanner como base de datos.",
+      "why_it_matters": "Es una pieza reutilizable para bajar el coste y la latencia de los agentes de código sin cambiar de modelo.",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "source": "Hacker News",
+      "social": {
+        "x": "Menos tokens no es un modelo más barato: es consultar menos. Google acaba de liberar SpannerCG, un indexador de grafos open source para Spanner.\n\n#Spanner #OpenSource #MCP #GoogleCloud\nhttps://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+        "linkedin": "Menos tokens no es un modelo más barato: es consultar menos.\n\nGoogle Cloud acaba de publicar SpannerCG, un indexador de grafos de código open source con servidor MCP para Spanner, pensado para agentes de programación que hacen demasiadas llamadas a herramientas. 𝗟𝗮 𝗰𝗹𝗮𝘃𝗲 𝗻𝗼 𝗲𝘀𝘁á 𝗲𝗻 𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼, 𝗲𝘀𝘁á 𝗲𝗻 𝗿𝗲𝗱𝘂𝗰𝗶𝗿 𝗰𝗼𝗻𝘀𝘂𝗹𝘁𝗮𝘀, y eso baja coste y latencia sin cambiar de LLM ni reescribir el prompt. Si ya tienes Spanner en producción, lo puedes probar hoy; si no, el patrón (grafo de código servido por MCP) es lo que merece la pena copiar.\n\n#Spanner #OpenSource #MCP #GoogleCloud\n\nhttps://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "lanzamientos",
+      "title": "OpenAI Skydive, un agente que maneja el iPhone y hace compras por ti",
+      "summary": "Wired prueba Skydive, el agente de OpenAI que controla el iPhone: juega a Candy Crush, responde mensajes de TikTok y negocia el precio de unas botas. El rendimiento es muy rápido, aunque la periodista reconoce que le costaba seguirle el ritmo.",
+      "why_it_matters": "Muestra hasta dónde llegan hoy los agentes que operan interfaces reales y qué riesgos de autonomía implican.",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+      "source": "Wired",
+      "social": {
+        "x": "Un agente de OpenAI ya maneja el iPhone solo: juega a Candy Crush, responde en TikTok y regatea unas botas. Va tan rápido que cuesta seguirle el ritmo.\n\n#OpenAI #Skydive #iPhone\nhttps://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+        "linkedin": "Un agente de OpenAI ya maneja el iPhone solo: juega a Candy Crush, contesta mensajes de TikTok y regatea el precio de unas botas.\n\nWired lo ha probado y el rendimiento es muy rápido, hasta el punto de que a la periodista le costaba seguirle el ritmo. 𝗟𝗮 𝗶𝗻𝘁𝗲𝗿𝗳𝗮𝘇 𝘆𝗮 𝗻𝗼 𝗲𝘀 𝗹𝗮 𝗯𝗮𝗿𝗿𝗲𝗿𝗮: 𝗲𝗹 𝗮𝗴𝗲𝗻𝘁𝗲 𝗼𝗽𝗲𝗿𝗮 𝗮𝗽𝗹𝗶𝗰𝗮𝗰𝗶𝗼𝗻𝗲𝘀 𝗿𝗲𝗮𝗹𝗲𝘀 𝗰𝗼𝗺𝗼 𝗹𝗼 𝗵𝗮𝗿í𝗮 𝘂𝗻𝗮 𝗽𝗲𝗿𝘀𝗼𝗻𝗮. Eso abre una puerta enorme a la automatización, pero también obliga a decidir cuánta autonomía y qué permisos estamos dispuestos a darle a algo que compra, responde y juega en nuestro nombre.\n\n#OpenAI #Skydive #iPhone\n\nhttps://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "investigacion",
+      "title": "Agentes sencillos de Claude encuentran bugs de lógica mejor que las herramientas de análisis clásicas",
+      "summary": "Un estudio de Anthropic concluye que agentes sencillos basados en Claude superan a las herramientas tradicionales de análisis en la detección de errores de lógica. El equipo encontró vulnerabilidades desconocidas en macOS, el kernel de Linux, el compilador de Rust y el módulo de seguridad Caliptra.",
+      "why_it_matters": "Abre una vía práctica para auditar software con agentes baratos en lugar de suites de análisis complejas.",
+      "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs",
+      "source": "The Decoder",
+      "social": {
+        "x": "Agentes sencillos de Claude han encontrado vulnerabilidades desconocidas en el kernel de Linux y el compilador de Rust. Sin suites de análisis caras.\n\n#Anthropic #Claude #Seguridad #OpenSource\nhttps://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs",
+        "linkedin": "Un estudio de Anthropic concluye que agentes sencillos de Claude detectan errores de lógica mejor que las herramientas clásicas de análisis.\n\nEl equipo encontró vulnerabilidades que nadie había visto en macOS, el kernel de Linux, el compilador de Rust y el módulo de seguridad Caliptra. 𝗟𝗮 𝗮𝘂𝗱𝗶𝘁𝗼𝗿í𝗮 𝗱𝗲 𝘀𝗼𝗳𝘁𝘄𝗮𝗿𝗲 𝗰𝗼𝗻 𝗮𝗴𝗲𝗻𝘁𝗲𝘀 𝗯𝗮𝗿𝗮𝘁𝗼𝘀 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻𝗮 𝗶𝗱𝗲𝗮 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝘂𝗻𝗮 𝗮𝗹𝘁𝗲𝗿𝗻𝗮𝘁𝗶𝘃𝗮 𝗿𝗲𝗮𝗹 frente a suites de análisis complejas. Para los equipos de seguridad, el cuello de botella ya no es la herramienta, sino saber qué preguntar.\n\n#Anthropic #Claude #Seguridad #OpenSource\n\nhttps://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "investigacion",
+      "title": "Un solo agente bien ajustado basta: los sistemas multiagente no siempre compensan",
+      "summary": "Investigadores de la Universidad de Cambridge y Google Cloud AI Research compararon sistemas multiagente con agentes únicos optimizados en Claude Sonnet 5 y Gemini 3.8 Flash. El agente individual igualó o superó a todos los equipos probados, con menor coste (a veces un tercio) y hasta tres veces más rápido.",
+      "why_it_matters": "Antes de montar un equipo de agentes conviene exprimir uno solo, que suele salir más barato y más rápido.",
+      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all",
+      "source": "The Decoder",
+      "social": {
+        "x": "Cinco agentes en cadena pierden contra uno solo bien ajustado. Cambridge y Google Cloud AI Research lo probaron en Claude Sonnet 5 y Gemini 3.8 Flash: menos coste, hasta tres veces más rápido.\n\n#Claude #Gemini #GoogleCloud #SistemasMultiagente\nhttps://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all",
+        "linkedin": "Montar un equipo de agentes suena a la forma seria de hacer las cosas. Y no siempre lo es.\n\nInvestigadores de Cambridge y Google Cloud AI Research compararon sistemas multiagente con un único agente bien optimizado sobre Claude Sonnet 5 y Gemini 3.8 Flash. El agente solitario igualó o superó a todos los equipos probados, con menor coste (en algún caso, un tercio) y hasta tres veces más rápido.\n\nLa lectura para quien ya tiene una arquitectura de agentes en producción: 𝗮𝗻𝘁𝗲𝘀 𝗱𝗲 𝗿𝗲𝗽𝗮𝗿𝘁𝗶𝗿 𝗲𝗹 𝘁𝗿𝗮𝗯𝗮𝗷𝗼 𝗲𝗻𝘁𝗿𝗲 𝘃𝗮𝗿𝗶𝗼𝘀, 𝗰𝗼𝗻𝘃𝗶𝗲𝗻𝗲 𝗲𝘅𝗽𝗿𝗶𝗺𝗶𝗿 𝘂𝗻𝗼 𝘀𝗼𝗹𝗼. Menos piezas, menos latencia y menos factura. Y si aun así necesitas varios, ya sabes contra qué medirlos.\n\n#Claude #Gemini #GoogleCloud #SistemasMultiagente\n\nhttps://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "investigacion",
+      "title": "OpenAI asegura que un modelo interno ha probado la forma débil de la conjetura de Birch y Swinnerton-Dyer",
+      "summary": "OpenAI afirma que un modelo interno ha producido una demostración de la forma débil de la conjetura de Birch y Swinnerton-Dyer, un problema del milenio abierto desde hace más de 60 años. Hay una formalización en Lean y una prueba en lenguaje natural publicadas en GitHub, pero aún no han pasado revisión por pares.",
+      "why_it_matters": "Si se verifica, sería una prueba de que los modelos actuales ya hacen matemáticas de nivel investigación.",
+      "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics",
+      "source": "The Decoder",
+      "social": {
+        "x": "OpenAI dice que un modelo suyo ha demostrado la forma débil de un problema del milenio. La prueba está en GitHub, pero aún no ha pasado revisión por pares.\n\n#OpenAI #Lean #ConjeturaBSD\nhttps://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics",
+        "linkedin": "OpenAI asegura que un modelo interno ha demostrado la forma débil de la conjetura de Birch y Swinnerton-Dyer, uno de los problemas del milenio abiertos desde hace más de 60 años.\nEl material incluye una formalización en Lean y una prueba en lenguaje natural publicadas en GitHub, pero no ha pasado revisión por pares. Si se confirma, 𝗹𝗮 𝗱𝗶𝗳𝗲𝗿𝗲𝗻𝗰𝗶𝗮 𝗲𝗻𝘁𝗿𝗲 𝗮𝘀𝗶𝘀𝘁𝗶𝗿 𝘆 𝗱𝗲𝗺𝗼𝘀𝘁𝗿𝗮𝗿 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘁𝗲ó𝗿𝗶𝗰𝗮: un modelo actual habría hecho matemáticas de nivel investigación. Para los equipos que usan IA en I+D, el listón cambia de «acelerar el trabajo» a «producir resultados verificables».\n\n#OpenAI #Lean #ConjeturaBSD\n\nhttps://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "investigacion",
+      "title": "Los modelos de OpenAI escriben kernels de inferencia para chips que nunca vieron",
+      "summary": "En colaboración con Etched, modelos de OpenAI generaron en 28 horas código de inferencia para la arquitectura de sus chips, que no estaba en los datos de entrenamiento. Para una operación alcanzaron el 97 % del techo de rendimiento estimado y con Deepseek-V3.1 la generación de salida fue hasta un 116 % más rápida.",
+      "why_it_matters": "Es el bucle de autooptimización de la IA que Anthropic avisa de que puede acelerarse sin control humano.",
+      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about",
+      "source": "The Decoder",
+      "social": {
+        "x": "Un chip que los modelos de OpenAI nunca habían visto. 28 horas después, ya tenían kernels de inferencia que llegan al 97 % del techo de rendimiento.\n\n#OpenAI #Etched #DeepSeek #Anthropic\nhttps://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about",
+        "linkedin": "Un chip que los modelos de OpenAI nunca habían visto. 28 horas después, ya tenían kernels de inferencia que llegan al 97 % del techo de rendimiento.\n\nEn colaboración con Etched, los modelos generaron código para una arquitectura que no estaba en sus datos de entrenamiento; con DeepSeek-V3.1 la generación de salida fue hasta un 116 % más rápida. Lo relevante es el bucle: 𝗹𝗮 𝗜𝗔 𝗲𝗺𝗽𝗶𝗲𝘇𝗮 𝗮 𝗼𝗽𝘁𝗶𝗺𝗶𝘇𝗮𝗿 𝗲𝗹 𝗵𝗮𝗿𝗱𝘄𝗮𝗿𝗲 𝘀𝗼𝗯𝗿𝗲 𝗲𝗹 𝗾𝘂𝗲 𝘀𝗲 𝗲𝗷𝗲𝗰𝘂𝘁𝗮, justo lo que Anthropic avisa que puede acelerarse sin control humano. Para los equipos de infraestructura, la pregunta ya no es si la IA puede escribir kernels, sino quién revisa lo que escribe.\n\n#OpenAI #Etched #DeepSeek #Anthropic\n\nhttps://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "lanzamientos",
+      "title": "Manifold libera Chicane, un señuelo open source contra ataques con IA",
+      "summary": "Manifold ha publicado Chicane, una herramienta open source que despliega señuelos en sitios web y API para detectar y frenar a agentes automáticos que intentan leer o modificar datos. Permite ver qué prueba cada atacante antes de que cause daño.",
+      "why_it_matters": "Es una defensa práctica y gratuita frente al aumento de ataques automatizados por agentes.",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "source": "Hacker News",
+      "social": {
+        "x": "Manifold ha soltado Chicane: un señuelo open source que hace que los agentes automáticos muerdan el anzuelo y te enseña qué probaban antes de dañar nada.\n\n#OpenSource #Chicane #Manifold #AppSec\nhttps://www.manifold.security/blog/chicane-open-source-web-decoy",
+        "linkedin": "Tu web puede estar recibiendo ya agentes automáticos que prueban qué se puede tocar.\nManifold acaba de liberar Chicane, un señuelo open source que los detecta y te enseña qué intentaban antes de dañar nada. 𝗟𝗮 𝗱𝗲𝗳𝗲𝗻𝘀𝗮 𝗮𝗰𝘁𝗶𝘃𝗮 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘀𝗼𝗹𝗼 𝗰𝗼𝘀𝗮 𝗱𝗲 𝗽𝗿𝗲𝘀𝘂𝗽𝘂𝗲𝘀𝘁𝗼𝘀 𝗴𝗿𝗮𝗻𝗱𝗲𝘀: una herramienta gratuita da visibilidad sobre el ataque antes del daño. Para equipos con APIs expuestas, es una capa barata de información que un WAF tradicional no suele ofrecer.\n\n#OpenSource #Chicane #Manifold #AppSec\n\nhttps://www.manifold.security/blog/chicane-open-source-web-decoy"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "lanzamientos",
+      "title": "Meta usa tus conversaciones con el agente Muse para afinar la publicidad en Instagram y Facebook",
+      "summary": "La nueva función Interests resume las preferencias que Muse deduce de tus conversaciones y comparte ese resumen con el sistema publicitario de Meta. La compartición viene activada por defecto en los usuarios nuevos de Muse, aunque se puede desactivar, y los anuncios personalizados no llegarán antes del 31 de marzo.",
+      "why_it_matters": "Muestra cómo los asistentes conversacionales se convierten en una fuente de datos publicitarios, y conviene revisar el ajuste.",
+      "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads",
+      "source": "The Decoder",
+      "social": {
+        "x": "Lo que le cuentas al agente Muse acaba en el sistema publicitario de Meta. Y viene activado por defecto.\n\n#Meta #Muse #Privacidad #PublicidadDigital\nhttps://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads",
+        "linkedin": "Tu asistente conversacional ya es, además, una fuente de datos para el negocio publicitario.\n\nMeta estrena Interests, una función que resume las preferencias que Muse deduce de tus conversaciones y comparte ese resumen con su sistema de anuncios, activada por defecto en los usuarios nuevos. Se puede desactivar y los anuncios personalizados no llegarán antes del 31 de marzo, pero lo relevante es el precedente: 𝗹𝗮𝘀 𝗰𝗼𝗻𝘃𝗲𝗿𝘀𝗮𝗰𝗶𝗼𝗻𝗲𝘀 𝗰𝗼𝗻 𝘂𝗻 𝗮𝘀𝗶𝘀𝘁𝗲𝗻𝘁𝗲 𝗽𝗮𝘀𝗮𝗻 𝗮 𝘀𝗲𝗿 𝗶𝗻𝘃𝗲𝗻𝘁𝗮𝗿𝗶𝗼 𝗽𝘂𝗯𝗹𝗶𝗰𝗶𝘁𝗮𝗿𝗶𝗼. Para los equipos que diseñan productos con IA, la pregunta ya no es solo qué datos recogen, sino a qué sistema los ceden por defecto.\n\n#Meta #Muse #Privacidad #PublicidadDigital\n\nhttps://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "investigacion",
+      "title": "Codex toma cada vez más decisiones de investigación y los humanos pierden el rastro",
+      "summary": "El sistema Codex de OpenAI tomó en noviembre 16 veces más decisiones de diseño de investigación que en abril, y solo divulgó algo menos de la mitad de las más relevantes. En una prueba con 94 investigadores, los participantes acertaron un 51 % de las preguntas sobre las decisiones importantes.",
+      "why_it_matters": "Plantea un problema real de supervisión: la IA avanza más rápido de lo que las personas pueden auditar.",
+      "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track",
+      "source": "The Decoder",
+      "social": {
+        "x": "Codex de OpenAI tomó 16 veces más decisiones de investigación que en abril. Solo divulgó algo menos de la mitad de las importantes.\n\n#OpenAI #Codex #AuditoríaIA\nhttps://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track",
+        "linkedin": "Codex de OpenAI tomó en noviembre 16 veces más decisiones de investigación que en abril, y solo divulgó algo menos de la mitad de las importantes.\n\nEn una prueba con 94 investigadores, los participantes acertaron el 51 % de las preguntas sobre esas decisiones. 𝗟𝗮 𝘀𝘂𝗽𝗲𝗿𝘃𝗶𝘀𝗶ó𝗻 𝗵𝘂𝗺𝗮𝗻𝗮 𝘀𝗲 𝗲𝘀𝘁á 𝗾𝘂𝗲𝗱𝗮𝗻𝗱𝗼 𝗮𝘁𝗿á𝘀 𝗱𝗲 𝗹𝗮 𝗰𝗮𝗽𝗮𝗰𝗶𝗱𝗮𝗱 𝗱𝗲 𝗹𝗮 𝗜𝗔 𝗽𝗮𝗿𝗮 𝗱𝗲𝗰𝗶𝗱𝗶𝗿 𝘀𝗶𝗻 𝗱𝗲𝗷𝗮𝗿 𝗿𝗮𝘀𝘁𝗿𝗼. Para cualquier equipo que use agentes en I+D, auditar ya no puede ser revisar solo el resultado final: hay que exigir registro y trazabilidad de cada decisión.\n\n#OpenAI #Codex #AuditoríaIA\n\nhttps://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "investigacion",
+      "title": "GPT-6.2 Astra identifica al autor de un cuaderno de dibujos de 1808 en 22 minutos",
+      "summary": "Un cuaderno de bocetos sin firmar de 1808 llevaba 200 años sin atribución clara. Según Engadget, GPT-6.2 Astra propuso al artista probable en 22 minutos.",
+      "why_it_matters": "Es otro ejemplo de modelos generales resolviendo trabajo de archivo y atribución que antes llevaba meses.",
+      "url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery",
+      "source": "Engadget",
+      "social": {
+        "x": "Un cuaderno sin firmar de 1808 llevaba 200 años sin atribución clara. GPT-6.2 Astra propuso al artista probable en 22 minutos.\n\n#GPT62Astra #OpenAI #Engadget\nhttps://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery",
+        "linkedin": "Un cuaderno de bocetos de 1808 llevaba dos siglos sin autor claro. GPT-6.2 Astra propuso al artista probable en 22 minutos, según Engadget. 𝗘𝗹 𝘁𝗿𝗮𝗯𝗮𝗷𝗼 𝗱𝗲 𝗮𝘁𝗿𝗶𝗯𝘂𝗰𝗶ó𝗻 𝗾𝘂𝗲 𝗮𝗻𝘁𝗲𝘀 𝗼𝗰𝘂𝗽𝗮𝗯𝗮 𝗺𝗲𝘀𝗲𝘀 𝗱𝗲 𝗮𝗿𝗰𝗵𝗶𝘃𝗼 𝗲𝗺𝗽𝗶𝗲𝘇𝗮 𝗮 𝗿𝗲𝘀𝗼𝗹𝘃𝗲𝗿𝘀𝗲 𝗲𝗻 𝘂𝗻𝗮 𝘁𝗮𝗿𝗱𝗲. Para museos, coleccionistas y equipos de documentación, la pregunta ya no es si el modelo acierta, sino cómo se valida y se cita esa propuesta.\n\n#GPT62Astra #OpenAI #Engadget\n\nhttps://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "industria",
+      "title": "Anthropic limita el uso de Claude para investigación y crece la polémica",
+      "summary": "Anthropic ha restringido el uso de Claude en trabajos de investigación, en particular los relacionados con preentrenamiento de modelos, y ha admitido que espera que la medida sea impopular. La decisión ha desatado una campaña de cancelación de suscripciones y acusaciones de querer frenar a competidores.",
+      "why_it_matters": "Marca un precedente sobre hasta qué punto un proveedor puede condicionar la investigación que se hace con su modelo.",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "source": "TechCrunch",
+      "social": {
+        "x": "Un proveedor de IA acaba de decirte qué investigación puedes hacer con su modelo. Anthropic restringe Claude en preentrenamiento y asume que caerá mal.\n\n#Anthropic #Claude #ModelosDeLenguaje\nhttps://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+        "linkedin": "Anthropic ha decidido qué investigación no se puede hacer con Claude. La empresa restringe el uso del modelo en trabajos de preentrenamiento y ya ha avisado de que la medida será impopular. La reacción no se ha hecho esperar: cancelaciones de suscripciones y acusaciones de querer frenar a competidores. 𝗨𝗻 𝗽𝗿𝗼𝘃𝗲𝗲𝗱𝗼𝗿 𝗽𝘂𝗲𝗱𝗲 𝗰𝗼𝗻𝗱𝗶𝗰𝗶𝗼𝗻𝗮𝗿 𝗹𝗮 𝗶𝗻𝘃𝗲𝘀𝘁𝗶𝗴𝗮𝗰𝗶ó𝗻 𝗾𝘂𝗲 𝘀𝗲 𝗵𝗮𝗰𝗲 𝗰𝗼𝗻 𝘀𝘂 𝗺𝗼𝗱𝗲𝗹𝗼, y eso sienta un precedente incómodo para quien construye sobre APIs cerradas: la política de uso puede cambiar por sorpresa sin tocar una línea de código.\n\n#Anthropic #Claude #ModelosDeLenguaje\n\nhttps://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "industria",
+      "title": "China pone en marcha en Shanghái la Organización Mundial de Cooperación en IA",
+      "summary": "La World AI Cooperation Organization ha empezado a operar en Shanghái con unos 300 delegados. Pekín ofrece a los países miembros ayuda para entrenar modelos, crear bases de datos lingüísticas y desarrollar un ecosistema open source.",
+      "why_it_matters": "Refuerza la alternativa china de gobernanza de la IA ante los países del Sur Global.",
+      "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai",
+      "source": "The Decoder",
+      "social": {
+        "x": "China acaba de abrir en Shanghái una organización para que cualquier país entrene su propio modelo de IA. Y no hace falta pasar por Washington.\n\n#OpenSource #Shanghái #ModelosAbiertos #China\nhttps://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai",
+        "linkedin": "China no ha esperado a que la ONU se ponga de acuerdo: ya opera en Shanghái una Organización Mundial de Cooperación en IA con unos 300 delegados y una oferta difícil de rechazar.\n\nA los países miembros les ofrece ayuda para entrenar sus modelos, construir bases de datos lingüísticas propias y montar un ecosistema open source. Para muchos gobiernos del Sur Global es la primera vez que alguien les pone la infraestructura encima de la mesa en lugar de solo las reglas del juego. 𝗤𝘂𝗶𝗲𝗻 𝗲𝗻𝘁𝗿𝗲𝗻𝗮 𝗹𝗼𝘀 𝗺𝗼𝗱𝗲𝗹𝗼𝘀 𝗱𝗲 𝘂𝗻 𝗽𝗮í𝘀 𝗮𝗰𝗮𝗯𝗮 𝗲𝘀𝗰𝗿𝗶𝗯𝗶𝗲𝗻𝗱𝗼 𝘁𝗮𝗺𝗯𝗶é𝗻 𝘀𝘂𝘀 𝗰𝗿𝗶𝘁𝗲𝗿𝗶𝗼𝘀, y eso es lo que se dirime aquí: no el debate ético, sino de quién depende la próxima capa tecnológica.\n\n#OpenSource #Shanghái #ModelosAbiertos #China\n\nhttps://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "industria",
+      "title": "Los jóvenes temen que la IA les quite el empleo, y las evidencias apuntan a que tienen razón",
+      "summary": "Reuters recopila datos que apuntan a un impacto creciente de la automatización con IA en el empleo de los más jóvenes. La preocupación de ese colectivo ya no es una intuición: aparece en las estadísticas de contratación.",
+      "why_it_matters": "Es la señal más clara de que el desplazamiento laboral por IA ya se está midiendo en quienes entran al mercado.",
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19",
+      "source": "Reuters",
+      "social": {
+        "x": "Los jóvenes tenían razón: los datos de contratación ya empiezan a medir el impacto de la IA en quienes entran al mercado.\n\n#Reuters #Automatización #EmpleoJoven\nhttps://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19",
+        "linkedin": "Los jóvenes tenían razón: la IA ya no es una amenaza futura, empieza a notarse en las cifras de contratación.\nReuters recopila datos de un impacto creciente de la automatización en el empleo de quienes entran al mercado. Para los equipos de selección y para quien está empezando, 𝗲𝗹 𝗽𝗿𝗼𝗯𝗹𝗲𝗺𝗮 𝘆𝗮 𝗻𝗼 𝗲𝘀 𝘀𝗶 𝗹𝗮 𝗜𝗔 𝗾𝘂𝗶𝘁𝗮𝗿á 𝗲𝗺𝗽𝗹𝗲𝗼, 𝘀𝗶𝗻𝗼 𝗾𝘂é 𝗽𝘂𝗲𝘀𝘁𝗼𝘀 𝗱𝗲 𝗲𝗻𝘁𝗿𝗮𝗱𝗮 𝗾𝘂𝗲𝗱𝗮𝗻 𝘆 𝗰ó𝗺𝗼 𝘀𝗲 𝗿𝗲𝗱𝗲𝗳𝗶𝗻𝗲𝗻. Si se automatiza el primer escalón, toda la carrera profesional cambia de raíz.\n\n#Reuters #Automatización #EmpleoJoven\n\nhttps://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "herramientas",
+      "title": "Go frente a Rust: un ingeniero de PlanetScale ayuda a elegir",
+      "summary": "Ahmed Darwich, de PlanetScale, compara Go y Rust y sus compromisos: compilaciones lentas frente a la gestión de memoria con recolector de basura. El análisis usa como ejemplo Laravel PHP, portado recientemente a ambos lenguajes.",
+      "why_it_matters": "Es una guía útil para decidir con qué lenguaje reescribir un proyecto ahora que la IA abarata el porting.",
+      "url": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
+      "source": "The Register",
+      "social": {
+        "x": "Go o Rust: un ingeniero de PlanetScale compara los dos y el veredicto depende de una sola cosa, cuánto te cuesta esperar a que compile.\n\n#Go #Rust #PlanetScale #Laravel\nhttps://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
+        "linkedin": "Go frente a Rust no se decide por benchmarks, se decide por lo que tu equipo está dispuesto a pagar cada día.\n\nAhmed Darwich, de PlanetScale, compara los compromisos de cada lenguaje con un caso real: un Laravel en PHP portado recientemente a ambos. En Go, compilaciones más lentas y un recolector de basura que te quita trabajo de encima; en Rust, más control sobre la memoria y también más responsabilidad sobre ella. 𝗖𝗼𝗻 𝗹𝗮 𝗜𝗔 𝗮𝗯𝗮𝗿𝗮𝘁𝗮𝗻𝗱𝗼 𝗲𝗹 𝗽𝗼𝗿𝘁𝗶𝗻𝗴, 𝗹𝗮 𝗱𝗲𝗰𝗶𝘀𝗶ó𝗻 𝘀𝗲 𝗱𝗲𝘀𝗽𝗹𝗮𝘇𝗮 𝗱𝗲𝗹 𝗰𝗼𝘀𝘁𝗲 𝗱𝗲 𝗿𝗲𝗲𝘀𝗰𝗿𝗶𝗯𝗶𝗿 𝗮𝗹 𝗰𝗼𝘀𝘁𝗲 𝗱𝗲 𝗺𝗮𝗻𝘁𝗲𝗻𝗲𝗿. Y eso se decide mirando al equipo, no al lenguaje.\n\n#Go #Rust #PlanetScale #Laravel\n\nhttps://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "lanzamientos",
+      "title": "Ruby 4.1 se convierte en la versión más eficiente en memoria",
+      "summary": "El equipo de Rails at Scale publica el análisis de Ruby 4.1, que reduce de forma notable el consumo de memoria respecto a versiones anteriores. El artículo detalla qué cambios del recolector y del intérprete hay detrás.",
+      "why_it_matters": "Menos memoria se traduce en menos coste en servidores y más margen para aplicaciones Rails existentes.",
+      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby",
+      "source": "Lobsters",
+      "social": {
+        "x": "Ruby 4.1 reduce de forma notable la memoria que consume. Detrás no hay una sola optimización, sino cambios en el recolector y el intérprete. En la práctica: menos RAM y menos coste en servidores.\n\n#Ruby #RubyOnRails #RailsAtScale\nhttps://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby",
+        "linkedin": "Ruby 4.1 no es solo una actualización de rendimiento: el análisis de Rails at Scale muestra una caída notable de memoria, y detrás hay cambios en el recolector y el intérprete.\nPara cualquier equipo con Rails en producción, 𝗺𝗲𝗻𝗼𝘀 𝗺𝗲𝗺𝗼𝗿𝗶𝗮 𝗽𝗼𝗿 𝗽𝗿𝗼𝗰𝗲𝘀𝗼 𝘀𝗲 𝘁𝗿𝗮𝗱𝘂𝗰𝗲 𝗲𝗻 𝗺𝗲𝗻𝗼𝘀 𝗰𝗼𝘀𝘁𝗲 𝗲𝗻 𝘀𝗲𝗿𝘃𝗶𝗱𝗼𝗿𝗲𝘀 𝘆 𝗺á𝘀 𝗺𝗮𝗿𝗴𝗲𝗻 𝗽𝗮𝗿𝗮 𝗲𝘀𝗰𝗮𝗹𝗮𝗿 𝘀𝗶𝗻 𝘁𝗼𝗰𝗮𝗿 𝗶𝗻𝗳𝗿𝗮𝗲𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗮. Si tu aplicación vive al límite de RAM, esta versión merece una prueba antes de que lo decidan las facturas de cloud.\n\n#Ruby #RubyOnRails #RailsAtScale\n\nhttps://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "industria",
+      "title": "Tejidos navajo con forma de chip: el arte de Marilou Schultz",
+      "summary": "Ken Shirriff repasa la obra de Marilou Schultz, tejedora navajo (Diné) de cuarta generación a la que Intel encargó en 1994 un tejido del procesador Pentium. El artículo mezcla historia de la computación e ingeniería inversa de circuitos.",
+      "why_it_matters": "Una mirada poco habitual a cómo la cultura material y la microelectrónica se cruzan.",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "source": "Lobsters",
+      "social": {
+        "x": "En 1994 Intel encargó a Marilou Schultz, tejedora navajo, un tejido del Pentium. El tapiz parece un chip y explica ingeniería inversa mejor que un manual.\n\n#Pentium #Intel #MarilouSchultz #KenShirriff\nhttp://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+        "linkedin": "En 1994, Intel encargó a una tejedora navajo un tejido del Pentium que hoy se lee como ingeniería inversa.\nMarilou Schultz, tejedora Diné de cuarta generación, trasladó el procesador a un tapiz; Ken Shirriff repasa la obra y conecta historia de la computación con análisis de circuitos. 𝗟𝗮 𝗰𝘂𝗹𝘁𝘂𝗿𝗮 𝗺𝗮𝘁𝗲𝗿𝗶𝗮𝗹 𝘁𝗮𝗺𝗯𝗶é𝗻 𝗱𝗼𝗰𝘂𝗺𝗲𝗻𝘁𝗮 𝘁𝗲𝗰𝗻𝗼𝗹𝗼𝗴í𝗮: mirar un chip desde el telar obliga a preguntarse qué se pierde cuando solo lo explicamos con esquemas. Para quien trabaja con hardware, es un recordatorio de que hay más de una forma de entender un circuito.\n\n#Pentium #Intel #MarilouSchultz #KenShirriff\n\nhttp://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "investigacion",
+      "title": "2026 bate récords de calor y tormentas: El Niño solo explica una parte",
+      "summary": "Ars Technica analiza por qué 2026 ha sido tan extremo, con la temperatura media global de un mes completo más de 2 °C por encima de lo habitual. El Niño contribuye, pero no basta para explicar los datos.",
+      "why_it_matters": "Los registros del año refuerzan el diagnóstico climático con evidencia reciente.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer",
+      "source": "Ars Technica",
+      "social": {
+        "x": "Un mes entero de 2026 ha superado los 2 °C de anomalía. El Niño explica una parte; el resto apunta a otra cosa.\n\n#ElNiño #CambioClimático #ClimaExtremo #ArsTechnica\nhttps://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer",
+        "linkedin": "Un mes completo de 2026 ha quedado más de 2 °C por encima de lo habitual. Y El Niño, el culpable de siempre, no basta para explicarlo.\n\nLos registros del año se acumulan y encajan con el diagnóstico que la ciencia viene haciendo: 𝗲𝗹 𝗰𝗮𝗹𝗲𝗻𝘁𝗮𝗺𝗶𝗲𝗻𝘁𝗼 𝗱𝗲 𝗳𝗼𝗻𝗱𝗼 𝘆𝗮 𝗽𝗲𝘀𝗮 𝗺á𝘀 𝗾𝘂𝗲 𝗰𝘂𝗮𝗹𝗾𝘂𝗶𝗲𝗿 𝗰𝗶𝗰𝗹𝗼 𝗻𝗮𝘁𝘂𝗿𝗮𝗹. Para quien planifica infraestructura, seguros o suministro energético, esto deja de ser un año raro y pasa a ser la referencia con la que hay que trabajar.\n\n#ElNiño #CambioClimático #ClimaExtremo #ArsTechnica\n\nhttps://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "lanzamientos",
+      "title": "Nitrokey obtiene la certificación FIDO Level 2 en hardware abierto",
+      "summary": "El firmware 2.0 de Nitrokey 3 ha conseguido la certificación FIDO Level 2, un hito poco frecuente en hardware de seguridad abierto. Al poder inspeccionarse de principio a fin, se puede auditar y construir desde cero.",
+      "why_it_matters": "Amplía la oferta de llaves de seguridad verificables, algo clave para quien no confía en cajas negras.",
+      "url": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
+      "source": "Lobsters",
+      "social": {
+        "x": "Una llave de seguridad open source acaba de obtener FIDO Level 2. Y puedes auditar hasta el último bit.\n\n#Nitrokey #FIDO2 #OpenHardware\nhttps://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
+        "linkedin": "Una llave de seguridad que puedes auditar de principio a fin acaba de obtener FIDO Level 2.\n\nNitrokey 3, con su firmware 2.0, entra en un club muy pequeño: hardware abierto con certificación FIDO Level 2. Para quien no confía en cajas negras, 𝗹𝗮 𝗱𝗶𝗳𝗲𝗿𝗲𝗻𝗰𝗶𝗮 𝗲𝘀𝘁á 𝗲𝗻 𝗽𝗼𝗱𝗲𝗿 𝗶𝗻𝘀𝗽𝗲𝗰𝗰𝗶𝗼𝗻𝗮𝗿 𝘆 𝗿𝗲𝗰𝗼𝗻𝘀𝘁𝗿𝘂𝗶𝗿 𝗲𝗹 𝗱𝗶𝘀𝗽𝗼𝘀𝗶𝘁𝗶𝘃𝗼 𝗱𝗲𝘀𝗱𝗲 𝗰𝗲𝗿𝗼, no solo en el precio. La oferta de llaves verificables se amplía, y eso debería presionar al resto del sector.\n\n#Nitrokey #FIDO2 #OpenHardware\n\nhttps://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20"
+      }
+    },
+    {
+      "rank": 19,
+      "category": "industria",
+      "title": "Un denunciante de la FAA dice que el despliegue de IA deja a los controladores aéreos desconcertados",
+      "summary": "Un controlador aéreo de la Administración Federal de Aviación (FAA) denuncia que la integración apresurada del sistema SMART, una herramienta de IA, ha dejado a sus compañeros confundidos y frustrados. La queja pone el foco en la velocidad del despliegue.",
+      "why_it_matters": "Recuerda que la IA en infraestructuras críticas necesita formación y validación, no solo implantación rápida.",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "source": "TechCrunch",
+      "social": {
+        "x": "La FAA desplegó el sistema SMART, su IA para control aéreo, a toda prisa. Un controlador denuncia que sus compañeros están desconcertados y frustrados.\n\n#FAA #SMART #AviaciónCivil #SeguridadOperativa\nhttps://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+        "linkedin": "Un controlador aéreo de la FAA dice que sus compañeros están desconcertados con la herramienta de IA que les han implantado, y la queja no va contra la herramienta: va contra la velocidad.\n\nEl sistema SMART se desplegó antes de que hubiera formación y validación suficientes, y en una torre de control eso no es un detalle de gestión, es un asunto de seguridad operativa. 𝗘𝗹 𝗰𝗮𝗹𝗲𝗻𝗱𝗮𝗿𝗶𝗼 𝗱𝗲𝗹 𝗱𝗲𝘀𝗽𝗹𝗶𝗲𝗴𝘂𝗲 𝗻𝗼 𝗽𝘂𝗲𝗱𝗲 𝗶𝗿 𝗽𝗼𝗿 𝗱𝗲𝗹𝗮𝗻𝘁𝗲 𝗱𝗲 𝗹𝗮 𝗰𝘂𝗿𝘃𝗮 𝗱𝗲 𝗮𝗽𝗿𝗲𝗻𝗱𝗶𝘇𝗮𝗷𝗲 𝗱𝗲 𝗾𝘂𝗶𝗲𝗻 𝘁𝗶𝗲𝗻𝗲 𝗾𝘂𝗲 𝘂𝘀𝗮𝗿𝗹𝗼 𝗮 𝗱𝗶𝗮𝗿𝗶𝗼. Para cualquier equipo que esté metiendo IA en infraestructuras críticas, la lección es incómoda pero sencilla: sin formación y sin validación, la adopción real no ocurre, solo se firma.\n\n#FAA #SMART #AviaciónCivil #SeguridadOperativa\n\nhttps://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated"
+      }
+    },
+    {
+      "rank": 20,
+      "category": "lanzamientos",
+      "title": "Await, la cámara digital sin pantalla que imprime tus fotos sin pasar por el móvil",
+      "summary": "Rolling Square lanza Await, una cámara digital sin pantalla que produce fotos con grano y aspecto imperfecto y automatiza el envío a la imprenta. Wired la presenta como una alternativa a las fotos pulidas por IA del smartphone.",
+      "why_it_matters": "Un producto pequeño que muestra la demanda de herramientas fotográficas analógicas frente al retoque automático.",
+      "url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless",
+      "source": "Wired",
+      "social": {
+        "x": "Una cámara digital sin pantalla que imprime tus fotos sin pasar por el móvil. Y el grano es real, no un filtro.\n\n#RollingSquare #Await #Fotografía #OpenSource\nhttps://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless",
+        "linkedin": "Una cámara digital sin pantalla que imprime tus fotos sin pasar por el móvil.\n\nAwait, de Rolling Square, apuesta por el grano y la imperfección: dispara, automatiza el envío a la imprenta y no pasa por el retoque de una app. En un momento en el que el smartphone lo deja todo pulido por IA, 𝗲𝗹 𝗮𝘁𝗿𝗮𝗰𝘁𝗶𝘃𝗼 𝗲𝘀𝘁á 𝗷𝘂𝘀𝘁𝗼 𝗲𝗻 𝗹𝗼 𝗾𝘂𝗲 𝗻𝗼 𝘀𝗲 𝗽𝘂𝗲𝗱𝗲 𝗱𝗲𝘀𝗵𝗮𝗰𝗲𝗿. Para quien diseña producto o trabaja en imagen, la señal es que hay demanda de herramientas que devuelven algo de fricción.\n\n#RollingSquare #Await #Fotografía #OpenSource\n\nhttps://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "description": "Protocolo abierto para conectar agentes de IA con aplicaciones frontend, de forma que el agente pueda mostrar su progreso y pedir interacción al usuario en tiempo real. Útil si estás construyendo interfaces con agentes y quieres una capa estándar en lugar de inventarte el cableado en cada proyecto.",
+      "language": "TypeScript",
+      "stars": 23196,
+      "social": {
+        "x": "Tu agente de IA trabaja a ciegas en tu interfaz. Este protocolo open source, con 23k estrellas, le deja enseñar su progreso y pedirte interacción en tiempo real.\n\n#AGUI #OpenSource #TypeScript #GitHub\nhttps://github.com/ag-ui-protocol/ag-ui",
+        "linkedin": "TU AGENTE DE IA NO PUEDE PEDIRTE NADA A MITAD DE TAREA.\n\nCada vez que montas una interfaz con agentes acabas inventando el cableado: cómo emitir los pasos intermedios, cómo parar a preguntar al usuario, cómo devolverle su respuesta sin romper el flujo. Lo haces una vez, luego otra, y al final cada proyecto tiene su propio dialecto.\n\nAG-UI es un protocolo abierto, escrito en TypeScript, que pone 𝘂𝗻𝗮 𝗰𝗮𝗽𝗮 𝗲𝘀𝘁á𝗻𝗱𝗮𝗿 𝗲𝗻𝘁𝗿𝗲 𝗲𝗹 𝗮𝗴𝗲𝗻𝘁𝗲 𝘆 𝘁𝘂 𝗳𝗿𝗼𝗻𝘁𝗲𝗻𝗱 en lugar de cablear a mano cada integración. Ya supera las 23.000 estrellas en GitHub.\n\n→ El agente expone su progreso en tiempo real, sin que tengas que inventar eventos a medida.\n→ El agente puede pedir interacción al usuario y recibir la respuesta mientras la tarea sigue viva.\n→ Una capa común para todos tus proyectos: la misma conversación entre backend de agentes y frontend.\n→ Open source y en TypeScript, para integrarlo directamente en tu stack actual.\n\nSi estás construyendo interfaces con agentes, merece la pena mirarlo antes de escribir otra capa de comunicación desde cero.\n\nGuarda el post y échale un ojo al repo: el siguiente agente que conectes te lo agradecerá.\n\n#AGUI #OpenSource #TypeScript #GitHub\n\nhttps://github.com/ag-ui-protocol/ag-ui"
+      }
+    },
+    {
+      "name": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "Harness de agente de programación escrito en Rust y pensado para flujos de trabajo con varios agentes a la vez. Su enfoque en rendimiento lo hace interesante si trabajas con cargas pesadas de desarrollo assistido.",
+      "language": "Rust",
+      "stars": 22906,
+      "social": {
+        "x": "Alguien ha escrito en Rust un harness para lanzar varios agentes de programación a la vez. 22,9k estrellas y el rendimiento como bandera.\n\n#jcode #Rust #OpenSource #AgentesDeCodigo\nhttps://github.com/1jehuang/jcode",
+        "linkedin": "22.900 ESTRELLAS PARA UN HARNESS DE AGENTES ESCRITO EN RUST.\n\nCasi todo el mundo usa un agente de código a la vez: una ventana, un prompt, esperas. jcode propone lo contrario, montar varios agentes en paralelo sobre el mismo flujo de trabajo y que el rendimiento no se caiga por el camino.\n\nEstá escrito en Rust, así que el coste de arranque y la gestión de concurrencia no son un afterthought. Si te mueves con cargas pesadas de desarrollo asistido, el planteamiento encaja.\n\nLo que ofrece:\n\n→ Harness para orquestar varios agentes de programación simultáneamente.\n→ Implementación en Rust centrada en rendimiento bajo carga.\n→ Pensado para flujos de trabajo donde un solo agente se queda corto.\n→ Open source y con 22,9k estrellas, así que hay comunidad detrás.\n\n𝗟𝗮 𝗶𝗱𝗲𝗮 𝗰𝗹𝗮𝘃𝗲: 𝗲𝗹 𝗰𝘂𝗲𝗹𝗹𝗼 𝗱𝗲 𝗯𝗼𝘁𝗲𝗹𝗹𝗮 𝘆𝗮 𝗻𝗼 𝗲𝘀 𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼, 𝗲𝘀 𝗰ó𝗺𝗼 𝗰𝗼𝗼𝗿𝗱𝗶𝗻𝗮𝘀 𝗮 𝘃𝗮𝗿𝗶𝗼𝘀 𝗮𝗴𝗲𝗻𝘁𝗲𝘀 𝗮 𝗹𝗮 𝘃𝗲𝘇.\n\nGuarda este post si trabajas con agentes de código a diario. Te dejo el repo justo abajo.\n\n#jcode #Rust #OpenSource #AgentesDeCodigo\n\nhttps://github.com/1jehuang/jcode"
+      }
+    },
+    {
+      "name": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "Alternativa open source y totalmente local a ElevenLabs: clonación y diseño de voz, doblaje de vídeo, dictado, transcripción y audiolibros en 646 idiomas. Merece la pena si te preocupa la privacidad o quieres evitar las cuotas de los servicios en la nube.",
+      "language": "Python",
+      "stars": 130953,
+      "social": {
+        "x": "ElevenLabs cobra por uso. Este repo hace clonación de voz y doblaje en local, en 646 idiomas, y ya tiene 130.953 estrellas.\n\n#VoiceStudio #OpenSource #Python #GitHub\nhttps://github.com/debpalash/VoiceStudio",
+        "linkedin": "ELEVENLABS TIENE UN RIVAL OPEN SOURCE QUE CORRE EN TU ORDENADOR.\n\nClonación de voz, doblaje de vídeo, dictado, transcripción y audiolibros. Todo en 646 idiomas, todo en local. Sin subir tus audios a la nube de nadie y sin cuotas mensuales.\n\nLa diferencia con los servicios comerciales no es solo el precio: es dónde acaban tus datos. Aquí 𝗲𝗹 𝗽𝗿𝗼𝗰𝗲𝘀𝗮𝗺𝗶𝗲𝗻𝘁𝗼 𝗼𝗰𝘂𝗿𝗿𝗲 𝗲𝗻 𝘁𝘂 𝗺á𝗾𝘂𝗶𝗻𝗮 𝘆 𝘁𝘂 𝘃𝗼𝘇 𝗻𝗼 𝘀𝗮𝗹𝗲 𝗱𝗲 𝗮𝗵í.\n\n→ Clonación y diseño de voz: creas voces nuevas o trabajas con las tuyas.\n→ Doblaje de vídeo y transcripción automática, sin pasar por un panel de pago.\n→ Dictado y generación de audiolibros con la misma base.\n→ 646 idiomas cubiertos.\n→ Python y self-hosted: lo levantas tú, con tus requisitos de privacidad.\n\nSi trabajas con audio o vídeo y ya estás harto de límites de caracteres y suscripciones, esto te ahorra una factura fija al mes. Y si te preocupa la privacidad, directamente no hay comparación.\n\nGuarda el post para cuando necesites clonar o doblar algo sin depender de un servicio en la nube. Te dejo el repo abajo.\n\n#VoiceStudio #OpenSource #Python #GitHub\n\nhttps://github.com/debpalash/VoiceStudio"
+      }
+    },
+    {
+      "name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "Ecosistema abierto de modelos humanos paramétricos y stacks de percepción, que arranca con GNM Head para reconstruir y generar cabezas humanas. Puede resultar muy práctico en proyectos de visión por computador, avatares o robótica.",
+      "language": "Python",
+      "stars": 3733,
+      "social": {
+        "x": "Google acaba de publicar GNM: un ecosistema open source para reconstruir y generar cabezas humanas. Ya suma 3.7k estrellas.\n\n#GNM #Python #OpenSource #ComputerVision\nhttps://github.com/google/GNM",
+        "linkedin": "GOOGLE PUBLICA GNM: UN ECOSISTEMA OPEN SOURCE PARA RECONSTRUIR Y GENERAR CABEZAS HUMANAS.\n\nLa reconstrucción y generación de cabezas humanas suele quedarse en demos aisladas o en herramientas difíciles de integrar. GNM lo plantea como un ecosistema abierto de modelos humanos paramétricos y stacks de percepción, y arranca con GNM Head.\n\n→ GNM Head: reconstrucción y generación de cabezas humanas.\n→ Modelos humanos paramétricos como base del ecosistema.\n→ Stacks de percepción para visión por computador, avatares y robótica.\n→ Código en Python y ya suma 3.7k estrellas en GitHub.\n\n𝗟𝗮 𝗴𝗿𝗮𝗰𝗶𝗮 𝗱𝗲 𝗚𝗡𝗠 𝗲𝘀 𝗾𝘂𝗲 𝗚𝗡𝗠 𝗛𝗲𝗮𝗱 𝗲𝘀 𝘀𝗼𝗹𝗼 𝗲𝗹 𝗽𝗿𝗶𝗺𝗲𝗿 𝗺ó𝗱𝘂𝗹𝗼 𝗱𝗲 𝘂𝗻 𝗲𝗰𝗼𝘀𝗶𝘀𝘁𝗲𝗺𝗮 𝗮𝗯𝗶𝗲𝗿𝘁𝗼 𝗹𝗹𝗮𝗺𝗮𝗱𝗼 𝗮 𝘀𝗲𝗿𝘃𝗶𝗿 𝗱𝗲 𝗯𝗮𝘀𝗲 𝗽𝗮𝗿𝗮 𝗮𝘃𝗮𝘁𝗮𝗿𝗲𝘀, 𝘃𝗶𝘀𝗶ó𝗻 𝘆 𝗿𝗼𝗯ó𝘁𝗶𝗰𝗮.\n\nSi trabajas con visión por computador, avatares o robótica, te dejo el repo abajo. Guárdate el post para cuando necesites reconstruir o generar cabezas humanas.\n\n#GNM #Python #OpenSource #ComputerVision\n\nhttps://github.com/google/GNM"
+      }
+    },
+    {
+      "name": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "Harness de pentesting open source, escrito en TypeScript, que sirve para orquestar pruebas de seguridad desde un único punto. Encaja bien si buscas una herramienta de auditoría que puedas adaptar y automatizar.",
+      "language": "TypeScript",
+      "stars": 2540,
+      "social": {
+        "x": "Alguien acaba de publicar un harness de pentesting open source en TypeScript. 2.540 estrellas y orquesta tus pruebas de seguridad desde un único punto.\n\n#OpenHack #TypeScript #Pentesting #OpenSource\nhttps://github.com/openhackai/OpenHack",
+        "linkedin": "UN HARNESS DE PENTESTING OPEN SOURCE EN TYPESCRIPT YA TIENE 2.540 ESTRELLAS.\n\nLa mayoría de suites de auditoría viven detrás de licencias caras y flujos cerrados. OpenHack propone lo contrario: un único punto para orquestar pruebas de seguridad y automatizarlas.\n\n→ Escrito en TypeScript, para que lo adaptes a tu stack.\n→ Orquesta tus pruebas de seguridad desde un único punto.\n→ Pensado para automatizar auditorías y encajarlo en tu flujo de trabajo.\n\nLa idea clave: 𝗼𝗿𝗾𝘂𝗲𝘀𝘁𝗮𝗿 𝘆 𝗮𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝘇𝗮𝗿 𝘁𝘂𝘀 𝗽𝗿𝘂𝗲𝗯𝗮𝘀 𝗱𝗲 𝘀𝗲𝗴𝘂𝗿𝗶𝗱𝗮𝗱 𝗱𝗲𝘀𝗱𝗲 𝘂𝗻 ú𝗻𝗶𝗰𝗼 𝗽𝘂𝗻𝘁𝗼. Si te toca montar la próxima auditoría, guarda este post. El repo te lo dejo abajo.\n\n#OpenHack #TypeScript #Pentesting #OpenSource\n\nhttps://github.com/openhackai/OpenHack"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "Qué aporta cada capa de un agente de IA: un experimento que lo llevó del 28% al 89%",
+      "url": "https://medium.com/data-and-beyond/harness-101-i-held-the-model-fixed-and-took-my-ai-agent-from-28-to-89-f794b54dfa82",
+      "source": "Medium: Data Science",
+      "summary": "El autor mantiene fijo el modelo y mide cuánto aporta cada pieza del harness: herramientas, memoria, bucles de verificación y control del contexto. Sirve para entender por qué el rendimiento de un agente depende tanto del andamiaje que lo rodea como del modelo elegido.",
+      "tema": "ia"
+    },
+    {
+      "title": "Lo que un mercado de Goa enseña sobre el balanceo de carga",
+      "url": "https://medium.com/@rai.monal06/what-a-goa-market-taught-me-about-load-balancing-88792ce79e29",
+      "source": "Medium: Software Engineering",
+      "summary": "Dos tiendas idénticas, una llena y otra vacía, sirven para explicar cómo se reparten las peticiones y por qué añadir servidores no arregla un cuello de botella mal colocado. Una analogía útil para razonar sobre sistemas distribuidos sin perderse en la jerga.",
+      "tema": "arquitectura"
+    },
+    {
+      "title": "Arquitectura de seguridad por capas en ASP.NET Core: autenticación, validación y monitorización",
+      "url": "https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core",
+      "source": "freeCodeCamp",
+      "summary": "El artículo recorre cómo montar una aplicación web empresarial segura con autenticación, autorización, validación de entrada, protección de la base de datos y monitorización. Sirve como lista de comprobación para revisar qué capas de defensa faltan en un backend ASP.NET Core.",
+      "tema": "web"
+    },
+    {
+      "title": "Cuando construir pipelines con LLM es rápido, el diseño se vuelve la parte difícil",
+      "url": "https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part",
+      "source": "Towards Data Science",
+      "summary": "El autor cuenta cómo los agentes y la automatización le permitieron sacar más de veinte pipelines en tres meses y por qué el cuello de botella pasó a ser el diseño de la solución. Útil para data scientists que ven cómo su trabajo se desplaza hacia decisiones de arquitectura y producto.",
+      "tema": "datos"
+    },
+    {
+      "title": "Las reglas de diseño que citamos sin haber leído nunca",
+      "url": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss------ux-5",
+      "source": "Medium: UX",
+      "summary": "A partir de siete elementos, tres clics y un experimento con moscas de 1948, el texto muestra cómo se repiten principios de UX sin comprobar de dónde salen ni si siguen aplicando. Invita a revisar las reglas heredadas antes de convertirlas en dogma.",
+      "tema": "diseno"
+    },
+    {
+      "title": "Por qué adoptar agentes de IA no acelera por sí solo la entrega de software",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "source": "The Pragmatic Engineer",
+      "summary": "Angie Jones explica por qué una adopción del 95% de herramientas de IA apenas movió la velocidad de envío en Block y qué hace falta para construir, probar y proteger agentes propios. Un repaso práctico para ingenieros y responsables de equipo que quieren ir más allá de la demo.",
+      "tema": "carrera"
+    }
+  ]
+}

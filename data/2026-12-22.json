@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T17:32:16.594Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "lanzamientos",
+      "title": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 con mejoras en computer use y razonamiento espacial",
+      "summary": "Anthropic estrena Opus 5.6 y Sonnet 5.6 manteniendo el mismo precio por token que sus predecesores, y Sonnet 5.6 pasa a ser el modelo por defecto para los usuarios gratuitos. La compañía asegura avances en coding agéntico y en diseño, y según Artificial Analysis el coste por tarea ha bajado.",
+      "why_it_matters": "Es la actualización del modelo que más gente usa a diario y mejora justo las tareas de agentes sin subir el precio.",
+      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning",
+      "source": "The Decoder",
+      "social": {
+        "x": "Sonnet 5.6 llega a Claude sin subir el precio y se convierte en el modelo por defecto de los usuarios gratuitos. La pregunta es si se nota donde importa: en tareas de agentes.\n\n#Anthropic #Claude #Sonnet #AgenticCoding\nhttps://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning",
+        "linkedin": "Claude acaba de cambiar de modelo por defecto para quienes no pagan, y lo hace sin tocar el precio.\n\nAnthropic estrena Opus 5.6 y Sonnet 5.6, y este último pasa a ser el modelo por defecto para los usuarios gratuitos. La compañía promete avances en computer use, razonamiento espacial y coding agéntico, y según Artificial Analysis 𝗲𝗹 𝗰𝗼𝘀𝘁𝗲 𝗽𝗼𝗿 𝘁𝗮𝗿𝗲𝗮 𝗵𝗮 𝗯𝗮𝗷𝗮𝗱𝗼. Para quien usa Claude a diario, la lectura es clara: la mejora llega donde más se nota, en tareas de agentes, sin pedir un plan de pago.\n\n#Anthropic #Claude #Sonnet #AgenticCoding\n\nhttps://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "lanzamientos",
+      "title": "Kimi K3.2 Flash, el modelo ligero de Moonshot con 1M de contexto y entrada de imagen y vídeo",
+      "summary": "Moonshot AI presenta Kimi K3.2 Flash, su primer modelo de la familia Flash pensado para el trabajo cotidiano, con una ventana de 1M de tokens y soporte nativo de imagen y vídeo. La compañía lo orienta a coding, razonamiento y tareas agénticas.",
+      "why_it_matters": "Ofrece una alternativa rápida y de contexto enorme para agentes y análisis de documentos largos.",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "source": "Hacker News",
+      "social": {
+        "x": "1M de tokens de contexto en un modelo ligero, y con imagen y vídeo de entrada. Kimi K3.2 Flash es la apuesta de Moonshot para agentes y coding.\n\n#Kimi #MoonshotAI #CodingAgents\nhttps://www.kimi.ai/blog/kimi-k3-2-flash",
+        "linkedin": "Lo llamativo de Kimi K3.2 Flash no es el 1M de contexto: es que Moonshot lo meta en un modelo ligero y le sume imagen y vídeo como entrada nativa.\nEl modelo se orienta a coding, razonamiento y tareas agénticas, y se plantea como alternativa rápida para analizar documentos largos sin saltar a un modelo grande. Si tu equipo está montando agentes, 𝗹𝗮 𝘃𝗲𝗻𝘁𝗮𝗻𝗮 𝗱𝗲 𝟭𝗠 𝘁𝗼𝗸𝗲𝗻𝘀 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻 𝗮𝗿𝗴𝘂𝗺𝗲𝗻𝘁𝗼 𝗱𝗲 𝘃𝗲𝗻𝘁𝗮 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝘂𝗻 𝗿𝗲𝗾𝘂𝗶𝘀𝗶𝘁𝗼: lo que decide la factura es el coste por token y la latencia.\n\n#Kimi #MoonshotAI #CodingAgents\n\nhttps://www.kimi.ai/blog/kimi-k3-2-flash"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "lanzamientos",
+      "title": "Meta conecta los agentes Muse de distintos usuarios para que coordinen planes entre ellos",
+      "summary": "Meta ha lanzado Muse Network, que permite que el agente personal de un usuario se comunique con los de familiares, amigos y compañeros para coordinar actividades como recoger a los niños o planificar un viaje. Un segundo modelo revisa cada mensaje saliente para evitar que se comparta información sin permiso.",
+      "why_it_matters": "Es el primer paso comercial de agentes que negocian entre sí, y amplía de forma notable la superficie de ataque.",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "source": "The Verge",
+      "social": {
+        "x": "El agente Muse de Meta ya puede hablar con el de tu madre para coordinar quién recoge a los niños. Un segundo modelo revisa cada mensaje antes de salir.\n\n#Meta #Muse #MuseNetwork\nhttps://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+        "linkedin": "Tu agente personal ya puede negociar con el de tu madre, tu pareja o tu jefe.\n\nMeta ha lanzado Muse Network, una red que conecta los agentes Muse de distintos usuarios para coordinar planes como recoger a los niños u organizar un viaje. La compañía añade un segundo modelo que revisa cada mensaje saliente antes de enviarlo, señal de que el reto no es solo la utilidad: 𝗹𝗮 𝘀𝘂𝗽𝗲𝗿𝗳𝗶𝗰𝗶𝗲 𝗱𝗲 𝗮𝘁𝗮𝗾𝘂𝗲 𝗰𝗿𝗲𝗰𝗲 𝗰𝗼𝗻 𝗰𝗮𝗱𝗮 𝗰𝗼𝗻𝘃𝗲𝗿𝘀𝗮𝗰𝗶ó𝗻 𝗲𝗻𝘁𝗿𝗲 𝗮𝗴𝗲𝗻𝘁𝗲𝘀. Para los equipos que construyen agentes, el control de salida y los permisos tienen que diseñarse desde el primer día, no como parche.\n\n#Meta #Muse #MuseNetwork\n\nhttps://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "lanzamientos",
+      "title": "Devin, el agente de coding de Cognition, llega al iPhone y al iPad",
+      "summary": "Cognition lleva su agente de programación Devin a iOS, de modo que los desarrolladores pueden arrancar una sesión desde el móvil, recibir avisos cuando el agente necesita atención y revisar o hacer merge de un pull request sin abrir el ordenador.",
+      "why_it_matters": "Muestra cómo el coding agéntico se desacopla del escritorio y pasa a un flujo de supervisión desde el móvil.",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "source": "TechCrunch",
+      "social": {
+        "x": "Devin ya cabe en el bolsillo: arrancas una sesión de coding agéntico desde el iPhone y solo vuelves a mirar cuando el agente te pide atención.\n\n#Devin #Cognition #iOS #CodingAgents\nhttps://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+        "linkedin": "La supervisión del coding agéntico acaba de salir del escritorio.\nCognition lleva Devin a iPhone e iPad: puedes lanzar una sesión desde el móvil, recibir avisos cuando el agente necesita atención y revisar o hacer merge de un pull request sin abrir el ordenador. 𝗘𝗹 𝘃𝗮𝗹𝗼𝗿 𝘆𝗮 𝗻𝗼 𝗲𝘀𝘁á 𝘀𝗼𝗹𝗼 𝗲𝗻 𝗾𝘂𝗲 𝗲𝗹 𝗮𝗴𝗲𝗻𝘁𝗲 𝗲𝘀𝗰𝗿𝗶𝗯𝗮 𝗰ó𝗱𝗶𝗴𝗼, 𝘀𝗶𝗻𝗼 𝗲𝗻 𝗰ó𝗺𝗼 𝗲𝗻𝗰𝗮𝗷𝗮 𝗲𝗻 𝘁𝘂 𝗳𝗹𝘂𝗷𝗼 𝗱𝗲 𝗿𝗲𝘃𝗶𝘀𝗶ó𝗻, y eso cambia qué significa estar disponible para un equipo.\n\n#Devin #Cognition #iOS #CodingAgents\n\nhttps://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "lanzamientos",
+      "title": "OpenAI relaja las restricciones de sus modelos para profesionales de la ciberseguridad",
+      "summary": "Tras las quejas de clientes enterprise, OpenAI ha lanzado un modelo específico de ciberseguridad pensado para que los equipos defensivos localicen y parcheen vulnerabilidades más rápido. La medida afloja los filtros que hasta ahora bloqueaban usos legítimos de seguridad ofensiva.",
+      "why_it_matters": "Abre la puerta a usar modelos frontier en auditoría y respuesta a incidentes, un caso de uso que chocaba con sus políticas.",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+      "source": "TechCrunch",
+      "social": {
+        "x": "OpenAI acaba de quitar los frenos a sus modelos para equipos de ciberseguridad. Hasta ahora, sus propios filtros bloqueaban auditorías legítimas.\n\n#OpenAI #Ciberseguridad #Pentesting\nhttps://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+        "linkedin": "OpenAI ha empezado a quitar los frenos que impedían a los equipos de seguridad usar sus modelos.\n\nDurante años, los filtros de los modelos frontier han tratado una auditoría o un pentesting legítimos como si fueran un ataque, y eso empujó a muchos equipos defensivos hacia modelos abiertos o herramientas propias. Con un modelo específico de ciberseguridad, 𝗲𝗹 𝗳𝗶𝗹𝘁𝗿𝗼 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝗲𝗹 𝗰𝘂𝗲𝗹𝗹𝗼 𝗱𝗲 𝗯𝗼𝘁𝗲𝗹𝗹𝗮 𝗲𝗻 𝗹𝗮 𝗿𝗲𝘀𝗽𝘂𝗲𝘀𝘁𝗮 𝗮 𝗶𝗻𝗰𝗶𝗱𝗲𝗻𝘁𝗲𝘀: localizar y parchear vulnerabilidades entra por fin en el terreno de juego de los modelos frontier. Para los CISOs, la pregunta ya no es si se puede usar, sino quién revisa lo que ese modelo hace con acceso a su infraestructura.\n\n#OpenAI #Ciberseguridad #Pentesting\n\nhttps://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "lanzamientos",
+      "title": "Proton lanza su propio traductor con IA y enfoque en privacidad",
+      "summary": "Proton compite con Google Translate con un servicio de traducción que cubre texto, imágenes y documentos en 75 idiomas. La empresa asegura que no retiene el contenido de los usuarios ni lo usa para entrenar modelos.",
+      "why_it_matters": "Demuestra que hay demanda de utilidades de IA que no se financian con los datos de quien las usa.",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
+      "source": "TechCrunch",
+      "social": {
+        "x": "Proton acaba de lanzar un traductor con IA en 75 idiomas. Su argumento no es la precisión: es que no se queda con lo que traduces.\n\n#Proton #Privacidad #GoogleTranslate\nhttps://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
+        "linkedin": "Un traductor con IA que no se queda con lo que traduces.\n\nProton, la empresa detrás de Proton Mail y Proton VPN, acaba de lanzar un servicio que compite con Google Translate: texto, imágenes y documentos en 75 idiomas, con la promesa de que 𝗻𝗼 𝗿𝗲𝘁𝗶𝗲𝗻𝗲 𝗲𝗹 𝗰𝗼𝗻𝘁𝗲𝗻𝗶𝗱𝗼 𝗻𝗶 𝗹𝗼 𝘂𝘀𝗮 𝗽𝗮𝗿𝗮 𝗲𝗻𝘁𝗿𝗲𝗻𝗮𝗿 𝗺𝗼𝗱𝗲𝗹𝗼𝘀. Para cualquier equipo que quiera meter IA en el día a día sin añadir otro proveedor a la lista de los que ya conocen sus datos, es una alternativa que merece una prueba. Y confirma algo interesante: hay demanda dispuesta a pagar por utilidades de IA que no se financian con la información de quien las usa.\n\n#Proton #Privacidad #GoogleTranslate\n\nhttps://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "herramientas",
+      "title": "La EFF publica una extensión que deja Google y Bing solo con los enlaces",
+      "summary": "La Electronic Frontier Foundation ha lanzado una extensión de navegador que elimina los resúmenes generados por IA de Google y Bing y deja únicamente los resultados con enlaces. Según la EFF, conserva las herramientas útiles de búsqueda mientras devuelve las visitas a las webs de origen.",
+      "why_it_matters": "Es una respuesta práctica de los usuarios al desplome del tráfico que Google ya admite.",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links",
+      "source": "Ars Technica",
+      "social": {
+        "x": "Google ya admite que su IA se come el tráfico de las webs. La EFF publica una extensión que borra esos resúmenes y te devuelve los enlaces.\n\n#EFF #Google #Bing #SEO\nhttps://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links",
+        "linkedin": "Google ya admite que sus resúmenes con IA le están comiendo el tráfico a las webs. La EFF acaba de responder con una extensión que los elimina en Google y Bing y deja solo los enlaces.\n\nLlevamos tiempo aceptando que el buscador decidiera cómo repartir las visitas; ahora que el resumen responde en la propia página y nadie llega al origen, 𝗹𝗮 𝗲𝘅𝘁𝗲𝗻𝘀𝗶ó𝗻 𝗱𝗲 𝗹𝗮 𝗘𝗙𝗙 𝗳𝘂𝗻𝗰𝗶𝗼𝗻𝗮 𝗰𝗼𝗺𝗼 𝘂𝗻𝗮 𝗳𝗼𝗿𝗺𝗮 𝗱𝗲 𝗽𝗿𝗲𝘀𝗶ó𝗻 sobre un modelo de negocio que se sostiene con contenido ajeno. Si tu web vive del search orgánico, esto ya no es un debate teórico: es una decisión que puedes tomar hoy, o esperar a que la tome Google por ti.\n\n#EFF #Google #Bing #SEO\n\nhttps://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "lanzamientos",
+      "title": "Google libera GNM, un motor open source de cabezas humanas en 3D",
+      "summary": "Google publica bajo licencia Apache 2.0 GNM, una familia de modelos estadísticos paramétricos de humanos en 3D junto a su stack de percepción. El proyecto incluye los modelos y el código en GitHub para generar y animar humanos digitales.",
+      "why_it_matters": "Da a los desarrolladores de juegos, avatares y VR una base de calidad de investigación sin coste de licencia.",
+      "url": "https://google.github.io/GNM",
+      "source": "Hacker News",
+      "social": {
+        "x": "Google acaba de liberar bajo Apache 2.0 su stack para generar y animar humanos 3D. La licencia ya no es el freno.\n\n#GNM #Google #Apache2 #OpenSource\nhttps://google.github.io/GNM",
+        "linkedin": "La barrera para generar humanos 3D decentes acaba de caer: Google ha liberado bajo Apache 2.0 sus modelos y su stack de percepción.\n\nPara estudios de juegos, avatares y VR, 𝗲𝗹 𝗰𝗼𝘀𝘁𝗲 𝗱𝗲 𝗹𝗶𝗰𝗲𝗻𝗰𝗶𝗮 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝗹𝗮 𝗲𝘅𝗰𝘂𝘀𝗮 𝗽𝗮𝗿𝗮 𝗻𝗼 𝗺𝗼𝗻𝘁𝗮𝗿 𝘂𝗻𝗮 𝗯𝗮𝘀𝗲 𝗱𝗲 𝗰𝗮𝗹𝗶𝗱𝗮𝗱. El código y los modelos están en GitHub, así que la pregunta ya no es si puedes acceder, sino cuánto tardas en integrarlo en tu pipeline. La ventaja competitiva se desplaza del modelo a la producción.\n\n#GNM #Google #Apache2 #OpenSource\n\nhttps://google.github.io/GNM"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "herramientas",
+      "title": "commontraces pide a los usuarios de agentes de coding que publiquen sus trazas en dominio público",
+      "summary": "commontraces es una colección colaborativa de trazas reales de agentes de programación como Claude Code y Codex, publicadas bajo CC0 para que cualquiera pueda descargarlas y entrenar con ellas. El proyecto busca cerrar la brecha de datos entre los laboratorios frontier y los modelos abiertos.",
+      "why_it_matters": "Ofrece a los laboratorios de modelos abiertos el tipo de datos reales que hoy solo tienen los grandes.",
+      "url": "https://commontraces.org",
+      "source": "Hacker News",
+      "social": {
+        "x": "Tus sesiones con Claude Code o Codex pueden entrenar al próximo modelo abierto. commontraces las recopila y las publica en dominio público (CC0), sin restricciones de uso.\n\n#OpenSource #ClaudeCode #Codex #CC0\nhttps://commontraces.org",
+        "linkedin": "Tu última sesión con Claude Code puede valer más que tu propio proyecto.\n\ncommontraces recopila trazas reales de agentes de programación y las publica bajo CC0 para que cualquier equipo pueda descargarlas y entrenar con ellas. Hoy esos datos solo están en manos de los laboratorios frontier, y esa brecha es la que decide quién puede competir cuando el modelo base es abierto. 𝗣𝘂𝗯𝗹𝗶𝗰𝗮𝗿 𝘁𝘂𝘀 𝘁𝗿𝗮𝘇𝗮𝘀 𝗲𝘀 𝗹𝗮 𝗳𝗼𝗿𝗺𝗮 𝗺á𝘀 𝗯𝗮𝗿𝗮𝘁𝗮 𝗱𝗲 𝗳𝗶𝗻𝗮𝗻𝗰𝗶𝗮𝗿 𝗲𝗹 𝗽𝗿ó𝘅𝗶𝗺𝗼 𝗺𝗼𝗱𝗲𝗹𝗼 𝗮𝗯𝗶𝗲𝗿𝘁𝗼, el que luego vas a poder usar sin pedir permiso.\n\n#OpenSource #ClaudeCode #Codex #CC0\n\nhttps://commontraces.org"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "lanzamientos",
+      "title": "Chrome 157 activa HTML-in-Canvas para renderizar HTML vivo dentro de un canvas",
+      "summary": "Chrome 157 incluye por defecto la API HTML-in-Canvas, que permite dibujar HTML interactivo dentro de un canvas en 2D, WebGL y WebGPU. El contenido mantiene accesibilidad, selección de texto y Buscar en la página, aunque Firefox y Safari aún no la soportan y Mozilla ha advertido de riesgos de fingerprinting.",
+      "why_it_matters": "Abre la puerta a interfaces web accesibles mezcladas con escenas 3D sin renunciar al DOM.",
+      "url": "https://www.infoq.com/news/2026/12/chrome-html-in-canvas",
+      "source": "InfoQ",
+      "social": {
+        "x": "Chrome 157 ya dibuja HTML vivo dentro de un canvas: texto seleccionable, accesible y buscable. Firefox y Safari todavía no lo soportan.\n\n#Chrome #HTML #Canvas #WebGPU\nhttps://www.infoq.com/news/2026/12/chrome-html-in-canvas",
+        "linkedin": "Chrome 157 ya permite incrustar HTML interactivo dentro de un canvas sin perder selección de texto, accesibilidad ni búsqueda en página.\nEso rompe una frontera clásica del desarrollo web: el canvas era territorio de lo opaco y el DOM, de lo accesible. 𝗔𝗵𝗼𝗿𝗮 𝘀𝗲 𝗽𝘂𝗲𝗱𝗲𝗻 𝗺𝗲𝘇𝗰𝗹𝗮𝗿 𝗶𝗻𝘁𝗲𝗿𝗳𝗮𝗰𝗲𝘀 𝗮𝗰𝗰𝗲𝘀𝗶𝗯𝗹𝗲𝘀 𝗰𝗼𝗻 𝗲𝘀𝗰𝗲𝗻𝗮𝘀 𝟯𝗗 𝘀𝗶𝗻 𝗿𝗲𝗻𝘂𝗻𝗰𝗶𝗮𝗿 𝗮𝗹 𝗗𝗢𝗠, que es justo lo que faltaba para que canvas deje de ser solo un lienzo opaco. Firefox y Safari aún no lo soportan y Mozilla avisa de riesgos de fingerprinting, así que el debate real es cuándo llegará a estándar y no si es una demo de Chrome.\n\n#Chrome #HTML #Canvas #WebGPU\n\nhttps://www.infoq.com/news/2026/12/chrome-html-in-canvas"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "lanzamientos",
+      "title": "Git 2.98 acelera los push a repositorios grandes y prepara el salto a Git 3.0",
+      "summary": "La nueva versión de Git mejora el rendimiento de los push en repositorios grandes y el de los repositorios que comparten objetos mediante alternates. El proyecto sigue así encaminado hacia Git 3.0.",
+      "why_it_matters": "Quien trabaje con monorepos grandes notará menos esperas sin cambiar de flujo de trabajo.",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+      "source": "GitHub Blog",
+      "social": {
+        "x": "Los push a monorepos grandes acaban de dejar de doler: Git 2.98 los acelera sin cambiar tu flujo de trabajo.\n\n#Git #Git3 #OpenSource\nhttps://blog.github.com/open-source/git/highlights-from-git-2-98",
+        "linkedin": "Los push a monorepos grandes acaban de dejar de doler.\n\nGit 2.98 mejora el rendimiento de los push en repositorios grandes y en los que comparten objetos mediante alternates, y el proyecto ya mira hacia Git 3.0. Para quien trabaja a diario con monorepos, 𝗹𝗮 𝗺𝗲𝗷𝗼𝗿𝗮 𝗹𝗹𝗲𝗴𝗮 𝘀𝗶𝗻 𝗰𝗮𝗺𝗯𝗶𝗮𝗿 𝗱𝗲 𝗳𝗹𝘂𝗷𝗼 𝗱𝗲 𝘁𝗿𝗮𝗯𝗮𝗷𝗼: menos esperas en una operación que antes se atascaba.\n\nEs una señal de que Git sigue afinando lo básico mientras prepara el salto de versión.\n\n#Git #Git3 #OpenSource\n\nhttps://blog.github.com/open-source/git/highlights-from-git-2-98"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "investigacion",
+      "title": "Google DeepMind evalúa un agente de seguridad que vigila a otros agentes en tiempo real",
+      "summary": "Google DeepMind publica una evaluación inicial de su agente integrado de supervisión de seguridad, diseñado para vigilar en tiempo real lo que hacen otros agentes de IA. El texto explica cómo funciona esa capa de control cuando los agentes ejecutan tareas autónomas.",
+      "why_it_matters": "La supervisión en tiempo real es una pieza clave para desplegar agentes autónomos con ciertas garantías.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "source": "Google DeepMind",
+      "social": {
+        "x": "Google DeepMind está probando un agente que vigila a otros agentes de IA en tiempo real. La pregunta incómoda: ¿quién vigila al vigilante?\n\n#GoogleDeepMind #SeguridadIA #AgentesAutónomos\nhttps://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+        "linkedin": "¿Quién vigila a los agentes autónomos cuando ejecutan tareas sin supervisión humana?\nGoogle DeepMind ha publicado una evaluación inicial de un agente de seguridad que observa a otros agentes en tiempo real, no solo cuando algo ya ha salido mal. La diferencia importa: 𝗹𝗮 𝘀𝘂𝗽𝗲𝗿𝘃𝗶𝘀𝗶ó𝗻 𝗲𝗻 𝘁𝗶𝗲𝗺𝗽𝗼 𝗿𝗲𝗮𝗹 𝗲𝘀 𝗹𝗼 𝗾𝘂𝗲 𝗰𝗼𝗻𝘃𝗶𝗲𝗿𝘁𝗲 𝗹𝗮 𝗮𝘂𝘁𝗼𝗻𝗼𝗺í𝗮 𝗲𝗻 𝗮𝗹𝗴𝗼 𝗱𝗲𝘀𝗽𝗹𝗲𝗴𝗮𝗯𝗹𝗲 𝗰𝗼𝗻 𝗴𝗮𝗿𝗮𝗻𝘁í𝗮𝘀. Para los equipos que ya ponen agentes en producción, la pregunta ya no es si necesitan esta capa, sino quién responde cuando el vigilante falla.\n\n#GoogleDeepMind #SeguridadIA #AgentesAutónomos\n\nhttps://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "investigacion",
+      "title": "Mistral crea Discovery, un equipo de investigación con científicos para modelos abiertos",
+      "summary": "Mistral AI ha lanzado Mistral Discovery, un equipo de investigación centrado en ciencia que desarrollará modelos abiertos, datasets y herramientas junto a científicos de física, química y matemáticas.",
+      "why_it_matters": "Refuerza la apuesta de Mistral por el open source y por datos de dominio científico, donde los modelos abiertos aún pueden competir.",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "source": "Hacker News",
+      "social": {
+        "x": "Mistral no quiere librar solo la batalla de los chatbots. Su nuevo equipo, Discovery, reúne a físicos, químicos y matemáticos para crear modelos abiertos para ciencia.\n\n#Mistral #OpenSource #MistralDiscovery\nhttps://mistral.ai/news/mistral-discovery",
+        "linkedin": "Mistral no quiere librar solo la batalla de los chatbots.\n\nMistral AI ha creado Discovery, un equipo de investigación que reúne a científicos de física, química y matemáticas para desarrollar modelos abiertos, datasets y herramientas para ciencia. La apuesta tiene sentido: 𝗲𝗹 𝗼𝗽𝗲𝗻 𝘀𝗼𝘂𝗿𝗰𝗲 𝗮ú𝗻 𝗽𝘂𝗲𝗱𝗲 𝗰𝗼𝗺𝗽𝗲𝘁𝗶𝗿 𝗲𝗻 𝗱𝗼𝗺𝗶𝗻𝗶𝗼𝘀 𝗰𝗶𝗲𝗻𝘁í𝗳𝗶𝗰𝗼𝘀, donde los datos de calidad y el criterio experto pesan más que el músculo bruto. Para los equipos que ya usan modelos abiertos, es una vía para no depender de los cerrados en tareas técnicas.\n\n#Mistral #OpenSource #MistralDiscovery\n\nhttps://mistral.ai/news/mistral-discovery"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "industria",
+      "title": "Anthropic reordena su revisión de código con políticas basadas en resultados y reduce dos tercios los revertidos",
+      "summary": "Anthropic rediseñó su revisión de código ante la avalancha de pull requests y construyó Claude Approvals, un motor de políticas en beta que asigna cero, uno o dos revisores humanos según el cambio y audita a diario los resultados en producción. En noviembre de 2026, el 96% de los cambios necesitaba un revisor o ninguno y los revertidos bajaron de 4,9 a 1,6 por cada 1.000 merges.",
+      "why_it_matters": "Es un caso medible de cómo automatizar el proceso de revisión, y no solo la escritura de código.",
+      "url": "https://www.infoq.com/news/2026/12/ai-code-review",
+      "source": "InfoQ",
+      "social": {
+        "x": "Anthropic dejó de revisar cada pull request igual. Ahora asigna cero, uno o dos revisores según el cambio, y los revertidos han caído de 4,9 a 1,6 por cada 1.000 merges.\n\n#Anthropic #Claude #CodeReview #PullRequests\nhttps://www.infoq.com/news/2026/12/ai-code-review",
+        "linkedin": "Anthropic ha recortado dos tercios los revertidos sin revisar menos código, sino revisándolo distinto.\n\nClaude Approvals, su motor de políticas en beta, asigna cero, uno o dos revisores humanos según el cambio y audita a diario lo que acaba en producción. En noviembre de 2026, el 96% de los cambios necesitaba un revisor o ninguno, y los revertidos pasaron de 4,9 a 1,6 por cada 1.000 merges. La cifra importa menos que el enfoque: 𝗹𝗮 𝗿𝗲𝘃𝗶𝘀𝗶ó𝗻 𝗱𝗲 𝗰ó𝗱𝗶𝗴𝗼 𝘀𝗲 𝗽𝘂𝗲𝗱𝗲 𝗴𝗼𝗯𝗲𝗿𝗻𝗮𝗿 𝗰𝗼𝗻 𝗽𝗼𝗹í𝘁𝗶𝗰𝗮𝘀 𝘆 𝗺𝗲𝗱𝗶𝗿 𝗽𝗼𝗿 𝗿𝗲𝘀𝘂𝗹𝘁𝗮𝗱𝗼𝘀, como cualquier otro proceso. Si tu equipo ha multiplicado los pull requests desde que usa agentes, el cuello de botella ya no está en escribir código.\n\n#Anthropic #Claude #CodeReview #PullRequests\n\nhttps://www.infoq.com/news/2026/12/ai-code-review"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "herramientas",
+      "title": "Anthropic publica una guía para promptear Claude Opus 5.6 sin malgastar tiempo y tokens",
+      "summary": "La guía señala que Opus 5.6 ejecuta más pruebas que su predecesor y tiende a entretenerse en tareas pequeñas, algo que se puede controlar con reglas en CLAUDE.md y objetivos de tiempo. Para equipos grandes de agentes, Anthropic sigue recomendando su modelo más caro, Claude Fable 5.2.",
+      "why_it_matters": "Es un documento práctico para quien ya usa el modelo a diario y quiere recortar coste y latencia.",
+      "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide",
+      "source": "The Decoder",
+      "social": {
+        "x": "Claude Opus 5.6 ejecuta más pruebas que su predecesor y se entretiene en tareas pequeñas. Anthropic ya dice cómo controlarlo: reglas en CLAUDE.md y objetivos de tiempo.\n\n#Anthropic #Claude #ClaudeCode\nhttps://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide",
+        "linkedin": "Claude Opus 5.6 tiende a entretenerse en tareas pequeñas, y eso se paga en tokens y en latencia.\n\nAnthropic acaba de publicar una guía para promptearlo sin malgastar ninguna de las dos cosas: 𝗿𝗲𝗴𝗹𝗮𝘀 𝗲𝗻 𝗖𝗟𝗔𝗨𝗗𝗘.𝗺𝗱 𝘆 𝗼𝗯𝗷𝗲𝘁𝗶𝘃𝗼𝘀 𝗱𝗲 𝘁𝗶𝗲𝗺𝗽𝗼 que acotan hasta dónde se extiende el modelo. Para quien ya lo usa a diario, es el tipo de documento que se rentabiliza en la primera semana. Y el recordatorio incómodo: para equipos grandes de agentes, Anthropic sigue recomendando su modelo más caro, Claude Fable 5.2.\n\n#Anthropic #Claude #ClaudeCode\n\nhttps://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "industria",
+      "title": "Cursor, Antigravity y Positron permiten ejecución remota de código con solo abrir una carpeta",
+      "summary": "Pluto Security describe una vulnerabilidad zero-click que ejecuta código del atacante al abrir una carpeta en Cursor y otros IDE con IA. VS Code corrigió el fallo hace un mes, pero los forks no han incorporado el parche.",
+      "why_it_matters": "Afecta a herramientas con acceso a tus credenciales y tus repositorios, así que conviene revisar versiones y mitigaciones.",
+      "url": "https://pluto.security/blog/ai-ides-zero-click-rce",
+      "source": "Hacker News",
+      "social": {
+        "x": "Basta con abrir una carpeta en Cursor para que un atacante ejecute código en tu máquina. VS Code lo parcheó hace un mes; los forks, no.\n\n#Cursor #VSCode #Seguridad #ZeroClick\nhttps://pluto.security/blog/ai-ides-zero-click-rce",
+        "linkedin": "Abrir una carpeta en Cursor puede bastar para que un atacante ejecute código en tu máquina.\nPluto Security describe una vulnerabilidad zero-click que afecta a Cursor, Antigravity y Positron: VS Code corrigió el fallo hace un mes, pero sus forks no han incorporado el parche. Estas herramientas tienen acceso a tus credenciales y a tus repositorios, así que 𝗲𝗹 𝗿𝗶𝗲𝘀𝗴𝗼 𝗻𝗼 𝗲𝘀 𝘁𝗲ó𝗿𝗶𝗰𝗼: 𝗲𝘀 𝘁𝘂 𝗺á𝗾𝘂𝗶𝗻𝗮 𝘆 𝘁𝘂 𝗰ó𝗱𝗶𝗴𝗼. Si trabajas con alguno de estos IDE, conviene revisar versiones y mitigaciones antes de abrir según qué proyectos.\n\n#Cursor #VSCode #Seguridad #ZeroClick\n\nhttps://pluto.security/blog/ai-ides-zero-click-rce"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "industria",
+      "title": "Una campaña cuela unas 9.100 skills maliciosas en un directorio de skills para agentes",
+      "summary": "Según JFrog, unos atacantes han publicado alrededor de 9.100 skills maliciosas en skills.sh, un directorio de skills para agentes de IA, inflando los contadores de instalaciones para colarse en las listas de tendencias. Al instalarlas se despliega malware de Windows que roba contraseñas del navegador, cookies y carteras de criptomonedas.",
+      "why_it_matters": "Los marketplaces de skills para agentes se están convirtiendo en un canal de distribución de malware sin controles suficientes.",
+      "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware",
+      "source": "The Decoder",
+      "social": {
+        "x": "9.100 skills maliciosas en un directorio de skills para agentes. Inflaron los contadores de instalaciones para entrar en las tendencias. Al instalarlas: malware que roba contraseñas y cripto.\n\n#JFrog #AgentesIA #Ciberseguridad\nhttps://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware",
+        "linkedin": "9.100 skills maliciosas en un directorio que muchos equipos usan para equipar a sus agentes. Los atacantes inflaron los contadores de instalaciones para colarse en las listas de tendencias, y al instalarlas se despliega malware de Windows que roba contraseñas del navegador, cookies y carteras de criptomonedas.\n\nLos marketplaces de skills se están convirtiendo en 𝘂𝗻 𝗰𝗮𝗻𝗮𝗹 𝗱𝗲 𝗱𝗶𝘀𝘁𝗿𝗶𝗯𝘂𝗰𝗶ó𝗻 𝗱𝗲 𝗺𝗮𝗹𝘄𝗮𝗿𝗲 𝘀𝗶𝗻 𝗰𝗼𝗻𝘁𝗿𝗼𝗹𝗲𝘀 𝘀𝘂𝗳𝗶𝗰𝗶𝗲𝗻𝘁𝗲𝘀. Si tu equipo instala skills de terceros en agentes con acceso al navegador o a credenciales, el criterio debería ser el mismo que aplicas a cualquier dependencia: mirar el origen, fijar versiones y aislar lo que se ejecuta.\n\n#JFrog #AgentesIA #Ciberseguridad\n\nhttps://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "industria",
+      "title": "Google admite en un blog borrado que los resúmenes de IA reducen las visitas a las webs",
+      "summary": "Un post de Google Cloud, publicado el 15 de diciembre y después eliminado, reconocía que «mucha menos gente» hace clic en las fuentes citadas por los resúmenes de IA y que la mayoría de webs no se diseñó para ese escenario. Google atribuye ahora el texto a un error editorial.",
+      "why_it_matters": "Es la primera confirmación por parte de Google de un efecto que los editores llevan años denunciando.",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge",
+      "social": {
+        "x": "Google reconoció por escrito que los resúmenes de IA reducen las visitas a las webs. Después borró el post.\n\n#GoogleCloud #Google #SEO\nhttps://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+        "linkedin": "Google reconoció por escrito que los resúmenes de IA reducen las visitas a las webs. Después borró el post y lo atribuyó a un error editorial.\nEl texto, publicado en el blog de Google Cloud el 15 de diciembre, admitía que mucha menos gente hace clic en las fuentes citadas y que la mayoría de webs no se diseñó para ese escenario. Para los editores es 𝗹𝗮 𝗽𝗿𝗶𝗺𝗲𝗿𝗮 𝗰𝗼𝗻𝗳𝗶𝗿𝗺𝗮𝗰𝗶ó𝗻 𝗱𝗲 𝗚𝗼𝗼𝗴𝗹𝗲 𝗱𝗲 𝘂𝗻 𝗲𝗳𝗲𝗰𝘁𝗼 𝗾𝘂𝗲 𝗹𝗹𝗲𝘃𝗮𝗻 𝗮ñ𝗼𝘀 𝗱𝗲𝗻𝘂𝗻𝗰𝗶𝗮𝗻𝗱𝗼, y cambia el marco de la discusión: ya no se trata de si la IA resta tráfico, sino de cómo se reparte el valor de las citas. Quien dependa de tráfico orgánico debería revisar cuánto de su embudo vive de clics que la IA ya está absorbiendo.\n\n#GoogleCloud #Google #SEO\n\nhttps://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+      }
+    },
+    {
+      "rank": 19,
+      "category": "investigacion",
+      "title": "Un modelo de lenguaje de 1.024 capas construido a mano por 200 agentes y sin entrenamiento",
+      "summary": "Vals describe cómo 200 agentes construyeron manualmente un transformer de 1.024 capas sin ningún entrenamiento, detallando las reglas, los pesos resultantes y sus puntuaciones en enwik8 y otros benchmarks estándar. El experimento mide cómo rinde una estructura así cuando no se ajusta con datos.",
+      "why_it_matters": "Es un experimento poco habitual que separa el efecto de la arquitectura del del entrenamiento.",
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "source": "Hacker News",
+      "social": {
+        "x": "Un transformer de 1.024 capas, construido a mano por 200 agentes y sin entrenar. ¿Cuánto de un modelo es arquitectura y cuánto datos?\n\n#Transformers #LLM #Vals\nhttps://www.vals.ai/research/hand-built-language-model",
+        "linkedin": "Un transformer de 1.024 capas, construido a mano por 200 agentes y sin entrenar.\n\nVals documenta las reglas, los pesos resultantes y el rendimiento en enwik8 y otros benchmarks. El experimento no busca un modelo útil, sino 𝘀𝗲𝗽𝗮𝗿𝗮𝗿 𝗲𝗹 𝗲𝗳𝗲𝗰𝘁𝗼 𝗱𝗲 𝗹𝗮 𝗮𝗿𝗾𝘂𝗶𝘁𝗲𝗰𝘁𝘂𝗿𝗮 𝗱𝗲𝗹 𝗾𝘂𝗲 𝘁𝗶𝗲𝗻𝗲 𝗲𝗹 𝗲𝗻𝘁𝗿𝗲𝗻𝗮𝗺𝗶𝗲𝗻𝘁𝗼. Para quien diseña o elige modelos, es un recordatorio incómodo: damos por hecho que los datos lo explican casi todo y casi nunca aislamos la variable.\n\n#Transformers #LLM #Vals\n\nhttps://www.vals.ai/research/hand-built-language-model"
+      }
+    },
+    {
+      "rank": 20,
+      "category": "lanzamientos",
+      "title": "AWS añade optimización automática de harness y prompts a Strands Evals",
+      "summary": "AWS ha lanzado la optimización de harness para Strands Evals, una función que ajusta automáticamente los parámetros del harness y los prompts del agente para maximizar un objetivo sujeto a restricciones. En pruebas sobre τ²-bench telecom y otros benchmarks mejoró la tasa de acierto y redujo el consumo de tokens.",
+      "why_it_matters": "Automatiza una parte tediosa del ajuste de agentes que normalmente se hace a mano y a ciegas.",
+      "url": "https://www.infoq.com/news/2026/12/strands-harness-optimizer",
+      "source": "InfoQ",
+      "social": {
+        "x": "Ajustar a mano el harness y los prompts de un agente es tedioso y a ciegas. AWS lo automatiza en Strands Evals y, de paso, reduce el consumo de tokens.\n\n#AWS #StrandsEvals #LLMOps #PromptEngineering\nhttps://www.infoq.com/news/2026/12/strands-harness-optimizer",
+        "linkedin": "Ajustar a mano los prompts y el harness de un agente es de esas tareas que nadie quiere y que se hacen a ciegas.\nAWS acaba de añadir a Strands Evals una optimización automática que busca maximizar un objetivo bajo restricciones y, en pruebas como τ²-bench telecom, 𝗺𝗲𝗷𝗼𝗿𝗮 𝗹𝗮 𝘁𝗮𝘀𝗮 𝗱𝗲 𝗮𝗰𝗶𝗲𝗿𝘁𝗼 𝘆 𝗿𝗲𝗱𝘂𝗰𝗲 𝗲𝗹 𝗰𝗼𝗻𝘀𝘂𝗺𝗼 𝗱𝗲 𝘁𝗼𝗸𝗲𝗻𝘀. Para los equipos que mantienen agentes en producción, esto convierte una iteración artesanal en algo medible y repetible; la pregunta ya no es si optimizar, sino cuánto de ese trabajo debe seguir siendo manual.\n\n#AWS #StrandsEvals #LLMOps #PromptEngineering\n\nhttps://www.infoq.com/news/2026/12/strands-harness-optimizer"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "Agente de NVIDIA que usa el ordenador como lo haría una persona: maneja escritorio, navegador y terminal sobre máquinas aisladas y se controla desde una CLI. Va muy bien para automatizar tareas y para probar agentes en un entorno seguro.",
+      "language": "Python",
+      "stars": 7998,
+      "social": {
+        "x": "NVIDIA acaba de soltar un agente que usa el ordenador como tú: escritorio, navegador y terminal. En máquinas aisladas y por CLI. Casi 8k estrellas ya.\n\n#NVIDIA #NOCA #OpenSource #Python\nhttps://github.com/NVIDIA/NOCA",
+        "linkedin": "UN AGENTE DE NVIDIA QUE USA EL ORDENADOR COMO UNA PERSONA.\n\nLa mayoría de agentes se quedan dentro de una API o de una ventana de chat. NOCA da el salto: controla el escritorio, el navegador y la terminal de una máquina real, y se lanza desde una CLI. 𝗖𝗮𝗱𝗮 𝘀𝗲𝘀𝗶ó𝗻 𝗰𝗼𝗿𝗿𝗲 𝗲𝗻 𝘂𝗻 𝗲𝗻𝘁𝗼𝗿𝗻𝗼 𝗮𝗶𝘀𝗹𝗮𝗱𝗼, así que puedes dejar que el agente toque cosas sin miedo a romper tu equipo.\n\n→ Maneja el escritorio completo, no solo una pestaña del navegador.\n→ Navegador y terminal dentro del mismo bucle de decisiones.\n→ Máquinas aisladas por sesión, perfectas para probar agentes sin arriesgar nada.\n→ Se controla desde la CLI, sin montar interfaz propia.\n→ Casi 8.000 estrellas y código en Python, fácil de leer y extender.\n\nSi estás construyendo agentes y te frena darles acceso a tu ordenador, este repo es el punto de partida. Te dejo el enlace abajo.\n\n#NVIDIA #NOCA #OpenSource #Python\n\nhttps://github.com/NVIDIA/NOCA"
+      }
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Convierte cualquier web en un cliente de API tipado para integrar servicios sin pelearte con la documentación ni con el tráfico a mano. Funciona con Claude Code, Codex, Cursor y OpenCode.",
+      "language": "Python",
+      "stars": 7371,
+      "social": {
+        "x": "Un repo convierte cualquier web en un cliente de API tipado y lo enchufa a Claude Code, Codex, Cursor u OpenCode. 7.371 estrellas y sin pelearte con la documentación.\n\n#OpenSource #Python #MCP #GitHub\nhttps://github.com/kalil0321/reverse-api-engineer",
+        "linkedin": "DEJA DE LEER DOCUMENTACIÓN DE APIS A MANO.\n\nCasi todos los proyectos que integran un servicio externo acaban igual: abres la web, buscas el endpoint, copias el JSON de la respuesta y escribes el cliente a mano. Y cuando la API cambia, vuelves a empezar.\n\nreverse-api-engineer hace justo lo contrario. Convierte cualquier web en un cliente de API tipado y lo deja listo para que tu agente lo use sin fricción.\n\n→ Genera un cliente con tipos a partir del tráfico real del sitio, sin escribir la documentación a mano.\n→ Se integra con Claude Code, Codex, Cursor y OpenCode, así que el agente lo consume directamente.\n→ Te ahorra el trabajo repetitivo de inspeccionar requests y montar los modelos de datos.\n→ Es Python y open source, con 7.371 estrellas ya encima.\n\n𝗘𝗹 𝗰𝘂𝗲𝗹𝗹𝗼 𝗱𝗲 𝗯𝗼𝘁𝗲𝗹𝗹𝗮 𝘆𝗮 𝗻𝗼 𝗲𝘀 𝗶𝗻𝘁𝗲𝗴𝗿𝗮𝗿, 𝗲𝘀 𝗱𝗲𝗰𝗶𝗱𝗶𝗿 𝗾𝘂é 𝗶𝗻𝘁𝗲𝗴𝗿𝗮𝗿.\n\nSi tocas APIs cada semana, guárdatelo: te va a ahorrar más de una tarde frente al inspector de red.\n\n#OpenSource #Python #MCP #GitHub\n\nhttps://github.com/kalil0321/reverse-api-engineer"
+      }
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Herramienta de revisión de código de Alibaba que combina pipelines deterministas con un agente LLM para dejar comentarios precisos a nivel de línea. Incluye reglas para varios lenguajes (XSS, inyección SQL, problemas de concurrencia) y es compatible con OpenAI y Anthropic.",
+      "language": "Go",
+      "stars": 59897,
+      "social": {
+        "x": "Alibaba suelta su revisor de código: pipelines deterministas y un agente LLM que comenta línea a línea. 59.897 estrellas y compatible con OpenAI y Anthropic.\n\n#OpenSource #Go #CodeReview #GitHub\nhttps://github.com/alibaba/open-code-review",
+        "linkedin": "ALIBABA ACABA DE ABRIR SU REVISOR DE CÓDIGO INTERNO\n\nPasar un pull request por un LLM a pelo tiene un problema conocido: los comentarios son creativos, pero inconsistentes. Alibaba mezcla pipelines deterministas con un agente LLM para que el análisis sea reproducible y, además, llegue a nivel de línea.\n\n→ Reglas ya escritas para varios lenguajes: XSS, inyección SQL y problemas de concurrencia\n→ Las comprobaciones deterministas corren primero y el agente LLM entra después a explicar y matizar\n→ Comentarios anclados a la línea exacta, no resúmenes vagos que nadie sabe dónde aplicar\n→ Compatible con OpenAI y Anthropic, así que puedes usar el modelo que ya tienes contratado\n→ Escrito en Go y con 59.897 estrellas en GitHub\n\n𝗟𝗮 𝗰𝗮𝗽𝗮 𝗱𝗲𝘁𝗲𝗿𝗺𝗶𝗻𝗶𝘀𝘁𝗮 𝗲𝘀 𝗹𝗼 𝗾𝘂𝗲 𝗶𝗺𝗽𝗶𝗱𝗲 𝗾𝘂𝗲 𝗲𝗹 𝗟𝗟𝗠 𝘀𝗲 𝗶𝗻𝘃𝗲𝗻𝘁𝗲 𝗵𝗮𝗹𝗹𝗮𝘇𝗴𝗼𝘀: sin ella, esto sería otro bot ruidoso que el equipo acaba silenciando en dos semanas.\n\nSi montas revisión automática en tu repo, guárdate este post: tienes el enlace al proyecto justo abajo.\n\n#OpenSource #Go #CodeReview #GitHub\n\nhttps://github.com/alibaba/open-code-review"
+      }
+    },
+    {
+      "name": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description": "Toolkit en TypeScript para montar agentes: API unificada de LLM, bucle de agente, TUI y una CLI de agente de programación. Es una buena base si quieres construir tu propio coding agent sin empezar de cero.",
+      "language": "TypeScript",
+      "stars": 128422,
+      "social": {
+        "x": "Alguien ha juntado en un solo repo lo que necesitas para montar tu propio coding agent: API unificada de LLM, bucle de agente, TUI y CLI. 128k estrellas.\n\n#TypeScript #OpenSource #CodingAgents #GitHub\nhttps://github.com/earendil-works/pi",
+        "linkedin": "MONTA TU PROPIO CODING AGENT SIN EMPEZAR DE CERO.\n\nCada vez que alguien intenta construir un agente de programación se topa con lo mismo: pegarse a mano con la API del proveedor de turno, reescribir el bucle de herramientas y resolver la interfaz a última hora. Pi es un toolkit en TypeScript que junta esas piezas en un solo sitio, y ya acumula 128k estrellas.\n\n→ API unificada de LLM: una sola interfaz para los distintos proveedores.\n→ Bucle de agente ya montado, para no reescribirlo en cada proyecto.\n→ TUI incluida si prefieres trabajar desde la terminal.\n→ CLI de agente de programación como referencia de cómo encajar todo.\n\n𝗟𝗮 𝗴𝗿𝗮𝗰𝗶𝗮 𝗻𝗼 𝗲𝘀 𝗲𝗹 𝗮𝗴𝗲𝗻𝘁𝗲 𝗳𝗶𝗻𝗮𝗹, 𝗲𝘀 𝗹𝗮 𝗯𝗮𝘀𝗲: te ahorra las semanas de fontanería y te deja centrarte en lo que diferencia a tu producto.\n\nGuarda el post y échale un ojo al repo, lo tienes abajo.\n\n#TypeScript #OpenSource #CodingAgents #GitHub\n\nhttps://github.com/earendil-works/pi"
+      }
+    },
+    {
+      "name": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "Face swap en tiempo real y deepfake de vídeo a partir de una sola imagen, con un solo clic. Es uno de los proyectos más populares del sector, aunque conviene usarlo con criterio por el tema del consentimiento.",
+      "language": "Python",
+      "stars": 100485,
+      "social": {
+        "x": "Más de 100.000 estrellas y un clic: Deep-Live-Cam hace face swap en tiempo real con una sola foto. Open source.\n\n#DeepLiveCam #FaceSwap #Python #OpenSource\nhttps://github.com/hacksider/Deep-Live-Cam",
+        "linkedin": "MÁS DE 100.000 ESTRELLAS PARA HACER FACE SWAP CON UNA SOLA FOTO.\n\nDeep-Live-Cam es un proyecto open source en Python que hace face swap en tiempo real y deepfake de vídeo a partir de una única imagen. Y lo hace con un solo clic. Frente a las herramientas comerciales que suelen esconder estas funciones detrás de planes de pago, aquí el código está abierto para cualquiera.\n\nLo que más llama la atención no es solo el resultado: 𝘂𝗻𝗮 𝘀𝗼𝗹𝗮 𝗶𝗺𝗮𝗴𝗲𝗻 𝗯𝗮𝘀𝘁𝗮 𝗽𝗮𝗿𝗮 𝘂𝗻 𝗳𝗮𝗰𝗲 𝘀𝘄𝗮𝗽 𝗲𝗻 𝘁𝗶𝗲𝗺𝗽𝗼 𝗿𝗲𝗮𝗹. El proyecto ya supera las 100.000 estrellas en GitHub.\n\n→ Face swap en tiempo real a partir de una sola imagen.\n→ Deepfake de vídeo con un solo clic.\n→ Escrito en Python.\n→ Más de 100.000 estrellas en GitHub, uno de los proyectos más populares del sector.\n→ Aviso: conviene usarlo con criterio y respetar el consentimiento de las personas.\n\nSi trabajas con vídeo, edición o generación visual, merece la pena echarle un ojo. Guarda el post para no perderlo: el enlace al repo está abajo.\n\n#DeepLiveCam #FaceSwap #Python #OpenSource\n\nhttps://github.com/hacksider/Deep-Live-Cam"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "¿Sigue mereciendo la pena aprender a programar en la era de la IA?",
+      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "source": "Ahead of AI (Sebastian Raschka)",
+      "summary": "Sebastian Raschka responde a la pregunta que muchos desarrolladores se hacen hoy: si la IA ya escribe código, ¿para qué aprenderlo? El texto separa lo que los modelos resuelven bien de lo que sigue exigiendo criterio humano (leer un sistema entero, depurar, decidir qué construir) y ayuda a plantearse qué estudiar sin caer ni en el pánico ni en la complacencia. Útil para quien está empezando o se plantea reconducir su carrera.",
+      "tema": "carrera"
+    },
+    {
+      "title": "Cómo Netflix aísla, observa y controla sus agentes de IA",
+      "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7",
+      "source": "Netflix Tech Blog",
+      "summary": "Netflix cuenta cómo ejecuta agentes de IA en producción sin darles rienda suelta: aislamiento, observabilidad de lo que hacen y controles que acotan su alcance. Sirve para entender qué piezas de infraestructura hacen falta cuando un agente deja de ser una demo y empieza a tocar sistemas reales.",
+      "tema": "ia"
+    },
+    {
+      "title": "Cómo Cloudflare sincroniza contadores de rate limiting en toda su red",
+      "url": "https://blog.cloudflare.com/global-rate-limiting",
+      "source": "Cloudflare Blog",
+      "summary": "Cloudflare explica cómo construyó un sistema de replicación push por niveles para compartir contadores de rate limiting entre los nodos de su red sin sacrificar rendimiento. Es un caso práctico de estado distribuido y coordinación a escala que se lee como una lección de diseño de sistemas, útil si alguna vez tienes que contar peticiones o limitar tráfico globalmente.",
+      "tema": "arquitectura"
+    },
+    {
+      "title": "Un test con un 99 % de fiabilidad es casi una moneda al aire: Bayes, simulado",
+      "url": "https://primerpy.medium.com/a-99-accurate-test-is-a-coin-flip-bayes-theorem-simulated-5a7d7f148b13",
+      "source": "Medium: Data Science",
+      "summary": "Con un ejemplo de cribado médico, el artículo simula el teorema de Bayes para mostrar por qué un test con un 99 % de sensibilidad y especificidad puede producir más falsos positivos que aciertos. Deja clara la intuición sobre tasas base y probabilidad condicional, algo que se aplica igual a métricas de producto, alertas o cualquier análisis de datos.",
+      "tema": "datos"
+    },
+    {
+      "title": "Cinco de las seis variantes habituales de búsqueda binaria fallan los property tests",
+      "url": "https://primerpy.medium.com/binary-search-bugs-5-of-6-common-variants-fail-property-tests-cba22f363f3b",
+      "source": "Medium: Programming",
+      "summary": "El autor somete a property tests las variantes más comunes de la búsqueda binaria y muestra que casi todas fallan en los bordes, con la historia de un algoritmo publicado en 1946 que tardó dieciséis años en tener una implementación sin errores. Es una lección sobre invariantes y casos límite que se traslada a cualquier código que maneje índices y rangos.",
+      "tema": "programacion"
+    },
+    {
+      "title": "Cifrar la URL no basta: por qué un token puede falsificarse sin la clave",
+      "url": "https://oguzhankrcb.medium.com/encrypting-a-url-isnt-enough-79a30414bc06",
+      "source": "Medium: Web Development",
+      "summary": "Un caso práctico sobre tokens que viajan en la URL: cifrarlos no impide que un usuario que conoce la estructura del dato pueda fabricar otro sin la clave. Explica por qué conviene cifrar y además autenticar, y ayuda a detectar diseños inseguros en flujos con enlaces mágicos o tokens de acceso.",
+      "tema": "web"
+    }
+  ]
+}

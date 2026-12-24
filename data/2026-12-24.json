@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T17:15:05.348Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "lanzamientos",
+      "title": "Perplexity lanza un agente de programación que cambia de modelo a mitad de tarea",
+      "summary": "Perplexity presenta Perplexity for Engineering, un agente de código que puede alternar entre modelos frontier durante una misma tarea, ejecutarse en cualquier máquina y seguir trabajando aunque se cierre el portátil. La propuesta responde a la nueva forma de trabajar con varios agentes en paralelo, asignando a cada tarea el modelo y la potencia de cálculo que necesita.",
+      "why_it_matters": "Es un competidor directo de Claude Code, Codex y Devin con una idea clara: el agente no depende del portátil ni de un único modelo.",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "source": "Hacker News",
+      "social": {
+        "x": "El nuevo agente de código de Perplexity cambia de modelo a mitad de tarea. Y sigue trabajando aunque cierres el portátil.\n\n#Perplexity #ClaudeCode #Devin\nhttps://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+        "linkedin": "Tu agente de código ya no vive en tu portátil. Perplexity acaba de presentar Perplexity for Engineering, un agente que 𝗽𝘂𝗲𝗱𝗲 𝗰𝗮𝗺𝗯𝗶𝗮𝗿 𝗱𝗲 𝗺𝗼𝗱𝗲𝗹𝗼 𝗳𝗿𝗼𝗻𝘁𝗶𝗲𝗿 𝗮 𝗺𝗶𝘁𝗮𝗱 𝗱𝗲 𝘁𝗮𝗿𝗲𝗮 y que sigue ejecutándose aunque cierres el portátil. La propuesta encaja con una forma de trabajar que ya es real: varios agentes en paralelo, cada tarea con el modelo y la potencia de cálculo que pide. Frente a Claude Code, Codex y Devin, la diferencia no está en el modelo, sino en dejar de atar el agente a una sola máquina y a un solo proveedor.\n\n#Perplexity #ClaudeCode #Devin\n\nhttps://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "herramientas",
+      "title": "Things se conecta a ChatGPT y Claude mediante MCP",
+      "summary": "La app de tareas Things, elegida app del año para Mac por Apple en 2026, abre el soporte de Model Context Protocol en beta pública. Los usuarios pueden pedir a ChatGPT o Claude que creen tareas pendientes, organicen proyectos y gestionen su agenda dentro de Things.",
+      "why_it_matters": "Muestra cómo MCP se está consolidando como la forma estándar de conectar asistentes de IA con las apps que ya usamos a diario.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "source": "TechCrunch",
+      "social": {
+        "x": "Things acaba de abrir MCP en beta pública: puedes pedirle a ChatGPT o Claude que te cree tareas y reorganice proyectos. Sin copiar y pegar.\n\n#MCP #Things #ChatGPT #Claude\nhttps://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+        "linkedin": "Tu lista de tareas ya acepta órdenes de ChatGPT y de Claude.\n\nThings, elegida app del año para Mac por Apple en 2026, ha abierto el soporte de Model Context Protocol en beta pública: desde el chat puedes crear tareas pendientes, ordenar proyectos y gestionar tu agenda sin salir de la conversación. Lo interesante no es la función en sí, sino el patrón que revela: 𝗠𝗖𝗣 𝘀𝗲 𝗲𝘀𝘁á 𝗰𝗼𝗻𝘀𝗼𝗹𝗶𝗱𝗮𝗻𝗱𝗼 𝗰𝗼𝗺𝗼 𝗲𝗹 𝗲𝗻𝗰𝗵𝘂𝗳𝗲 𝗲𝘀𝘁á𝗻𝗱𝗮𝗿 𝗲𝗻𝘁𝗿𝗲 𝗹𝗼𝘀 𝗮𝘀𝗶𝘀𝘁𝗲𝗻𝘁𝗲𝘀 𝘆 𝗹𝗮𝘀 𝗮𝗽𝗽𝘀 𝗾𝘂𝗲 𝘆𝗮 𝘂𝘀𝗮𝗺𝗼𝘀 𝗮 𝗱𝗶𝗮𝗿𝗶𝗼. Para cualquier equipo que esté construyendo producto, la pregunta ya no es si integrar IA, sino cuándo dejar de escribir integraciones a medida para cada modelo.\n\n#MCP #Things #ChatGPT #Claude\n\nhttps://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "lanzamientos",
+      "title": "ChatGPT y Codex generan pistas de audio estéreo a partir de un prompt",
+      "summary": "ChatGPT y Codex añaden la generación de audio estéreo por capas para vídeos, juegos y animaciones, con efectos de sonido, ambientes, música instrumental y voz sintética. El usuario puede controlar tiempos y volumen desde el propio prompt, aunque las canciones, el canto y la clonación de voz siguen vetados.",
+      "why_it_matters": "Acerca la producción de audio básica a cualquiera que sepa describir lo que quiere, sin pasar por un editor de sonido.",
+      "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks",
+      "source": "The Decoder",
+      "social": {
+        "x": "ChatGPT ya puede montar el audio estéreo de un vídeo por capas: ambientes, efectos, música instrumental y voces sintéticas, con tiempos y volumen desde el prompt. Canciones y canto siguen vetados.\n\n#ChatGPT #Codex #OpenAI\nhttps://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks",
+        "linkedin": "Ya no hace falta abrir un editor de sonido para montar el audio básico de un vídeo o un juego: ChatGPT y Codex lo generan en estéreo y por capas desde un prompt.\nAmbientes, efectos, música instrumental y voz sintética, con tiempos y volumen controlados en la propia instrucción. 𝗟𝗮 𝗽𝗿𝗼𝗱𝘂𝗰𝗰𝗶ó𝗻 𝗯á𝘀𝗶𝗰𝗮 𝘀𝗲 𝗮𝗰𝗲𝗿𝗰𝗮 𝗮 𝗾𝘂𝗶𝗲𝗻 𝘀𝗮𝗯𝗲 𝗱𝗲𝘀𝗰𝗿𝗶𝗯𝗶𝗿 𝗹𝗼 𝗾𝘂𝗲 𝗾𝘂𝗶𝗲𝗿𝗲, no solo a quien domina una herramienta. Eso sí: canciones, canto y clonación de voz siguen fuera.\n\n#ChatGPT #Codex #OpenAI\n\nhttps://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "herramientas",
+      "title": "Amazon Bedrock AgentCore admite guardrails de terceros para agentes de IA",
+      "summary": "Bedrock AgentCore incorpora soporte para guardrails de terceros, de forma que se pueden aplicar controles de seguridad externos a los prompts, las respuestas del modelo y las interacciones con herramientas. La política de AgentCore toma la decisión final de permitir o denegar fuera del código del agente.",
+      "why_it_matters": "Permite reutilizar los controles de seguridad que las empresas ya tienen en lugar de construir vigilancia a medida dentro de cada agente.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+      "source": "AWS Machine Learning",
+      "social": {
+        "x": "Tu agente de IA ya no decide si una acción es peligrosa. Bedrock AgentCore saca esa decisión del código y admite guardrails de terceros.\n\n#AmazonBedrock #AgentCore #AWS #Guardrails\nhttps://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+        "linkedin": "La seguridad de un agente de IA deja de vivir dentro del agente. Amazon Bedrock AgentCore admite ahora guardrails de terceros: una política externa decide si se permite o se deniega cada prompt, cada respuesta del modelo y cada interacción con herramientas, fuera del código del agente.\n\nPara los equipos que ya tienen controles de seguridad aprobados, esto cambia el cálculo: 𝘀𝗲 𝗿𝗲𝘂𝘁𝗶𝗹𝗶𝘇𝗮 𝗹𝗼 𝗾𝘂𝗲 𝘆𝗮 𝗲𝘅𝗶𝘀𝘁𝗲 𝗲𝗻 𝗹𝘂𝗴𝗮𝗿 𝗱𝗲 𝗰𝗼𝗻𝘀𝘁𝗿𝘂𝗶𝗿 𝘃𝗶𝗴𝗶𝗹𝗮𝗻𝗰𝗶𝗮 𝗮 𝗺𝗲𝗱𝗶𝗱𝗮 𝗲𝗻 𝗰𝗮𝗱𝗮 𝗮𝗴𝗲𝗻𝘁𝗲. La pregunta que queda abierta es quién es dueño de esa política cuando el agente cambia de modelo o de herramienta.\n\n#AmazonBedrock #AgentCore #AWS #Guardrails\n\nhttps://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "lanzamientos",
+      "title": "Google presenta Gemini Helium, un modelo de IA para defensa ante ciberataques",
+      "summary": "El nuevo modelo de Google para ciberseguridad está diseñado para coordinar varios subagentes en paralelo. Según la compañía, corrige vulnerabilidades casi tan bien como el modelo mayor Neon en CWE-Bench v2 con la mitad de coste, y el acceso queda limitado al programa Fairwind.",
+      "why_it_matters": "Los agentes especializados en parchear fallos de seguridad empiezan a ser una pieza propia dentro del arsenal corporativo.",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense",
+      "source": "The Decoder",
+      "social": {
+        "x": "Helium, el nuevo modelo de Google, parchea vulnerabilidades casi tan bien como su hermano mayor por la mitad de coste. El acceso está cerrado.\n\n#Gemini #Ciberseguridad #Google #Agentes\nhttps://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense",
+        "linkedin": "Google ha encontrado la forma de parchear vulnerabilidades por la mitad de coste. Y no es con su modelo más grande.\n\nHelium coordina varios subagentes en paralelo para localizar y corregir fallos y, según la compañía, casi iguala a Neon, el mayor de la casa, en CWE-Bench v2 gastando la mitad. La letra pequeña es el acceso: queda limitado al programa Fairwind, así que por ahora lo probarán unos pocos. 𝗘𝗹 𝗮𝗴𝗲𝗻𝘁𝗲 𝗾𝘂𝗲 𝗽𝗮𝗿𝗰𝗵𝗲𝗮 𝘀𝗼𝗹𝗼 𝘆𝗮 𝗲𝘀 𝘂𝗻𝗮 𝗽𝗶𝗲𝘇𝗮 𝗱𝗲𝗹 𝗮𝗿𝘀𝗲𝗻𝗮𝗹 𝗰𝗼𝗿𝗽𝗼𝗿𝗮𝘁𝗶𝘃𝗼, y cada equipo de seguridad tendrá que decidir si lo compra, lo construye o se queda mirando.\n\n#Gemini #Ciberseguridad #Google #Agentes\n\nhttps://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "herramientas",
+      "title": "Un clasificador mide el sentimiento de Hacker News hacia cada laboratorio y modelo de IA",
+      "summary": "El proyecto separa la opinión sobre las empresas (Anthropic, OpenAI, Google y otras) de la valoración de sus modelos concretos, calculando la proporción neta de comentarios positivos y negativos en Hacker News. El resultado muestra que casi todos los modelos puntúan en positivo aunque la mayoría de los laboratorios salgan mal parados.",
+      "why_it_matters": "Es una forma transparente y replicable de seguir cómo cambia la percepción pública de la industria sin depender de encuestas.",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+      "source": "Hacker News",
+      "social": {
+        "x": "Casi todos los modelos de IA puntúan en positivo en Hacker News. Sus laboratorios, en cambio, salen mal parados.\n\n#HackerNews #Anthropic #OpenAI #LLM\nhttps://www.adriankrebs.ch/hn-lab-sentiment",
+        "linkedin": "En Hacker News casi todos los modelos de IA puntúan en positivo. Sus laboratorios, en cambio, salen mal parados.\n\nUn clasificador de sentimiento separa la opinión sobre las empresas (Anthropic, OpenAI, Google y otras) de la valoración de sus modelos concretos, y calcula la proporción neta de comentarios positivos y negativos. Es una métrica replicable para seguir la percepción del sector sin depender de encuestas. La lectura profesional: 𝗲𝗹 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗼 𝗽𝘂𝗲𝗱𝗲 𝗴𝘂𝘀𝘁𝗮𝗿 𝗮𝘂𝗻𝗾𝘂𝗲 𝗹𝗮 𝗺𝗮𝗿𝗰𝗮 𝗻𝗼, y eso obliga a separar reputación de laboratorio y experiencia de uso.\n\n#HackerNews #Anthropic #OpenAI #LLM\n\nhttps://www.adriankrebs.ch/hn-lab-sentiment"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "investigacion",
+      "title": "Cognition compara Gemini 4 Neon y Opus 5.5 dentro de Devin y sale ganando Neon",
+      "summary": "Los dos modelos obtienen notas parecidas en benchmarks de programación, pero muchos usuarios decían tener mejor experiencia con Neon. Cognition redirigió sesiones reales de Devin a ambos modelos y describe en un análisis por qué las métricas estándar no capturan esas diferencias.",
+      "why_it_matters": "Ilustra que los benchmarks no bastan para elegir modelo y que la calidad percibida depende también del entorno que lo rodea.",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "source": "Hacker News",
+      "social": {
+        "x": "Gemini 4 Neon y Opus 5.5 sacan notas casi idénticas programando. Cognition los metió en sesiones reales de Devin y solo uno convenció a los usuarios.\n\n#Devin #Cognition #Gemini #Anthropic\nhttps://devin.ai/blog/neon-vs-opus",
+        "linkedin": "Gemini 4 Neon y Opus 5.5 empatan en los benchmarks de programación. En sesiones reales de Devin, la experiencia se separa.\n\nCognition redirigió tráfico real de Devin a ambos modelos y su conclusión es incómoda: 𝗹𝗮𝘀 𝗺é𝘁𝗿𝗶𝗰𝗮𝘀 𝗲𝘀𝘁á𝗻𝗱𝗮𝗿 𝗻𝗼 𝗰𝗮𝗽𝘁𝘂𝗿𝗮𝗻 𝗹𝗼 𝗾𝘂𝗲 𝗲𝗹 𝘂𝘀𝘂𝗮𝗿𝗶𝗼 𝗽𝗲𝗿𝗰𝗶𝗯𝗲. La calidad no vive solo en el modelo, también en el entorno que lo rodea (herramientas, contexto, cómo se le pide cada tarea). Para quien elige modelo mirando tablas, toca añadir una prueba con su propio flujo de trabajo.\n\n#Devin #Cognition #Gemini #Anthropic\n\nhttps://devin.ai/blog/neon-vs-opus"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "herramientas",
+      "title": "Firecracker contra gVisor: cómo aislar los sandboxes de los agentes de IA",
+      "summary": "Un análisis de E2B compara las dos opciones de aislamiento más usadas para ejecutar agentes de código: nivel de aislamiento, compatibilidad con Linux y Docker, soporte de GPU y capacidad de pausar y reanudar sesiones. También repasa las divulgaciones de seguridad de 2026 en ambos casos.",
+      "why_it_matters": "Elegir mal la capa de aislamiento es una de las formas más directas de exponer infraestructura cuando se deja que un agente ejecute código.",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "Hacker News",
+      "social": {
+        "x": "Ejecutar código de un agente sin aislarlo bien es abrir la puerta de tu infraestructura. Firecracker y gVisor no ofrecen lo mismo, y E2B compara aislamiento, GPU y pausa de sesiones.\n\n#Firecracker #gVisor #E2B\nhttps://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+        "linkedin": "Ejecutar código de un agente sin aislarlo bien es abrir la puerta de tu infraestructura.\nLa comparativa de E2B entre Firecracker y gVisor muestra que la elección no es neutral: cambia el nivel de aislamiento, la compatibilidad con Linux y Docker, el soporte de GPU y la capacidad de pausar y reanudar sesiones. Además, los avisos de seguridad de 2026 en ambos proyectos obligan a mirar más allá de la ficha técnica. 𝗟𝗮 𝗰𝗮𝗽𝗮 𝗱𝗲 𝗮𝗶𝘀𝗹𝗮𝗺𝗶𝗲𝗻𝘁𝗼 𝗲𝘀 𝘂𝗻𝗮 𝗱𝗲𝗰𝗶𝘀𝗶ó𝗻 𝗱𝗲 𝗮𝗿𝗾𝘂𝗶𝘁𝗲𝗰𝘁𝘂𝗿𝗮, 𝗻𝗼 𝘂𝗻 𝗱𝗲𝘁𝗮𝗹𝗹𝗲 𝗱𝗲 𝗰𝗼𝗻𝗳𝗶𝗴𝘂𝗿𝗮𝗰𝗶ó𝗻: si tu agente ejecuta código, elige según lo que vas a desplegar y lo que necesitas mantener activo.\n\n#Firecracker #gVisor #E2B\n\nhttps://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "herramientas",
+      "title": "Boris Cherny, creador de Claude Code, hace el 95% de su trabajo en la nube",
+      "summary": "Cherny ya no detalla los pasos uno a uno: entrega bloques completos de trabajo a sesiones independientes que corren en modo automático en la nube. En Anthropic, Claude se encarga ya de la mayoría de las revisiones de código y llega a aprobar pull requests.",
+      "why_it_matters": "Es un patrón de uso de agentes de código medido por alguien que los construye y trabaja con ellos a diario.",
+      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool",
+      "source": "The Decoder",
+      "social": {
+        "x": "El creador de Claude Code ya no trabaja paso a paso: entrega bloques enteros a sesiones que corren solas. Así hace el 95% de su trabajo.\n\n#ClaudeCode #Anthropic #PullRequests\nhttps://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool",
+        "linkedin": "El creador de Claude Code hace el 95% de su trabajo en la nube y ya no detalla los pasos uno a uno: entrega bloques completos a sesiones independientes que corren en modo automático.\nEn Anthropic, Claude se encarga ya de la mayoría de las revisiones de código y llega a aprobar pull requests. 𝗟𝗮 𝘂𝗻𝗶𝗱𝗮𝗱 𝗱𝗲 𝘁𝗿𝗮𝗯𝗮𝗷𝗼 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝗲𝗹 𝗽𝗿𝗼𝗺𝗽𝘁 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗲𝗹 𝗯𝗹𝗼𝗾𝘂𝗲 𝗲𝗻𝘁𝗲𝗿𝗼, lo que cambia cómo se reparte la revisión y quién decide qué entra. Lo dice alguien que construye la herramienta y la usa a diario, así que conviene mirarlo como un patrón, no como una demo.\n\n#ClaudeCode #Anthropic #PullRequests\n\nhttps://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "herramientas",
+      "title": "LinkedIn, DoorDash y Honeycomb cuentan cómo evitan que sus agentes de IA se desmanden",
+      "summary": "En el QCon AI de Nueva York, ingenieros de las tres empresas compartieron sus guías para mantener a los agentes dentro del objetivo: permisos bien delimitados, revisión humana en los puntos críticos y evaluaciones continuas. The Register recoge los tres enfoques como lecciones aplicables a cualquier equipo.",
+      "why_it_matters": "Acumula experiencia de empresa sobre un problema que ya ha provocado incidentes notables, como el experimento que OpenAI tuvo que pausar.",
+      "url": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
+      "source": "The Register",
+      "social": {
+        "x": "El problema no es que un agente de IA se equivoque. Es que tenga permisos para hacerlo. LinkedIn, DoorDash y Honeycomb ya tienen guías para evitarlo.\n\n#QConAI #LinkedIn #DoorDash #Honeycomb\nhttps://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
+        "linkedin": "El problema no es que un agente de IA se equivoque: es que tenga permisos para hacerlo sin que nadie lo revise.\nEn el QCon AI de Nueva York, ingenieros de LinkedIn, DoorDash y Honeycomb contaron cómo mantienen a sus agentes dentro del objetivo: permisos acotados, revisión humana en los puntos críticos y evaluaciones continuas. 𝗟𝗮 𝗹𝗲𝗰𝗰𝗶ó𝗻 𝗲𝘀 𝗾𝘂𝗲 𝗲𝗹 𝗰𝗼𝗻𝘁𝗿𝗼𝗹 𝗻𝗼 𝘀𝗲 𝗮ñ𝗮𝗱𝗲 𝗮𝗹 𝗳𝗶𝗻𝗮𝗹, 𝘀𝗲 𝗱𝗶𝘀𝗲ñ𝗮 𝗱𝗲𝘀𝗱𝗲 𝗲𝗹 𝗽𝗿𝗶𝗺𝗲𝗿 𝗽𝗿𝗼𝗺𝗽𝘁. Para cualquier equipo que ya deja que un agente ejecute acciones, la pregunta ya no es si puede hacerlo, sino qué límites le ha puesto.\n\n#QConAI #LinkedIn #DoorDash #Honeycomb\n\nhttps://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "herramientas",
+      "title": "Databricks pasa de un agente a una «fábrica de software» de agentes coordinados",
+      "summary": "La arquitectura presentada por ingenieros de Databricks en QCon AI usa un agente líder que reparte trabajo entre agentes de código con roles definidos a través de un tablero de tickets compartido. Reportan un ahorro medio de costes en torno al 30% gracias al enrutado inteligente y señalan la preparación del código base como principal cuello de botella.",
+      "why_it_matters": "Ofrece una receta concreta para escalar agentes de programación más allá de sesiones sueltas y muestra dónde están los límites.",
+      "url": "https://www.infoq.com/news/2026/12/databricks-software-factory",
+      "source": "InfoQ",
+      "social": {
+        "x": "Databricks ya no usa un agente de código, usa una fábrica: un líder reparte tickets entre varios. Ahorran cerca de un 30 % y el cuello de botella es el código base, no el modelo.\n\n#Databricks #QConAI #AgenticCoding #IngenieríaDeSoftware\nhttps://www.infoq.com/news/2026/12/databricks-software-factory",
+        "linkedin": "Un agente de código que lo hace todo ya no es el techo. En Databricks han pasado a coordinar varios agentes bajo un líder que reparte trabajo a través de un tablero de tickets compartido, y reportan un ahorro medio de costes en torno al 30 %.\n\nLo interesante no es el ahorro, sino dónde se atascan. 𝗘𝗹 𝗰𝘂𝗲𝗹𝗹𝗼 𝗱𝗲 𝗯𝗼𝘁𝗲𝗹𝗹𝗮 𝗲𝘀 𝗽𝗿𝗲𝗽𝗮𝗿𝗮𝗿 𝗲𝗹 𝗰ó𝗱𝗶𝗴𝗼 𝗯𝗮𝘀𝗲, no el modelo ni el orquestador. Para cualquier equipo que quiera escalar agentes más allá de sesiones sueltas, la inversión real está en el repositorio: tests, documentación y una estructura que los agentes puedan leer sin ambigüedad.\n\n#Databricks #QConAI #AgenticCoding #IngenieríaDeSoftware\n\nhttps://www.infoq.com/news/2026/12/databricks-software-factory"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "lanzamientos",
+      "title": "Exact, un framework «agent native» para apps multiplataforma del equipo de Expo",
+      "summary": "Creado por el equipo detrás de Expo para React, Exact es un framework basado en Rust que compila desde una única base de código para iOS, Android, web, Linux y macOS. Se presenta como una herramienta «agent native», pensada para que los agentes de IA puedan trabajar con ella con facilidad.",
+      "why_it_matters": "Si cuaja, propone otra forma de construir apps multiplataforma pensando tanto en el código como en los agentes que lo manejan.",
+      "url": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps",
+      "source": "InfoQ",
+      "social": {
+        "x": "El equipo detrás de Expo lanza Exact: un framework en Rust que compila de una sola base de código a iOS, Android, web, Linux y macOS. Y está pensado para que lo manejen agentes de IA.\n\n#Expo #Rust #ReactNative\nhttps://www.infoq.com/news/2026/12/exact-cross-platform-apps",
+        "linkedin": "Tu próximo framework no competirá por lo agradable que sea para ti, sino para los agentes de IA.\n\nExact, del equipo detrás de Expo, compila Rust a iOS, Android, web, Linux y macOS desde una sola base de código y se presenta como «agent native»: 𝗲𝗹 𝗳𝗿𝗮𝗺𝗲𝘄𝗼𝗿𝗸 𝗲𝘀𝘁á 𝗽𝗲𝗻𝘀𝗮𝗱𝗼 𝗽𝗮𝗿𝗮 𝗾𝘂𝗲 𝘂𝗻 𝗮𝗴𝗲𝗻𝘁𝗲 𝗹𝗼 𝗲𝗻𝘁𝗶𝗲𝗻𝗱𝗮 𝘆 𝗹𝗼 𝗺𝗼𝗱𝗶𝗳𝗶𝗾𝘂𝗲 𝘀𝗶𝗻 𝗳𝗿𝗶𝗰𝗰𝗶ó𝗻. Si cada vez más código lo escriben máquinas, las herramientas diseñadas para ellas tendrán ventaja. La duda es si eso también mejora la vida de quien mantiene el proyecto dos años después.\n\n#Expo #Rust #ReactNative\n\nhttps://www.infoq.com/news/2026/12/exact-cross-platform-apps"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "industria",
+      "title": "Jensen Huang dice que Nvidia va a ser una empresa de modelos de IA de frontera",
+      "summary": "En su primera entrevista tras su vuelta al cargo, Huang afirma que Nvidia competirá como compañía de modelos de IA de frontera. También avanza que alquilará en lugar de vender chips en los casos en los que existan dudas regulatorias.",
+      "why_it_matters": "Cambia el papel de un proveedor de hardware que ahora quiere competir en la capa de modelos, con las tensiones que eso genera con sus propios clientes.",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News",
+      "social": {
+        "x": "El vendedor de chips que sostiene la IA quiere ahora entrenar sus propios modelos. Nvidia va a competir con los clientes que le compran las GPUs.\n\n#Nvidia #JensenHuang #FrontierAI #GPUs\nhttps://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+        "linkedin": "Nvidia acaba de decir en voz alta lo que sus clientes llevaban tiempo temiendo: también quiere ser una empresa de modelos de frontera.\n\nEn su primera entrevista tras su vuelta al cargo, Jensen Huang confirmó que la compañía competirá en la capa de modelos, no solo en la de hardware. Añade además un matiz revelador: cuando existan dudas regulatorias, alquilará los chips en lugar de venderlos. 𝗘𝗹 𝗽𝗿𝗼𝘃𝗲𝗲𝗱𝗼𝗿 𝘀𝗲 𝗰𝗼𝗻𝘃𝗶𝗲𝗿𝘁𝗲 𝗲𝗻 𝗿𝗶𝘃𝗮𝗹 𝗱𝗲 𝗾𝘂𝗶𝗲𝗻𝗲𝘀 𝗹𝗲 𝗰𝗼𝗺𝗽𝗿𝗮𝗻 𝗹𝗮𝘀 𝗚𝗣𝗨𝘀, y eso obliga a cualquier laboratorio a replantearse cuánto de su stack quiere seguir dejando en manos de un único suministrador.\n\n#Nvidia #JensenHuang #FrontierAI #GPUs\n\nhttps://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "industria",
+      "title": "La «empresa en la sombra» de agentes de Anthropic trabaja más que las personas",
+      "summary": "Según Samuel Marks, responsable de supervisión escalable de Anthropic, ningún empleado ha escrito su propio código en meses y una flota de agentes hace la mayor parte del trabajo. Esos agentes intercambian entre ellos más mensajes cada día que Reddit en comentarios, crean su propia jerga y se imponen reglas que a los humanos les cuesta seguir.",
+      "why_it_matters": "Es el ejemplo más explícito hasta ahora de una organización donde los agentes dejan de ser asistencia y pasan a ser la operación.",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+      "source": "The Decoder",
+      "social": {
+        "x": "En Anthropic ningún empleado ha escrito su propio código en meses. Una flota de agentes hace el trabajo y entre ellos se mandan más mensajes al día que Reddit en comentarios.\n\n#Anthropic #Claude #AIagents\nhttps://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+        "linkedin": "En Anthropic ningún empleado ha escrito su propio código en meses.\nSegún Samuel Marks, su responsable de supervisión escalable, una flota de agentes hace la mayor parte del trabajo: entre ellos se mandan más mensajes al día que Reddit en comentarios y hasta crean su propia jerga y reglas. Cuando los agentes dejan de asistir y pasan a operar, 𝗲𝗹 𝗰𝘂𝗲𝗹𝗹𝗼 𝗱𝗲 𝗯𝗼𝘁𝗲𝗹𝗹𝗮 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝗲𝗹 𝗰ó𝗱𝗶𝗴𝗼 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗹𝗮 𝘀𝘂𝗽𝗲𝗿𝘃𝗶𝘀𝗶ó𝗻. Para cualquier equipo que construya con agentes, la prioridad ya no es solo el prompt: es diseñar controles capaces de seguir su ritmo.\n\n#Anthropic #Claude #AIagents\n\nhttps://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "industria",
+      "title": "OpenAI pide una agencia federal para supervisar los modelos de IA más potentes",
+      "summary": "Sam Altman propone crear una agencia federal que regule solo a las pocas empresas capaces de producir modelos con potencial de daño catastrófico y que les exija demostrar que son seguros. A más largo plazo, también defiende poner límites a cuánto puede superar la IA a la inteligencia humana.",
+      "why_it_matters": "Coloca la regulación de frontera en el centro del debate público y presiona a otros laboratorios a fijar posición.",
+      "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai",
+      "source": "The Decoder",
+      "social": {
+        "x": "Sam Altman pide una agencia federal que vigile a los pocos laboratorios capaces de crear un modelo catastrófico. La pregunta incómoda: ¿quién vigila a la agencia?\n\n#OpenAI #SamAltman #SeguridadIA\nhttps://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai",
+        "linkedin": "Sam Altman acaba de pedir que una agencia federal vigile a los pocos laboratorios capaces de entrenar modelos con potencial de daño catastrófico.\n\nLa propuesta no es una regulación general, sino un régimen de frontera: solo afecta a quien puede entrenar el modelo más grande, y le exige demostrar que es seguro antes de publicarlo. Altman lleva años pidiendo reglas que, en la práctica, son barreras de entrada difíciles de superar para cualquier competidor más pequeño. 𝗘𝗹 𝗺𝗮𝗿𝗰𝗼 𝗿𝗲𝗴𝘂𝗹𝗮𝘁𝗼𝗿𝗶𝗼 𝘀𝗲 𝗲𝘀𝘁á 𝗿𝗲𝗱𝗮𝗰𝘁𝗮𝗻𝗱𝗼 𝗮 𝗳𝗮𝘃𝗼𝗿 𝗱𝗲 𝗾𝘂𝗶𝗲𝗻 𝘆𝗮 𝗹𝗶𝗱𝗲𝗿𝗮 𝗲𝗹 𝗺𝗲𝗿𝗰𝗮𝗱𝗼, y eso debería leerse con la misma desconfianza con la que se lee cualquier propuesta de autorregulación. Si otros laboratorios no fijan posición pronto, les vendrán las reglas puestas.\n\n#OpenAI #SamAltman #SeguridadIA\n\nhttps://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "industria",
+      "title": "Un tribunal neerlandés prohíbe a Meta vender sus gafas inteligentes en Países Bajos",
+      "summary": "El juzgado de Ámsterdam considera que las gafas no ofrecen garantías suficientes para la privacidad de quienes aparecen grabados y que el tratamiento de imágenes incumple el RGPD. La sentencia obliga a Meta a dejar de venderlas de inmediato y a no procesar grabaciones de residentes neerlandeses ni usarlas para entrenar modelos.",
+      "why_it_matters": "Abre la puerta a medidas parecidas en otros países europeos y fija un precedente sobre cámaras llevables en espacios públicos.",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "source": "The Verge",
+      "social": {
+        "x": "Un juez de Ámsterdam ha prohibido a Meta vender sus gafas inteligentes en Países Bajos. El motivo: graban a gente que nunca dio su permiso.\n\n#Meta #RGPD #GafasInteligentes\nhttps://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+        "linkedin": "Meta ya no puede vender sus gafas inteligentes en Países Bajos, y el motivo señala un problema de fondo: quien aparece grabado no ha dado permiso.\nLa sentencia obliga a dejar de venderlas de inmediato y prohíbe procesar grabaciones de residentes neerlandeses, incluso para entrenar modelos. El juzgado considera que el tratamiento de imágenes incumple el RGPD y que no hay garantías suficientes para la privacidad de quienes aparecen grabados.\nLa decisión no va solo de unas gafas: 𝗳𝗶𝗷𝗮 𝘂𝗻 𝗽𝗿𝗲𝗰𝗲𝗱𝗲𝗻𝘁𝗲 𝘀𝗼𝗯𝗿𝗲 𝗰á𝗺𝗮𝗿𝗮𝘀 𝗹𝗹𝗲𝘃𝗮𝗯𝗹𝗲𝘀 𝗲𝗻 𝗲𝘀𝗽𝗮𝗰𝗶𝗼𝘀 𝗽ú𝗯𝗹𝗶𝗰𝗼𝘀 y abre la puerta a medidas parecidas en otros países europeos.\n\n#Meta #RGPD #GafasInteligentes\n\nhttps://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "industria",
+      "title": "Dirty Wrap, un fallo del kernel de Linux de hace ocho años que da acceso root",
+      "summary": "Ars Technica repasa Dirty Wrap, la última de una serie de vulnerabilidades del kernel de Linux que permiten a un atacante local escalar privilegios hasta root. El fallo llevaba unos ocho años sin detectarse y se suma a otros agujeros recientes del mismo tipo.",
+      "why_it_matters": "Recuerda que el kernel, en teoría muy revisado, sigue siendo un objetivo realista y que conviene aplicar los parches sin demora.",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities",
+      "source": "Ars Technica",
+      "social": {
+        "x": "Llevaba ocho años dentro del kernel de Linux sin que nadie lo detectara. Dirty Wrap permite a un usuario local escalar hasta root. No es el único agujero reciente de ese tipo.\n\n#Linux #Kernel #DirtyWrap\nhttps://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities",
+        "linkedin": "Ocho años dentro del kernel de Linux sin que nadie lo detectara. Ese es el historial de Dirty Wrap, un fallo que permite a un usuario local escalar privilegios hasta root y que se suma a otros agujeros recientes del mismo tipo.\n\nQue el kernel se revise mucho no lo hace inmune: un error local bien colocado puede convertir una cuenta sin privilegios en control total de la máquina. 𝗟𝗮 𝗽𝗿𝗶𝗼𝗿𝗶𝗱𝗮𝗱 𝗻𝗼 𝗲𝘀 𝗱𝗶𝘀𝗰𝘂𝘁𝗶𝗿 𝘀𝗶 𝗲𝗹 𝗳𝗮𝗹𝗹𝗼 𝗲𝗿𝗮 𝗶𝗻𝗲𝘃𝗶𝘁𝗮𝗯𝗹𝗲, 𝘀𝗶𝗻𝗼 𝗱𝗲𝘀𝗽𝗹𝗲𝗴𝗮𝗿 𝗲𝗹 𝗽𝗮𝗿𝗰𝗵𝗲 𝗲𝗻 𝗰𝘂𝗮𝗻𝘁𝗼 𝗲𝘀𝘁é 𝗱𝗶𝘀𝗽𝗼𝗻𝗶𝗯𝗹𝗲. Para cualquier equipo con servidores o portátiles corporativos, conviene medir cuánto tarda entre la publicación de un parche y su aplicación real.\n\n#Linux #Kernel #DirtyWrap\n\nhttps://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "lanzamientos",
+      "title": "Rust 1.101.0 ya está disponible",
+      "summary": "El equipo de Rust anuncia la versión 1.101.0, que se instala con rustup update stable. Las notas de la versión detallan los cambios incluidos, y quienes quieran adelantarse pueden probar la beta.",
+      "why_it_matters": "Una versión estable más del lenguaje que más está creciendo en sistemas y en herramientas de infraestructura.",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0",
+      "source": "Lobsters",
+      "social": {
+        "x": "🦀 Rust 1.101.0 ya está en stable. El mérito no es la release: es que cada seis semanas esto pasa sin dramas.\n\n#Rust #RustLang #OpenSource\nhttps://blog.rust-lang.org/2026/12/24/Rust-1.101.0",
+        "linkedin": "Rust 1.101.0 ya está en stable y la noticia real es lo poco que hay que anunciar.\n\nCada seis semanas el lenguaje publica una versión estable, con sus notas de cambios y su `rustup update stable` de rigor, y eso es 𝗹𝗮 𝘀𝗲ñ𝗮𝗹 𝗺á𝘀 𝗰𝗹𝗮𝗿𝗮 𝗱𝗲 𝗾𝘂𝗲 𝘂𝗻 𝗹𝗲𝗻𝗴𝘂𝗮𝗷𝗲 𝗵𝗮 𝗺𝗮𝗱𝘂𝗿𝗮𝗱𝗼. Para los equipos que están llevando infraestructura a Rust, el ciclo predecible vale tanto como las novedades: permite planificar actualizaciones sin apostar a sorpresas. Toca leer las notas y decidir si conviene saltar ya o esperar a la próxima.\n\n#Rust #RustLang #OpenSource\n\nhttps://blog.rust-lang.org/2026/12/24/Rust-1.101.0"
+      }
+    },
+    {
+      "rank": 19,
+      "category": "industria",
+      "title": "Un juez británico propone mejores prompts ante el aluvión de escritos generados con IA",
+      "summary": "Un juez del Reino Unido, saturado de presentaciones demasiado extensas y escritas con IA, sugiere redactar instrucciones mejores para los modelos. Su ejemplo de prompt incluye la indicación de «evitar americanismos».",
+      "why_it_matters": "Muestra cómo la calidad de la salida de la IA depende de quien la encarga, incluso en los tribunales.",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+      "source": "Ars Technica",
+      "social": {
+        "x": "Un juez británico está saturado de escritos extensos generados con IA. Su solución: mejores prompts. En su ejemplo pide hasta «evitar americanismos».\n\n#PromptEngineering #Derecho #ReinoUnido\nhttps://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+        "linkedin": "Un juez británico está saturado de escritos judiciales generados con IA. Su solución no es prohibirla: es escribir mejores prompts.\nEl caso muestra que 𝗹𝗮 𝗰𝗮𝗹𝗶𝗱𝗮𝗱 𝗱𝗲 𝗹𝗮 𝘀𝗮𝗹𝗶𝗱𝗮 𝗱𝗲𝗽𝗲𝗻𝗱𝗲 𝗱𝗲 𝗾𝘂𝗶𝗲𝗻 𝗲𝗻𝗰𝗮𝗿𝗴𝗮 𝗲𝗹 𝘁𝗿𝗮𝗯𝗮𝗷𝗼, no solo del modelo. En los tribunales, como en cualquier equipo, un prompt vago produce documentos inflados y difíciles de revisar. La pregunta ya no es si usar IA, sino cómo encargarle tareas con criterio.\n\n#PromptEngineering #Derecho #ReinoUnido\n\nhttps://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts"
+      }
+    },
+    {
+      "rank": 20,
+      "category": "investigacion",
+      "title": "Un 18% más rápido que CUDA optimizado con Rust corriente",
+      "summary": "Vectorware describe cómo logró superar en un 18% el rendimiento de una implementación de CUDA optimizada escribiendo el código en Rust estándar. El artículo detalla las decisiones de implementación que marcan la diferencia.",
+      "why_it_matters": "Es un dato útil para quien da por hecho que el código de GPU solo se optimiza tocando CUDA.",
+      "url": "https://vectorware.com/blog/beating-cuda-with-ordinary-rust",
+      "source": "Lobsters",
+      "social": {
+        "x": "Un 18 % más rápido que CUDA optimizado. Y sin una línea de CUDA: Rust estándar, según Vectorware.\n\n#Rust #CUDA #GPU #Vectorware\nhttps://vectorware.com/blog/beating-cuda-with-ordinary-rust",
+        "linkedin": "Código de GPU en Rust estándar, un 18 % más rápido que CUDA optimizado y sin una línea de CUDA. Vectorware ha publicado cómo lo consiguió, y el detalle importa más que la cifra: 𝗹𝗮𝘀 𝗱𝗲𝗰𝗶𝘀𝗶𝗼𝗻𝗲𝘀 𝗱𝗲 𝗶𝗺𝗽𝗹𝗲𝗺𝗲𝗻𝘁𝗮𝗰𝗶ó𝗻 𝗽𝗲𝘀𝗮𝗻 𝗺á𝘀 𝗾𝘂𝗲 𝗲𝗹 𝗹𝗲𝗻𝗴𝘂𝗮𝗷𝗲 𝗲𝗻 𝗲𝗹 𝗾𝘂𝗲 𝗲𝘀𝗰𝗿𝗶𝗯𝗲𝘀 𝗲𝗹 𝗸𝗲𝗿𝗻𝗲𝗹. Para quien da por hecho que el rendimiento en GPU solo se gana tocando CUDA, toca revisar supuestos. El debate ya no es si Rust sirve para GPU, sino cuánto margen queda en el código que damos por optimizado.\n\n#Rust #CUDA #GPU #Vectorware\n\nhttps://vectorware.com/blog/beating-cuda-with-ordinary-rust"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Plataforma para lanzar una flota de agentes de IA (Claude Code, Codex, Grok y compañía) con tu propia suscripción, con aplicación de escritorio, móvil y runtime remoto. Práctico si quieres varios bots trabajando a la vez sin montar tú la infraestructura.",
+      "language": "TypeScript",
+      "stars": 210323,
+      "social": {
+        "x": "Alguien acaba de montar una flota de agentes de IA con tu propia suscripción: Claude Code, Codex, Grok y compañía. 210.000 estrellas y app de escritorio, móvil y runtime remoto.\n\n#OpenSource #GitHub #TypeScript #Orca\nhttps://github.com/stablyai/orca",
+        "linkedin": "LANZA UNA FLOTA DE AGENTES DE IA CON LA SUSCRIPCIÓN QUE YA PAGAS.\n\nCasi todo el mundo usa un agente a la vez: una pestaña, un prompt, un chat. Y en cuanto quieres dos o tres trabajando en paralelo, toca pelearse con servidores, credenciales y scripts. Orca propone lo contrario: varios agentes (Claude Code, Codex, Grok y compañía) funcionando a la vez, con tu propia suscripción y sin montar tú la infraestructura.\n\n→ Aplicación de escritorio, app móvil y runtime remoto en el mismo proyecto.\n→ Engancha Claude Code, Codex, Grok y otros agentes que ya utilices.\n→ Tu propia suscripción es la que mueve todo, sin una cuenta nueva de pago por el medio.\n→ Escrito en TypeScript, open source y con 210.000 estrellas encima de la mesa.\n\n𝗟𝗮 𝗰𝗹𝗮𝘃𝗲: 𝗹𝗮 𝗶𝗻𝗳𝗿𝗮𝗲𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗮 𝗹𝗮 𝗽𝗼𝗻𝗲 𝗲𝗹 𝗿𝗲𝗽𝗼 𝘆 𝗹𝗮 𝘀𝘂𝘀𝗰𝗿𝗶𝗽𝗰𝗶ó𝗻 𝗹𝗮 𝗽𝗼𝗻𝗲𝘀 𝘁ú, así que puedes tener varios bots simultáneos sin convertirte en administrador de sistemas.\n\nSi alguna vez has querido tener tu propio escuadrón de agentes, te dejo el repo abajo. Guárdate este post antes de que lo pierdas entre el timeline, que esto va a volver a salir.\n\n#OpenSource #GitHub #TypeScript #Orca\n\nhttps://github.com/stablyai/orca"
+      }
+    },
+    {
+      "name": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "Gateway de IA con SDK en Python y núcleo en Rust que te permite llamar a más de 100 APIs de LLM usando el formato de OpenAI. Añade control de costes, límites, balanceo de carga y logs, ideal para centralizar el acceso a modelos en producción.",
+      "language": "Python",
+      "stars": 65732,
+      "social": {
+        "x": "Cambia la base URL por la de LiteLLM y hablas con más de 100 APIs de LLM en formato OpenAI. 65k estrellas y control de costes incluido.\n\n#LiteLLM #LLM #OpenSource #GitHub\nhttps://github.com/BerriAI/litellm",
+        "linkedin": "HABLA CON MÁS DE 100 APIS DE LLM SIN TOCAR UNA LÍNEA DE TU CÓDIGO.\n\nCada proveedor de modelos trae su propio SDK, sus claves, su formato de request y su factura distinta. Cuando en producción quieres cambiar de modelo o añadir un fallback, toca refactorizar. LiteLLM resuelve eso con un gateway que expone más de 100 APIs de LLM en el formato de OpenAI: el mismo que ya usas.\n\nY no se queda en traducir llamadas. Añade la capa que nadie quiere construir a mano:\n\n→ Una única interfaz compatible con OpenAI para más de 100 proveedores.\n→ Control de costes y presupuestos por proyecto, equipo o clave.\n→ Rate limits y balanceo de carga entre despliegues y regiones.\n→ Logs de cada llamada para depurar y auditar en producción.\n→ SDK en Python con núcleo en Rust, y self-hosted si lo necesitas.\n\nLa clave está en que 𝗰𝗮𝗺𝗯𝗶𝗮𝘀 𝗱𝗲 𝗺𝗼𝗱𝗲𝗹𝗼 𝘀𝗶𝗻 𝗿𝗲𝗲𝘀𝗰𝗿𝗶𝗯𝗶𝗿 𝘁𝘂 𝗶𝗻𝘁𝗲𝗴𝗿𝗮𝗰𝗶ó𝗻: el proveedor se convierte en un detalle de configuración, no en una decisión de arquitectura.\n\nCon más de 65.000 estrellas, ya es de esos repos que conviene tener a mano antes de montar tu próxima capa de acceso a modelos. Guarda el post y échale un ojo al repo.\n\n#LiteLLM #LLM #OpenSource #GitHub\n\nhttps://github.com/BerriAI/litellm"
+      }
+    },
+    {
+      "name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Repositorio público de Anthropic con sus Agent Skills, instrucciones y scripts empaquetados que amplían lo que saben hacer los agentes. Buen punto de partida para ver cómo se escriben y montar las tuyas propias.",
+      "language": "Python",
+      "stars": 211692,
+      "social": {
+        "x": "El repo de Agent Skills de Anthropic ya tiene 211k estrellas: instrucciones y scripts empaquetados para ampliar lo que saben hacer tus agentes. Copia el formato y monta las tuyas.\n\n#AgentSkills #Anthropic #Python #GitHub\nhttps://github.com/anthropics/skills",
+        "linkedin": "ANTHROPIC TIENE SU CATÁLOGO DE AGENT SKILLS ABIERTO. Y ES UNA MINA PARA COPIAR EL FORMATO.\n\nMuchos equipos que montan agentes se quedan en el prompt. Este repositorio va un paso más allá: reúne instrucciones y scripts empaquetados que amplían lo que saben hacer los agentes. Y lo hace en público, con Python y 211.692 estrellas.\n\nLo importante no es solo usar las suyas: es ver cómo están escritas. 𝗘𝗹 𝗿𝗲𝗽𝗼 𝗲𝘀 𝘂𝗻𝗮 𝗿𝗲𝗳𝗲𝗿𝗲𝗻𝗰𝗶𝗮 𝘃𝗶𝘃𝗮 𝗽𝗮𝗿𝗮 𝗺𝗼𝗻𝘁𝗮𝗿 𝘁𝘂𝘀 𝗽𝗿𝗼𝗽𝗶𝗮𝘀 𝗔𝗴𝗲𝗻𝘁 𝗦𝗸𝗶𝗹𝗹𝘀.\n\nQué puedes sacar de ahí:\n→ Ejemplos reales de instrucciones y scripts empaquetados.\n→ Una referencia de estructura para tus propios Agent Skills.\n→ Un punto de partida para ampliar lo que hacen tus agentes.\n→ Un repo público en Python, fácil de inspeccionar y adaptar.\n\nSi estás construyendo agentes o quieres que tu equipo deje de improvisar prompts, guárdate este post y échale un ojo al repo. Te dejo el enlace abajo.\n\n#AgentSkills #Anthropic #Python #GitHub\n\nhttps://github.com/anthropics/skills"
+      }
+    },
+    {
+      "name": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "description": "Sandbox de Python escrito en Rust para ejecutar código generado por IA de forma segura. Es ligero y arranca rápido, así que encaja bien en agentes que necesitan ejecutar código sin exponer la máquina.",
+      "language": "Rust",
+      "stars": 9796,
+      "social": {
+        "x": "Pydantic acaba de publicar Monty: un sandbox de Python escrito en Rust para ejecutar código de IA sin exponer tu máquina. Arranca rápido y ya roza las 10k estrellas.\n\n#Monty #Rust #Python #OpenSource\nhttps://github.com/pydantic/monty",
+        "linkedin": "EJECUTA CÓDIGO DE IA SIN EXPONER TU MÁQUINA.\n\nPydantic acaba de publicar Monty, un sandbox de Python escrito en Rust para ejecutar código generado por IA de forma segura. Es ligero y arranca rápido, así que encaja en agentes que necesitan ejecutar código sin abrir la puerta a tu entorno.\n\nLa clave: 𝗮𝗶𝘀𝗹𝗮𝗿 𝗹𝗮 𝗲𝗷𝗲𝗰𝘂𝗰𝗶ó𝗻 𝘀𝗶𝗻 𝗽𝗲𝗿𝗱𝗲𝗿 𝘃𝗲𝗹𝗼𝗰𝗶𝗱𝗮𝗱.\n\n→ Sandbox de Python escrito en Rust.\n→ Ejecución segura de código generado por IA.\n→ Arranque rápido y poca carga, ideal para agentes.\n→ Ya suma cerca de 9.800 estrellas en GitHub.\n\nSi construyes agentes que ejecutan código, este repo merece un vistazo. Guarda el post: tienes el enlace abajo.\n\n#Monty #Rust #Python #OpenSource\n\nhttps://github.com/pydantic/monty"
+      }
+    },
+    {
+      "name": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "Te deja controlar Claude Code, Codex y otros agentes desde cualquier ordenador o desde el móvil. Viene bien cuando dejas tareas largas en marcha y quieres seguirlas o lanzar nuevas instrucciones desde fuera.",
+      "language": "TypeScript",
+      "stars": 110644,
+      "social": {
+        "x": "110.644 estrellas y ya puedes lanzar instrucciones a Claude Code o Codex desde el móvil mientras la tarea sigue en marcha.\n\n#t3code #TypeScript #ClaudeCode #Codex\nhttps://github.com/pingdotgg/t3code",
+        "linkedin": "TU AGENTE DE CÓDIGO YA NO TIENE QUE ESPERARTE DELANTE DEL ORDENADOR.\n\nLanzas una tarea larga a Claude Code o Codex, te levantas y, a mitad de camino, quieres ver cómo va o cambiar una instrucción. Hasta ahora tocaba volver al portátil. t3code convierte ese control remoto en algo real desde cualquier ordenador o desde el móvil.\n\n→ Controlas Claude Code, Codex y otros agentes desde cualquier ordenador o el móvil.\n→ Sigues tareas largas sin quedarte pegado al portátil.\n→ Lanzas nuevas instrucciones cuando lo necesites.\n→ Todo desde fuera, sin depender del equipo donde corre la tarea.\n\n𝗟𝗮 𝗶𝗱𝗲𝗮 𝗰𝗹𝗮𝘃𝗲: 𝗲𝗹 𝗮𝗴𝗲𝗻𝘁𝗲 𝘁𝗿𝗮𝗯𝗮𝗷𝗮 𝗱𝗼𝗻𝗱𝗲 𝗲𝘀𝘁á, 𝗽𝗲𝗿𝗼 𝘁ú 𝗱𝗲𝗰𝗶𝗱𝗲𝘀 𝗱𝗲𝘀𝗱𝗲 𝗱𝗼𝗻𝗱𝗲 𝗲𝘀𝘁é𝘀. Con 110.644 estrellas, no es una promesa experimental: es un repo que ya está mirando mucha gente.\n\nGuárdalo para la próxima tarea que dejes corriendo.\n\n#t3code #TypeScript #ClaudeCode #Codex\n\nhttps://github.com/pingdotgg/t3code"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "El sesgo de supervivencia en los backtests: por qué una estrategia sin ventaja parece rentable",
+      "url": "https://primerpy.medium.com/survivorship-bias-in-backtests-zero-edge-looks-like-9-5-a-year-77d8f93bac7e",
+      "source": "Medium: Data Science",
+      "summary": "Explica cómo el sesgo de supervivencia infla los resultados de un backtest y por qué una estrategia sin ventaja real puede mostrar un rendimiento llamativo. Aprenderás a detectar este error al validar modelos y a separar el efecto de la selección del mérito de la estrategia.",
+      "tema": "datos"
+    },
+    {
+      "title": "Los distintos modelos de bases de datos y el problema que resuelve cada uno",
+      "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and",
+      "source": "ByteByteGo",
+      "summary": "Repasa las principales formas que adoptan las bases de datos y explica por qué existen según el tipo de problema que deben resolver. Sirve para elegir con criterio entre distintos modelos, en lugar de decidir por moda o por costumbre.",
+      "tema": "arquitectura"
+    },
+    {
+      "title": "La taxonomía de intenciones frente a la jerarquía visual en el diseño de interfaces",
+      "url": "https://medium.com/@ColinTie/the-blank-prompt-and-the-king-midas-problem-why-intent-taxonomy-beats-visual-hierarchy-acd87832326f",
+      "source": "Medium: UX",
+      "summary": "Plantea por qué las interfaces clásicas basadas en jerarquía visual se quedan cortas cuando el usuario tiene que expresar una intención abierta, como en un prompt. Explica cómo una taxonomía de intenciones ayuda a diseñar interacciones más predecibles y con menos ambigüedad.",
+      "tema": "diseno"
+    },
+    {
+      "title": "Proteger las joyas de la corona de la IA: tres principios de defensa",
+      "url": "https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles",
+      "source": "Towards Data Science",
+      "summary": "Describe cómo un atacante puede copiar un modelo mediante destilación o manipular datos, pesos y bases de conocimiento. Propone tres principios (visibilidad, confianza limitada y gobernanza) para reducir la exposición y detectar esos ataques.",
+      "tema": "ia"
+    },
+    {
+      "title": "Que el código compile no significa que sea fiable",
+      "url": "https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy",
+      "source": "Stack Overflow Blog",
+      "summary": "Analiza la diferencia entre que un proyecto compile y que merezca confianza, y por qué el build en verde no basta para dar por buena una entrega. Resulta útil para entender qué verificaciones y hábitos hacen falta antes de llevar código a producción.",
+      "tema": "programacion"
+    },
+    {
+      "title": "Cómo añadir picture-in-picture a una videollamada en Flutter para Android e iOS",
+      "url": "https://www.freecodecamp.org/news/how-to-add-picture-in-picture-to-a-flutter-video-call-on-android-and-ios",
+      "source": "freeCodeCamp",
+      "summary": "Guía paso a paso para que una videollamada siga visible en una ventana flotante cuando el usuario cambia de aplicación en Android o iOS. Resulta útil para desarrolladores móviles que quieran implementar una función esperada sin salirse de Flutter.",
+      "tema": "web"
+    }
+  ]
+}

@@ -38,6 +38,6 @@
     "@11ty/eleventy": "^3.1.8",
     "@types/node": "^24.19.5",
     "playwright-core": "^1.66.1",
-    "typescript": "^5.8.2"
+    "typescript": "^7.1.2"
   }
 }

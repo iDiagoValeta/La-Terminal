@@ -1,0 +1,355 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T17:13:33.552Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "lanzamientos",
+      "title": "OpenFrogNano-4B: un agente de código open source de 4.000 millones de parámetros",
+      "summary": "OpenFrogNano-4B es un agente de programación open source de 4.000 millones de parámetros basado en Qwen3.5-4. Reproduce y amplía la investigación FrogNano-4B de Microsoft y publica el pipeline de entrenamiento completo, los datasets sintéticos de tareas y el harness de evaluación.",
+      "why_it_matters": "Es un modelo pequeño que se puede ejecutar en local y, sobre todo, un método reproducible para entrenar agentes de código sin depender de un gran laboratorio.",
+      "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent",
+      "source": "InfoQ",
+      "social": {
+        "x": "Un agente de código de 4.000 millones de parámetros que corre en local. Lo llamativo: todo el pipeline de entrenamiento es público.\n\n#OpenSource #Qwen #FrogNano #LLM\nhttps://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent",
+        "linkedin": "Un agente de código de 4.000 millones de parámetros que corre en un portátil. Y no es lo más interesante.\n\nOpenFrogNano-4B reproduce y amplía la investigación FrogNano-4B de Microsoft sobre Qwen3.5-4, y lo hace publicando 𝗲𝗹 𝗽𝗶𝗽𝗲𝗹𝗶𝗻𝗲 𝗰𝗼𝗺𝗽𝗹𝗲𝘁𝗼: 𝗱𝗮𝘁𝗮𝘀𝗲𝘁𝘀 𝘀𝗶𝗻𝘁é𝘁𝗶𝗰𝗼𝘀 𝗱𝗲 𝘁𝗮𝗿𝗲𝗮𝘀, 𝗿𝗲𝗰𝗲𝘁𝗮 𝗱𝗲 𝗲𝗻𝘁𝗿𝗲𝗻𝗮𝗺𝗶𝗲𝗻𝘁𝗼 𝘆 𝗵𝗮𝗿𝗻𝗲𝘀𝘀 𝗱𝗲 𝗲𝘃𝗮𝗹𝘂𝗮𝗰𝗶ó𝗻. Para cualquier equipo que quiera afinar su propio agente de código, el material ya no está detrás de la puerta de un gran laboratorio. Lo que queda por delante es trabajo de ingeniería propio, no ingeniería inversa sobre un secreto industrial.\n\n#OpenSource #Qwen #FrogNano #LLM\n\nhttps://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "herramientas",
+      "title": "Pixel Art Studio, un harness open source para que un agente de código cree juegos de pixel art",
+      "summary": "Este proyecto de Show HN conecta un agente de programación por MCP y le entrega un libro de referencia para construir juegos de pixel art coherentes. Incluye 123 juegos de ejemplo dibujados por código que se pueden jugar y usar como plantilla.",
+      "why_it_matters": "Enseña un patrón práctico para dar contexto y criterios a un agente y obtener resultados visuales consistentes.",
+      "url": "https://pixelart.studio",
+      "source": "Hacker News",
+      "social": {
+        "x": "Un agente de código puede construirte un juego de pixel art coherente si le das el libro de referencia adecuado. 123 juegos de ejemplo, todo open source.\n\n#OpenSource #MCP #PixelArt #Gamedev\nhttps://pixelart.studio",
+        "linkedin": "El problema de pedirle un juego a un agente no es que no sepa programar: es que no sabe dibujar con criterio. Pixel Art Studio lo ataca por el lado del contexto: conecta el agente por MCP y le entrega un libro de referencia con reglas visuales, además de 123 juegos de ejemplo dibujados por código que sirven como plantilla. 𝗟𝗮 𝗹𝗲𝗰𝗰𝗶ó𝗻 𝗻𝗼 𝗲𝘀 𝗲𝗹 𝘃𝗶𝗱𝗲𝗼𝗷𝘂𝗲𝗴𝗼, 𝗲𝘀 𝗲𝗹 𝗽𝗮𝘁𝗿ó𝗻: 𝗰𝗼𝗻𝘁𝗲𝘅𝘁𝗼 𝘆 𝗰𝗿𝗶𝘁𝗲𝗿𝗶𝗼𝘀 𝗲𝘅𝗽𝗹í𝗰𝗶𝘁𝗼𝘀 𝗰𝗼𝗻𝘃𝗶𝗲𝗿𝘁𝗲𝗻 𝘂𝗻𝗮 𝘀𝗮𝗹𝗶𝗱𝗮 𝗮𝗹𝗲𝗮𝘁𝗼𝗿𝗶𝗮 𝗲𝗻 𝗮𝗹𝗴𝗼 𝗰𝗼𝗻𝘀𝗶𝘀𝘁𝗲𝗻𝘁𝗲. Si estás dando herramientas a un agente para que genere interfaz o arte, el cuello de botella está en lo que le enseñas, no en el modelo.\n\n#OpenSource #MCP #PixelArt #Gamedev\n\nhttps://pixelart.studio"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "lanzamientos",
+      "title": "Rabbit R1 se renueva con OS3, un sistema operativo «agéntico»",
+      "summary": "Rabbit actualiza el R1 con OS3, el software que la empresa define como sistema operativo agéntico y que ya llegó a macOS, Windows y Linux en septiembre. La compañía lo presenta como un renacimiento de un dispositivo que en 2024 recibió críticas muy duras por su rendimiento.",
+      "why_it_matters": "Es una segunda oportunidad para uno de los primeros gadgets dedicados a IA y una prueba de si el enfoque de agentes justifica el hardware.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge",
+      "social": {
+        "x": "El gadget de IA que se llevó las críticas más duras de 2024 vuelve con un sistema operativo «agéntico». Rabbit R1 estrena OS3.\n\n#RabbitR1 #OS3 #Agentes\nhttps://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "linkedin": "El gadget de IA que se llevó las críticas más duras de 2024 quiere una segunda oportunidad. Rabbit actualiza el R1 con OS3, el software que la empresa define como sistema operativo «agéntico» y que en septiembre ya había llegado a macOS, Windows y Linux. 𝗨𝗻 𝗱𝗶𝘀𝗽𝗼𝘀𝗶𝘁𝗶𝘃𝗼 𝗱𝗲𝗱𝗶𝗰𝗮𝗱𝗼 𝘀𝗼𝗹𝗼 𝘀𝗲 𝗷𝘂𝘀𝘁𝗶𝗳𝗶𝗰𝗮 𝘀𝗶 𝗲𝗹 𝗮𝗴𝗲𝗻𝘁𝗲 𝗵𝗮𝗰𝗲 𝗮𝗹𝗴𝗼 𝗾𝘂𝗲 𝗲𝗹 𝗺ó𝘃𝗶𝗹 𝗻𝗼 𝗵𝗮𝗰𝗲. Si el R1 depende de funciones que ya tienes en el portátil, la pregunta no es si el software ha mejorado, sino por qué debería existir el hardware.\n\n#RabbitR1 #OS3 #Agentes\n\nhttps://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "herramientas",
+      "title": "Cómo construir y publicar un plugin de Datasette, paso a paso",
+      "summary": "Simon Willison documenta su proceso completo para crear un plugin nuevo de Datasette: plantilla cookiecutter, GitHub Actions y ayuda de Claude Code. El ejemplo es datasette-sparklines, que convierte arrays de números en gráficos inline y ya está en PyPI.",
+      "why_it_matters": "Es una guía replicable para empaquetar, probar y distribuir una extensión con muy poco esfuerzo.",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+      "source": "Simon Willison",
+      "social": {
+        "x": "Simon Willison ha convertido la publicación de un plugin de Datasette en PyPI en una receta: cookiecutter, GitHub Actions y Claude Code.\n\n#Datasette #SimonWillison #PyPI #ClaudeCode\nhttps://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+        "linkedin": "Publicar un plugin de Datasette en PyPI ya no tiene por qué ser un lío.\nSimon Willison ha documentado su receta completa: plantilla cookiecutter, pruebas y publicación con GitHub Actions y Claude Code. El ejemplo, datasette-sparklines, convierte arrays de números en gráficos inline y ya está en PyPI. Para equipos que mantienen herramientas internas, la lección es que 𝗹𝗮 𝗳𝗿𝗶𝗰𝗰𝗶ó𝗻 𝗱𝗲 𝗲𝗺𝗽𝗮𝗾𝘂𝗲𝘁𝗮𝗿 𝘆 𝗱𝗶𝘀𝘁𝗿𝗶𝗯𝘂𝗶𝗿 𝗽𝗲𝘀𝗮 𝗺á𝘀 𝗾𝘂𝗲 𝗹𝗮 𝗶𝗱𝗲𝗮.\n\n#Datasette #SimonWillison #PyPI #ClaudeCode\n\nhttps://simonwillison.net/2026/Dec/25/building-datasette-plugins"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "investigacion",
+      "title": "MultiVerse, el benchmark de Google DeepMind en el que los mejores agentes fallan casi un tercio de las tareas cotidianas",
+      "summary": "MultiVerse evalúa 12 modelos de IA en réplicas de Gmail, Slack y otros 33 servicios. GPT-6 Astra lidera con cerca de un 70% de éxito, pero casi un 30% de los intentos fallan porque el agente no pide al usuario la información que le falta.",
+      "why_it_matters": "Pone cifra a un fallo muy concreto y arreglable: los agentes no preguntan cuando no saben.",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds",
+      "source": "The Decoder",
+      "social": {
+        "x": "El mejor agente de IA falla casi un 30% de las tareas de Gmail y Slack. Casi siempre por lo mismo: no pregunta cuando no sabe.\n\n#GoogleDeepMind #MultiVerse #AgentesIA\nhttps://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds",
+        "linkedin": "El mejor agente de IA del mercado falla casi un 30% de las tareas cotidianas en Gmail y Slack. Y el motivo no es la falta de capacidad: es que no pregunta cuando le falta un dato.\n\nGoogle DeepMind ha publicado MultiVerse, un benchmark que prueba 12 modelos en réplicas de 35 servicios reales. GPT-6 Astra lidera con cerca del 70% de éxito, pero los fallos apuntan a un patrón muy concreto: 𝗲𝗹 𝗮𝗴𝗲𝗻𝘁𝗲 𝗽𝗿𝗲𝗳𝗶𝗲𝗿𝗲 𝗶𝗺𝗽𝗿𝗼𝘃𝗶𝘀𝗮𝗿 𝗮𝗻𝘁𝗲𝘀 𝗾𝘂𝗲 𝗽𝗲𝗱𝗶𝗿 𝗹𝗮 𝗶𝗻𝗳𝗼𝗿𝗺𝗮𝗰𝗶ó𝗻 𝗾𝘂𝗲 𝗹𝗲 𝗳𝗮𝗹𝘁𝗮. Para quien está construyendo producto con agentes, esto cambia dónde poner el foco: no en el modelo, sino en el diseño de la conversación. Si el agente no tiene un cauce claro para preguntar, y el usuario uno rápido para responder, seguiremos midiendo el 70% durante mucho tiempo.\n\n#GoogleDeepMind #MultiVerse #AgentesIA\n\nhttps://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "investigacion",
+      "title": "Los agentes de IA todavía no pueden ver una reunión y aplicar los cambios acordados",
+      "summary": "Investigadores de Alibaba usan Omni-CoWork para comprobar si un agente puede ver una reunión y aplicar por su cuenta en los archivos los cambios que se discutieron. Los mejores modelos fallaron casi siempre, mientras que las personas completaron la mayoría de las tareas.",
+      "why_it_matters": "Marca la distancia real entre entender una reunión y trabajar sobre los archivos que de ella salen.",
+      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows",
+      "source": "The Decoder",
+      "social": {
+        "x": "Un agente de IA puede resumir tu reunión. Aplicar lo acordado en los archivos ya es otra cosa: los mejores fallaron casi siempre.\n\n#OmniCoWork #Alibaba #AIagents\nhttps://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows",
+        "linkedin": "Los agentes de IA saben resumir una reunión. Ejecutar lo acordado en los archivos es otro trabajo, y ahí fallan casi siempre.\nInvestigadores de Alibaba han creado Omni-CoWork para medir esa distancia: el agente ve la reunión y debe aplicar por su cuenta los cambios discutidos en los archivos. Los mejores modelos fallaron casi siempre, mientras que las personas completaron la mayoría de las tareas, y ahí está 𝗹𝗮 𝗯𝗿𝗲𝗰𝗵𝗮 𝗿𝗲𝗮𝗹: 𝗻𝗼 𝗲𝘀 𝗲𝗻𝘁𝗲𝗻𝗱𝗲𝗿 𝗹𝗮 𝗿𝗲𝘂𝗻𝗶ó𝗻, 𝗲𝘀 𝗲𝗷𝗲𝗰𝘂𝘁𝗮𝗿 𝗹𝗼 𝗮𝗰𝗼𝗿𝗱𝗮𝗱𝗼 𝗲𝗻 𝗹𝗼𝘀 𝘀𝗶𝘀𝘁𝗲𝗺𝗮𝘀. Para quien vende agentes como sustitutos del trabajo de oficina, toca revisar la promesa.\n\n#OmniCoWork #Alibaba #AIagents\n\nhttps://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "lanzamientos",
+      "title": "Nuevos modelos para camuflar texto generado por IA y esquivar a los detectores",
+      "summary": "Slashy Labs y EcoGPT presentan tres modelos: dos reescriben texto generado por IA para que parezca humano y un tercero intenta detectarlo. Las tasas de éxito que anuncian no han sido verificadas por terceros.",
+      "why_it_matters": "Vuelve a abrir la guerra del texto generado y deja en evidencia la fragilidad de los detectores.",
+      "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text",
+      "source": "The Decoder",
+      "social": {
+        "x": "Dos modelos reescriben texto de IA para que parezca humano. Un tercero intenta detectarlo. Y los detectores salen perdiendo.\n\n#SlashyLabs #EcoGPT #OpenSource\nhttps://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text",
+        "linkedin": "La guerra del texto generado vuelve a abrirse, y esta vez con tres modelos nuevos sobre la mesa.\n\nSlashy Labs y EcoGPT presentan dos sistemas que reescriben texto de IA para que parezca humano y un tercero que intenta detectarlo. Las tasas de éxito que anuncian no las ha verificado nadie todavía, así que la cautela es obligatoria. Pero el movimiento deja en evidencia 𝗹𝗮 𝗳𝗿𝗮𝗴𝗶𝗹𝗶𝗱𝗮𝗱 𝗱𝗲 𝗹𝗼𝘀 𝗱𝗲𝘁𝗲𝗰𝘁𝗼𝗿𝗲𝘀 𝗰𝗼𝗺𝗼 𝗺𝗲𝗰𝗮𝗻𝗶𝘀𝗺𝗼 𝗱𝗲 𝗰𝗼𝗻𝗳𝗶𝗮𝗻𝘇𝗮 y obliga a replantear cómo se valida la autoría en entornos académicos y editoriales.\n\n#SlashyLabs #EcoGPT #OpenSource\n\nhttps://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "herramientas",
+      "title": "OpenAI explica qué datos personales condicionan lo que ChatGPT encuentra en la web",
+      "summary": "ChatGPT puede personalizar los resultados de búsqueda aunque la memoria esté desactivada: influyen la ubicación, los mensajes anteriores e incluso otros buscadores. Según la empresa, para respuestas neutrales hay que usar el chat temporal.",
+      "why_it_matters": "Conviene saberlo antes de tomar una respuesta de ChatGPT como una búsqueda objetiva.",
+      "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web",
+      "source": "The Decoder",
+      "social": {
+        "x": "ChatGPT ajusta lo que te encuentra en la web aunque la memoria esté apagada: pesan la ubicación, tus mensajes anteriores y otros buscadores. Para respuestas neutrales, OpenAI dice: chat temporal.\n\n#ChatGPT #OpenAI #Privacidad\nhttps://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web",
+        "linkedin": "ChatGPT personaliza los resultados de búsqueda aunque la memoria esté desactivada. OpenAI acaba de detallar que influyen la ubicación, los mensajes anteriores e incluso otros buscadores, y que para acercarse a una respuesta neutral hay que usar el chat temporal. Para cualquier equipo que use ChatGPT como fuente de investigación, 𝗹𝗮 𝗯ú𝘀𝗾𝘂𝗲𝗱𝗮 𝘄𝗲𝗯 𝘆𝗮 𝗻𝗼 𝗲𝘀 𝘂𝗻𝗮 𝗰𝗼𝗻𝘀𝘂𝗹𝘁𝗮 𝗼𝗯𝗷𝗲𝘁𝗶𝘃𝗮, 𝘀𝗶𝗻𝗼 𝗼𝘁𝗿𝗮 𝗰𝗮𝗽𝗮 𝗱𝗲 𝗽𝗲𝗿𝘀𝗼𝗻𝗮𝗹𝗶𝘇𝗮𝗰𝗶ó𝗻. Conviene revisar cómo se piden y verifican los datos antes de darlos por buenos.\n\n#ChatGPT #OpenAI #Privacidad\n\nhttps://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "investigacion",
+      "title": "Una cadena de ataque de 0 clicks contra AirDrop a partir de un fallo de TLS",
+      "summary": "El equipo de Calif describe cómo encadenar CVE-2026-114015, ya corregido por Apple, para interceptar tráfico TLS y acabar atacando AirDrop sin interacción de la víctima. El trabajo incluye un segundo ataque que usa credenciales de dispositivo robadas.",
+      "why_it_matters": "Recuerda que un fallo de transporte aparentemente menor puede convertirse en una vía de entrada completa.",
+      "url": "https://calif.io/research/airdrop",
+      "source": "Lobsters",
+      "social": {
+        "x": "Un fallo de TLS ya parcheado por Apple bastaba para entrar por AirDrop sin que la víctima tocara nada. Calif desmonta la cadena completa.\n\n#AirDrop #TLS #Apple #Calif\nhttps://calif.io/research/airdrop",
+        "linkedin": "Un fallo de TLS aparentemente menor puede convertirse en una vía de entrada completa. Calif ha demostrado que, encadenado con AirDrop, permite atacar sin interacción de la víctima.\n\nEl equipo describe cómo aprovechar CVE-2026-114015, ya corregido por Apple, para interceptar tráfico TLS y atacar AirDrop; además detalla un segundo ataque con credenciales de dispositivo robadas. Para quien defiende infraestructura, 𝗹𝗮 𝗹𝗲𝗰𝗰𝗶ó𝗻 𝗲𝘀 𝗾𝘂𝗲 𝘂𝗻 𝗳𝗮𝗹𝗹𝗼 𝗱𝗲 𝘁𝗿𝗮𝗻𝘀𝗽𝗼𝗿𝘁𝗲 𝗻𝗼 𝘀𝗲 𝗲𝘃𝗮𝗹ú𝗮 𝗮𝗶𝘀𝗹𝗮𝗱𝗼: 𝗶𝗺𝗽𝗼𝗿𝘁𝗮 𝗹𝗮 𝗰𝗮𝗱𝗲𝗻𝗮 𝗾𝘂𝗲 𝗽𝗲𝗿𝗺𝗶𝘁𝗲 𝗰𝗼𝗻𝘀𝘁𝗿𝘂𝗶𝗿.\n\n#AirDrop #TLS #Apple #Calif\n\nhttps://calif.io/research/airdrop"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "lanzamientos",
+      "title": "Ruby 4.1.0: ZJIT más rápido, menos memoria y criptografía post-cuántica en OpenSSL",
+      "summary": "La nueva versión de Ruby acelera ZJIT, reduce el consumo de memoria y añade soporte de criptografía post-cuántica a través de OpenSSL y RubyGems. Ya está disponible para instalar.",
+      "why_it_matters": "Es una actualización relevante para quien mantiene servicios en Ruby, sobre todo de cara a la migración post-cuántica.",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released",
+      "source": "Lobsters",
+      "social": {
+        "x": "Ruby 4.1.0 ya está disponible: ZJIT más rápido, menos memoria y criptografía post-cuántica vía OpenSSL. La parte incómoda de la migración empieza a estar resuelta.\n\n#Ruby #RubyGems #OpenSSL #ZJIT\nhttps://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released",
+        "linkedin": "La criptografía post-cuántica ha dejado de ser una línea en el roadmap y ya aparece en el changelog de un lenguaje que corre en producción.\n\nRuby 4.1.0 añade soporte post-cuántico a través de OpenSSL y RubyGems, y de paso acelera ZJIT y baja el consumo de memoria. 𝗣𝗮𝗿𝗮 𝗾𝘂𝗶𝗲𝗻 𝗺𝗮𝗻𝘁𝗶𝗲𝗻𝗲 𝘀𝗲𝗿𝘃𝗶𝗰𝗶𝗼𝘀 𝗲𝗻 𝗥𝘂𝗯𝘆, 𝗹𝗮 𝗽𝗿𝗲𝗴𝘂𝗻𝘁𝗮 𝘆𝗮 𝗻𝗼 𝗲𝘀 𝘀𝗶 𝘁𝗼𝗰𝗮𝗿á 𝗺𝗶𝗴𝗿𝗮𝗿, 𝘀𝗶𝗻𝗼 𝗰𝘂á𝗻𝗱𝗼 𝘀𝗲 𝗵𝗮𝗰𝗲 𝗲𝗹 𝗶𝗻𝘃𝗲𝗻𝘁𝗮𝗿𝗶𝗼 𝗱𝗲 𝗱𝗲𝗽𝗲𝗻𝗱𝗲𝗻𝗰𝗶𝗮𝘀 𝗰𝗿𝗶𝗽𝘁𝗼𝗴𝗿á𝗳𝗶𝗰𝗮𝘀. El trabajo real no está en el lenguaje: está en las gemas y los certificados que nadie ha revisado en años.\n\n#Ruby #RubyGems #OpenSSL #ZJIT\n\nhttps://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "lanzamientos",
+      "title": "Windows 11 tendrá un driver NVMe nativo para mejorar el rendimiento de los SSD",
+      "summary": "Microsoft lleva a Windows 11 el driver NVMe nativo que ya introdujo en Windows Server, con mejoras de rendimiento en SSD y menos uso de CPU. La novedad llega junto a optimizaciones para unidades SLC y ya está disponible para los Windows Insiders.",
+      "why_it_matters": "Es una mejora gratuita de rendimiento de almacenamiento que acabará llegando a la mayoría de los PC con Windows 11.",
+      "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+      "source": "Lobsters",
+      "social": {
+        "x": "El driver NVMe que Microsoft ya usó en Windows Server llega a Windows 11: más rendimiento de SSD y menos uso de CPU, sin comprar hardware.\n\n#Windows11 #NVMe #SSD #Microsoft\nhttps://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+        "linkedin": "Tu SSD NVMe puede rendir más sin cambiar de hardware: Windows 11 estrena un driver NVMe nativo que Microsoft ya había probado en Windows Server.\nLa mejora reduce el uso de CPU y llega acompañada de optimizaciones para unidades SLC. 𝗟𝗼 𝗶𝗺𝗽𝗼𝗿𝘁𝗮𝗻𝘁𝗲 𝗲𝘀 𝗾𝘂𝗲 𝗲𝘀 𝘂𝗻𝗮 𝗴𝗮𝗻𝗮𝗻𝗰𝗶𝗮 𝗴𝗿𝗮𝘁𝘂𝗶𝘁𝗮 𝗽𝗮𝗿𝗮 𝗹𝗮 𝗺𝗮𝘆𝗼𝗿í𝗮 𝗱𝗲 𝗣𝗖 𝗰𝗼𝗻 𝗪𝗶𝗻𝗱𝗼𝘄𝘀 𝟭𝟭, y ya se puede probar en el canal Insiders. Para quien monta equipos o gestiona parques, es una razón más para no retrasar la actualización cuando llegue a producción.\n\n#Windows11 #NVMe #SSD #Microsoft\n\nhttps://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "lanzamientos",
+      "title": "Distrobox 2.0, reescrito en Go",
+      "summary": "Distrobox alcanza la versión 2.0 con una reescritura completa en Go. La herramienta permite ejecutar distribuciones Linux en contenedores integrados con el sistema anfitrión.",
+      "why_it_matters": "La reescritura promete una base más mantenible para quien usa contenedores como entorno de trabajo diario.",
+      "url": "https://www.phoronix.com/news/Distrobox-2.0-Released",
+      "source": "Lobsters",
+      "social": {
+        "x": "Distrobox 2.0 no cambia lo que hace: cambia lo que hay debajo. La herramienta que mete otras distros en contenedores se ha reescrito entera en Go.\n\n#Distrobox #Go #Linux #Contenedores\nhttps://www.phoronix.com/news/Distrobox-2.0-Released",
+        "linkedin": "Distrobox 2.0 no cambia lo que hace, cambia lo que hay debajo: llega con una reescritura completa en Go.\n\nLa herramienta permite ejecutar distribuciones Linux en contenedores integrados con el sistema anfitrión, y ahora 𝘀𝘂 𝗯𝗮𝘀𝗲 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝗺á𝘀 𝗺𝗮𝗻𝘁𝗲𝗻𝗶𝗯𝗹𝗲 para quien usa contenedores como entorno de trabajo diario. Para los equipos que dependen de Distrobox a diario, el cambio no es cosmético: una base en Go debería facilitar el mantenimiento y las contribuciones. La pregunta es si la comunidad acompaña.\n\n#Distrobox #Go #Linux #Contenedores\n\nhttps://www.phoronix.com/news/Distrobox-2.0-Released"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "lanzamientos",
+      "title": "AWS estrena Database Cluster Groups en Aurora MySQL y PostgreSQL (en preview)",
+      "summary": "La nueva función permite gestionar varios clústeres de bases de datos independientes como un único grupo, coordinando actualizaciones, mantenimiento, telemetría y copias de seguridad. También incluye recuperación a un punto en el tiempo entre clústeres.",
+      "why_it_matters": "Simplifica la operación de bases de datos repartidas en varios clústeres, un escenario cada vez más habitual.",
+      "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups",
+      "source": "InfoQ",
+      "social": {
+        "x": "Tener cinco clústeres de Aurora ya no significa gestionarlos cinco veces. AWS los junta en Database Cluster Groups (preview) y coordina mantenimiento, copias y recuperación entre ellos.\n\n#AWS #Aurora #PostgreSQL #MySQL\nhttps://www.infoq.com/news/2026/12/aurora-database-cluster-groups",
+        "linkedin": "Tener diez clústeres de Aurora ya no debería obligarte a diez ventanas de mantenimiento ni a diez copias de seguridad distintas.\n\nAWS ha abierto en preview los Database Cluster Groups, que permiten tratar varios clústeres independientes de Aurora MySQL y PostgreSQL como una sola unidad: mantenimiento, telemetría, copias de seguridad y recuperación a un punto en el tiempo entre clústeres. La lectura profesional es que 𝗹𝗮 𝗰𝗼𝗺𝗽𝗹𝗲𝗷𝗶𝗱𝗮𝗱 𝗱𝗲 𝗼𝗽𝗲𝗿𝗮𝗿 𝗯𝗮𝘀𝗲𝘀 𝗿𝗲𝗽𝗮𝗿𝘁𝗶𝗱𝗮𝘀 𝘀𝗲 𝗲𝘀𝘁á 𝗺𝗼𝘃𝗶𝗲𝗻𝗱𝗼 𝗱𝗲𝗹 𝗲𝗾𝘂𝗶𝗽𝗼 𝗮𝗹 𝗽𝗿𝗼𝘃𝗲𝗲𝗱𝗼𝗿. Ojo: sigue siendo preview, así que conviene probarlo antes de confiarle un entorno crítico.\n\n#AWS #Aurora #PostgreSQL #MySQL\n\nhttps://www.infoq.com/news/2026/12/aurora-database-cluster-groups"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "lanzamientos",
+      "title": "Hardwood 1.1 añade escritura paralela de Parquet en local y S3",
+      "summary": "La librería JVM para Apache Parquet suma escritura multihilo en almacenamiento local y S3, además de lecturas más rápidas y novedades de formato como la codificación ALP. La actualización incluye cambios que rompen compatibilidad y ALP y ColumnWriter siguen siendo experimentales.",
+      "why_it_matters": "En pipelines de datos sobre la JVM, la escritura paralela puede ahorrar bastante tiempo sin salir del ecosistema Parquet.",
+      "url": "https://www.infoq.com/news/2026/12/java-parquet-writer",
+      "source": "InfoQ",
+      "social": {
+        "x": "La librería JVM Hardwood 1.1 paraleliza la escritura de Parquet en local y en S3. Ojo: rompe compatibilidad.\n\n#ApacheParquet #Hardwood #JVM #S3\nhttps://www.infoq.com/news/2026/12/java-parquet-writer",
+        "linkedin": "Escribir Parquet en la JVM acaba de ganar velocidad, pero no sale gratis: Hardwood 1.1 paraleliza la escritura en local y en S3 y, a la vez, introduce cambios que rompen compatibilidad.\n\nPara pipelines de datos que viven en la JVM, 𝗲𝗹 𝗮𝗵𝗼𝗿𝗿𝗼 𝗱𝗲 𝘁𝗶𝗲𝗺𝗽𝗼 𝗲𝗻 𝗹𝗮 𝗲𝘀𝗰𝗿𝗶𝘁𝘂𝗿𝗮 𝗽𝘂𝗲𝗱𝗲 𝗽𝗲𝘀𝗮𝗿 𝗺á𝘀 𝗾𝘂𝗲 𝗹𝗮𝘀 𝗺𝗲𝗷𝗼𝗿𝗮𝘀 𝗱𝗲 𝗹𝗲𝗰𝘁𝘂𝗿𝗮, sobre todo si el destino es S3. La letra pequeña importa: ALP y ColumnWriter siguen siendo experimentales, así que conviene probar antes de llevar la versión nueva a producción.\n\n#ApacheParquet #Hardwood #JVM #S3\n\nhttps://www.infoq.com/news/2026/12/java-parquet-writer"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "herramientas",
+      "title": "dbshare.town, una forma sencilla de compartir bases de datos SQLite",
+      "summary": "Simon Willison presenta dbshare.town, un servicio para publicar y compartir bases de datos SQLite con otras personas. Forma parte de su serie Datasette Advent.",
+      "why_it_matters": "Pasar un .db por chat es incómodo; esto le da una URL navegable y consultable.",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town",
+      "source": "Simon Willison",
+      "social": {
+        "x": "Simon Willison acaba de lanzar dbshare.town: subes un SQLite y te devuelve una URL navegable y consultable. Se acabó lo de pasar .db por chat.\n\n#SQLite #Datasette #SimonWillison\nhttps://simonwillison.net/2026/Dec/24/dbshare-town",
+        "linkedin": "Pasar un .db por chat es incómodo, y sobre todo inútil si quien lo recibe no sabe qué mirar dentro. Simon Willison acaba de presentar dbshare.town, un servicio que convierte tu base de datos SQLite en 𝘂𝗻𝗮 𝗨𝗥𝗟 𝗻𝗮𝘃𝗲𝗴𝗮𝗯𝗹𝗲 𝘆 𝗰𝗼𝗻𝘀𝘂𝗹𝘁𝗮𝗯𝗹𝗲 sin que tengas que montar nada. Para quien comparte datasets pequeños con su equipo o con el público, la diferencia es grande: pasas de enviar un fichero a enviar una respuesta.\n\n#SQLite #Datasette #SimonWillison\n\nhttps://simonwillison.net/2026/Dec/24/dbshare-town"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "industria",
+      "title": "Un tribunal neerlandés ordena a Meta dejar de vender sus gafas inteligentes con IA",
+      "summary": "La justicia de Países Bajos ordena a Meta cesar inmediatamente la venta de sus gafas inteligentes con IA y le prohíbe procesar grabaciones para entrenar modelos. El tribunal considera que su diseño discreto facilita grabar a la gente sin que lo sepa y que la compañía incumple el RGPD, con multas de hasta 10 millones de euros si no acata.",
+      "why_it_matters": "Es un correctivo judicial serio contra las gafas con cámara y sienta un precedente sobre privacidad y entrenamiento de modelos.",
+      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately",
+      "source": "The Decoder",
+      "social": {
+        "x": "Tus gafas pueden grabarte sin que lo sepas. Un tribunal de Países Bajos ha ordenado a Meta dejar de vender sus gafas con IA y multas de hasta 10 millones si no acata.\n\n#Meta #RGPD #Privacidad #GafasInteligentes\nhttps://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately",
+        "linkedin": "Un tribunal neerlandés ha ordenado a Meta dejar de vender sus gafas inteligentes con IA en Países Bajos.\nNo es una multa más: el diseño discreto del dispositivo, que permite grabar sin que la gente lo sepa, se considera incompatible con el RGPD. La decisión también prohíbe usar esas grabaciones para entrenar modelos, y llega con multas de hasta 10 millones de euros si Meta no acata. Para quien desarrolla hardware con cámara o entrena con datos captados en la calle, 𝗹𝗮 𝗽𝗿𝗶𝘃𝗮𝗰𝗶𝗱𝗮𝗱 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻𝗮 𝗻𝗼𝘁𝗮 𝗹𝗲𝗴𝗮𝗹 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝘂𝗻 𝗿𝗲𝗾𝘂𝗶𝘀𝗶𝘁𝗼 𝗱𝗲 𝗱𝗶𝘀𝗲ñ𝗼.\n\n#Meta #RGPD #Privacidad #GafasInteligentes\n\nhttps://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "investigacion",
+      "title": "Matrix propone un diseño para que sus metadatos sean 100% privados",
+      "summary": "El proyecto Matrix publica una propuesta para ocultar los metadatos de las conversaciones, uno de los puntos débiles clásicos del protocolo. El objetivo es que ni los servidores puedan ver quién habla con quién y cuándo.",
+      "why_it_matters": "Los metadatos suelen ser más reveladores que el contenido; si el diseño funciona, cierra el principal hueco de Matrix frente a otras opciones.",
+      "url": "https://matrix.org/blog/2026/12/24/metadata-private-matrix",
+      "source": "Lobsters",
+      "social": {
+        "x": "Matrix quiere que ni tu servidor sepa con quién hablas. La propuesta para cerrar su gran hueco de privacidad ya está sobre la mesa.\n\n#Matrix #OpenSource #PrivacidadDigital\nhttps://matrix.org/blog/2026/12/24/metadata-private-matrix",
+        "linkedin": "Matrix lleva años protegiendo el contenido de tus conversaciones, pero no los metadatos: quién habla con quién y cuándo.\nLa nueva propuesta del proyecto quiere ocultar también esa información, de modo que ni los propios servidores puedan verla. Si el diseño funciona, 𝗲𝗹 𝗽𝗿𝗶𝗻𝗰𝗶𝗽𝗮𝗹 𝗵𝘂𝗲𝗰𝗼 𝗱𝗲 𝗠𝗮𝘁𝗿𝗶𝘅 𝗳𝗿𝗲𝗻𝘁𝗲 𝗮 𝗼𝘁𝗿𝗮𝘀 𝗼𝗽𝗰𝗶𝗼𝗻𝗲𝘀 𝗱𝗲 𝗺𝗲𝗻𝘀𝗮𝗷𝗲𝗿í𝗮 𝗽𝗿𝗶𝘃𝗮𝗱𝗮 𝗾𝘂𝗲𝗱𝗮 𝗰𝗲𝗿𝗿𝗮𝗱𝗼. Para equipos que valoran la soberanía de sus comunicaciones, esto cambia el cálculo.\n\n#Matrix #OpenSource #PrivacidadDigital\n\nhttps://matrix.org/blog/2026/12/24/metadata-private-matrix"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "industria",
+      "title": "Descubierto un backdoor en el anacron de las distribuciones, activo desde diciembre de 2025",
+      "summary": "La lista oss-security de Openwall avisa de un backdoor introducido en el upstream de anacron desde diciembre de 2025. Esta herramienta forma parte de la gestión de tareas periódicas en muchas distribuciones Linux.",
+      "why_it_matters": "Cualquier sistema que ejecute anacron debería revisar el paquete y actualizar cuanto antes.",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "source": "Lobsters",
+      "social": {
+        "x": "Alguien metió un backdoor en el anacron upstream en diciembre de 2025. Si tu Linux lo ejecuta, toca revisar el paquete hoy.\n\n#Linux #Anacron #Ciberseguridad #OpenSource\nhttps://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "linkedin": "Un backdoor lleva desde diciembre de 2025 dentro del anacron que usan muchas distribuciones Linux, y no entró por un fallo: se coló en el upstream. La alerta llega desde la lista oss-security de Openwall y afecta a una herramienta que ejecuta tareas periódicas en segundo plano, a menudo con privilegios. 𝗟𝗮 𝗰𝗮𝗱𝗲𝗻𝗮 𝗱𝗲 𝘀𝘂𝗺𝗶𝗻𝗶𝘀𝘁𝗿𝗼 𝗱𝗲 𝘂𝘁𝗶𝗹𝗶𝗱𝗮𝗱𝗲𝘀 𝗮𝗽𝗮𝗿𝗲𝗻𝘁𝗲𝗺𝗲𝗻𝘁𝗲 𝗮𝗯𝘂𝗿𝗿𝗶𝗱𝗮𝘀 𝗲𝘀 𝘁𝗮𝗻 𝗰𝗿í𝘁𝗶𝗰𝗮 𝗰𝗼𝗺𝗼 𝗹𝗮 𝗱𝗲 𝗰𝘂𝗮𝗹𝗾𝘂𝗶𝗲𝗿 𝗳𝗿𝗮𝗺𝗲𝘄𝗼𝗿𝗸. Si administras sistemas, revisa el paquete y actualiza cuanto antes; el siguiente cron no espera.\n\n#Linux #Anacron #Ciberseguridad #OpenSource\n\nhttps://www.openwall.com/lists/oss-security/2026/12/24/12"
+      }
+    },
+    {
+      "rank": 19,
+      "category": "investigacion",
+      "title": "Rastreadores diminutos para seguir la vida de los insectos",
+      "summary": "MIT Technology Review cuenta cómo etiquetas minúsculas permiten seguir en tiempo real la migración de una sola mariposa monarca desde Florida hasta Ohio. Los entomólogos las usan para reconstruir recorridos que antes resultaban invisibles.",
+      "why_it_matters": "Abre una ventana nueva al estudio de la fauna pequeña, con implicaciones para conservación y agricultura.",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects",
+      "source": "MIT Technology Review",
+      "social": {
+        "x": "Una sola mariposa monarca, seguida en tiempo real desde Florida hasta Ohio. El rastreador que lo permite es diminuto.\n\n#MariposaMonarca #Entomología #Conservación\nhttps://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects",
+        "linkedin": "Una sola mariposa monarca ha sido seguida en tiempo real desde Florida hasta Ohio. Hasta ahora, reconstruir el recorrido de un insecto concreto resultaba invisible; estos rastreadores diminutos permiten verlo.\n𝗘𝗹 𝘀𝗮𝗹𝘁𝗼 𝗻𝗼 𝗲𝘀𝘁á 𝗲𝗻 𝗹𝗮 𝗲𝘁𝗶𝗾𝘂𝗲𝘁𝗮, 𝘀𝗶𝗻𝗼 𝗲𝗻 𝗹𝗼 𝗾𝘂𝗲 𝗵𝗮𝗰𝗲 𝗽𝗼𝘀𝗶𝗯𝗹𝗲: 𝗲𝘀𝘁𝘂𝗱𝗶𝗮𝗿 𝗹𝗮 𝗳𝗮𝘂𝗻𝗮 𝗽𝗲𝗾𝘂𝗲ñ𝗮 𝗰𝗼𝗻 𝗱𝗮𝘁𝗼𝘀 𝗶𝗻𝗱𝗶𝘃𝗶𝗱𝘂𝗮𝗹𝗲𝘀. Para conservación y agricultura, eso cambia qué podemos medir y, por tanto, qué decisiones podemos tomar.\n\n#MariposaMonarca #Entomología #Conservación\n\nhttps://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "Plataforma open source de ingeniería de IA para agentes, LLMs y modelos de machine learning. Sirve para depurar, evaluar y monitorizar aplicaciones de IA en producción controlando costes y gestionando accesos a modelos y datos.",
+      "language": "Python",
+      "stars": 30208,
+      "social": {
+        "x": "30k estrellas y sin paywall: MLflow te deja depurar, evaluar y monitorizar tus apps de IA en producción y controlar el coste.\n\n#MLflow #OpenSource #Python #LLMOps\nhttps://github.com/mlflow/mlflow",
+        "linkedin": "30.000 ESTRELLAS Y CERO PAYWALL: MLFLOW ES LA PLATAFORMA OPEN SOURCE PARA DEPURAR, EVALUAR Y MONITORIZAR IA EN PRODUCCIÓN.\n\nCuando un agente o un LLM falla en producción, no basta con ver el error. Necesitas saber qué prompt se envió, qué modelo respondió, cuánto costó y qué datos tocó. MLflow es open source y cubre esa parte de la ingeniería sin que tengas que construirla desde cero.\n\n→ Depurar aplicaciones de IA, agentes y LLMs.\n→ Evaluar modelos y aplicaciones antes y después de desplegar.\n→ Monitorizar el comportamiento en producción y controlar los costes.\n→ Gestionar accesos a modelos y datos.\n→ Base open source en Python con más de 30.000 estrellas.\n\nLa idea clave: 𝗽𝘂𝗲𝗱𝗲𝘀 𝗱𝗲𝗽𝘂𝗿𝗮𝗿, 𝗲𝘃𝗮𝗹𝘂𝗮𝗿 𝘆 𝗺𝗼𝗻𝗶𝘁𝗼𝗿𝗶𝘇𝗮𝗿 𝘁𝘂𝘀 𝗮𝗽𝗹𝗶𝗰𝗮𝗰𝗶𝗼𝗻𝗲𝘀 𝗱𝗲 𝗜𝗔 𝗲𝗻 𝗽𝗿𝗼𝗱𝘂𝗰𝗰𝗶ó𝗻 𝗰𝗼𝗻 𝘂𝗻𝗮 𝗽𝗹𝗮𝘁𝗮𝗳𝗼𝗿𝗺𝗮 𝗼𝗽𝗲𝗻 𝘀𝗼𝘂𝗿𝗰𝗲.\n\nSi tu equipo está pasando de la demo a producción, guárdate este post y échale un ojo al repo. Lo tienes enlazado abajo.\n\n#MLflow #OpenSource #Python #LLMOps\n\nhttps://github.com/mlflow/mlflow"
+      }
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "Estándar abierto para la UI generativa, donde el modelo produce la interfaz que ve el usuario en lugar de solo texto. Merece la pena si quieres que tus agentes pinten componentes reales y no respuestas planas.",
+      "language": "TypeScript",
+      "stars": 25720,
+      "social": {
+        "x": "Tu agente ya no responde texto plano: pinta la interfaz. OpenUI es el estándar abierto de UI generativa y ya suma 25.700 estrellas.\n\n#OpenUI #UIGenerativa #TypeScript #OpenSource\nhttps://github.com/thesysdev/openui",
+        "linkedin": "TU AGENTE YA NO DEBERÍA RESPONDER TEXTO PLANO: DEBERÍA PINTAR LA INTERFAZ.\n\nLa mayoría de agentes que vemos hoy devuelven texto y, con suerte, algo de markdown. El siguiente salto es que el modelo genere directamente la UI que ve el usuario. OpenUI es un estándar abierto para UI generativa que ya acumula 25.700 estrellas en GitHub y está escrito en TypeScript.\n\n→ El modelo produce la interfaz, no solo una descripción de lo que debería aparecer.\n→ Pensado para que tus agentes pinten componentes reales y no respuestas planas.\n→ Estándar abierto: no dependes de una capa propietaria para definir la UI generativa.\n\nLa idea clave: 𝗹𝗮 𝗶𝗻𝘁𝗲𝗿𝗳𝗮𝘇 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻𝗮 𝗽𝗹𝗮𝗻𝘁𝗶𝗹𝗹𝗮 𝗳𝗶𝗷𝗮 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝗴𝗲𝗻𝗲𝗿𝗮𝗿𝗹𝗮 𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼.\n\nSi estás montando agentes y quieres que dejen de soltar texto plano, guarda el post y échale un ojo al repo.\n\n#OpenUI #UIGenerativa #TypeScript #OpenSource\n\nhttps://github.com/thesysdev/openui"
+      }
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Skills para agentes que convierten una petición en arte 2D de videojuego: personajes, animaciones, mapas y hasta juegos jugables en el navegador. Una manera muy práctica de prototipar sin depender de un artista.",
+      "language": "Python",
+      "stars": 7296,
+      "social": {
+        "x": "Un repo con 7.296 estrellas convierte un prompt en sprites, animaciones y hasta un juego jugable en el navegador. Sin artista de por medio.\n\n#AgentSpriteForge #Python #GameDev #OpenSource\nhttps://github.com/0x0funky/agent-sprite-forge",
+        "linkedin": "UN PROMPT Y TIENES SPRITES, ANIMACIONES Y UN JUEGO JUGABLE EN EL NAVEGADOR.\n\nPrototipar un videojuego suele chocar con el mismo muro: la idea está lista, pero sin artista no hay personajes, ni animaciones, ni mapas. Contratar o encargar arte antes de saber si la mecánica funciona es caro y lento.\n\nagent-sprite-forge resuelve justo eso con skills para agentes: describes lo que necesitas y salen los assets 2D listos para usar. Ya supera las 7.000 estrellas y es Python de principio a fin.\n\n→ Genera personajes 2D a partir de una petición en texto\n→ Produce animaciones y mapas sin salir del flujo del agente\n→ Llega a montar juegos jugables directamente en el navegador\n→ Encaja como skill en tu agente, con la lógica de arte delegada\n\n𝗟𝗼 𝗶𝗺𝗽𝗼𝗿𝘁𝗮𝗻𝘁𝗲 𝗻𝗼 𝗲𝘀 𝗲𝗹 𝗮𝗿𝘁𝗲: 𝗲𝘀 𝗽𝗼𝗱𝗲𝗿 𝘃𝗮𝗹𝗶𝗱𝗮𝗿 𝘂𝗻𝗮 𝗶𝗱𝗲𝗮 𝗱𝗲 𝗷𝘂𝗲𝗴𝗼 𝗮𝗻𝘁𝗲𝘀 𝗱𝗲 𝗴𝗮𝘀𝘁𝗮𝗿𝘁𝗲 𝘂𝗻 𝗲𝘂𝗿𝗼 𝗲𝗻 𝗽𝗿𝗼𝗱𝘂𝗰𝗰𝗶ó𝗻.\n\nSi prototipas juegos o experimentas con agentes, este repo te ahorra semanas de bloqueo. Te dejo el enlace abajo; guárdalo para tu próxima prueba de concepto.\n\n#AgentSpriteForge #Python #GameDev #OpenSource\n\nhttps://github.com/0x0funky/agent-sprite-forge"
+      }
+    },
+    {
+      "name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Prompts, skills y scripts con los que Google monta y reproduce sus demos de Gemini. Buen material para ver cómo se construyen ejemplos reales del modelo y reutilizar esas piezas en tus propios proyectos.",
+      "language": "JavaScript",
+      "stars": 9984,
+      "social": {
+        "x": "Google acaba de abrir el código con el que monta sus demos de Gemini: prompts, skills y scripts. Casi 10.000 estrellas y cero coste.\n\n#Gemini #GoogleGemini #OpenSource #JavaScript\nhttps://github.com/google-gemini/demolab",
+        "linkedin": "GOOGLE ACABA DE ABRIR LOS PROMPTS CON LOS QUE MONTA SUS DEMOS DE GEMINI.\n\nCasi nadie mira cómo construyen las demos los equipos que hacen el modelo. Este repositorio de google-gemini lo pone en abierto: 9.984 estrellas, JavaScript y material listo para copiar.\n\nLa mayoría de ejemplos de IA que circulan son juguetes sin contexto. Aquí tienes las piezas reales que usa Google en sus demos, con la estructura y los scripts que las sostienen.\n\n→ Prompts y skills organizados por caso de uso, no sueltos en un hilo.\n→ Scripts que reproducen las demos, para ver el flujo completo y no solo la captura.\n→ Ejemplos reales del modelo que puedes adaptar a tu producto sin empezar de cero.\n→ Código en JavaScript y abierto, así que 𝗹𝗼 𝗶𝗺𝗽𝗼𝗿𝘁𝗮𝗻𝘁𝗲 𝗻𝗼 𝗲𝘀 𝗹𝗮 𝗱𝗲𝗺𝗼: 𝗲𝘀 𝗲𝗹 𝗺é𝘁𝗼𝗱𝗼 𝗽𝗮𝗿𝗮 𝗰𝗼𝗻𝘀𝘁𝗿𝘂𝗶𝗿𝗹𝗮.\n\nSi montas productos con Gemini, guarda este post. Te dejo el repositorio abajo.\n\n#Gemini #GoogleGemini #OpenSource #JavaScript\n\nhttps://github.com/google-gemini/demolab"
+      }
+    },
+    {
+      "name": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Daemon en C que convierte un Echo Dot o un Echo en un satélite de voz local para Home Assistant, conservando el procesado del micrófono y la wake word de Amazon. Funciona sin nube y añade música multihabitación con Music Assistant y uso como altavoz Bluetooth.",
+      "language": "C",
+      "stars": 3622,
+      "social": {
+        "x": "Tu Echo Dot deja de escuchar a Amazon y pasa a ser un satélite de voz local para Home Assistant. Sin nube y con la wake word de Amazon intacta. 3,6k estrellas.\n\n#HomeAssistant #EchoDot #OpenSource #GitHub\nhttps://github.com/Gamer92000/echo-dot-assist",
+        "linkedin": "AMAZON ESCUCHA. ESTE DAEMON EN C HACE QUE TU ECHO DOT ESCUCHE SOLO A HOME ASSISTANT.\n\nUn Echo Dot es un micrófono con altavoz muy barato, pero depende de la nube de Amazon: la wake word, el procesado de voz y la respuesta pasan por sus servidores. Este repo lo da la vuelta y consigue 𝗰𝗼𝗻𝘃𝗲𝗿𝘁𝗶𝗿 𝘂𝗻 𝗮𝗹𝘁𝗮𝘃𝗼𝘇 𝗾𝘂𝗲 𝘆𝗮 𝘁𝗶𝗲𝗻𝗲𝘀 𝗲𝗻 𝘂𝗻 𝘀𝗮𝘁é𝗹𝗶𝘁𝗲 𝗱𝗲 𝘃𝗼𝘇 𝗹𝗼𝗰𝗮𝗹, sin regalarle el micro a nadie.\n\nLa clave es que no reescribe el firmware: deja trabajar el procesado del micrófono y la detección de wake word de Amazon, y desvía lo útil hacia tu Home Assistant. Ya suma 3.622 estrellas.\n\n→ Sin nube: el flujo de voz acaba en tu instalación de Home Assistant, no en servidores ajenos.\n→ Conserva la wake word de Amazon, así que no pierdes la detección de palabra de activación que ya venía funcionando.\n→ Música multihabitación con Music Assistant, con el Echo Dot como una habitación más.\n→ Uso como altavoz Bluetooth normal cuando no quieres que escuche nada.\n→ Daemon escrito en C, pensado para dejarlo corriendo en un cacharro de casa y olvidarte.\n\nSi tienes un Echo cogiendo polvo o dándole vueltas a la idea de montar voz local, guarda el post: te dejo el repo abajo para que lo pruebes este finde.\n\n#HomeAssistant #EchoDot #OpenSource #GitHub\n\nhttps://github.com/Gamer92000/echo-dot-assist"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "Por qué subir el tamaño del pool de conexiones puede empeorar tu caída",
+      "url": "https://medium.com/engineering-playbook/why-a-bigger-connection-pool-can-make-your-outage-worse-b8b7c9f391fa",
+      "source": "Medium: Software Engineering",
+      "summary": "Explica por qué ampliar maximumPoolSize en HikariCP no arregla una saturación y a veces la agrava: más conexiones compiten por la misma base de datos y los timeouts se disparan. Antes de tocar el número, revisa qué consultas tardan, si hay fugas de conexiones y cómo se comportan los timeouts. Es útil para quien está depurando una caída en un backend con Spring Boot.",
+      "tema": "arquitectura"
+    },
+    {
+      "title": "match/case no es un switch: por qué el despacho con dict es hasta 8,5 veces más rápido en Python",
+      "url": "https://primerpy.medium.com/python-match-case-is-not-a-switch-8-5x-slower-than-dict-dispatch-afcbad024068",
+      "source": "Medium: Software Engineering",
+      "summary": "Muestra con medidas por qué usar match/case como sustituto de un switch sale caro en Python: el despacho con un diccionario de funciones resulta hasta 8,5 veces más rápido. Explica qué hace por debajo la coincidencia de patrones y en qué casos conviene cada opción. Lectura útil para revisar código heredado y para entrevistas técnicas.",
+      "tema": "programacion"
+    },
+    {
+      "title": "Cuatro decisiones de diseño para un agente que edita vídeos con Claude Code",
+      "url": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts",
+      "source": "Towards Data Science",
+      "summary": "Detalla cómo un agente que edita YouTube Shorts usa skills como comandos, ficheros de texto plano como memoria y un grafo para responder preguntas que cruzan varios ficheros, además de una página de revisión de planos. Son decisiones prácticas que se pueden reutilizar en otros agentes, y el material está publicado en GitHub. Lo más aprovechable: cómo estructurar memoria y contexto en un agente que hace un trabajo de varios pasos.",
+      "tema": "ia"
+    },
+    {
+      "title": "Tests de permutación: qué añaden cuando el test t da prácticamente el mismo p-valor",
+      "url": "https://primerpy.medium.com/permutation-tests-p-0-0168-where-the-t-test-says-0-0169-9a7ca4969f45",
+      "source": "Medium: Data Science",
+      "summary": "Contrasta el test t clásico con el test de permutación sobre el mismo experimento y explica por qué ambos pueden llegar a p-valores casi idénticos (0,0168 frente a 0,0169) por caminos distintos. Aclara qué supuestos asume cada método y cuándo la permutación es la opción más honesta, sobre todo con muestras pequeñas o distribuciones raras. Buen recordatorio de que el p-valor no es magia.",
+      "tema": "datos"
+    },
+    {
+      "title": "Los problemas de los design systems de los que nadie habla",
+      "url": "https://www.designsystemscollective.com/the-problems-we-dont-talk-about-in-our-design-systems-ad26e6f870bd?source=rss------ux-5",
+      "source": "Medium: UX",
+      "summary": "Repasa lo que aparece cuando el design system ya está construido: componentes que se desactualizan, tokens que nadie respeta y equipos que se saltan las reglas por prisa. Aporta ideas para mantener la consistencia y para decidir cuándo conviene decir que no a una petición. Útil si mantienes un sistema de diseño y notas que se te está escapando de las manos.",
+      "tema": "diseno"
+    },
+    {
+      "title": "Cómo empezar como design engineer: qué hace el puesto y qué conviene aprender primero",
+      "url": "https://www.freecodecamp.org/news/how-to-become-a-design-engineer-beginners-guide",
+      "source": "freeCodeCamp",
+      "summary": "Cuenta desde dentro en qué consiste el rol de design engineer, un perfil a caballo entre diseño y frontend, y qué pasos le sirvieron a alguien que ya lo hacía antes de que existiera el nombre. Aclara qué habilidades pesan más y cómo enseñar tu trabajo cuando no hay un título claro que lo respalde. Útil si estás pensando en moverte a ese perfil o en contratarlo.",
+      "tema": "carrera"
+    }
+  ]
+}

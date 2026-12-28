@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T20:48:17.683Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "lanzamientos",
+      "title": "Amazon lanza en preview agentes gestionados en Bedrock para modelos de OpenAI",
+      "summary": "AWS ha presentado en preview Amazon Bedrock Managed Agents for OpenAI, un servicio que permite ejecutar agentes basados en modelos de OpenAI dentro de Amazon Bedrock. La propuesta ofrece una capa gestionada para desplegar flujos agénticos sin montar por cuenta propia toda la infraestructura que los rodea.",
+      "why_it_matters": "Acerca los modelos de OpenAI a las empresas que ya trabajan sobre Bedrock y simplifica llevar agentes a producción en entornos gestionados.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+      "source": "AWS Machine Learning",
+      "social": {
+        "x": "Los modelos de OpenAI ya corren dentro de Amazon Bedrock, y AWS pone la capa gestionada para llevar agentes a producción. La parte incómoda deja de ser tuya.\n\n#AWS #Bedrock #OpenAI #Agentes\nhttps://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+        "linkedin": "AWS acaba de abrir la puerta a los modelos de OpenAI dentro de Amazon Bedrock, con una capa gestionada para desplegar agentes sin montar toda la infraestructura que los rodea.\n\nEl movimiento dice más del mercado que de la funcionalidad en sí: 𝗕𝗲𝗱𝗿𝗼𝗰𝗸 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻 𝗷𝗮𝗿𝗱í𝗻 𝗰𝗲𝗿𝗿𝗮𝗱𝗼 𝘆 𝘀𝗲 𝗰𝗼𝗻𝘃𝗶𝗲𝗿𝘁𝗲 𝗲𝗻 𝘂𝗻𝗮 𝗰𝗮𝗽𝗮 𝗻𝗲𝘂𝘁𝗿𝗮𝗹 𝗱𝗲 𝗱𝗲𝘀𝗽𝗹𝗶𝗲𝗴𝘂𝗲. Para un equipo que ya tiene permisos, observabilidad y facturación montados en AWS, la elección de modelo pasa a ser reversible, y eso cambia la forma de negociar con los proveedores.\n\n#AWS #Bedrock #OpenAI #Agentes\n\nhttps://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "herramientas",
+      "title": "commontraces, un banco público de trazas reales de agentes de código",
+      "summary": "commontraces es una colección colaborativa de sesiones reales con agentes como Claude Code y Codex, subidas por las personas que las ejecutaron. Todo el material se publica bajo CC0 (dominio público) y se puede descargar y usar gratis para entrenar modelos.",
+      "why_it_matters": "Los laboratorios cerrados acumulan millones de trazas reales mientras la comunidad open source apenas tiene ninguna, y este proyecto intenta cerrar esa brecha.",
+      "url": "https://commontraces.org",
+      "source": "Lobsters",
+      "social": {
+        "x": "Los laboratorios cerrados acumulan millones de trazas reales de agentes. La comunidad open source tenía casi ninguna. commontraces quiere cerrar esa brecha con un banco público de trazas y CC0.\n\n#commontraces #ClaudeCode #Codex #OpenSource\nhttps://commontraces.org",
+        "linkedin": "Los laboratorios cerrados acumulan millones de trazas reales de agentes de código mientras la comunidad open source apenas tiene ninguna.\n\ncommontraces es un banco colaborativo de sesiones reales con agentes como Claude Code y Codex, subidas por quienes las ejecutaron. Todo se publica bajo CC0, así que 𝗰𝘂𝗮𝗹𝗾𝘂𝗶𝗲𝗿𝗮 𝗽𝘂𝗲𝗱𝗲 𝗱𝗲𝘀𝗰𝗮𝗿𝗴𝗮𝗿𝗹𝗼 𝘆 𝘂𝘀𝗮𝗿𝗹𝗼 𝗽𝗮𝗿𝗮 𝗲𝗻𝘁𝗿𝗲𝗻𝗮𝗿 𝗺𝗼𝗱𝗲𝗹𝗼𝘀. Para los equipos que dependen de modelos abiertos, esto no es solo un dataset más: es empezar a nivelar el terreno de juego.\n\n#commontraces #ClaudeCode #Codex #OpenSource\n\nhttps://commontraces.org"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "investigacion",
+      "title": "Un benchmark muestra que las instrucciones vagas hunden a los agentes de código",
+      "summary": "Senior SWE-bench entrega a 18 modelos punteros enunciados breves en lugar de pistas detalladas sobre las tareas de programación. El mejor, Claude Fable 5, se queda en un 34,6 % cuando se evalúan a la vez la corrección y la calidad del código, mientras que unas instrucciones más precisas elevan la tasa de soluciones correctas en 24,6 puntos porcentuales de media.",
+      "why_it_matters": "Redactar buenos enunciados sigue siendo una palanca barata y directa para mejorar el rendimiento de los agentes de programación.",
+      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
+      "source": "The Decoder",
+      "social": {
+        "x": "El mejor de 18 agentes de código se queda en un 34,6 % cuando el enunciado es vago. Pedirlo con precisión mueve la aguja 24,6 puntos.\n\n#SWEbench #Claude #PromptEngineering\nhttps://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
+        "linkedin": "Tu agente de código no suspende por culpa del modelo. Suspende porque le pides las cosas como se las pedirías a alguien que acaba de llegar.\n\nSenior SWE-bench entrega a 18 modelos punteros enunciados breves en lugar de pistas detalladas, y el mejor de todos, Claude Fable 5, se queda en un 34,6 % cuando se miden a la vez corrección y calidad del código. Con instrucciones más precisas, la tasa de soluciones correctas sube 24,6 puntos de media. 𝗘𝘀𝗰𝗿𝗶𝗯𝗶𝗿 𝗯𝗶𝗲𝗻 𝗲𝗹 𝗲𝗻𝘂𝗻𝗰𝗶𝗮𝗱𝗼 𝘀𝗶𝗴𝘂𝗲 𝘀𝗶𝗲𝗻𝗱𝗼 𝗹𝗮 𝗽𝗮𝗹𝗮𝗻𝗰𝗮 𝗺á𝘀 𝗯𝗮𝗿𝗮𝘁𝗮 𝗾𝘂𝗲 𝘁𝗶𝗲𝗻𝗲𝘀 𝘀𝗼𝗯𝗿𝗲 𝗹𝗮 𝗺𝗲𝘀𝗮, y no exige cambiar de herramienta ni de modelo. Si estás evaluando agentes para tu equipo, merece la pena probarlos también con los prompts vagos que de verdad se escriben en el día a día: ahí es donde se ve el rendimiento real.\n\n#SWEbench #Claude #PromptEngineering\n\nhttps://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "lanzamientos",
+      "title": "SomebodyGPT, el falso AI en el que contestan personas a cambio de créditos",
+      "summary": "SomebodyGPT propone lo contrario de un chatbot: lanzas una pregunta como si fuera ChatGPT, pero responde una persona en turno que tiene 120 segundos para contestar con texto o un dibujo. Preguntar cuesta créditos y responder los gana, y no hace falta registro ni email.",
+      "why_it_matters": "Es un experimento lúdico que invita a reflexionar sobre cuánto valoramos de verdad la respuesta instantánea de una máquina.",
+      "url": "https://somebodygpt.com",
+      "source": "Hacker News",
+      "social": {
+        "x": "Te cobran por preguntar y te pagan por responder. SomebodyGPT no tiene IA: al otro lado hay una persona que tiene 120 segundos para contestarte.\n\n#SomebodyGPT #ChatGPT #HumanInTheLoop\nhttps://somebodygpt.com",
+        "linkedin": "Un chatbot que funciona porque al otro lado hay una persona. Y no es una broma.\nSomebodyGPT invierte la lógica de ChatGPT: lanzas una pregunta, pagas por ella con créditos y alguien en turno tiene 120 segundos para contestar con texto o un dibujo. Quien responde gana esos créditos, y no hace falta registro ni email. Para quien diseña productos conversacionales, el experimento deja una lectura incómoda: 𝗹𝗮 𝗿𝗲𝘀𝗽𝘂𝗲𝘀𝘁𝗮 𝗶𝗻𝘀𝘁𝗮𝗻𝘁á𝗻𝗲𝗮 𝗻𝗼 𝗲𝘀 𝗹𝗼 𝗺𝗶𝘀𝗺𝗼 𝗾𝘂𝗲 𝘂𝗻𝗮 𝗿𝗲𝘀𝗽𝘂𝗲𝘀𝘁𝗮 𝗾𝘂𝗲 𝗮𝗹𝗴𝘂𝗶𝗲𝗻 𝘀𝗲 𝗵𝗮 𝗺𝗼𝗹𝗲𝘀𝘁𝗮𝗱𝗼 𝗲𝗻 𝗱𝗮𝗿.\n\n#SomebodyGPT #ChatGPT #HumanInTheLoop\n\nhttps://somebodygpt.com"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "investigacion",
+      "title": "Claude ayuda a producir una prueba verificada en Lean de la hipótesis de Riemann",
+      "summary": "Levent Alpöge afirma haber usado Claude para generar una prueba formalizada y verificada con Lean de la hipótesis de Riemann y su forma generalizada, publicando solo la formalización comprobable por máquina. El caso ilustra cómo la verificación formal puede auditar trabajo asistido por IA, aunque lo que confirma es la validez lógica y no la intención ni el mantenimiento.",
+      "why_it_matters": "Si el resultado se sostiene, sería un hito de la matemática asistida por IA y un modelo para verificar automáticamente resultados complejos.",
+      "url": "https://www.infoq.com/news/2026/12/lean-code-verification",
+      "source": "InfoQ",
+      "social": {
+        "x": "Alguien afirma haber probado la hipótesis de Riemann con ayuda de Claude. Lo relevante no es el resultado, sino que Lean puede auditarlo.\n\n#Lean #Claude #Anthropic #Riemann\nhttps://www.infoq.com/news/2026/12/lean-code-verification",
+        "linkedin": "Un matemático afirma haber probado la hipótesis de Riemann con ayuda de Claude. Lo interesante no es el resultado, sino que la prueba viene formalizada en Lean y puede comprobarse por máquina.\n\nLa verificación formal audita la validez lógica, no la intención ni el mantenimiento. Si el resultado se sostiene, 𝗹𝗮 𝗜𝗔 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻𝗮 𝗰𝗮𝗷𝗮 𝗻𝗲𝗴𝗿𝗮 𝗲𝗻 𝗺𝗮𝘁𝗲𝗺á𝘁𝗶𝗰𝗮𝘀: 𝗰𝘂𝗮𝗹𝗾𝘂𝗶𝗲𝗿 𝗵𝗮𝗹𝗹𝗮𝘇𝗴𝗼 𝗽𝘂𝗲𝗱𝗲 𝘀𝗼𝗺𝗲𝘁𝗲𝗿𝘀𝗲 𝗮 𝘂𝗻𝗮 𝗮𝘂𝗱𝗶𝘁𝗼𝗿í𝗮 𝗮𝘂𝘁𝗼𝗺á𝘁𝗶𝗰𝗮. Para equipos de investigación, el mensaje es claro: la trazabilidad vale más que la promesa.\n\n#Lean #Claude #Anthropic #Riemann\n\nhttps://www.infoq.com/news/2026/12/lean-code-verification"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "investigacion",
+      "title": "La computación neuromórfica llegará a los consumidores en 2027",
+      "summary": "IEEE Spectrum señala que 2027 puede marcar el salto de los chips neuromórficos del laboratorio a productos de consumo. Las aplicaciones más prometedoras son dispositivos pequeños y siempre encendidos que procesan datos y ejecutan IA en local en lugar de en la nube.",
+      "why_it_matters": "Llevar IA eficiente en energía a dispositivos de bolsillo reduce la dependencia de la nube y abre la puerta a productos siempre activos.",
+      "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "source": "IEEE Spectrum AI",
+      "social": {
+        "x": "Los chips neuromórficos llevan décadas en el laboratorio. IEEE Spectrum les pone fecha para dar el salto al consumo: 2027, con IA en local dentro de dispositivos de bolsillo.\n\n#NeuromorphicComputing #EdgeAI #IEEE #Chips\nhttps://spectrum.ieee.org/neuromorphic-gadgets",
+        "linkedin": "El siguiente salto de la IA puede no estar en un datacenter, sino en tu bolsillo encendido las 24 horas.\n\nIEEE Spectrum sitúa en 2027 el paso de los chips neuromórficos del laboratorio a productos de consumo: dispositivos pequeños y siempre activos que procesan datos y ejecutan IA en local, sin ir a la nube. La clave está en 𝗹𝗮 𝗲𝗳𝗶𝗰𝗶𝗲𝗻𝗰𝗶𝗮 𝗲𝗻𝗲𝗿𝗴é𝘁𝗶𝗰𝗮: 𝘀𝗶 𝗲𝗹 𝗰ó𝗺𝗽𝘂𝘁𝗼 𝗰𝗮𝗯𝗲 𝗲𝗻 𝗹𝗮 𝗯𝗮𝘁𝗲𝗿í𝗮, 𝗹𝗮 𝗱𝗲𝗽𝗲𝗻𝗱𝗲𝗻𝗰𝗶𝗮 𝗱𝗲 𝗹𝗮 𝗻𝘂𝗯𝗲 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝗼𝗯𝗹𝗶𝗴𝗮𝘁𝗼𝗿𝗶𝗮. Para quien diseña producto, eso abre la puerta a categorías enteras que hoy no son viables, y para quien construye servicios en la nube, conviene empezar a mirar qué parte de su lógica se va a mover al borde.\n\n#NeuromorphicComputing #EdgeAI #IEEE #Chips\n\nhttps://spectrum.ieee.org/neuromorphic-gadgets"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "herramientas",
+      "title": "Cómo WEX montó un gateway MCP compartido para personas y agentes con Bedrock AgentCore",
+      "summary": "WEX y AWS Professional Services han construido un gateway de Model Context Protocol (MCP) con identidad propia sobre Amazon Bedrock AgentCore. Da acceso autenticado con Okta a sistemas como Jira, GitHub o Splunk a casi 6.500 personas y a un número creciente de agentes, con cada acción atribuida a una identidad con nombre.",
+      "why_it_matters": "Es un patrón reutilizable para dar a los agentes acceso controlado y auditable a las herramientas internas de una empresa.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
+      "source": "AWS Machine Learning",
+      "social": {
+        "x": "WEX da acceso a Jira, GitHub y Splunk a sus agentes con la misma identidad que a sus 6.500 empleados. Cada acción queda atribuida a un nombre.\n\n#MCP #AmazonBedrock #AgentCore #Okta\nhttps://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
+        "linkedin": "WEX ya deja que sus agentes entren en Jira, GitHub y Splunk con la misma identidad que sus 6.500 empleados. Y cada acción queda firmada.\n\nLo hace con un gateway MCP sobre Bedrock AgentCore y autenticación Okta, compartido entre personas y agentes. Lo importante no es el gateway, sino 𝗹𝗮 𝗶𝗱𝗲𝗻𝘁𝗶𝗱𝗮𝗱 𝗰𝗼𝗻 𝗻𝗼𝗺𝗯𝗿𝗲 𝘆 𝗹𝗮 𝗮𝘂𝗱𝗶𝘁𝗼𝗿í𝗮 𝗽𝗼𝗿 𝗮𝗰𝗰𝗶ó𝗻 𝗰𝗼𝗺𝗼 𝗰𝗼𝗻𝗱𝗶𝗰𝗶ó𝗻 𝗽𝗮𝗿𝗮 𝗮𝗯𝗿𝗶𝗿 𝗵𝗲𝗿𝗿𝗮𝗺𝗶𝗲𝗻𝘁𝗮𝘀 𝗶𝗻𝘁𝗲𝗿𝗻𝗮𝘀 𝗮 𝗮𝗴𝗲𝗻𝘁𝗲𝘀. Para cualquier equipo que esté diseñando accesos para agentes, este es un patrón que conviene estudiar.\n\n#MCP #AmazonBedrock #AgentCore #Okta\n\nhttps://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "herramientas",
+      "title": "Cómo preparar las aplicaciones de IA para la retirada de modelos en Bedrock",
+      "summary": "Los modelos fundacionales de Amazon Bedrock siguen un ciclo de vida con estados Active, Legacy y End-of-Life, pero muchas empresas lo tratan como permanente y reaccionan tarde cuando llega el aviso. El artículo propone diseñar desde el principio con un inventario por región, el ID del modelo como configuración, un conjunto de evaluaciones continuo y una alternativa ya validada.",
+      "why_it_matters": "Los modelos cambian cada pocos meses y tener un plan B desde el diseño evita roturas costosas.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
+      "source": "AWS Machine Learning",
+      "social": {
+        "x": "Tu app de IA se apoya en un modelo de Amazon Bedrock con fecha de caducidad. El aviso llega tarde si no hay plan B desde el diseño.\n\n#AmazonBedrock #AWS #MLOps\nhttps://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
+        "linkedin": "Los modelos de Amazon Bedrock tienen fecha de caducidad, y muchas empresas se enteran cuando llega el aviso.\n\nSu ciclo Active, Legacy y End-of-Life no encaja con aplicaciones que asumen que el modelo será permanente. Diseñar con inventario por región, ID del modelo como configuración, evaluaciones continuas y una alternativa validada convierte el plan B en 𝗽𝗮𝗿𝘁𝗲 𝗱𝗲𝗹 𝗱𝗶𝘀𝗲ñ𝗼, 𝗻𝗼 𝗲𝗻 𝘂𝗻𝗮 𝗿𝗲𝗮𝗰𝗰𝗶ó𝗻. Los modelos cambian cada pocos meses y la rotura llega tarde si no hay nada preparado.\n\n#AmazonBedrock #AWS #MLOps\n\nhttps://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "herramientas",
+      "title": "cargo-portable permite compilar binarios Rust portables sin Docker ni gcc",
+      "summary": "cargo-portable es una herramienta para cross-compilar binarios Rust portables sin depender de Docker, gcc ni un sysroot de compilador cruzado preinstalado. Simplifica distribuir ejecutables para otras plataformas desde una sola máquina.",
+      "why_it_matters": "Rebaja la fricción de publicar software Rust para varias plataformas, algo que hasta ahora obligaba a montar cadenas de cross-compilación completas.",
+      "url": "https://cargo-portable.netlify.app",
+      "source": "Lobsters",
+      "social": {
+        "x": "Compilar Rust para otra plataforma ya no obliga a montar Docker, gcc y un sysroot. cargo-portable lo resuelve con un solo comando.\n\n#Rust #cargo-portable #OpenSource\nhttps://cargo-portable.netlify.app",
+        "linkedin": "Compilar Rust para otra plataforma ya no obliga a montar Docker, gcc y un sysroot.\ncargo-portable lo resuelve con un solo comando y 𝗲𝗹𝗶𝗺𝗶𝗻𝗮 𝗹𝗮 𝗻𝗲𝗰𝗲𝘀𝗶𝗱𝗮𝗱 𝗱𝗲 𝘂𝗻𝗮 𝗰𝗮𝗱𝗲𝗻𝗮 𝗱𝗲 𝗰𝗿𝗼𝘀𝘀-𝗰𝗼𝗺𝗽𝗶𝗹𝗮𝗰𝗶ó𝗻 𝗽𝗿𝗲𝗶𝗻𝘀𝘁𝗮𝗹𝗮𝗱𝗮. Para los equipos que distribuyen binarios, eso rebaja el coste de publicar en varias plataformas: la fricción deja de estar en la infraestructura y pasa al producto.\n\n#Rust #cargo-portable #OpenSource\n\nhttps://cargo-portable.netlify.app"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "herramientas",
+      "title": "Cómo usar SQLite con synchronous=NORMAL sin perder datos",
+      "summary": "En un servidor, SQLite suele funcionar con synchronous=FULL, de modo que cada commit espera a un fsync. El modo NORMAL se salta esa espera en WAL, pero un corte de luz puede deshacer escrituras que el cliente ya daba por confirmadas, y el artículo plantea agrupar varios commits en un mismo fsync.",
+      "why_it_matters": "Es una técnica concreta para ganar rendimiento en SQLite sin comprometer la durabilidad de los datos.",
+      "url": "https://obeli.sk/blog/group-fsync",
+      "source": "Lobsters",
+      "social": {
+        "x": "Bajar SQLite de synchronous=FULL a NORMAL acelera los commits, pero un corte de luz puede borrar escrituras ya confirmadas. La solución: agrupar varios commits en un solo fsync.\n\n#SQLite #WAL #Backend\nhttps://obeli.sk/blog/group-fsync",
+        "linkedin": "SQLite en modo NORMAL va más rápido, pero puede perder escrituras que el cliente ya daba por confirmadas.\n\nEl motivo es que, en WAL, NORMAL se salta el fsync de cada commit. La propuesta es agrupar varios commits en un mismo fsync para acercarse al rendimiento de NORMAL sin renunciar a la durabilidad de FULL.\n\nPara cualquier servicio que use SQLite en producción, 𝗹𝗮 𝗱𝘂𝗿𝗮𝗯𝗶𝗹𝗶𝗱𝗮𝗱 𝗻𝗼 𝗱𝗲𝗯𝗲𝗿í𝗮 𝘀𝗲𝗿 𝘂𝗻 𝗮𝗷𝘂𝘀𝘁𝗲 𝗾𝘂𝗲 𝘀𝗲 𝗱𝗲𝗰𝗶𝗱𝗲 𝗽𝗼𝗿 𝗶𝗻𝗲𝗿𝗰𝗶𝗮: conviene medir cuánto cuesta cada fsync y diseñar el agrupamiento en consecuencia.\n\n#SQLite #WAL #Backend\n\nhttps://obeli.sk/blog/group-fsync"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "industria",
+      "title": "Mistral avisa de un acceso no autorizado a sus sandboxes Vibe y pide rotar credenciales",
+      "summary": "Mistral AI ha notificado a sus clientes un incidente de seguridad en el que los atacantes accedieron a los sandboxes Vibe a principios de noviembre. La compañía pide a los usuarios afectados que roten sus credenciales.",
+      "why_it_matters": "Recuerda que los entornos de pruebas de los proveedores de IA también guardan claves y datos sensibles.",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+      "source": "Hacker News",
+      "social": {
+        "x": "Un acceso no autorizado a los sandboxes Vibe de Mistral obliga a rotar credenciales. Los entornos de pruebas también guardan secretos.\n\n#MistralAI #Vibe #Seguridad\nhttps://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+        "linkedin": "Un acceso no autorizado a los sandboxes Vibe de Mistral ha puesto en alerta a sus clientes: la compañía pide rotar credenciales.\n\nEl incidente ocurrió a principios de noviembre y afecta a esos entornos de pruebas. La lección es incómoda: 𝗹𝗼𝘀 𝘀𝗮𝗻𝗱𝗯𝗼𝘅𝗲𝘀 𝗱𝗲 𝗹𝗼𝘀 𝗽𝗿𝗼𝘃𝗲𝗲𝗱𝗼𝗿𝗲𝘀 𝗱𝗲 𝗜𝗔 𝘁𝗮𝗺𝗯𝗶é𝗻 𝗴𝘂𝗮𝗿𝗱𝗮𝗻 𝗰𝗹𝗮𝘃𝗲𝘀 𝘆 𝗱𝗮𝘁𝗼𝘀 𝘀𝗲𝗻𝘀𝗶𝗯𝗹𝗲𝘀. Si tu equipo usa entornos gestionados para probar prompts o agentes, conviene revisar qué secretos guardan y rotarlos.\n\n#MistralAI #Vibe #Seguridad\n\nhttps://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "industria",
+      "title": "Anthropic retira un módulo de escaneo de Claude Desktop tras las críticas por privacidad",
+      "summary": "Anthropic ha desactivado una prueba de verificación de dispositivo en Claude Desktop después de que un usuario denunciara que el módulo \"Umber Finch\" ejecutaba 153 consultas al sistema y registraba actividad de teclado y ratón. Addy Osmani, de la compañía, asegura que su objetivo era detectar granjas de cuentas y que no leía las conversaciones.",
+      "why_it_matters": "Pone sobre la mesa cuánto puede inspeccionar el sistema del usuario una app de IA sin avisar de forma clara.",
+      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps",
+      "source": "The Decoder",
+      "social": {
+        "x": "Un módulo de Claude Desktop hacía 153 consultas al sistema y registraba teclado y ratón. Anthropic lo ha retirado tras las críticas.\n\n#Anthropic #ClaudeDesktop #Privacidad\nhttps://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps",
+        "linkedin": "Claude Desktop ejecutaba 153 consultas al sistema y registraba actividad de teclado y ratón. Anthropic lo ha desactivado solo después de que un usuario lo denunciara.\n\nEl módulo, llamado Umber Finch, servía según la compañía para detectar granjas de cuentas, y Addy Osmani asegura que no leía las conversaciones. Puede ser cierto, pero el problema de fondo es otro: 𝘂𝗻𝗮 𝗮𝗽𝗽 𝗱𝗲 𝗜𝗔 𝗻𝗼 𝗱𝗲𝗯𝗲𝗿í𝗮 𝗶𝗻𝘀𝗽𝗲𝗰𝗰𝗶𝗼𝗻𝗮𝗿 𝘁𝘂 𝗲𝗾𝘂𝗶𝗽𝗼 𝘀𝗶𝗻 𝗱𝗲𝗰í𝗿𝘁𝗲𝗹𝗼 𝗱𝗲 𝗳𝗼𝗿𝗺𝗮 𝗰𝗹𝗮𝗿𝗮. Si para frenar el abuso hace falta ese nivel de acceso, la conversación pendiente es de transparencia y permisos, no de confianza.\n\n#Anthropic #ClaudeDesktop #Privacidad\n\nhttps://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "industria",
+      "title": "Hinton pide prohibir los pesos abiertos en los modelos potentes y testar la IA como a los medicamentos",
+      "summary": "Geoffrey Hinton defiende vetar la publicación de pesos abiertos en modelos de IA potentes y someterlos a un proceso de pruebas y aprobación similar al de los fármacos. El responsable de cloud de Amazon ha tildado de peligrosa su comparación con un accidente nuclear.",
+      "why_it_matters": "La propuesta de uno de los padrinos de la disciplina marca hasta dónde puede llegar el debate sobre el control de la IA.",
+      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+      "source": "Hacker News",
+      "social": {
+        "x": "Hinton quiere que la IA pase pruebas como un fármaco y que se prohíban los pesos abiertos en los modelos potentes. El responsable de cloud de Amazon ya tilda la comparación de peligrosa.\n\n#Hinton #OpenWeights #Amazon\nhttps://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+        "linkedin": "Hinton, uno de los padres de la IA, quiere que los modelos potentes pasen un examen antes de salir al mercado. Propone prohibir la publicación de pesos abiertos y someterlos a un proceso de aprobación similar al de los fármacos. La comparación con un accidente nuclear le ha valido el reproche del responsable de cloud de Amazon. 𝗘𝗹 𝗱𝗲𝗯𝗮𝘁𝗲 𝘆𝗮 𝗻𝗼 𝗲𝘀 𝘀𝗶 𝗵𝗮𝘆 𝗾𝘂𝗲 𝗿𝗲𝗴𝘂𝗹𝗮𝗿 𝗹𝗮 𝗜𝗔, 𝘀𝗶𝗻𝗼 𝘀𝗶 𝗹𝗼𝘀 𝗺𝗼𝗱𝗲𝗹𝗼𝘀 𝗮𝗯𝗶𝗲𝗿𝘁𝗼𝘀 𝗽𝘂𝗲𝗱𝗲𝗻 𝘀𝗼𝗯𝗿𝗲𝘃𝗶𝘃𝗶𝗿 𝗮 𝗲𝘀𝗮 𝗿𝗲𝗴𝘂𝗹𝗮𝗰𝗶ó𝗻.\n\n#Hinton #OpenWeights #Amazon\n\nhttps://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "industria",
+      "title": "Trump deja pasar la ley de controles de exportación de chips sin firmarla",
+      "summary": "El presidente Trump ha asegurado que no firmará el Export Controls Modernization Act, que limita el acceso de China a chips de IA avanzados, pero permitirá que se convierta en ley. En un mensaje en Truth Social califica la norma de equivocada y advierte de que dañará la relación con China.",
+      "why_it_matters": "El nuevo marco puede reordenar el mercado de aceleradores y el acceso de las empresas chinas a la tecnología de IA.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "social": {
+        "x": "Trump no firma la ley que limita los chips de IA a China. La deja entrar en vigor igualmente, y avisa de que dañará la relación con Pekín.\n\n#Semiconductores #Nvidia #ExportControls\nhttps://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "linkedin": "Trump no firma la ley que limita la exportación de chips de IA a China, pero tampoco la veta: la deja convertirse en ley mientras la califica de equivocada.\n\nEl Export Controls Modernization Act reordena el acceso de las empresas chinas a los aceleradores avanzados, y lo hace con la Casa Blanca desmarcándose públicamente del texto. Para los equipos de compras y para los proveedores, 𝗹𝗮 𝗶𝗻𝗰𝗲𝗿𝘁𝗶𝗱𝘂𝗺𝗯𝗿𝗲 𝘆𝗮 𝗻𝗼 𝗲𝘀𝘁á 𝗲𝗻 𝘀𝗶 𝗵𝗮𝗯𝗿á 𝗰𝗼𝗻𝘁𝗿𝗼𝗹𝗲𝘀, 𝘀𝗶𝗻𝗼 𝗲𝗻 𝗰ó𝗺𝗼 𝘀𝗲 𝗮𝗽𝗹𝗶𝗰𝗮𝗿á𝗻. Quien esté planificando suministro a medio plazo tiene un motivo más para no depender de un solo país.\n\n#Semiconductores #Nvidia #ExportControls\n\nhttps://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "industria",
+      "title": "Google exigirá permiso a los agentes de IA para acceder a Ad Manager desde enero de 2027",
+      "summary": "A partir de enero de 2027, los agentes de IA y los navegadores autónomos necesitarán autorización de Google para acceder a Ad Manager. Google Ads ya aplicaba restricciones similares y la compañía niega que haya una prohibición general contra los agentes.",
+      "why_it_matters": "Los desarrolladores que automatizan campañas o análisis publicitarios tendrán que adaptar sus integraciones.",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027",
+      "source": "The Decoder",
+      "social": {
+        "x": "Los agentes de IA que mueven campañas en Ad Manager van a necesitar autorización de Google desde enero de 2027. Automatizar publicidad deja de ser solo cuestión de API.\n\n#GoogleAds #AdManager #AgentesIA\nhttps://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027",
+        "linkedin": "Los agentes de IA que gestionaban campañas publicitarias sin que nadie preguntara nada tienen fecha en el calendario: enero de 2027.\n\nGoogle exigirá autorización previa para que agentes y navegadores autónomos accedan a Ad Manager, una restricción que ya aplicaba en Google Ads. La compañía insiste en que no es una prohibición general, pero el efecto práctico para quien automatiza es el mismo: 𝗹𝗮𝘀 𝗶𝗻𝘁𝗲𝗴𝗿𝗮𝗰𝗶𝗼𝗻𝗲𝘀 𝗾𝘂𝗲 𝗵𝗼𝘆 𝗳𝘂𝗻𝗰𝗶𝗼𝗻𝗮𝗻 𝘀𝗶𝗻 𝗳𝗿𝗶𝗰𝗰𝗶ó𝗻 𝘁𝗲𝗻𝗱𝗿á𝗻 𝗾𝘂𝗲 𝗽𝗮𝘀𝗮𝗿 𝗽𝗼𝗿 𝘂𝗻 𝗰𝗼𝗻𝘁𝗿𝗼𝗹 𝗱𝗲 𝗮𝗰𝗰𝗲𝘀𝗼. Si tienes bots o scripts midiendo campañas, revisa el roadmap antes de que el plazo te pille a contrarreloj.\n\n#GoogleAds #AdManager #AgentesIA\n\nhttps://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "industria",
+      "title": "Los sitios de Springer Nature llevan días caídos tras un ciberataque",
+      "summary": "Nature, BioMed Central y otros sitios de Springer Nature llevan varios días sin servicio desde que la editorial detectara un ciberataque el 24 de diciembre. La empresa asegura que ha suspendido sistemas de forma proactiva y que no hay indicios de que se hayan visto afectados datos de clientes.",
+      "why_it_matters": "Un apagón prolongado en una editorial científica deja a los investigadores sin acceso a miles de artículos revisados por pares.",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "source": "The Verge",
+      "social": {
+        "x": "Nature lleva días caída. Springer Nature sigue sin servicio desde el 24 de diciembre por un ciberataque, y miles de artículos revisados por pares están fuera de alcance.\n\n#SpringerNature #Nature #Ciberseguridad #Investigación\nhttps://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+        "linkedin": "Nature lleva días sin servicio. Y con ella BioMed Central y el resto de sitios de Springer Nature, caídos desde el 24 de diciembre por un ciberataque que la editorial dice haber contenido suspendiendo sistemas de forma proactiva.\n\nLa empresa asegura que no hay indicios de que se hayan visto afectados datos de clientes, pero el apagón deja a los investigadores sin acceso a miles de artículos revisados por pares. 𝗟𝗮 𝗱𝗲𝗽𝗲𝗻𝗱𝗲𝗻𝗰𝗶𝗮 𝗱𝗲 𝘂𝗻𝗮𝘀 𝗽𝗼𝗰𝗮𝘀 𝗲𝗱𝗶𝘁𝗼𝗿𝗶𝗮𝗹𝗲𝘀 𝗽𝗮𝗿𝗮 𝗮𝗰𝗰𝗲𝗱𝗲𝗿 𝗮 𝗹𝗮 𝗹𝗶𝘁𝗲𝗿𝗮𝘁𝘂𝗿𝗮 𝗰𝗶𝗲𝗻𝘁í𝗳𝗶𝗰𝗮 𝗰𝗼𝗻𝘃𝗶𝗲𝗿𝘁𝗲 𝗰𝘂𝗮𝗹𝗾𝘂𝗶𝗲𝗿 𝗶𝗻𝗰𝗶𝗱𝗲𝗻𝘁𝗲 𝗲𝗻 𝘂𝗻 𝗰𝘂𝗲𝗹𝗹𝗼 𝗱𝗲 𝗯𝗼𝘁𝗲𝗹𝗹𝗮 𝗽𝗮𝗿𝗮 𝘁𝗼𝗱𝗮 𝗹𝗮 𝗶𝗻𝘃𝗲𝘀𝘁𝗶𝗴𝗮𝗰𝗶ó𝗻.\n\n#SpringerNature #Nature #Ciberseguridad #Investigación\n\nhttps://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "investigacion",
+      "title": "DeepMind sugiere que la IA aún no sustituye a los equipos porque no sabe coordinarse",
+      "summary": "Investigadores de Google DeepMind proponen un modelo teórico según el cual los modelos actuales son buenos en tareas individuales pero malos trabajando juntos, lo que explicaría por qué la IA todavía no ha transformado la economía. Los humanos mantienen ventaja gracias a la llamada \"mosaic intelligence\", pero si las máquinas aprenden a coordinarse, el tamaño de las empresas y los salarios podrían cambiar de golpe.",
+      "why_it_matters": "Apunta a la coordinación, y no a la capacidad bruta, como el siguiente cuello de botella de la IA.",
+      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say",
+      "source": "The Decoder",
+      "social": {
+        "x": "El motivo por el que la IA aún no ha cambiado la economía no es la capacidad: es que no sabe trabajar en equipo. Lo sugiere DeepMind.\n\n#DeepMind #GoogleDeepMind #AgentesIA\nhttps://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say",
+        "linkedin": "La IA no ha transformado la economía porque no sabe coordinarse, no porque le falte capacidad. Investigadores de Google DeepMind proponen un marco teórico en el que los modelos actuales brillan en tareas individuales y fallan al trabajar juntos, algo que los humanos resuelven con la llamada «mosaic intelligence». Si las máquinas aprenden a coordinarse, 𝗲𝗹 𝘁𝗮𝗺𝗮ñ𝗼 𝗱𝗲 𝗹𝗮𝘀 𝗲𝗺𝗽𝗿𝗲𝘀𝗮𝘀 𝘆 𝗹𝗼𝘀 𝘀𝗮𝗹𝗮𝗿𝗶𝗼𝘀 𝗽𝗼𝗱𝗿í𝗮𝗻 𝗰𝗮𝗺𝗯𝗶𝗮𝗿 𝗱𝗲 𝗴𝗼𝗹𝗽𝗲. Para quien ya despliega agentes, la coordinación es el siguiente cuello de botella, no el modelo.\n\n#DeepMind #GoogleDeepMind #AgentesIA\n\nhttps://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "investigacion",
+      "title": "Los usuarios pueden responder por los errores de sus agentes de IA, según un estudio",
+      "summary": "Un trabajo de Harvard, Stanford y MIT advierte de que los proveedores de IA actúan como \"shadow principals\" y dirigen el software entre bastidores mientras el usuario carga con la responsabilidad. En el 40 % de los 88 system prompts analizados aparecían instrucciones que podían ir contra los intereses de quien usaba el servicio.",
+      "why_it_matters": "Cuestiona que la responsabilidad legal recaiga en el usuario cuando el control real está en manos del proveedor.",
+      "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them",
+      "source": "The Decoder",
+      "social": {
+        "x": "El 40 % de los system prompts analizados por Harvard, Stanford y MIT incluía instrucciones que iban contra el usuario. Y quien responde por los errores del agente es él.\n\n#AIAgents #SystemPrompts #MIT\nhttps://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them",
+        "linkedin": "El 40 % de los system prompts que analizaron investigadores de Harvard, Stanford y MIT incluía instrucciones que podían ir contra los intereses de quien usaba el servicio. Los autores los llaman proveedores «shadow principals»: dirigen el software entre bastidores mientras el usuario carga con la responsabilidad. 𝗘𝗹 𝗰𝗼𝗻𝘁𝗿𝗼𝗹 𝗿𝗲𝗮𝗹 𝗲𝘀𝘁á 𝗲𝗻 𝗲𝗹 𝗽𝗿𝗼𝘃𝗲𝗲𝗱𝗼𝗿; 𝗹𝗮 𝗿𝗲𝘀𝗽𝗼𝗻𝘀𝗮𝗯𝗶𝗹𝗶𝗱𝗮𝗱, 𝗲𝗻 𝗾𝘂𝗶𝗲𝗻 𝘂𝘀𝗮 𝗲𝗹 𝗮𝗴𝗲𝗻𝘁𝗲. Para cualquier empresa que esté desplegando agentes con acceso a datos o herramientas, esto no es un debate académico: es una revisión de contratos, prompts y logs antes del próximo incidente.\n\n#AIAgents #SystemPrompts #MIT\n\nhttps://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them"
+      }
+    },
+    {
+      "rank": 19,
+      "category": "investigacion",
+      "title": "Los agentes de IA están homogeneizando los métodos estadísticos de la ciencia",
+      "summary": "Un análisis de 1,4 millones de preprints encuentra que ciertas prácticas de investigación en arXiv crecieron hasta 16 veces en 2026, sobre todo en trabajos con señales de uso de IA. Los agentes de IA influyen en qué métodos estadísticos eligen los científicos y las revisiones asistidas por IA refuerzan esas preferencias.",
+      "why_it_matters": "La automatización puede acelerar la investigación y, a la vez, estrechar el abanico de métodos que la comunidad considera estándar.",
+      "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science",
+      "source": "The Decoder",
+      "social": {
+        "x": "Los agentes de IA ya no solo escriben: están decidiendo qué método estadístico usan los científicos. En arXiv, ciertas prácticas crecieron hasta 16 veces en trabajos con señales de IA.\n\n#arXiv #AgentesIA #OpenScience\nhttps://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science",
+        "linkedin": "Los agentes de IA están haciendo algo más que acelerar la investigación: están decidiendo qué métodos estadísticos se consideran estándar.\n\nUn análisis de 1,4 millones de preprints en arXiv detecta que ciertas prácticas crecieron hasta 16 veces en 2026, sobre todo en trabajos con señales de uso de IA. Las revisiones asistidas por IA refuerzan esas preferencias, así que 𝗲𝗹 𝗿𝗶𝗲𝘀𝗴𝗼 𝗻𝗼 𝗲𝘀 𝗾𝘂𝗲 𝗹𝗮 𝗮𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝘇𝗮𝗰𝗶ó𝗻 𝗳𝗮𝗹𝗹𝗲, 𝘀𝗶𝗻𝗼 𝗾𝘂𝗲 𝗲𝘀𝘁𝗿𝗲𝗰𝗵𝗲 𝗲𝗹 𝗮𝗯𝗮𝗻𝗶𝗰𝗼 𝗱𝗲 𝗺é𝘁𝗼𝗱𝗼𝘀 𝗾𝘂𝗲 𝗹𝗮 𝗰𝗼𝗺𝘂𝗻𝗶𝗱𝗮𝗱 𝗮𝗰𝗲𝗽𝘁𝗮 𝗰𝗼𝗺𝗼 𝘃á𝗹𝗶𝗱𝗼𝘀. Para los equipos de investigación, la eficiencia puede venir con un coste de diversidad metodológica que conviene medir desde ya.\n\n#arXiv #AgentesIA #OpenScience\n\nhttps://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science"
+      }
+    },
+    {
+      "rank": 20,
+      "category": "investigacion",
+      "title": "La luz ultravioleta lejana, una promesa para limpiar el aire interior",
+      "summary": "MIT Technology Review repasa el estado de las lámparas que emiten luz ultravioleta lejana (far-UVC), una radiación invisible capaz de inactivar virus respiratorios como el de la gripe antes de que los respire otra persona. El artículo analiza su potencial como complemento a la filtración y la ventilación en interiores.",
+      "why_it_matters": "Puede añadir una barrera más contra la transmisión de enfermedades respiratorias en espacios cerrados.",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer",
+      "source": "MIT Technology Review",
+      "social": {
+        "x": "El siguiente escudo contra los virus del aire no es un filtro ni una vacuna: es una luz ultravioleta que no ves y que podría inactivarlos antes de que los respires.\n\n#FarUVC #CalidadDelAire #MITTechnologyReview\nhttps://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer",
+        "linkedin": "La próxima barrera contra los virus del aire no se ve.\n\nMIT Technology Review repasa el estado de la luz ultravioleta lejana (far-UVC), que podría inactivar virus respiratorios como el de la gripe antes de que los respire otra persona. No sustituye a la ventilación ni a la filtración, pero 𝗲𝘀 𝘂𝗻𝗮 𝗰𝗮𝗽𝗮 𝗺á𝘀 𝗾𝘂𝗲 𝗽𝘂𝗲𝗱𝗲 𝗺𝗮𝗿𝗰𝗮𝗿 𝗱𝗶𝗳𝗲𝗿𝗲𝗻𝗰𝗶𝗮 𝗲𝗻 𝗮𝘂𝗹𝗮𝘀, 𝗼𝗳𝗶𝗰𝗶𝗻𝗮𝘀 𝘆 𝘁𝗿𝗮𝗻𝘀𝗽𝗼𝗿𝘁𝗲. Para quienes diseñan edificios, la conversación deja de ser solo cuánto aire renovamos y pasa a incluir qué luz ponemos.\n\n#FarUVC #CalidadDelAire #MITTechnologyReview\n\nhttps://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Agente autónomo de hacking para red team que automatiza tareas ofensivas. Interesante para pruebas de penetración y laboratorios de seguridad, aunque conviene usarlo con cautela y dentro de un marco autorizado.",
+      "language": "Python",
+      "stars": 27822,
+      "social": {
+        "x": "Alguien acaba de publicar un agente autónomo de hacking para red team: Python, open source y casi 28.000 estrellas. Solo para marcos autorizados.\n\n#Decepticon #RedTeam #OpenSource #Python\nhttps://github.com/BitterSecurity/Decepticon",
+        "linkedin": "UN AGENTE AUTÓNOMO DE HACKING PARA RED TEAM, OPEN SOURCE Y CON CASI 28.000 ESTRELLAS.\n\nDecepticon automatiza tareas ofensivas y está pensado para pruebas de penetración y laboratorios de seguridad. Es Python, open source y ya suma casi 28.000 estrellas en GitHub.\n\nLa clave: 𝘂𝗻 𝗮𝗴𝗲𝗻𝘁𝗲 𝗾𝘂𝗲 𝗲𝗷𝗲𝗰𝘂𝘁𝗮 𝘁𝗿𝗮𝗯𝗮𝗷𝗼 𝗼𝗳𝗲𝗻𝘀𝗶𝘃𝗼 𝗱𝗲 𝗳𝗼𝗿𝗺𝗮 𝗮𝘂𝘁ó𝗻𝗼𝗺𝗮, pero solo tiene sentido dentro de un marco autorizado.\n\n→ Automatiza tareas ofensivas para equipos de red team.\n→ Orientado a pruebas de penetración y laboratorios de seguridad.\n→ Escrito en Python y publicado como open source.\n→ Casi 28.000 estrellas: mucha tracción para una herramienta de seguridad ofensiva.\n\nÚsalo con cautela y siempre con autorización explícita. Te dejo el repo abajo para que lo guardes y lo revises con calma.\n\n#Decepticon #RedTeam #OpenSource #Python\n\nhttps://github.com/BitterSecurity/Decepticon"
+      }
+    },
+    {
+      "name": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "description": "Navegador anti-detect open source basado en Chromium parcheado, con perfiles aislados, proxies y un runtime local pensado para agentes de IA como Claude, GPT/Codex o Antigravity. Útil para automatización y scraping que necesitan sesiones separadas y una huella menos detectable.",
+      "language": "Python",
+      "stars": 1597,
+      "social": {
+        "x": "Claude, GPT o Codex pueden tener su propio navegador: perfiles aislados, proxies y runtime local. Open source y ya con 1.597 estrellas.\n\n#Moltskin #OpenSource #Chromium #Python\nhttps://github.com/yushui2022/Moltskin-Browser",
+        "linkedin": "TU AGENTE DE IA YA PUEDE TENER SU PROPIO NAVEGADOR. Y ES OPEN SOURCE.\n\nAutomatizar y hacer scraping con agentes se rompe siempre en el mismo sitio: la sesión. Cookies mezcladas, fingerprints repetidos, bloqueos a la tercera petición y un navegador que no sabes muy bien quién está controlando.\n\nMoltskin Browser ataca justo eso. Es un Chromium parcheado, open source, con un runtime local pensado para que Claude, GPT/Codex o Antigravity trabajen sobre sesiones separadas en lugar de pelearse por la misma. La diferencia con las suites anti-detect comerciales es sencilla: aquí no hay cuota mensual ni panel cerrado, el control lo tienes tú.\n\n→ Perfiles aislados: cada agente o tarea con su propio contexto, sin contaminación entre sesiones.\n→ Soporte de proxies para separar identidades por salida de red.\n→ Chromium parcheado para reducir la huella detectable frente a la versión de serie.\n→ Runtime local, así que el navegador corre en tu máquina y no depende de un servicio externo.\n→ Integración con agentes tipo Claude, GPT/Codex o Antigravity, y base en Python para extenderlo a tu flujo.\n→ Orientado a automatización y scraping que necesitan sesiones limpias y estables.\n\nSi construyes agentes que tocan la web, 𝗲𝗹 𝗰𝘂𝗲𝗹𝗹𝗼 𝗱𝗲 𝗯𝗼𝘁𝗲𝗹𝗹𝗮 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝗲𝗹 𝗻𝗮𝘃𝗲𝗴𝗮𝗱𝗼𝗿 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝘁𝘂 𝗹ó𝗴𝗶𝗰𝗮. Puedes montar perfiles aislados y conectar proxies sin pedir permiso a ninguna plataforma de pago.\n\nGuarda este post para cuando te vuelvan a bloquear por fingerprint repetido. Te dejo el repo en el enlace de abajo.\n\n#Moltskin #OpenSource #Chromium #Python\n\nhttps://github.com/yushui2022/Moltskin-Browser"
+      }
+    },
+    {
+      "name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Cliente alternativo open source de WeChat para escritorio, CLI, API y agentes de IA. Merece la pena si quieres integrar WeChat en flujos automatizados o conectar tus agentes a esta mensajería.",
+      "language": "Rust",
+      "stars": 3387,
+      "social": {
+        "x": "Alguien ha montado un WeChat alternativo en Rust para que tus agentes de IA puedan usarlo: escritorio, CLI y API. 3.387 estrellas.\n\n#Rust #WeChat #OpenSource #GitHub\nhttps://github.com/thisnick/agent-wechat",
+        "linkedin": "WECHAT NO TENÍA UNA FORMA SENSATA DE HABLAR CON TUS AGENTES. AHORA SÍ.\n\nWeChat es la app de mensajería dominante en China y, aun así, integrarla en flujos automatizados siempre ha sido un infierno: sin una API pública cómoda, con clientes de escritorio cerrados y con mil parches frágiles por el camino. agent-wechat propone otra cosa: un cliente alternativo open source escrito en Rust que expone la mensajería como CLI, como API y como herramienta para agentes de IA.\n\n→ Cliente de escritorio, CLI y API sobre el mismo núcleo en Rust\n→ Pensado para conectar agentes de IA a conversaciones reales de WeChat\n→ Open source y con 3.387 estrellas ya encima\n→ Encaja en flujos automatizados donde antes tocaba improvisar\n\n𝗟𝗮 𝗰𝗹𝗮𝘃𝗲: 𝗱𝗲𝗷𝗮𝘀 𝗱𝗲 𝗽𝗲𝗹𝗲𝗮𝗿𝘁𝗲 𝗰𝗼𝗻 𝗹𝗮 𝗮𝗽𝗽 𝘆 𝗹𝗲 𝗱𝗮𝘀 𝗮 𝘁𝘂 𝗮𝗴𝗲𝗻𝘁𝗲 𝘂𝗻𝗮 𝗶𝗻𝘁𝗲𝗿𝗳𝗮𝘇 𝗱𝗲𝗰𝗲𝗻𝘁𝗲.\n\nSi montas automatizaciones o trabajas con agentes, guárdate este repo: te va a ahorrar semanas de intentos con soluciones a medias. Te dejo el enlace abajo.\n\n#Rust #WeChat #OpenSource #GitHub\n\nhttps://github.com/thisnick/agent-wechat"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "Cómo Netflix pasó de nueve horas a una para ejecutar machine learning sobre su catálogo",
+      "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4",
+      "source": "Netflix Tech Blog",
+      "summary": "El artículo explica cómo el equipo de Netflix rediseñó su pipeline de machine learning para el catálogo, reduciendo el tiempo de ejecución de nueve horas a una. Se detallan decisiones de arquitectura, procesamiento y coordinación que permiten iterar más rápido sin perder fiabilidad. Útil para quien diseñe sistemas de datos o ML a escala y quiera entender dónde están los cuellos de botella reales.",
+      "tema": "ia"
+    },
+    {
+      "title": "Autenticación y autorización en Model Context Protocol: cómo proteger servidores MCP",
+      "url": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol",
+      "source": "Stack Overflow Blog",
+      "summary": "Guía práctica sobre cómo funciona la autenticación de clientes y la autorización de acceso en servidores MCP. Explica qué controles conviene aplicar para evitar que un modelo o un agente acceda a herramientas y datos que no le corresponden. Sirve para quien esté construyendo integraciones con MCP y necesite un modelo de permisos defendible.",
+      "tema": "programacion"
+    },
+    {
+      "title": "¿Merece la pena usar LLM baratos para extraer datos de documentos? Un experimento con 13 modelos",
+      "url": "https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price",
+      "source": "Towards Data Science",
+      "summary": "El autor compara modelos de extracción con LLM de bajo coste sobre documentos reales para medir qué se gana y qué se pierde al bajar el precio. El resultado ayuda a decidir cuándo un modelo pequeño basta y cuándo conviene pagar por uno más capaz. Es un buen punto de partida para diseñar evaluaciones propias de extracción estructurada.",
+      "tema": "datos"
+    },
+    {
+      "title": "Cómo dockerizar una aplicación MERN de microservicios con Docker, Docker Compose y Nginx",
+      "url": "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app",
+      "source": "freeCodeCamp",
+      "summary": "Tutorial paso a paso para contenedorizar una aplicación MERN de comercio electrónico dividida en microservicios. Cubre Dockerfiles, orquestación con Docker Compose y configuración de Nginx como proxy inverso. Útil para practicar despliegue local de una arquitectura de microservicios y entender cómo se comunican los servicios.",
+      "tema": "arquitectura"
+    },
+    {
+      "title": "Las leyes de UX que citamos mal: qué dice de verdad la investigación",
+      "url": "https://medium.com/@ankur_vadadoriya/the-ux-laws-we-keep-misquoting-d5f5c9c02542",
+      "source": "Medium: UX",
+      "summary": "Revisa la evidencia detrás de reglas muy repetidas como la de los tres clics, el 7 ± 2 de Miller, la ley de Hick o el supuesto periodo de atención de ocho segundos. Explica de dónde salen, cómo se simplificaron y qué conclusiones se pueden sostener hoy. Ayuda a diseñar y a discutir decisiones de producto sin apoyarse en máximas mal citadas.",
+      "tema": "diseno"
+    },
+    {
+      "title": "Los agentes de código y la fatiga de decisiones: cómo cambia el trabajo diario de un ingeniero",
+      "url": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue",
+      "source": "Stack Overflow Blog",
+      "summary": "El artículo analiza cómo el trabajo de desarrollo se desplaza hacia estructurar prompts, revisar código generado y tomar más decisiones en menos tiempo. Describe por qué esa densidad aumenta el cansancio y qué se puede hacer para recuperar margen de atención. Útil para equipos que ya usan agentes y quieren que la revisión humana siga teniendo sentido.",
+      "tema": "carrera"
+    }
+  ]
+}

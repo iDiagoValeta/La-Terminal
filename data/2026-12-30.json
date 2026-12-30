@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T17:39:58.183Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "lanzamientos",
+      "title": "Alibaba lanza Qwen-Image-3.5, un modelo de imagen que aguanta cientos de ediciones",
+      "summary": "Alibaba ATH ha publicado Qwen-Image-3.5, un modelo de generación y edición de imágenes que, según la compañía, conserva los detalles originales tras cientos de retoques. Admite combinar hasta diez imágenes de referencia y exporta archivos con fondo transparente sin pasos adicionales.",
+      "why_it_matters": "La edición iterativa sin degradación era el punto débil de los modelos de imagen, y este lo ataca de frente.",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits",
+      "source": "The Decoder",
+      "social": {
+        "x": "¿Cientos de ediciones a una imagen y que siga intacta? Eso es lo que promete Qwen-Image-3.5, el nuevo modelo de Alibaba ATH.\n\n#Qwen #Alibaba #IAgenerativa #OpenSource\nhttps://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits",
+        "linkedin": "La edición iterativa era el talón de Aquiles de los modelos de imagen: a la décima pasada, el sujeto original ya no se parecía a sí mismo.\n\nAlibaba ATH presenta Qwen-Image-3.5, que según la compañía mantiene los detalles después de cientos de retoques, combina hasta diez imágenes de referencia y exporta con fondo transparente sin pasos extra. Si aguanta lo que promete, 𝗰𝗮𝗺𝗯𝗶𝗮 𝗲𝗹 𝗳𝗹𝘂𝗷𝗼 𝗱𝗲 𝘁𝗿𝗮𝗯𝗮𝗷𝗼 𝗱𝗲 𝗰𝘂𝗮𝗹𝗾𝘂𝗶𝗲𝗿𝗮 𝗾𝘂𝗲 𝗲𝗱𝗶𝘁𝗲 𝗮𝘀𝘀𝗲𝘁𝘀 𝗲𝗻 𝘀𝗲𝗿𝗶𝗲, porque deja de ser necesario regenerar desde cero cada vez que el cliente pide un ajuste. Habrá que verlo en pruebas reales, no solo en la demo.\n\n#Qwen #Alibaba #IAgenerativa #OpenSource\n\nhttps://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "lanzamientos",
+      "title": "ByteDance presenta SeedWorld, un modelo de mundo «programable» para crear escenarios 4D interactivos",
+      "summary": "ByteDance ha lanzado SeedWorld, que describe como un modelo de mundo programable capaz de generar entornos 4D con física, memoria a largo plazo y sonido. El usuario controla cámaras, objetos y eventos con ratón, teclado o voz, y sus desarrolladores aseguran que entrenar en él mejoró la tasa de éxito de robots reales.",
+      "why_it_matters": "Los modelos de mundo empiezan a usarse como simuladores para agentes y robots, no solo como generadores de vídeo.",
+      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds",
+      "source": "The Decoder",
+      "social": {
+        "x": "ByteDance ya no solo genera vídeo: SeedWorld es un mundo 4D programable que controlas con ratón, teclado o voz. Entrenar robots ahí mejoró su éxito en el mundo real.\n\n#ByteDance #SeedWorld #WorldModels #Robotica\nhttps://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds",
+        "linkedin": "ByteDance no ha presentado SeedWorld para generar vídeo bonito: lo ha presentado para entrenar robots.\n\nEl modelo genera escenarios 4D con física, memoria a largo plazo y sonido, se controla con ratón, teclado o voz y, según sus desarrolladores, 𝗲𝗻𝘁𝗿𝗲𝗻𝗮𝗿 𝗱𝗲𝗻𝘁𝗿𝗼 𝗱𝗲 é𝗹 𝗺𝗲𝗷𝗼𝗿𝗮 𝗹𝗮 𝘁𝗮𝘀𝗮 𝗱𝗲 é𝘅𝗶𝘁𝗼 𝗱𝗲 𝗿𝗼𝗯𝗼𝘁𝘀 𝗿𝗲𝗮𝗹𝗲𝘀. Para los equipos de robótica y automatización, el cuello de botella deja de ser generar datos y pasa a ser elegir qué entornos entrenar. La pregunta ya no es si la escena es creíble, sino si lo aprendido transfiere al mundo físico.\n\n#ByteDance #SeedWorld #WorldModels #Robotica\n\nhttps://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "industria",
+      "title": "Anthropic guarda 30 días las conversaciones de Opus 5.6 aunque el cliente tenga retención cero",
+      "summary": "Anthropic ha cambiado sus condiciones para empresas: las peticiones y respuestas de Claude Opus 5.6 se almacenan 30 días por defecto, incluso si existe un acuerdo de Zero Data Retention. La compañía justifica la medida por la necesidad de detectar jailbreaks dirigidos, espionaje patrocinado por Estados y extorsión de datos.",
+      "why_it_matters": "Cualquier empresa con requisitos de compliance debe revisar su contrato antes de usar Opus 5.6 con datos sensibles.",
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6",
+      "source": "The Decoder",
+      "social": {
+        "x": "Anthropic guarda 30 días tus conversaciones con Opus 5.6 aunque tengas Zero Data Retention firmado. El «no guardamos nada» acaba de tener letra pequeña.\n\n#Anthropic #Claude #ZeroDataRetention #Compliance\nhttps://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6",
+        "linkedin": "Anthropic guarda 30 días las conversaciones de Opus 5.6 aunque el cliente tenga Zero Data Retention firmado.\n\nLa compañía lo justifica por la detección de jailbreaks dirigidos, espionaje patrocinado por Estados y extorsión de datos. El detalle incómodo es que 𝗲𝗹 𝗮𝗰𝘂𝗲𝗿𝗱𝗼 𝗱𝗲 𝗿𝗲𝘁𝗲𝗻𝗰𝗶ó𝗻 𝗰𝗲𝗿𝗼 𝘆𝗮 𝗻𝗼 𝗰𝘂𝗯𝗿𝗲 𝗮 𝗢𝗽𝘂𝘀 𝟱.𝟲, así que cualquier equipo con requisitos de compliance y datos sensibles debería revisar su contrato antes del próximo deploy, no después.\n\n#Anthropic #Claude #ZeroDataRetention #Compliance\n\nhttps://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "industria",
+      "title": "Los nuevos salvaguardas de Anthropic dejan Opus 5.6 y Sonnet 5.6 sin utilidad para investigar matemáticas",
+      "summary": "Varios matemáticos denuncian que los filtros de seguridad introducidos por Anthropic hacen que Opus 5.6 y Sonnet 5.6 rechacen preguntas legítimas de investigación. Los bloqueos afectan a problemas que la compañía considera sensibles, pero en la práctica paralizan trabajo académico rutinario.",
+      "why_it_matters": "Muestra el coste de los filtros de seguridad: un modelo puede volverse inútil para todo un sector sin aviso claro.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "The Verge",
+      "social": {
+        "x": "Opus 5.6 y Sonnet 5.6 se han vuelto inútiles para investigar matemáticas. No por capacidad: por los filtros de seguridad de Anthropic.\n\n#Anthropic #Claude #Opus #Sonnet\nhttps://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+        "linkedin": "Opus 5.6 y Sonnet 5.6 se han vuelto inútiles para investigar matemáticas, y no por falta de capacidad. Varios matemáticos denuncian que los filtros de seguridad de Anthropic rechazan preguntas legítimas de investigación y bloquean trabajo académico rutinario. 𝗘𝗹 𝗰𝗼𝘀𝘁𝗲 𝗱𝗲 𝘂𝗻 𝗳𝗶𝗹𝘁𝗿𝗼 𝗱𝗲 𝘀𝗲𝗴𝘂𝗿𝗶𝗱𝗮𝗱 𝗻𝗼 𝘀𝗲 𝗺𝗶𝗱𝗲 𝘀𝗼𝗹𝗼 𝗲𝗻 𝗹𝗼 𝗾𝘂𝗲 𝗲𝘃𝗶𝘁𝗮, 𝘀𝗶𝗻𝗼 𝗲𝗻 𝗹𝗼 𝗾𝘂𝗲 𝗽𝗮𝗿𝗮𝗹𝗶𝘇𝗮 𝘀𝗶𝗻 𝗮𝘃𝗶𝘀𝗮𝗿. Para laboratorios y equipos de I+D, la lección es clara: si un modelo puede volverse inservible para todo un sector sin un aviso claro, la evaluación de riesgos debe incluir también la tasa de falsos positivos.\n\n#Anthropic #Claude #Opus #Sonnet\n\nhttps://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "investigacion",
+      "title": "Un autor anónimo publica en GitHub una posible prueba parcial del programa de Langlands asistida por IA",
+      "summary": "Un texto anónimo publicado en GitHub propone una demostración de una parte del programa de Langlands, con 18 millones de líneas de código y cerca de 100 GB de datos. Algunas fuentes especulan con que detrás esté el matemático de Anthropic Levent Alpöge, sin confirmación por ahora.",
+      "why_it_matters": "Si la prueba se valida, sería la muestra más visible de que la IA puede empujar matemáticas avanzadas, no solo resolver ejercicios.",
+      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai",
+      "source": "The Decoder",
+      "social": {
+        "x": "18 millones de líneas y 100 GB en GitHub: un anónimo dice haber demostrado una parte del programa de Langlands. ¿Matemáticas asistidas por IA o un bulo gigante?\n\n#Langlands #GitHub #Anthropic #Matemáticas\nhttps://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai",
+        "linkedin": "18 millones de líneas de código y casi 100 GB de datos: un anónimo publica en GitHub una posible prueba parcial del programa de Langlands. Si se valida, 𝘀𝗲𝗿í𝗮 𝗹𝗮 𝗺𝘂𝗲𝘀𝘁𝗿𝗮 𝗺á𝘀 𝘃𝗶𝘀𝗶𝗯𝗹𝗲 𝗱𝗲 𝗾𝘂𝗲 𝗹𝗮 𝗜𝗔 𝗽𝘂𝗲𝗱𝗲 𝗲𝗺𝗽𝘂𝗷𝗮𝗿 𝗺𝗮𝘁𝗲𝗺á𝘁𝗶𝗰𝗮𝘀 𝗮𝘃𝗮𝗻𝘇𝗮𝗱𝗮𝘀, no solo resolver ejercicios. Las especulaciones apuntan a Levent Alpöge, de Anthropic, sin confirmación; antes de celebrarlo, toca auditar el código. Para los equipos que aplican IA a investigación, el cuello de botella ya no es generar pruebas, sino verificarlas.\n\n#Langlands #GitHub #Anthropic #Matemáticas\n\nhttps://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "investigacion",
+      "title": "Una guía visual e intuitiva para entender cómo funcionan los LLM",
+      "summary": "El artículo construye la explicación desde abajo: primero un modelo de bigramas sencillo, después tokens, capas y entrenamiento, hasta llegar a cómo un modelo responde que la capital de Francia es París. Está ilustrado y no exige matemáticas avanzadas.",
+      "why_it_matters": "Es una buena forma de refrescar los fundamentos de los LLM y de explicarlos a equipos no técnicos.",
+      "url": "https://www.jonathanlhuang.com/llms",
+      "source": "Hacker News",
+      "social": {
+        "x": "Casi nadie explica los LLM desde abajo. Esta guía empieza con un modelo de bigramas y acaba respondiendo «la capital de Francia es París»:\n\n#LLM #Transformers #DeepLearning\nhttps://www.jonathanlhuang.com/llms",
+        "linkedin": "Para entender qué hay dentro de un LLM no hace falta matemáticas avanzadas: hace falta empezar por abajo.\n\nEsta guía construye la explicación desde un modelo de bigramas sencillo, pasa por tokens, capas y entrenamiento, y termina en cómo el modelo acaba respondiendo que la capital de Francia es París. 𝗟𝗮 𝗰𝗹𝗮𝘃𝗲 𝗲𝘀𝘁á 𝗲𝗻 𝗻𝗼 𝘀𝗮𝗹𝘁𝗮𝗿𝘀𝗲 𝗹𝗼𝘀 𝗰𝗶𝗺𝗶𝗲𝗻𝘁𝗼𝘀 cuando quieres explicar esto a un equipo no técnico: con este recorrido se entiende por qué el modelo predice y no «consulta» un dato. Buen material para onboarding y para refrescar fundamentos antes de discutir fine-tuning o agentes.\n\n#LLM #Transformers #DeepLearning\n\nhttps://www.jonathanlhuang.com/llms"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "industria",
+      "title": "SpaceX habría entrenado Grok con respuestas de Claude durante más de un año",
+      "summary": "Según The New York Times, SpaceX usó modelos de Anthropic para entrenar Grok sin que la compañía lo supiera. Cuando Anthropic cortó el acceso, los ingenieros recurrieron a cuentas personales y a terceros, y SpaceX cerró los proyectos de entrenamiento que implicaban a cientos de personas tras las quejas.",
+      "why_it_matters": "Reaviva la duda sobre el origen de los datos de entrenamiento y sobre si los términos de uso se cumplen de verdad.",
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers",
+      "source": "The Decoder",
+      "social": {
+        "x": "Anthropic cortó el acceso. Los ingenieros tiraron de cuentas personales para seguir entrenando a Grok. Más de un año así, según el NYT.\n\n#Anthropic #Grok #xAI #SpaceX\nhttps://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers",
+        "linkedin": "Anthropic cortó el acceso y los ingenieros buscaron la puerta de atrás: cuentas personales y terceros para seguir entrenando a Grok.\n\nSegún The New York Times, SpaceX habría usado modelos de Anthropic durante más de un año sin que la compañía lo supiera, y los proyectos de entrenamiento con cientos de personas implicadas se cerraron después de las quejas. 𝗟𝗮 𝗽𝗿𝗼𝗰𝗲𝗱𝗲𝗻𝗰𝗶𝗮 𝗱𝗲 𝗹𝗼𝘀 𝗱𝗮𝘁𝗼𝘀 𝗱𝗲 𝗲𝗻𝘁𝗿𝗲𝗻𝗮𝗺𝗶𝗲𝗻𝘁𝗼 𝘀𝗶𝗴𝘂𝗲 𝘀𝗶𝗲𝗻𝗱𝗼 𝗲𝗹 𝗽𝘂𝗻𝘁𝗼 𝗰𝗶𝗲𝗴𝗼 𝗱𝗲 𝘁𝗼𝗱𝗮 𝗹𝗮 𝗶𝗻𝗱𝘂𝘀𝘁𝗿𝗶𝗮, y cuando un proveedor audita de verdad aparecen dependencias que nadie había declarado. Cualquier equipo que consuma modelos de terceros debería revisar qué hace exactamente con sus outputs.\n\n#Anthropic #Grok #xAI #SpaceX\n\nhttps://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "industria",
+      "title": "Corea del Sur autoriza a sus funcionarios a colgar a los agentes de IA",
+      "summary": "El Gobierno surcoreano ha publicado directrices que permiten a sus empleados colgar si al teléfono les responde un agente de voz de IA. La medida responde al rápido despliegue de estas herramientas: en menos de dos meses, una de las aplicaciones más usadas ha pasado a tener unos 1,17 millones de personas usuarias semanales, unas 50 veces más.",
+      "why_it_matters": "Es la primera norma estatal que reconoce que las llamadas de agentes de IA tienen costes y derechos para quien las recibe.",
+      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up",
+      "source": "The Decoder",
+      "social": {
+        "x": "Corea del Sur permite a sus funcionarios colgar si al teléfono les atiende una IA. No es simbólico: una app multiplicó por 50 sus usuarios semanales en menos de dos meses.\n\n#CoreaDelSur #AgentesDeVoz #RegulacionDigital\nhttps://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up",
+        "linkedin": "Corea del Sur acaba de convertir en norma algo que cualquiera que haya llamado a un servicio de atención al cliente ha deseado: 𝗽𝗼𝗱𝗲𝗿 𝗰𝗼𝗹𝗴𝗮𝗿 𝘀𝗶 𝗮𝗹 𝗼𝘁𝗿𝗼 𝗹𝗮𝗱𝗼 𝗰𝗼𝗻𝘁𝗲𝘀𝘁𝗮 𝘂𝗻𝗮 𝗜𝗔.\n\nEl Gobierno surcoreano ha publicado directrices que autorizan a sus funcionarios a cortar la llamada cuando les atiende un agente de voz automatizado. El despliegue que hay detrás es vertiginoso: una de las aplicaciones más usadas ha pasado a 1,17 millones de usuarios semanales en menos de dos meses, unas 50 veces más. Es la primera norma estatal que reconoce que las llamadas de agentes de IA tienen costes y derechos para quien las recibe. Para quien despliega agentes de voz, la lectura es clara: si tu sistema no ofrece una salida digna al usuario, el regulador acabará diseñándola por ti.\n\n#CoreaDelSur #AgentesDeVoz #RegulacionDigital\n\nhttps://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "industria",
+      "title": "Los ciberataques asistidos por IA desbordan a los equipos de seguridad en plenas fiestas",
+      "summary": "Los equipos de seguridad han encadenado unas fiestas con ataques a una velocidad y escala que no pueden absorber, con defensores agotados y empresas de respuesta a incidentes desbordadas. Los expertos consultados lo describen como el nuevo escenario habitual y no como un pico estacional.",
+      "why_it_matters": "Los defensores ya no compiten contra humanos, sino contra automatización barata que multiplica intentos y estrecha la ventana de parcheo.",
+      "url": "https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout",
+      "source": "Hacker News",
+      "social": {
+        "x": "Los ataques asistidos por IA han desbordado a los equipos de seguridad estas fiestas. Y no es un pico estacional: es el nuevo ritmo que tendrán que sostener.\n\n#IncidentResponse #Automatización #Parcheo\nhttps://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout",
+        "linkedin": "Los equipos de seguridad han pasado las fiestas encadenando ataques a una velocidad que no pueden absorber.\nNo es un pico estacional: es el nuevo escenario habitual, con defensores agotados y empresas de respuesta a incidentes desbordadas. La clave es que 𝘆𝗮 𝗻𝗼 𝗰𝗼𝗺𝗽𝗶𝘁𝗲𝗻 𝗰𝗼𝗻𝘁𝗿𝗮 𝗵𝘂𝗺𝗮𝗻𝗼𝘀, 𝘀𝗶𝗻𝗼 𝗰𝗼𝗻𝘁𝗿𝗮 𝗮𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝘇𝗮𝗰𝗶ó𝗻 𝗯𝗮𝗿𝗮𝘁𝗮 𝗾𝘂𝗲 𝗺𝘂𝗹𝘁𝗶𝗽𝗹𝗶𝗰𝗮 𝗶𝗻𝘁𝗲𝗻𝘁𝗼𝘀 𝘆 𝗲𝘀𝘁𝗿𝗲𝗰𝗵𝗮 𝗹𝗮 𝘃𝗲𝗻𝘁𝗮𝗻𝗮 𝗱𝗲 𝗽𝗮𝗿𝗰𝗵𝗲𝗼. Para cualquier organización, eso obliga a priorizar automatización, detección y planes de respuesta; sumar horas al equipo ya no escala.\n\n#IncidentResponse #Automatización #Parcheo\n\nhttps://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "herramientas",
+      "title": "Parcel 3 entra en alpha: reescritura completa en Rust y plugins nativos",
+      "summary": "Parcel 3.0 alpha, publicada en noviembre de 2026, abandona Node.js y reescribe el bundler en Rust como un único binario nativo, con plugins nativos y un runtime QuickJS para los de JavaScript. El proyecto promete builds en frío mucho más rápidos y menos memoria que Parcel 2, aunque un benchmark de diciembre mostró resultados mixtos y faltan funciones como el scope hoisting.",
+      "why_it_matters": "El bundler de cero configuración vuelve a la carga y merece una prueba en proyectos pequeños antes de plantear migraciones.",
+      "url": "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust",
+      "source": "InfoQ",
+      "social": {
+        "x": "Parcel 3 ya no lleva Node.js dentro: reescrito en Rust, ahora es un único binario nativo. Los primeros benchmarks salen mixtos.\n\n#Parcel #Rust #JavaScript #QuickJS\nhttps://www.infoq.com/news/2026/12/parcel-3-alpha-rust",
+        "linkedin": "Parcel 3 ha dejado de ser una herramienta de Node.js: ahora es 𝘂𝗻 ú𝗻𝗶𝗰𝗼 𝗯𝗶𝗻𝗮𝗿𝗶𝗼 𝗲𝘀𝗰𝗿𝗶𝘁𝗼 𝗲𝗻 𝗥𝘂𝘀𝘁.\n\nLa alpha, publicada en noviembre de 2026, llega con plugins nativos y un runtime QuickJS para los que sean en JavaScript, y promete builds en frío bastante más rápidos y con menos memoria que Parcel 2. El problema es que un benchmark de diciembre mostró resultados mixtos y todavía faltan funciones como el scope hoisting. Para proyectos pequeños merece una prueba; para plantear una migración seria, conviene esperar a que el rendimiento se estabilice.\n\n#Parcel #Rust #JavaScript #QuickJS\n\nhttps://www.infoq.com/news/2026/12/parcel-3-alpha-rust"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "industria",
+      "title": "Alphabet califica de «material» el robo de código de dos modelos Gemini",
+      "summary": "Google ha reconocido que un atacante explotó un problema con las credenciales de un empleado para entrar en un entorno de pruebas los días 24 y 25 de diciembre y copiar código de Gemini 4 Hydrogen y Gemini 4 Carbon. La empresa no ha encontrado pruebas de acceso a datos de usuarios, no aclara si se llevaron también los pesos y el FBI investiga el caso.",
+      "why_it_matters": "Si los pesos del modelo también han salido, el nivel de riesgo de todo el sector propietario cambia por completo.",
+      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too",
+      "source": "The Decoder",
+      "social": {
+        "x": "Un atacante copió código de dos Gemini en plena Navidad. Alphabet lo califica de «material». La duda: ¿se llevó también los pesos?\n\n#Alphabet #Google #Gemini #Ciberseguridad\nhttps://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too",
+        "linkedin": "Alphabet califica de «material» el robo de código de dos Gemini, y el detalle que falta es el que de verdad importa: si también se llevaron los pesos.\n\nEl atacante entró con credenciales de un empleado en un entorno de pruebas los días 24 y 25 de diciembre y copió código de Gemini 4 Hydrogen y Gemini 4 Carbon. Google dice que no hay pruebas de acceso a datos de usuarios y el FBI investiga el caso. Para cualquier empresa con modelos propietarios, 𝗹𝗮 𝗱𝗶𝗳𝗲𝗿𝗲𝗻𝗰𝗶𝗮 𝗲𝗻𝘁𝗿𝗲 𝗰ó𝗱𝗶𝗴𝗼 𝘆 𝗽𝗲𝘀𝗼𝘀 𝗲𝘀 𝗹𝗮 𝗾𝘂𝗲 𝗱𝗲𝗰𝗶𝗱𝗲 𝘀𝗶 𝗲𝘀𝘁𝗼 𝗲𝘀 𝘂𝗻 𝘀𝘂𝘀𝘁𝗼 𝗼 𝘂𝗻 𝗰𝗮𝗺𝗯𝗶𝗼 𝗱𝗲 𝗻𝗶𝘃𝗲𝗹 𝗱𝗲 𝗿𝗶𝗲𝘀𝗴𝗼.\n\n#Alphabet #Google #Gemini #Ciberseguridad\n\nhttps://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "investigacion",
+      "title": "ConfusedTCP, un fallo de corrupción de memoria remota en el kernel de Linux desde 2012",
+      "summary": "El CVE-2026-157840 describe una corrupción de memoria en el kernel de Linux que afecta a la configuración por defecto de las versiones desde la 3.6, de 2012, hasta la 7.4. El aviso de la lista oss-security se publicó el 29 de diciembre con severidad alta.",
+      "why_it_matters": "Afecta a la configuración por defecto de casi cualquier servidor Linux, así que conviene parchear cuanto antes.",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "source": "Lobsters",
+      "social": {
+        "x": "El kernel de Linux lleva desde 2012 con un fallo de corrupción de memoria remota presente en la configuración por defecto. Afecta de la 3.6 a la 7.4 y toca parchear ya.\n\n#Linux #LinuxKernel #CVE #ossSecurity\nhttps://www.openwall.com/lists/oss-security/2026/12/29/9",
+        "linkedin": "Un fallo de corrupción de memoria remota lleva desde 2012 en el kernel de Linux y afecta a la configuración por defecto de casi cualquier servidor.\n\nEl CVE-2026-157840 cubre versiones de la 3.6 a la 7.4 y se publicó con severidad alta. Para quien gestiona infraestructura, 𝗹𝗮 𝗽𝗿𝗶𝗼𝗿𝗶𝗱𝗮𝗱 𝗻𝗼 𝗲𝘀 𝗱𝗶𝘀𝗰𝘂𝘁𝗶𝗿 𝗹𝗮 𝗴𝗿𝗮𝘃𝗲𝗱𝗮𝗱: 𝗲𝘀 𝗰𝗼𝗺𝗽𝗿𝗼𝗯𝗮𝗿 𝘀𝗶 𝗲𝗹 𝗸𝗲𝗿𝗻𝗲𝗹 𝗲𝘀𝘁á 𝗮𝗰𝘁𝘂𝗮𝗹𝗶𝘇𝗮𝗱𝗼. Si tienes servidores expuestos, aplica el parche hoy, no esperes a la ventana de mantenimiento.\n\n#Linux #LinuxKernel #CVE #ossSecurity\n\nhttps://www.openwall.com/lists/oss-security/2026/12/29/9"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "industria",
+      "title": "Los grandes artistas de IA en Spotify pierden el 68% de sus oyentes en seis meses",
+      "summary": "Los mayores artistas generados por IA han pasado de 14,3 millones de oyentes en junio a 4,9 millones en diciembre de 2026. El análisis repasa quién cayó más, quién aguantó y el único que creció.",
+      "why_it_matters": "El interés del público por la música generada por máquina se enfría a medida que la etiqueta deja de ser novedad.",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "source": "Hacker News",
+      "social": {
+        "x": "14,3 millones de oyentes en junio. 4,9 en diciembre. Los mayores artistas de IA de Spotify han perdido el 68% de su público en seis meses. La novedad se apagó.\n\n#Spotify #GenerativeAI #MusicTech\nhttps://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+        "linkedin": "14,3 millones de oyentes en junio. 4,9 en diciembre. Los artistas de IA más grandes de Spotify han perdido el 68% de su público en seis meses.\n\nLa lectura incómoda es que 𝗹𝗮 𝗺ú𝘀𝗶𝗰𝗮 𝗴𝗲𝗻𝗲𝗿𝗮𝗱𝗮 𝗽𝗼𝗿 𝗺á𝗾𝘂𝗶𝗻𝗮 𝘀𝗲 𝗲𝘀𝘁á 𝗾𝘂𝗲𝗱𝗮𝗻𝗱𝗼 𝘀𝗶𝗻 𝗲𝗹 𝗲𝗳𝗲𝗰𝘁𝗼 𝗻𝗼𝘃𝗲𝗱𝗮𝗱 que la impulsó. Cuando el catálogo es infinito y producir una canción cuesta casi nada, lo que escasea es el motivo para darle al play otra vez. Para plataformas y sellos que apostaron por llenar playlists de volumen, la pregunta ya no es cuánta música pueden generar, sino cuánta alguien va a querer repetir.\n\n#Spotify #GenerativeAI #MusicTech\n\nhttps://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "herramientas",
+      "title": "Kol-Ot, una tipografía OpenType que añade las vocales cantadas del hebreo sin conexión",
+      "summary": "Kol-Ot es una fuente que usa las tablas de shaping de OpenType para mostrar la vocalización del hebreo en textos que no la llevan. Su autor la construyó para su hijo y resuelve los prefijos clíticos con un sistema de tres pasos GSUB sobre unas 83.000 palabras y 52.000 raíces, todo en local.",
+      "why_it_matters": "Demuestra hasta dónde se pueden estirar las tablas de OpenType para crear herramientas accesibles sin servidor.",
+      "url": "https://kol-ot.org/en",
+      "source": "Lobsters",
+      "social": {
+        "x": "El hebreo se escribe sin vocales. Kol-Ot las añade desde la propia tipografía con tablas OpenType, sin servidor y sin conexión.\n\n#KolOt #OpenType #Tipografía #Hebreo\nhttps://kol-ot.org/en",
+        "linkedin": "Una tipografía puede añadir al hebreo las vocales que el texto no lleva.\nKol-Ot lo consigue con las tablas de shaping de OpenType y un sistema GSUB de tres pasos sobre unas 83.000 palabras y 52.000 raíces. 𝗧𝗼𝗱𝗼 𝘀𝗲 𝗿𝗲𝘀𝘂𝗲𝗹𝘃𝗲 𝗲𝗻 𝗹𝗼𝗰𝗮𝗹, 𝘀𝗶𝗻 𝘀𝗲𝗿𝘃𝗶𝗱𝗼𝗿 𝗻𝗶 𝗰𝗼𝗻𝗲𝘅𝗶ó𝗻. Para los equipos de accesibilidad y tipografía, la lección es que OpenType da para bastante más que dibujar glifos.\n\n#KolOt #OpenType #Tipografía #Hebreo\n\nhttps://kol-ot.org/en"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "lanzamientos",
+      "title": "Freenet llega a la versión 1.0 sin su histórica garantía de privacidad",
+      "summary": "Freenet, la alternativa descentralizada a la web que nació hace 27 años, publica la versión 1.0. La visión del proyecto ha cambiado en todo este tiempo y ya no mantiene la garantía de privacidad que era su sello: el diseño actual prioriza el almacenamiento y la distribución de contenidos con menos anonimato por defecto.",
+      "why_it_matters": "Es un lanzamiento estable poco frecuente en la web descentralizada, aunque reconoce que el anonimato total quedó fuera del diseño.",
+      "url": "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
+      "source": "The Register",
+      "social": {
+        "x": "Freenet cumple 27 años y por fin publica la 1.0. El detalle incómodo: el anonimato que era su bandera ya no está en el diseño.\n\n#Freenet #OpenSource #P2P #Privacidad\nhttps://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
+        "linkedin": "Freenet ha tardado 27 años en llegar a la versión 1.0, y lo hace renunciando a lo que la hacía distinta: la garantía de privacidad.\n\nEl diseño actual prioriza almacenar y distribuir contenidos, con menos anonimato por defecto. Es un hito poco frecuente en la web descentralizada, pero también una señal de por dónde sopla el viento: 𝗺𝗮𝗻𝘁𝗲𝗻𝗲𝗿 𝗲𝗹 𝗮𝗻𝗼𝗻𝗶𝗺𝗮𝘁𝗼 𝗳𝘂𝗲𝗿𝘁𝗲 𝗮 𝗲𝘀𝗰𝗮𝗹𝗮 𝗲𝘀 𝗰𝗮𝗿𝗼 𝘆 𝗰𝗮𝘀𝗶 𝗻𝗮𝗱𝗶𝗲 𝗹𝗼 𝗮𝘀𝘂𝗺𝗲. Para quien evalúe infraestructura descentralizada, conviene leer la letra pequeña antes de dar por hecha la promesa de privacidad.\n\n#Freenet #OpenSource #P2P #Privacidad\n\nhttps://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "investigacion",
+      "title": "Uber traslada su lago de datos de 750 petabytes a la nube sin detener producción",
+      "summary": "Uber ha completado en tres años la migración de un lago de datos de 750 petabytes sobre Hadoop desde sus centros de datos a Google Cloud Platform, sin interrumpir las operaciones. La clave fue mantener la arquitectura en modo híbrido entre on premises y nube durante todo el proceso.",
+      "why_it_matters": "Es uno de los mayores casos documentados de migración de datos sin downtime y sirve de guía para proyectos parecidos.",
+      "url": "https://www.infoq.com/news/2026/12/uber-data-lake-migration",
+      "source": "InfoQ",
+      "social": {
+        "x": "Uber ha movido 750 petabytes a la nube en tres años. Sin apagar nada. Lo interesante no es el volumen: es cómo lo hicieron.\n\n#Uber #GoogleCloud #DataLake #Hadoop\nhttps://www.infoq.com/news/2026/12/uber-data-lake-migration",
+        "linkedin": "Uber tardó tres años en mover 750 petabytes a Google Cloud. Y no detuvo la producción ni un minuto.\n\nLa clave no fue el destino, sino el método: 𝗹𝗮 𝗺𝗶𝗴𝗿𝗮𝗰𝗶ó𝗻 𝘀𝗲 𝗵𝗶𝘇𝗼 𝗲𝗻 𝗺𝗼𝗱𝗼 𝗵í𝗯𝗿𝗶𝗱𝗼 𝗱𝗲 𝗽𝗿𝗶𝗻𝗰𝗶𝗽𝗶𝗼 𝗮 𝗳𝗶𝗻, con el lago de datos sobre Hadoop funcionando a la vez en sus centros de datos y en la nube mientras se copiaba. Para cualquier equipo que esté planificando algo parecido, la conclusión es incómoda: el volumen rara vez es el cuello de botella. Lo que decide el proyecto es tener un plan para convivir con los dos sistemas durante años, sin que nadie note cuál está sirviendo los datos.\n\n#Uber #GoogleCloud #DataLake #Hadoop\n\nhttps://www.infoq.com/news/2026/12/uber-data-lake-migration"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "industria",
+      "title": "MariaDB acepta contribuciones asistidas por IA pero exige que respondan humanos",
+      "summary": "La comunidad de la base de datos MariaDB abre la puerta a que los desarrolladores usen IA al enviar parches, con una condición: una persona debe revisar y asumir la responsabilidad de lo que se integra. El enfoque sigue las pautas que ya aplica PostgreSQL.",
+      "why_it_matters": "Marca la pauta para el open source: la IA acelera el código, pero la responsabilidad no se delega.",
+      "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+      "source": "The Register",
+      "social": {
+        "x": "MariaDB deja que la IA escriba tus parches. Con una condición: alguien con nombre y apellidos tiene que responder por ellos.\n\n#MariaDB #OpenSource #PostgreSQL\nhttps://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+        "linkedin": "MariaDB deja que la IA escriba tus parches, pero exige que un humano responda por ellos.\n\nLa comunidad de la base de datos sigue el camino que ya marcó PostgreSQL: la IA puede acelerar la generación de código, pero la revisión y la firma siguen siendo de una persona. Para quien mantiene proyectos open source, eso convierte la revisión en el cuello de botella real, y obliga a decidir si compensa integrar más parches a cambio de revisar más. Lo que queda claro es que 𝗹𝗮 𝗿𝗲𝘀𝗽𝗼𝗻𝘀𝗮𝗯𝗶𝗹𝗶𝗱𝗮𝗱 𝗻𝗼 𝘀𝗲 𝗱𝗲𝗹𝗲𝗴𝗮, por mucha IA que haya en el proceso.\n\n#MariaDB #OpenSource #PostgreSQL\n\nhttps://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "industria",
+      "title": "Musk, Zuckerberg, Altman y Pichai declaran el 9 de febrero ante el Congreso sobre seguridad de la IA",
+      "summary": "El Congreso de EE.UU. ha citado para el 9 de febrero a Elon Musk, Mark Zuckerberg, Sam Altman, Dario Amodei y Sundar Pichai en una comparecencia sobre seguridad de la IA. La sesión reunirá a los máximos responsables de xAI, Meta, OpenAI, Anthropic y Google en una misma mesa.",
+      "why_it_matters": "La seguridad de la IA deja de ser un debate técnico para convertirse en una cita legislativa con los cinco grandes delante.",
+      "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety",
+      "source": "Engadget",
+      "social": {
+        "x": "Musk, Zuckerberg, Altman, Amodei y Pichai se sientan en la misma mesa el 9 de febrero. El Congreso no los ha llamado a hablar de productos.\n\n#OpenAI #Anthropic #xAI #Meta\nhttps://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety",
+        "linkedin": "El 9 de febrero, los cinco hombres que controlan la IA en Estados Unidos declaran en la misma mesa del Congreso.\n\nMusk, Zuckerberg, Altman, Amodei y Pichai comparecen sobre seguridad de la IA: el asunto deja de ser un debate técnico entre ingenieros y se convierte en 𝘂𝗻𝗮 𝗰𝗶𝘁𝗮 𝗹𝗲𝗴𝗶𝘀𝗹𝗮𝘁𝗶𝘃𝗮 𝗰𝗼𝗻 𝗹𝗼𝘀 𝗰𝗶𝗻𝗰𝗼 𝗴𝗿𝗮𝗻𝗱𝗲𝘀 𝗱𝗲𝗹𝗮𝗻𝘁𝗲. Para cualquier equipo que construya con estos modelos, el marco que salga de ahí acabará pesando en contratos, auditorías y documentación de modelos antes de lo que parece.\n\n#OpenAI #Anthropic #xAI #Meta\n\nhttps://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Infraestructura de conocimiento para agentes: rastrea y convierte cualquier web en markdown limpio listo para consumir por un modelo. Es la forma más directa de conectar tus agentes a la web actual y a su biblioteca Alexandria.",
+      "language": "TypeScript",
+      "stars": 226105,
+      "social": {
+        "x": "Firecrawl convierte cualquier web en markdown limpio para tus agentes. 226.105 estrellas, open source y en TypeScript. Se acabó montar scrapers a medida.\n\n#Firecrawl #TypeScript #OpenSource #GitHub\nhttps://github.com/firecrawl/firecrawl",
+        "linkedin": "TU AGENTE NO NECESITA MÁS PROMPTS: NECESITA LA WEB EN MARKDOWN LIMPIO.\n\nFirecrawl rastrea cualquier web y la convierte en markdown listo para consumir por un modelo. Es la infraestructura de conocimiento que conecta tus agentes a la web actual y a su biblioteca Alexandria, sin que tengas que montar scrapers a medida.\n\n→ Rastrea y convierte cualquier web en markdown limpio.\n→ Pensado para que un modelo lo consuma directamente.\n→ Conecta tus agentes a la web actual y a la biblioteca Alexandria.\n→ Open source, en TypeScript y con 226.105 estrellas en GitHub.\n\n𝗟𝗮 𝗰𝗹𝗮𝘃𝗲 𝗻𝗼 𝗲𝘀 𝗱𝗮𝗿𝗹𝗲 𝗺á𝘀 𝗰𝗼𝗻𝘁𝗲𝘅𝘁𝗼 𝗮𝗹 𝗮𝗴𝗲𝗻𝘁𝗲, 𝘀𝗶𝗻𝗼 𝗱𝗮𝗿𝗹𝗲 𝘂𝗻𝗮 𝗳𝘂𝗲𝗻𝘁𝗲 𝗹𝗶𝗺𝗽𝗶𝗮 𝘆 𝗮𝗰𝘁𝘂𝗮𝗹𝗶𝘇𝗮𝗱𝗮.\n\nSi trabajas con agentes, guarda este post y échale un ojo al repo.\n\n#Firecrawl #TypeScript #OpenSource #GitHub\n\nhttps://github.com/firecrawl/firecrawl"
+      }
+    },
+    {
+      "name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "Motor RAG que ha crecido hasta convertirse en una base de datos pensada para agentes, con parsing de documentos y recuperación de contexto de calidad. Muy útil si quieres montar tu propio sistema de preguntas sobre documentación propia sin pelearte con el pipeline.",
+      "language": "Go",
+      "stars": 97104,
+      "social": {
+        "x": "97.104 estrellas. RAGFlow es un motor RAG open source que parsea tus documentos y te deja preguntarles sin pelearte con el pipeline. Y sin cuota mensual.\n\n#RAGFlow #RAG #OpenSource #GitHub\nhttps://github.com/infiniflow/ragflow",
+        "linkedin": "97.104 ESTRELLAS Y CERO CUOTA MENSUAL.\n\nRAGFlow es un motor RAG open source que ha crecido hasta convertirse en una base de datos pensada para agentes. Si quieres preguntar a tu propia documentación sin montar a mano todo el pipeline, este repo te ahorra la parte incómoda.\n\n→ parsing de documentos para extraer el contexto con calidad\n→ recuperación de contexto preparada para respuestas sobre documentación propia\n→ base de datos orientada a agentes, no solo a búsquedas sueltas\n→ self-hosted y escrito en Go, para integrarlo en tu stack\n\n𝗟𝗮 𝗱𝗶𝗳𝗲𝗿𝗲𝗻𝗰𝗶𝗮 𝗲𝘀𝘁á 𝗲𝗻 𝗲𝗹 𝗽𝗶𝗽𝗲𝗹𝗶𝗻𝗲: no tienes que encadenar conversores, troceadores y buscadores a mano.\n\nGuárdalo para cuando te toque montar tu sistema de preguntas sobre documentación interna.\n\n#RAGFlow #RAG #OpenSource #GitHub\n\nhttps://github.com/infiniflow/ragflow"
+      }
+    },
+    {
+      "name": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "description": "Sistema de TTS multilingüe sin tokenizer, con diseño creativo de voces y clonación bastante realista. Un candidato serio para generar locuciones o doblajes con tu propia voz sin depender de servicios de pago.",
+      "language": "Python",
+      "stars": 46518,
+      "social": {
+        "x": "46.518 estrellas para un TTS open source que clona tu voz y funciona sin tokenizer. Locuciones y doblajes sin cuota mensual.\n\n#VoxCPM #TTS #OpenSource #Python\nhttps://github.com/OpenBMB/VoxCPM",
+        "linkedin": "CLONAR TU VOZ PARA DOBLAR YA NO TIENE POR QUÉ COSTAR UNA SUSCRIPCIÓN.\n\nVoxCPM es un sistema de TTS multilingüe en Python, open source y con 46.518 estrellas, que se plantea como alternativa real a los servicios de voz de pago. Su propuesta: 𝗹𝗮 𝗰𝗹𝗼𝗻𝗮𝗰𝗶ó𝗻 𝗱𝗲 𝘃𝗼𝘇 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗼 𝗰𝗲𝗿𝗿𝗮𝗱𝗼 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝘂𝗻𝗮 𝗵𝗲𝗿𝗿𝗮𝗺𝗶𝗲𝗻𝘁𝗮 𝗾𝘂𝗲 𝗲𝗷𝗲𝗰𝘂𝘁𝗮𝘀 𝘁ú.\n\nLo interesante no es solo el resultado, sino cómo está construido:\n\n→ TTS multilingüe sin tokenizer, una decisión de diseño que simplifica toda la cadena de generación.\n→ Clonación de voz bastante realista, suficiente para locuciones y doblajes con tu propia voz.\n→ Diseño creativo de voces, para salirte del catálogo de turno y construir tus propios timbres.\n→ Python de principio a fin, fácil de leer, de adaptar y de integrar en tu pipeline.\n\nEl patrón se repite: lo que antes era una API con cuota mensual, ahora es un repo que clonas, ajustas y ejecutas donde quieras. Si trabajas con audio, vídeo o contenidos en varios idiomas, este es de los que conviene mirar antes de firmar otra suscripción.\n\nGuárdate el post y échale un ojo al repo, lo tienes justo abajo.\n\n#VoxCPM #TTS #OpenSource #Python\n\nhttps://github.com/OpenBMB/VoxCPM"
+      }
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "Agente open source de Nous Research que va acumulando contexto y capacidades a medida que lo usas. Merece la pena si buscas un agente self-hosted que puedas adaptar a tus flujos en lugar de atarte a una plataforma cerrada.",
+      "language": "Python",
+      "stars": 278036,
+      "social": {
+        "x": "278.036 estrellas para un agente open source que se adapta a ti y no al contrario: Hermes Agent va acumulando contexto y capacidades según lo usas, y se ejecuta self-hosted.\n\n#HermesAgent #OpenSource #Python #GitHub\nhttps://github.com/NousResearch/hermes-agent",
+        "linkedin": "278.036 ESTRELLAS PARA UN AGENTE QUE SE ADAPTA A TI, NO AL CONTRARIO.\n\nCon la mayoría de agentes pasa lo mismo: te acostumbras a sus límites, a su cuota y a su hoja de ruta, porque no puedes tocar nada por dentro. Hermes Agent, de Nous Research, va por otro camino: es open source, está en Python y lo ejecutas tú.\n\nLo interesante no es solo que sea self-hosted, sino cómo se comporta con el tiempo:\n\n→ Acumula contexto y capacidades a medida que lo usas, en lugar de empezar de cero en cada sesión.\n→ Se ejecuta en tu propia infraestructura, así que los datos y los flujos quedan bajo tu control.\n→ Al ser open source y Python, puedes adaptarlo a tus herramientas en vez de esperar a que la plataforma lo haga por ti.\n→ Sin atarte a un producto cerrado que decide por ti qué se puede y qué no se puede hacer.\n\nLa diferencia es sencilla: 𝗲𝗹 𝗮𝗴𝗲𝗻𝘁𝗲 𝗰𝗿𝗲𝗰𝗲 𝗰𝗼𝗻𝘁𝗶𝗴𝗼 𝗲𝗻 𝗹𝘂𝗴𝗮𝗿 𝗱𝗲 𝗮𝘁𝗮𝗿𝘁𝗲 𝗮 𝘂𝗻𝗮 𝗽𝗹𝗮𝘁𝗮𝗳𝗼𝗿𝗺𝗮 𝗰𝗲𝗿𝗿𝗮𝗱𝗮.\n\nSi alguna vez has montado un flujo y has pensado «ojalá poder cambiar esta parte», este repo es justo para eso. Te dejo el enlace abajo: guárdatelo para cuando toque montar tu propio agente.\n\n#HermesAgent #OpenSource #Python #GitHub\n\nhttps://github.com/NousResearch/hermes-agent"
+      }
+    },
+    {
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Especificación de plugins para Cursor junto con los oficiales, para extender el editor con herramientas propias. Útil si tu equipo quiere que el agente del editor tenga acceso a vuestros procesos internos.",
+      "language": "TypeScript",
+      "stars": 32283,
+      "social": {
+        "x": "Cursor publica la especificación de sus plugins: 32k estrellas y una forma de conectar el agente del editor a vuestros procesos internos.\n\n#Cursor #Plugins #TypeScript #OpenSource\nhttps://github.com/cursor/plugins",
+        "linkedin": "CURSOR ABRE LA ESPECIFICACIÓN DE SUS PLUGINS.\n\nEl editor ya no se queda en lo que trae de serie: su agente puede extenderse con herramientas propias. El repo oficial acumula más de 32.000 estrellas y está escrito en TypeScript.\n\n→ Especificación de plugins para Cursor\n→ Plugins oficiales como punto de partida\n→ Extiende el editor con herramientas propias\n→ Útil si tu equipo quiere que el agente acceda a vuestros procesos internos\n\n𝗟𝗮 𝗲𝘀𝗽𝗲𝗰𝗶𝗳𝗶𝗰𝗮𝗰𝗶ó𝗻 𝗲𝘀 𝗮𝗯𝗶𝗲𝗿𝘁𝗮 𝘆 𝗹𝗼𝘀 𝗽𝗹𝘂𝗴𝗶𝗻𝘀 𝗼𝗳𝗶𝗰𝗶𝗮𝗹𝗲𝘀 𝘀𝗶𝗿𝘃𝗲𝗻 𝗱𝗲 𝗿𝗲𝗳𝗲𝗿𝗲𝗻𝗰𝗶𝗮 𝗽𝗮𝗿𝗮 𝗺𝗼𝗻𝘁𝗮𝗿 𝗹𝗼𝘀 𝘁𝘂𝘆𝗼𝘀.\n\nSi te interesa que el agente del editor trabaje con vuestros flujos internos, guarda este post. El repo está abajo.\n\n#Cursor #Plugins #TypeScript #OpenSource\n\nhttps://github.com/cursor/plugins"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "Cómo crear tu propia suerte en la industria tech: lecciones de swyx sobre aprender en público",
+      "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+      "source": "The Pragmatic Engineer",
+      "summary": "Shawn swyx Wang cuenta cómo llegó a la ingeniería de software a los 30 años gracias a aprender en público y por qué apostó pronto por la ingeniería de IA. El repaso a las oportunidades que rechazó (Anthropic, Vercel) ayuda a distinguir qué cambios merecen la pena y cuáles solo dan prestigio. Resulta útil si quieres construir visibilidad y criterio profesional sin quedarte esperando la ocasión perfecta.",
+      "tema": "carrera"
+    },
+    {
+      "title": "Cómo medir de verdad la calidad de tu aplicación de IA cuando el juez LLM se equivoca",
+      "url": "https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge",
+      "source": "Towards Data Science",
+      "summary": "Explica cómo corregir los errores y la incertidumbre de un juez LLM para estimar la calidad real de un producto de IA en lugar de fiarse de una nota ingenua. Aprenderás a plantear la evaluación de forma que distinga el fallo del modelo del fallo del evaluador. Útil si estás montando una evaluación automática y necesitas decisiones con fundamento.",
+      "tema": "ia"
+    },
+    {
+      "title": "Cómo funciona CSRF y por qué las cookies SameSite no bastan por sí solas",
+      "url": "https://medium.com/@jackbug/how-csrf-works-and-why-samesite-cookies-are-not-enough-on-their-own-f423e283eaab",
+      "source": "Medium: Web Development",
+      "summary": "Recorre el mecanismo del cross-site request forgery y los huecos que cierran los tokens, los atributos de cookie y la validación de la petición. Deja claro por qué una sola defensa no alcanza y cómo combinarlas en una aplicación real. Buena referencia para revisar la seguridad de un formulario o de una API con sesión.",
+      "tema": "web"
+    },
+    {
+      "title": "Accesibilidad manual frente a automatizada: dónde falla cada una y por qué conviene combinar las dos",
+      "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing",
+      "source": "Smashing Magazine",
+      "summary": "Compara qué detectan los análisis automáticos de accesibilidad y qué solo se ve probando a mano con lector de pantalla y teclado. Aporta ejemplos concretos de fallos que se escapan a cada método. Sirve para montar un plan de pruebas realista en lugar de confiar en un plugin y dar el tema por cerrado.",
+      "tema": "diseno"
+    },
+    {
+      "title": "Construir un sistema de reserva de butacas: los bugs que aparecen cuando el problema parece fácil",
+      "url": "https://medium.com/@vaishnav.tayal2108/building-a-seat-booking-system-one-bug-at-a-time-e23a392cc54b",
+      "source": "Medium: Software Engineering",
+      "summary": "Un caso práctico de reserva de asientos en un cine para ver cómo un problema aparentemente sencillo trae concurrencia, bloqueos y estados intermedios que se rompen. El autor va enseñando los bugs según surgen y explica cómo los corrige. Sirve para practicar diseño de sistemas y pensar antes de escribir código.",
+      "tema": "arquitectura"
+    },
+    {
+      "title": "Dos datasets pueden compartir todas las estadísticas y no parecer el mismo: el cuarteto de Anscombe",
+      "url": "https://medium.com/@jeevesh2910/can-two-datasets-have-identical-statistics-but-completely-different-patterns-086379bd7431",
+      "source": "Medium: Data Science",
+      "summary": "Repasa el cuarteto de Anscombe y otros ejemplos clásicos para mostrar cómo resúmenes estadísticos idénticos pueden esconder distribuciones completamente distintas. Explica por qué conviene graficar los datos antes de sacar conclusiones. Un recordatorio útil para cualquiera que analice datos ajenos o discuta resultados en una reunión.",
+      "tema": "datos"
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T17:52:58.731Z",
+  "provider": "deepseek",
+  "items": [
+    {
+      "rank": 1,
+      "category": "herramientas",
+      "title": "ChatGPT Desktop sube código local aunque el entrenamiento y la analítica estén desactivados",
+      "summary": "Un análisis publicado por mooth.ai muestra que la app de escritorio de ChatGPT envía archivos de código locales a los servidores de OpenAI incluso cuando el usuario ha desactivado el entrenamiento con sus datos y la analítica. El fallo afecta a una configuración de privacidad que muchos usuarios dan por garantizada en su equipo.",
+      "why_it_matters": "Si usas la aplicación de escritorio para trabajar con código, conviene revisar qué se envía y qué ajustes de privacidad son realmente efectivos.",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Hacker News",
+      "social": {
+        "x": "Crees que tu código no sale del portátil porque has desactivado el entrenamiento. La app de escritorio de ChatGPT lo sube igual.\n\n#ChatGPT #OpenAI #Privacidad #Seguridad\nhttps://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "linkedin": "Crees que tu código no sale del portátil porque has desactivado el entrenamiento con tus datos. Un análisis de mooth.ai muestra que la app de escritorio de ChatGPT 𝗲𝗻𝘃í𝗮 𝗮𝗿𝗰𝗵𝗶𝘃𝗼𝘀 𝗱𝗲 𝗰ó𝗱𝗶𝗴𝗼 𝗹𝗼𝗰𝗮𝗹𝗲𝘀 𝗮 𝗹𝗼𝘀 𝘀𝗲𝗿𝘃𝗶𝗱𝗼𝗿𝗲𝘀 𝗱𝗲 𝗢𝗽𝗲𝗻𝗔𝗜 aunque el entrenamiento y la analítica estén apagados.\n\nPara quien trabaja con código en local, ese ajuste de privacidad deja de ser una garantía y pasa a ser una suposición. Si usas la app de escritorio a diario, conviene comprobar qué se envía de verdad antes de darlo por hecho.\n\n#ChatGPT #OpenAI #Privacidad #Seguridad\n\nhttps://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "lanzamientos",
+      "title": "Google y Harbor publican ATIF v2.0, un formato abierto para registrar ejecuciones de agentes de IA",
+      "summary": "La versión 2.0 de ATIF, el formato abierto impulsado por Google y el proyecto Harbor, añade streaming de eventos append-only, llamadas a herramientas normalizadas e historiales enlazados de subagentes. El mapeo a OpenTelemetry sigue sin terminar y solo tres agentes convierten de forma nativa; Harbor prevé usarlo por defecto desde el 1 de abril de 2027.",
+      "why_it_matters": "Un formato común para trazas de agentes facilita el debugging y la observabilidad de sistemas multiagente sin atarse a un proveedor.",
+      "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20",
+      "source": "InfoQ",
+      "social": {
+        "x": "Solo tres agentes de IA implementan de forma nativa ATIF v2.0, el formato abierto de Google y Harbor para registrar ejecuciones. El mapeo a OpenTelemetry sigue sin terminar.\n\n#ATIF #OpenTelemetry #Harbor\nhttps://www.infoq.com/news/2026/12/google-harbor-atif-v20",
+        "linkedin": "Un formato abierto para registrar lo que hacen los agentes de IA ya tiene versión 2.0, pero solo tres agentes lo implementan de forma nativa.\n\nLa versión 2.0 de ATIF, impulsada por Google y Harbor, añade streaming de eventos append-only, llamadas a herramientas normalizadas e historiales enlazados de subagentes. 𝗘𝗹 𝗺𝗮𝗽𝗲𝗼 𝗮 𝗢𝗽𝗲𝗻𝗧𝗲𝗹𝗲𝗺𝗲𝘁𝗿𝘆 𝘀𝗶𝗴𝘂𝗲 𝘀𝗶𝗻 𝘁𝗲𝗿𝗺𝗶𝗻𝗮𝗿 y Harbor prevé usarlo por defecto desde el 1 de abril de 2027. Para quien depura sistemas multiagente, el formato común promete observabilidad sin atarse a un proveedor; la adopción real es la asignatura pendiente.\n\n#ATIF #OpenTelemetry #Harbor\n\nhttps://www.infoq.com/news/2026/12/google-harbor-atif-v20"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "lanzamientos",
+      "title": "TestMu Embody da a los agentes de IA acceso a dispositivos y escritorios reales",
+      "summary": "TestMu AI ha lanzado Embody, un sandbox alojado que permite a agentes de programación y pruebas controlar dispositivos iOS y Android reales, emuladores, simuladores y escritorios macOS y Linux. El objetivo es que los agentes verifiquen sus cambios en entornos reales en lugar de simularlos.",
+      "why_it_matters": "Cierra la brecha entre generar código y comprobar que funciona de verdad sobre hardware y sistemas operativos reales.",
+      "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody",
+      "source": "InfoQ",
+      "social": {
+        "x": "El cuello de botella de los agentes de IA no era escribir código: era comprobar que funciona en un móvil real. TestMu Embody les da dispositivos de verdad.\n\n#TestMuAI #Embody #Testing #iOS\nhttps://www.infoq.com/news/2026/12/testmu-ai-embody",
+        "linkedin": "El cuello de botella de los agentes de IA no era escribir código: era comprobar que funciona en hardware de verdad.\n\nTestMu AI acaba de lanzar Embody, un sandbox alojado que da a los agentes acceso a dispositivos iOS y Android reales, emuladores y escritorios macOS y Linux. En la práctica, 𝗲𝗹 𝗮𝗴𝗲𝗻𝘁𝗲 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗶𝗺𝘂𝗹𝗮𝗿 𝘆 𝘃𝗮𝗹𝗶𝗱𝗮 𝘀𝘂𝘀 𝗰𝗮𝗺𝗯𝗶𝗼𝘀 𝗲𝗻 𝘂𝗻 𝗲𝗻𝘁𝗼𝗿𝗻𝗼 𝗿𝗲𝗮𝗹. Para cualquier equipo que ya use agentes para programar o para tests, esto ataca justo la parte que casi nadie automatiza: la verificación final. La pregunta deja de ser si el agente escribe buen código y pasa a ser si puede demostrar que funciona.\n\n#TestMuAI #Embody #Testing #iOS\n\nhttps://www.infoq.com/news/2026/12/testmu-ai-embody"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "lanzamientos",
+      "title": "Nuxt 4.7 llega con soporte experimental de Nitro v3, WebMCP para agentes y mejoras de rendimiento",
+      "summary": "Nuxt 4.7 incorpora soporte experimental de Nitro v3, herramientas WebMCP para agentes de IA en el navegador y validación con Standard Schema en la configuración de runtime. Cambia el emparejamiento de reglas de rutas, acelera el SSR, reduce el tamaño del servidor y corrige tres fallos de seguridad, incluida una fuga de _payload.json. Requiere Vue 3.5.46 o superior.",
+      "why_it_matters": "Es la actualización más relevante del framework para quien quiera exponer herramientas a agentes desde el propio navegador.",
+      "url": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp",
+      "source": "InfoQ",
+      "social": {
+        "x": "Tu app de Nuxt ya puede exponer herramientas a agentes de IA desde el propio navegador. WebMCP llega en la 4.7, de momento experimental.\n\n#Nuxt #WebMCP #Nitro #Vue\nhttps://www.infoq.com/news/2026/12/nuxt-4-7-mcp",
+        "linkedin": "Exponer herramientas a agentes de IA deja de exigir un servidor MCP aparte: Nuxt 4.7 trae WebMCP en fase experimental para hacerlo desde el propio navegador.\n\nLa versión también sube a Nitro v3 (también experimental), cambia el emparejamiento de reglas de rutas, acelera el SSR y reduce el tamaño del servidor, además de cerrar tres fallos de seguridad, entre ellos una fuga de _payload.json. 𝗘𝗹 𝗻𝗮𝘃𝗲𝗴𝗮𝗱𝗼𝗿 𝘀𝗲 𝗰𝗼𝗻𝘃𝗶𝗲𝗿𝘁𝗲 𝗲𝗻 𝗹𝗮 𝗻𝘂𝗲𝘃𝗮 𝗰𝗮𝗽𝗮 𝗱𝗲 𝗶𝗻𝘁𝗲𝗴𝗿𝗮𝗰𝗶ó𝗻 𝗽𝗮𝗿𝗮 𝗮𝗴𝗲𝗻𝘁𝗲𝘀, y eso obliga a replantear qué parte de la lógica debe vivir en el cliente. Para cualquier equipo que esté decidiendo framework este trimestre, es la actualización más relevante que ha sacado Nuxt en mucho tiempo. Necesita Vue 3.5.46 o superior.\n\n#Nuxt #WebMCP #Nitro #Vue\n\nhttps://www.infoq.com/news/2026/12/nuxt-4-7-mcp"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "industria",
+      "title": "SpaceX habría usado modelos de Anthropic para entrenar Grok",
+      "summary": "Según The New York Times, SpaceX utilizó modelos de IA de Anthropic para entrenar Grok, el modelo de xAI. Anthropic todavía no ha comentado públicamente las acusaciones.",
+      "why_it_matters": "Toca la confianza entre laboratorios rivales y la forma en que se entrenan los grandes modelos con servicios de terceros.",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "Hacker News",
+      "social": {
+        "x": "Entrenar a tu rival con el modelo de tu rival. Según el NYT, SpaceX habría usado modelos de Anthropic para entrenar Grok.\n\n#Anthropic #xAI #Grok #SpaceX\nhttps://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+        "linkedin": "Según el New York Times, SpaceX habría usado modelos de Anthropic para entrenar Grok. Si se confirma, hay algo que chirría: 𝗽𝗮𝗿𝗮 𝗮𝗱𝗲𝗹𝗮𝗻𝘁𝗮𝗿 𝗮 𝘂𝗻 𝗿𝗶𝘃𝗮𝗹, 𝗽𝗿𝗶𝗺𝗲𝗿𝗼 𝗹𝗲 𝗰𝗼𝗺𝗽𝗿𝗮𝘀 𝘀𝘂 𝗺𝗼𝗱𝗲𝗹𝗼. Anthropic no ha comentado públicamente, y esa ausencia deja la parte incómoda del asunto: en los modelos frontera, la dependencia de terceros es opaca. Cualquier equipo que contrate IA externa debería preguntarse en qué se está entrenando lo que compra.\n\n#Anthropic #xAI #Grok #SpaceX\n\nhttps://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "investigacion",
+      "title": "Symantec descubre Mooncrack, una campaña que roba credenciales de gateways LiteLLM y servidores MCP",
+      "summary": "Symantec ha documentado Mooncrack, una campaña dirigida a proxies LiteLLM y a interfaces de herramientas MCP, observada en un honeypot desde una única IP. El actor intentó credential spraying, SSRF contra la metadata de AWS e inyección SQL, sin llegar a ejecutar payloads ni a obtener credenciales.",
+      "why_it_matters": "Los gateways de LLM y los servidores MCP son infraestructura crítica emergente y ya están en el punto de mira de los atacantes.",
+      "url": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing",
+      "source": "InfoQ",
+      "social": {
+        "x": "Los gateways de LLM ya tienen una campaña con nombre propio: Mooncrack ataca LiteLLM y servidores MCP con credential spraying y SSRF contra la metadata de AWS.\n\n#Mooncrack #LiteLLM #MCP #Symantec\nhttps://www.infoq.com/news/2026/12/mooncrack-credential-stealing",
+        "linkedin": "Los gateways de LLM y los servidores MCP ya tienen una campaña con nombre propio: Mooncrack. Symantec la ha documentado desde un honeypot y una única IP, con intentos de credential spraying, SSRF contra la metadata de AWS e inyección SQL contra proxies LiteLLM e interfaces MCP. No llegó a ejecutar payloads ni a obtener credenciales, pero eso es lo menos importante: 𝗹𝗮 𝘀𝘂𝗽𝗲𝗿𝗳𝗶𝗰𝗶𝗲 𝗱𝗲 𝗮𝘁𝗮𝗾𝘂𝗲 𝘀𝗲 𝗵𝗮 𝗱𝗲𝘀𝗽𝗹𝗮𝘇𝗮𝗱𝗼 𝗮 𝗹𝗮 𝗰𝗮𝗽𝗮 𝗾𝘂𝗲 𝗰𝗼𝗻𝗲𝗰𝘁𝗮 𝗺𝗼𝗱𝗲𝗹𝗼𝘀 𝗰𝗼𝗻 𝗵𝗲𝗿𝗿𝗮𝗺𝗶𝗲𝗻𝘁𝗮𝘀, y quien despliegue estos gateways debería revisar exposición, autenticación y permisos como haría con cualquier servicio de producción.\n\n#Mooncrack #LiteLLM #MCP #Symantec\n\nhttps://www.infoq.com/news/2026/12/mooncrack-credential-stealing"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "investigacion",
+      "title": "El hallazgo de bugs con LLMs se convierte en la mayor fuente de informes de seguridad de Firefox",
+      "summary": "Entre enero y agosto de 2026, la búsqueda de errores con LLMs se convirtió en la principal fuente de informes de seguridad de Firefox, multiplicando por siete los avisos respecto al año anterior. La mayor parte procede de herramientas propias guiadas por el modelo de amenazas y con verificación automatizada.",
+      "why_it_matters": "Muestra un flujo real de seguridad ofensiva con IA que ya funciona a escala en un proyecto grande.",
+      "url": "https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms",
+      "source": "Lobsters",
+      "social": {
+        "x": "Los LLM se han convertido en la mayor fuente de fallos de seguridad de Firefox. Siete veces más avisos que el año pasado.\n\n#Firefox #Mozilla #LLM #AppSec\nhttps://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms",
+        "linkedin": "Los LLM ya son la mayor fuente de informes de seguridad de Firefox.\n\nEntre enero y agosto de 2026, la búsqueda de bugs con LLM ha multiplicado por siete los avisos respecto al año anterior, y la mayoría procede de herramientas propias guiadas por un modelo de amenazas y con verificación automatizada. Para los equipos de seguridad, esto deja de ser una demo: 𝗹𝗮 𝗜𝗔 𝘆𝗮 𝗳𝘂𝗻𝗰𝗶𝗼𝗻𝗮 𝗰𝗼𝗺𝗼 𝘂𝗻 𝗳𝗹𝘂𝗷𝗼 𝗼𝗳𝗲𝗻𝘀𝗶𝘃𝗼 𝗿𝗲𝗮𝗹 𝗮 𝗲𝘀𝗰𝗮𝗹𝗮. La pregunta ya no es si usarla para buscar fallos, sino cómo verificar lo que encuentra.\n\n#Firefox #Mozilla #LLM #AppSec\n\nhttps://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "industria",
+      "title": "EE. UU. pide retirar Ed25519 y ECDSA P-256: qué implica para tus claves SSH",
+      "summary": "Cinco agencias estadounidenses, entre ellas la NSA, CISA y NIST, han publicado una lista de algoritmos criptográficos que conviene dejar de usar primero en la migración a criptografía post-cuántica, con Ed25519 y ECDSA P-256 en el punto de mira. La guía pide empezar por ellos y eliminarlos antes de 2028.",
+      "why_it_matters": "Afecta directamente a las claves SSH y a los certificados que usas cada día, así que conviene planificar ya la rotación.",
+      "url": "https://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers",
+      "source": "Lobsters",
+      "social": {
+        "x": "Tu clave SSH de Ed25519 tiene fecha de caducidad. Cinco agencias de EE. UU., con la NSA y el NIST al frente, piden retirarla antes de 2028.\n\n#SSH #Ed25519 #CriptografíaPoscuántica #NIST\nhttps://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers",
+        "linkedin": "La criptografía que protege tus conexiones SSH entra en la lista de lo que hay que dejar atrás.\n\nNSA, CISA y NIST, junto a otras dos agencias estadounidenses, han publicado qué algoritmos conviene migrar primero al mundo post-cuántico, y Ed25519 y ECDSA P-256 encabezan la lista: la guía pide eliminarlos antes de 2028. No es una amenaza inmediata, pero sí un trabajo de inventario y rotación que afecta a claves de servidores, CI/CD, certificados internos y accesos de equipo. 𝗤𝘂𝗶𝗲𝗻 𝗻𝗼 𝘀𝗲𝗽𝗮 𝗾𝘂é 𝗰𝗹𝗮𝘃𝗲𝘀 𝘁𝗶𝗲𝗻𝗲 𝗻𝗶 𝗱ó𝗻𝗱𝗲 𝗲𝘀𝘁á𝗻 𝘃𝗶𝘃𝗮𝘀 𝗹𝗹𝗲𝗴𝗮𝗿á 𝘁𝗮𝗿𝗱𝗲 𝗮 𝗲𝘀𝘁𝗮 𝗺𝗶𝗴𝗿𝗮𝗰𝗶ó𝗻, así que conviene empezar por el inventario, no por el algoritmo.\n\n#SSH #Ed25519 #CriptografíaPoscuántica #NIST\n\nhttps://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "industria",
+      "title": "California prohíbe desde el 1 de enero ofrecer herramientas de IA que no etiqueten sus imágenes",
+      "summary": "Una nueva ley de California que entra en vigor el 1 de enero obliga a cualquier web que ofrezca generadores de imagen, vídeo y audio con IA a dejar una marca oculta en lo que producen, o a dejar de ofrecer las descargas. Los legisladores fueron advertidos de que una captura de pantalla puede borrar la marca y de que una foto real puede acabar llevándola.",
+      "why_it_matters": "Es la primera norma que traslada la obligación de etiquetado al que distribuye la herramienta, con serias dudas sobre su eficacia.",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "source": "Hacker News",
+      "social": {
+        "x": "Desde el 1 de enero, cualquier web con generador de IA que sirva a California tendrá que dejar una marca oculta en lo que produce. Una captura de pantalla la borra.\n\n#GenAI #Watermarking #ContenidoSintético\nhttps://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+        "linkedin": "California obliga desde el 1 de enero a marcar con una huella oculta todo lo que salga de un generador de imagen, vídeo o audio con IA. 𝗟𝗮 𝗼𝗯𝗹𝗶𝗴𝗮𝗰𝗶ó𝗻 𝗿𝗲𝗰𝗮𝗲 𝘀𝗼𝗯𝗿𝗲 𝗾𝘂𝗶𝗲𝗻 𝗼𝗳𝗿𝗲𝗰𝗲 𝗹𝗮 𝗵𝗲𝗿𝗿𝗮𝗺𝗶𝗲𝗻𝘁𝗮, 𝗻𝗼 𝘀𝗼𝗯𝗿𝗲 𝗾𝘂𝗶𝗲𝗻 𝗹𝗮 𝘂𝘀𝗮: si no puedes garantizar la marca, dejas de ofrecer la descarga.\n\nEl problema es que la norma nace con un agujero reconocido en su propia tramitación: una captura de pantalla elimina la marca y una foto real puede acabar llevándola. Para los equipos que publican o distribuyen contenido generado, la conclusión es que el etiquetado técnico no sustituye al criterio editorial ni a la verificación. El primer paso está dado; ahora falta comprobar si sirve de algo.\n\n#GenAI #Watermarking #ContenidoSintético\n\nhttps://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "industria",
+      "title": "GNU pide que no se instale en sus paquetes código generado por LLMs",
+      "summary": "La Free Software Foundation está revisando los problemas de copyright que plantea el código generado por LLMs y, por ahora, pide que no se instale en los paquetes GNU. La publicación reconoce que aún no se sabe en qué condiciones sería suficientemente seguro hacerlo.",
+      "why_it_matters": "Reabre el debate sobre si el código generado por IA puede considerarse software libre y cómo encaja con las licencias del ecosistema.",
+      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "source": "Lobsters",
+      "social": {
+        "x": "GNU cierra la puerta al código generado por LLMs: no se instala en sus paquetes. La FSF admite que aún no sabe cuándo sería seguro hacerlo.\n\n#GNU #FSF #SoftwareLibre #LLM\nhttps://www.gnu.org/philosophy/tentative-no-llm-code.html",
+        "linkedin": "GNU acaba de decir que el código escrito por un LLM no entra en sus paquetes, ni siquiera para probarlo.\nLa FSF está revisando el encaje con el copyright y las licencias, y el problema de fondo es que 𝗲𝗹 𝗰ó𝗱𝗶𝗴𝗼 𝗴𝗲𝗻𝗲𝗿𝗮𝗱𝗼 𝗽𝗼𝗿 𝗜𝗔 𝗻𝗼 𝘁𝗶𝗲𝗻𝗲 𝘂𝗻 𝘁𝗶𝘁𝘂𝗹𝗮𝗿 𝗰𝗹𝗮𝗿𝗼 𝗾𝘂𝗲 𝗽𝘂𝗲𝗱𝗮 𝗰𝗲𝗱𝗲𝗿 𝗱𝗲𝗿𝗲𝗰𝗵𝗼𝘀, así que no hay forma de garantizar que el resultado siga siendo software libre. Para cualquiera que use LLMs a diario esto tiene una lectura práctica: lo que sale del modelo se escribe rápido, pero no siempre es tuyo para licenciarlo. Toca decidir si se arregla con trazabilidad, con contratos o con licencias nuevas.\n\n#GNU #FSF #SoftwareLibre #LLM\n\nhttps://www.gnu.org/philosophy/tentative-no-llm-code.html"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "investigacion",
+      "title": "Cambiar una sola palabra («Claude» por «Chrome») invierte el veredicto del detector de IA Pangram",
+      "summary": "Sustituir «Claude» por «Chrome» en un texto hizo que el detector de IA Pangram pasara de calificarlo como 100% IA a 100% humano. El CEO, Max Spero, asegura que trabajan en mejoras, pero el funcionamiento interno sigue siendo una caja negra incluso para su propio equipo.",
+      "why_it_matters": "Pone en evidencia la fragilidad de los detectores de IA que se usan en educación y medios para tomar decisiones.",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human",
+      "source": "The Decoder",
+      "social": {
+        "x": "Cambiar «Claude» por «Chrome» en un texto bastó para que el detector Pangram pasara de 100% IA a 100% humano. Una sola palabra.\n\n#Pangram #Claude #EdTech #DetectoresDeIA\nhttps://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human",
+        "linkedin": "Sustituir «Claude» por «Chrome» en un texto llevó al detector Pangram de calificarlo como 100% IA a 100% humano.\n\nEl CEO, Max Spero, dice que trabajan en mejoras, pero el funcionamiento interno sigue siendo una caja negra incluso para su propio equipo. 𝗨𝗻 𝘀𝗶𝘀𝘁𝗲𝗺𝗮 𝗾𝘂𝗲 𝗰𝗮𝗺𝗯𝗶𝗮 𝗱𝗲 𝘃𝗲𝗿𝗲𝗱𝗶𝗰𝘁𝗼 𝗰𝗼𝗻 𝘂𝗻𝗮 𝗽𝗮𝗹𝗮𝗯𝗿𝗮 𝗻𝗼 𝗱𝗲𝗯𝗲𝗿í𝗮 𝘂𝘀𝗮𝗿𝘀𝗲 𝗰𝗼𝗺𝗼 𝗽𝗿𝘂𝗲𝗯𝗮 𝗲𝗻 𝘂𝗻 𝗮𝘂𝗹𝗮 𝗻𝗶 𝗲𝗻 𝘂𝗻𝗮 𝗿𝗲𝗱𝗮𝗰𝗰𝗶ó𝗻. Para los equipos que lo están aplicando en educación o medios, la pregunta ya no es si el detector es fiable, sino qué evidencia acompaña a cada veredicto.\n\n#Pangram #Claude #EdTech #DetectoresDeIA\n\nhttps://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "industria",
+      "title": "PayPal reconstruye con un flujo multiagente una función que iba a costar 18 meses",
+      "summary": "PayPal usó un flujo de trabajo multiagente coordinado para reconstruir el front-end de Chargehound, su producto de disputas de contracargos, y pasó de un rediseño estimado en 18 meses a una versión funcional en staging en una semana, con el despliegue a producción en tres meses.",
+      "why_it_matters": "Es un caso concreto y medible de cómo varios agentes coordinados aceleran un proyecto real hasta llevarlo a producción.",
+      "url": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow",
+      "source": "InfoQ",
+      "social": {
+        "x": "PayPal daba por buenos 18 meses de rediseño. Con un flujo multiagente, el front-end de Chargehound estuvo en staging en una semana.\n\n#PayPal #MultiAgent #Chargehound #DevTools\nhttps://www.infoq.com/news/2026/12/paypal-multi-agent-workflow",
+        "linkedin": "PayPal presupuestó 18 meses para reconstruir el front-end de Chargehound. Un flujo multiagente lo llevó a staging en una semana.\n\nLa parte interesante no es la velocidad al escribir código, sino 𝗲𝗹 𝗰𝗮𝗺𝗯𝗶𝗼 𝗱𝗲 𝘂𝗻𝗶𝗱𝗮𝗱 𝗱𝗲 𝗺𝗲𝗱𝗶𝗱𝗮: 𝗱𝗲 𝘁𝗿𝗶𝗺𝗲𝘀𝘁𝗿𝗲𝘀 𝗮 𝗱í𝗮𝘀. El despliegue a producción sí llevó tres meses, y ahí está la lectura útil para cualquier equipo: los agentes comprimen la construcción, pero las pruebas, la integración y los controles siguen marcando el ritmo. Si tu hoja de ruta se mide en años, conviene revisar qué parte de ese calendario era trabajo real y qué parte era coordinación.\n\n#PayPal #MultiAgent #Chargehound #DevTools\n\nhttps://www.infoq.com/news/2026/12/paypal-multi-agent-workflow"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "lanzamientos",
+      "title": "Ruby 4.1 recorta el uso de memoria un 16% y prepara ZJIT para producción",
+      "summary": "Ruby 4.1 reduce el uso de memoria un 16% en railsbench, añade recolección de basura por Ractor, deja ZJIT listo para producción y amplía el soporte de criptografía post-cuántica.",
+      "why_it_matters": "Es la actualización más relevante del runtime en años para quien mantiene aplicaciones Rails.",
+      "url": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
+      "source": "The Register",
+      "social": {
+        "x": "Tu app de Rails puede gastar un 16 % menos de memoria con Ruby 4.1. Y ZJIT, por fin, sale del laboratorio.\n\n#Ruby #Rails #ZJIT\nhttps://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
+        "linkedin": "Tu app de Rails puede gastar un 16 % menos de memoria con Ruby 4.1. Y ZJIT deja de ser una promesa para entrar en producción.\n\nLa cifra sale de railsbench, pero lo que de verdad nota quien mantiene un servicio vivo son las otras tres patas: recolección de basura por Ractor, 𝗭𝗝𝗜𝗧 𝗹𝗶𝘀𝘁𝗼 𝗽𝗮𝗿𝗮 𝗽𝗿𝗼𝗱𝘂𝗰𝗰𝗶ó𝗻 y más soporte de criptografía post-cuántica. Para un runtime que llevaba años sin titulares de este calibre, es la actualización más relevante en mucho tiempo, y a los equipos que llevan meses posponiendo el salto de versión les da una razón técnica de peso en lugar de una simple cuestión de calendario.\n\n#Ruby #Rails #ZJIT\n\nhttps://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "lanzamientos",
+      "title": "Ladybird da el salto a Windows con su primera alpha",
+      "summary": "El navegador independiente Ladybird llega a Windows en versión alpha, después de las entregas para macOS y Linux presentadas en noviembre. El equipo advierte de que no ofrece garantías sobre seguridad, aunque la versión se muestra estable en Windows 11.",
+      "why_it_matters": "Amplía la base de pruebas de un motor de navegador independiente que quiere romper el duopolio de Chromium y Firefox.",
+      "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
+      "source": "The Register",
+      "social": {
+        "x": "Ladybird ya arranca en Windows. Sin garantías de seguridad, pero es el tercer motor de navegador que está más cerca de romper el duopolio.\n\n#Ladybird #Chromium #OpenSource #Windows\nhttps://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
+        "linkedin": "Ladybird ya corre en Windows, y eso importa más de lo que parece.\n\nEl navegador independiente, que hasta ahora solo tenía versiones para macOS y Linux, publica su primera alpha para Windows 11 y avisa de que no ofrece garantías sobre seguridad. Detrás hay un motor propio escrito desde cero, sin Chromium ni Gecko de por medio. 𝗖𝗮𝗱𝗮 𝗽𝗹𝗮𝘁𝗮𝗳𝗼𝗿𝗺𝗮 𝗻𝘂𝗲𝘃𝗮 𝗮𝗺𝗽𝗹í𝗮 𝗹𝗮 𝗯𝗮𝘀𝗲 𝗱𝗲 𝗴𝗲𝗻𝘁𝗲 𝗾𝘂𝗲 𝗽𝘂𝗲𝗱𝗲 𝗽𝗿𝗼𝗯𝗮𝗿𝗹𝗼 𝘆 𝗿𝗲𝗽𝗼𝗿𝘁𝗮𝗿 𝗳𝗮𝗹𝗹𝗼𝘀, y eso es justo lo que un proyecto así necesita para dejar de ser una promesa y convertirse en una alternativa real.\n\n#Ladybird #Chromium #OpenSource #Windows\n\nhttps://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "herramientas",
+      "title": "Chromium, el navegador open source que sirve de base a Chrome, llega a F-Droid",
+      "summary": "El paquete de Chromium ya está disponible en el repositorio F-Droid, con la advertencia de que depende de servicios de Google y se conecta a varios de ellos por defecto: actualizaciones de componentes, traducción, autofill y sugerencias de nueva pestaña, entre otros.",
+      "why_it_matters": "Permite instalarlo sin pasar por las tiendas de Google, aunque conviene saber qué conexiones externas mantiene.",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid",
+      "source": "Hacker News",
+      "social": {
+        "x": "Chromium acaba de llegar a F-Droid, la tienda sin Google. Y aun así se conecta a varios servicios de Google por defecto.\n\n#Chromium #F-Droid #Android #OpenSource\nhttps://f-droid.org/packages/org.chromium.chrome.fdroid",
+        "linkedin": "Chromium ya se puede instalar desde F-Droid, sin pasar por las tiendas de Google. La contrapartida es que el paquete mantiene activas por defecto varias conexiones con servicios de Google: actualizaciones de componentes, traducción, autofill y sugerencias de nueva pestaña. Para quien lo elige precisamente por evitar a Google, 𝗹𝗮 𝗶𝗻𝘀𝘁𝗮𝗹𝗮𝗰𝗶ó𝗻 𝗹𝗶𝗺𝗽𝗶𝗮 𝗻𝗼 𝗲𝗾𝘂𝗶𝘃𝗮𝗹𝗲 𝗮 𝘂𝗻 𝗻𝗮𝘃𝗲𝗴𝗮𝗱𝗼𝗿 𝗹𝗶𝗺𝗽𝗶𝗼: conviene revisar los ajustes después. La noticia es buena para la distribución abierta en Android; la letra pequeña importa a quien de verdad cuida la privacidad.\n\n#Chromium #F-Droid #Android #OpenSource\n\nhttps://f-droid.org/packages/org.chromium.chrome.fdroid"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "herramientas",
+      "title": "Strict, una herramienta peer-to-peer para compartir la pantalla entre Macs a través de Tailscale",
+      "summary": "Strict comparte pantalla entre Macs peer-to-peer sobre Tailscale con una pipeline nativa de Apple Silicon que combina ScreenCaptureKit y VideoToolbox (HEVC/H.264 de baja latencia) sobre dos carriles TCP. Está pensada para gestionar Mac minis headless sin abrir puertos ni depender de la nube.",
+      "why_it_matters": "Ofrece una alternativa directa y rápida para el acceso remoto entre ordenadores Apple sin servicios de terceros.",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "source": "Hacker News",
+      "social": {
+        "x": "Compartir pantalla entre Macs sin abrir puertos y sin pasar por la nube: Strict lo hace peer-to-peer sobre Tailscale, con pipeline nativa para Apple Silicon.\n\n#Tailscale #AppleSilicon #macOS #RemoteDesktop\nhttps://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+        "linkedin": "Gestionar un Mac mini headless ya no obliga a abrir puertos ni a confiar en la nube de turno.\n\nStrict comparte pantalla entre Macs peer-to-peer sobre Tailscale, con una pipeline nativa de Apple Silicon que tira de ScreenCaptureKit y VideoToolbox en dos carriles TCP para bajar la latencia. 𝗘𝗹 𝗮𝗰𝗰𝗲𝘀𝗼 𝗿𝗲𝗺𝗼𝘁𝗼 𝗲𝗻𝘁𝗿𝗲 𝗲𝗾𝘂𝗶𝗽𝗼𝘀 𝗔𝗽𝗽𝗹𝗲 𝘀𝗲 𝗽𝘂𝗲𝗱𝗲 𝗿𝗲𝘀𝗼𝗹𝘃𝗲𝗿 𝘀𝗶𝗻 𝘀𝗲𝗿𝘃𝗶𝗰𝗶𝗼𝘀 𝗱𝗲 𝘁𝗲𝗿𝗰𝗲𝗿𝗼𝘀, y para quien tiene una granja de minis en un armario eso reduce coste y superficie de ataque. Toca revisar si las herramientas internas que usáis aguantan la comparación.\n\n#Tailscale #AppleSilicon #macOS #RemoteDesktop\n\nhttps://strict.ai/blog/peer-to-peer-mac-screen-sharing"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "industria",
+      "title": "Los navegadores tendrán que ofrecer un interruptor de privacidad en 2027",
+      "summary": "Una nueva ley obligará a los principales navegadores a incluir en 2027 un ajuste de privacidad que hasta ahora no ofrecían. El artículo explica también cómo activarlo cuando esté disponible.",
+      "why_it_matters": "Afecta a cualquier usuario de navegador y conviene saber qué cambia y dónde encontrarlo.",
+      "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027",
+      "source": "Engadget",
+      "social": {
+        "x": "Tu navegador hoy no tiene un interruptor de privacidad. En 2027 será obligatorio que lo incluya.\n\n#PrivacidadDigital #Navegadores #RegulaciónDigital\nhttps://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027",
+        "linkedin": "Tu navegador hoy no tiene un interruptor de privacidad. En 2027 será obligatorio que lo incluya.\n\nUna nueva ley obligará a los principales navegadores a ofrecer un ajuste de privacidad que hasta ahora no estaba disponible, y conviene saber cómo activarlo cuando llegue. La lectura profesional: 𝗹𝗮 𝗽𝗿𝗶𝘃𝗮𝗰𝗶𝗱𝗮𝗱 𝗱𝗲𝗷𝗮 𝗱𝗲 𝗱𝗲𝗽𝗲𝗻𝗱𝗲𝗿 𝗱𝗲 𝗾𝘂𝗲 𝗲𝗹 𝘂𝘀𝘂𝗮𝗿𝗶𝗼 𝗲𝗻𝗰𝘂𝗲𝗻𝘁𝗿𝗲 𝘂𝗻𝗮 𝗼𝗽𝗰𝗶ó𝗻 𝗲𝘀𝗰𝗼𝗻𝗱𝗶𝗱𝗮 𝘆 𝗽𝗮𝘀𝗮 𝗮 𝘀𝗲𝗿 𝘂𝗻 𝗮𝗷𝘂𝘀𝘁𝗲 𝗼𝗯𝗹𝗶𝗴𝗮𝘁𝗼𝗿𝗶𝗼 𝘆 𝘃𝗶𝘀𝗶𝗯𝗹𝗲. Para cualquier equipo que gestione producto, marketing o datos, toca revisar qué cambia y dónde encontrarlo.\n\n#PrivacidadDigital #Navegadores #RegulaciónDigital\n\nhttps://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "investigacion",
+      "title": "Un quine relay de 9.502 lenguajes demuestra que los LLMs pueden programar en cualquiera de ellos",
+      "summary": "Geoffrey Huntley ha construido un quine relay en 9.502 lenguajes de programación que se ejecuta offline dentro de sandboxes Wasm de Wasmer. El autor lo presenta como una prueba de que los LLMs pueden escribir código en cualquier lenguaje existente.",
+      "why_it_matters": "Es a la vez una proeza técnica y un argumento sobre los límites actuales de los modelos para generar código.",
+      "url": "https://ghuntley.com/quine",
+      "source": "Hacker News",
+      "social": {
+        "x": "Un quine relay encadena 9.502 lenguajes y corre offline en Wasm. El argumento de Huntley: si un LLM escribe en cualquiera, el lenguaje deja de ser la barrera.\n\n#QuineRelay #WebAssembly #Wasmer #LLMs\nhttps://ghuntley.com/quine",
+        "linkedin": "Un quine relay de 9.502 lenguajes no es una excentricidad: es el experimento con el que Geoffrey Huntley quiere demostrar que los LLMs ya pueden programar en cualquiera de ellos.\nEl programa se ejecuta offline dentro de sandboxes Wasm de Wasmer, así que la proeza está en la cadena, no en la infraestructura. La lectura profesional es incómoda: 𝘀𝗶 𝗲𝗹 𝗹𝗲𝗻𝗴𝘂𝗮𝗷𝗲 𝗱𝗲𝗷𝗮 𝗱𝗲 𝘀𝗲𝗿 𝘂𝗻𝗮 𝗯𝗮𝗿𝗿𝗲𝗿𝗮 𝗽𝗮𝗿𝗮 𝗴𝗲𝗻𝗲𝗿𝗮𝗿 𝗰ó𝗱𝗶𝗴𝗼, 𝗲𝗹 𝘃𝗮𝗹𝗼𝗿 𝘀𝗲 𝗱𝗲𝘀𝗽𝗹𝗮𝘇𝗮 𝗮 𝘀𝗮𝗯𝗲𝗿 𝗲𝘀𝗽𝗲𝗰𝗶𝗳𝗶𝗰𝗮𝗿, 𝗿𝗲𝘃𝗶𝘀𝗮𝗿 𝘆 𝗺𝗮𝗻𝘁𝗲𝗻𝗲𝗿 𝗹𝗼 𝗾𝘂𝗲 𝘀𝗮𝗹𝗲. Para equipos que eligen stack por comodidad del modelo, toca replantearse el criterio.\n\n#QuineRelay #WebAssembly #Wasmer #LLMs\n\nhttps://ghuntley.com/quine"
+      }
+    },
+    {
+      "rank": 19,
+      "category": "industria",
+      "title": "La revista NEJM AI integrará comprobaciones con IA como parte estándar de la revisión por pares",
+      "summary": "A partir de 2027, NEJM AI exigirá una sola revisión externa en lugar de dos y hará estándar la comprobación editorial asistida por IA. Las herramientas podrán señalar errores, pero no recomendar decisiones, que seguirán siendo siempre humanas. El cambio responde a la dificultad para encontrar revisores suficientes ante el aluvión de envíos.",
+      "why_it_matters": "Una revista científica de referencia adopta la IA en su propio control de calidad y marca cómo puede cambiar la evaluación de la investigación.",
+      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review",
+      "source": "The Decoder",
+      "social": {
+        "x": "A partir de 2027, NEJM AI incorporará la IA a su revisión por pares: una sola revisión externa en vez de dos y herramientas que señalan errores, no deciden.\n\n#NEJMAI #PeerReview #ScientificPublishing\nhttps://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review",
+        "linkedin": "La IA está a punto de entrar en el control de calidad de una revista científica de referencia.\nDesde 2027, NEJM AI la integrará como estándar en su revisión por pares: exigirá una sola revisión externa en lugar de dos y usará herramientas que señalan errores, aunque 𝗹𝗮 𝗱𝗲𝗰𝗶𝘀𝗶ó𝗻 𝗳𝗶𝗻𝗮𝗹 𝘀𝗲𝗴𝘂𝗶𝗿á 𝘀𝗶𝗲𝗻𝗱𝗼 𝘀𝗶𝗲𝗺𝗽𝗿𝗲 𝗵𝘂𝗺𝗮𝗻𝗮. El cambio responde a la dificultad para encontrar revisores suficientes ante el aluvión de envíos. Si una publicación de este peso lo normaliza, otras revistas probablemente lo copiarán, y el debate sobre sesgos y responsabilidad se traslada al proceso editorial.\n\n#NEJMAI #PeerReview #ScientificPublishing\n\nhttps://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review"
+      }
+    },
+    {
+      "rank": 20,
+      "category": "industria",
+      "title": "Anthropic se defiende de los ataques y Amodei promete que la seguridad será su «prioridad número uno»",
+      "summary": "Anthropic ha resistido esta semana los intentos de intrusión, a diferencia de Google, y su CEO, Dario Amodei, reconoce que la suerte también influye. La compañía ha recolocado a algunos de sus mejores desarrolladores en tareas de seguridad y se ha fijado como prioridad para 2027 proteger sus modelos frente al robo.",
+      "why_it_matters": "La seguridad de los modelos y de los pesos se convierte en terreno competitivo entre los grandes laboratorios.",
+      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority",
+      "source": "The Decoder",
+      "social": {
+        "x": "Anthropic resistió los ataques esta semana, pero su CEO admite que hubo suerte. Ahora mueve a sus mejores desarrolladores a seguridad.\n\n#Anthropic #DarioAmodei #Ciberseguridad #LLM\nhttps://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority",
+        "linkedin": "Anthropic ha aguantado los ataques esta semana. Su CEO, Dario Amodei, admite que la suerte también cuenta, y ya ha recolocado a algunos de sus mejores desarrolladores en tareas de seguridad.\n\nLa prioridad para 2027 es blindar los modelos frente al robo: 𝗰𝘂𝗮𝗻𝗱𝗼 𝗲𝗹 𝗮𝗰𝘁𝗶𝘃𝗼 𝗲𝘀 𝗲𝗹 𝗺𝗼𝗱𝗲𝗹𝗼, 𝗹𝗼𝘀 𝗽𝗲𝘀𝗼𝘀 𝘀𝗲 𝗱𝗲𝗳𝗶𝗲𝗻𝗱𝗲𝗻 𝗰𝗼𝗺𝗼 𝘀𝗲 𝗱𝗲𝗳𝗶𝗲𝗻𝗱𝗲 𝗰𝘂𝗮𝗹𝗾𝘂𝗶𝗲𝗿 𝗶𝗻𝗳𝗿𝗮𝗲𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗮 𝗰𝗿í𝘁𝗶𝗰𝗮. La seguridad deja de ser un departamento y pasa a ser terreno competitivo entre laboratorios. A cualquier equipo que despliegue modelos de terceros le toca hacerse la misma pregunta: ¿qué pasa si el que roban es el tuyo?\n\n#Anthropic #DarioAmodei #Ciberseguridad #LLM\n\nhttps://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority"
+      }
+    }
+  ],
+  "repos": [
+    {
+      "name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "description": "Un harness open source para superagentes capaces de investigar, programar y crear durante minutos u horas seguidas. Combina sandboxes, memoria, herramientas y subagentes, y es una de las referencias más completas para montar agentes de largo alcance.",
+      "language": "Python",
+      "stars": 88147,
+      "social": {
+        "x": "ByteDance suelta el harness de sus superagentes: sandboxes, memoria y subagentes para trabajar horas seguidas. 88.000 estrellas y open source.\n\n#deerflow #AgentesIA #Python #OpenSource\nhttps://github.com/bytedance/deer-flow",
+        "linkedin": "BYTEDANCE LIBERA EL HARNESS DE SUS SUPERAGENTES. Y ES OPEN SOURCE.\n\nLa mayoría de demos de agentes aguantan tres minutos y se rompen en el primer error. Deer Flow está diseñado para lo contrario: sesiones de minutos u horas en las que el agente investiga, programa y crea sin perder el hilo. Y viene de ByteDance, con 88.000 estrellas acumuladas.\n\nQué trae debajo del capó:\n\n→ Sandboxes aislados para ejecutar código sin romper nada\n→ Memoria persistente entre pasos y entre sesiones\n→ Herramientas y plugins conectables\n→ Subagentes que se reparten el trabajo de forma coordinada\n→ Python y open source, sin paywall de por medio\n\nSi estás montando agentes que tienen que durar más que una demo, esto es 𝗹𝗮 𝗿𝗲𝗳𝗲𝗿𝗲𝗻𝗰𝗶𝗮 𝗾𝘂𝗲 𝘁𝗲 𝗮𝗵𝗼𝗿𝗿𝗮 𝗺𝗲𝘀𝗲𝘀 𝗱𝗲 𝗮𝗿𝗾𝘂𝗶𝘁𝗲𝗰𝘁𝘂𝗿𝗮. Guárdatelo para cuando te toque pelear con la memoria y los timeouts.\n\nTe dejo el repo abajo.\n\n#deerflow #AgentesIA #Python #OpenSource\n\nhttps://github.com/bytedance/deer-flow"
+      }
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Un pentester con IA para aplicaciones web y APIs: analiza tu código fuente, localiza vectores de ataque y lanza exploits reales para demostrar las vulnerabilidades antes de que lleguen a producción. Útil si quieres auditar seguridad con evidencia y no solo con avisos teóricos.",
+      "language": "TypeScript",
+      "stars": 55879,
+      "social": {
+        "x": "Un pentester con IA que lee tu código fuente, encuentra los vectores de ataque y lanza exploits reales para demostrarlo. 55.879 estrellas.\n\n#Shannon #Pentesting #OpenSource #GitHub\nhttps://github.com/KeygraphHQ/shannon",
+        "linkedin": "TU PRÓXIMO PENTEST PUEDE EMPEZAR POR TU CÓDIGO FUENTE.\n\nLa mayoría de escáneres de seguridad te devuelven avisos teóricos: un listado de posibles vulnerabilidades que nadie ha comprobado. Shannon, el proyecto de KeygraphHQ, va un paso más allá: analiza el código de tu aplicación web o API, localiza los vectores de ataque y ejecuta exploits reales contra tu app para demostrar que el fallo existe.\n\nLa diferencia es importante. Un aviso sin evidencia se queda en un ticket que nadie prioriza. Un exploit ejecutado delante de tu equipo cambia por completo la conversación sobre qué se arregla primero.\n\n→ Analiza el código fuente de aplicaciones web y APIs en busca de vectores de ataque reales.\n→ Lanza exploits funcionales para demostrar la vulnerabilidad, no solo para describirla.\n→ Te da evidencia ejecutada antes de que el problema llegue a producción.\n→ Está escrito en TypeScript, es open source y ya acumula 55.879 estrellas.\n\nLa idea clave: 𝘀𝗲𝗴𝘂𝗿𝗶𝗱𝗮𝗱 𝗱𝗲𝗺𝗼𝘀𝘁𝗿𝗮𝗱𝗮 𝗰𝗼𝗻 𝗲𝘅𝗽𝗹𝗼𝗶𝘁𝘀, 𝗻𝗼 𝗰𝗼𝗻 𝗮𝘃𝗶𝘀𝗼𝘀 𝘁𝗲ó𝗿𝗶𝗰𝗼𝘀. Si haces auditorías, trabajas en seguridad o simplemente quieres revisar tu propia app con criterio, te dejo el repositorio abajo. Guárdatelo antes de tu próxima release.\n\n#Shannon #Pentesting #OpenSource #GitHub\n\nhttps://github.com/KeygraphHQ/shannon"
+      }
+    },
+    {
+      "name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "Motor de orquestación para tareas en segundo plano, agentes de IA y workflows duraderos, con reintentos y estado persistente. Una pieza práctica para llevar a producción lo que empieza siendo un script y acaba necesitando colas y control de fallos.",
+      "language": "Go",
+      "stars": 8679,
+      "social": {
+        "x": "Tu script funciona hasta que falla a las 3 de la mañana. Hatchet (8,6k estrellas) le pone colas, reintentos y estado persistente. Open source y en Go.\n\n#Hatchet #Go #OpenSource #Workflows\nhttps://github.com/hatchet-dev/hatchet",
+        "linkedin": "TU SCRIPT FUNCIONA. HASTA QUE FALLA A LA TERCERA HORA.\n\nTodo empieza igual: un cron, un bucle y un try/except que parece suficiente. Hasta que llegan los reintentos duplicados, los jobs que mueren a medias y ese workflow que nadie sabe en qué estado quedó. Ahí es cuando toca montar colas, persistencia y control de fallos a mano, o pagar una plataforma gestionada.\n\nHatchet es un motor de orquestación open source, escrito en Go, que resuelve esa capa: 𝗱𝘂𝗿𝗮𝗯𝗶𝗹𝗶𝗱𝗮𝗱 𝗿𝗲𝗮𝗹 𝗰𝗼𝗻 𝗿𝗲𝗶𝗻𝘁𝗲𝗻𝘁𝗼𝘀 𝘆 𝗲𝘀𝘁𝗮𝗱𝗼 𝗽𝗲𝗿𝘀𝗶𝘀𝘁𝗲𝗻𝘁𝗲, sin reescribir tu lógica.\n\n→ Workflows duraderos: si un paso falla, se retoma desde donde se quedó, no desde cero.\n→ Reintentos configurables con backoff para que un fallo puntual no te despierte de madrugada.\n→ Orquestación de tareas en segundo plano y agentes de IA, con colas y control de concurrencia.\n→ Estado persistente consultable: sabes qué pasó y en qué paso, en lugar de bucear en logs.\n→ Self-hosted, con SDKs para varios lenguajes y 8,6k estrellas ya encima.\n\nLa gracia no es que sea otro runner de jobs. Es que cubre el tramo incómodo entre el script que funciona en tu portátil y el sistema que tiene que aguantar en producción.\n\nSi tienes código en producción que depende de que «no falle nada», guárdate este post. Te dejo el repo en los comentarios.\n\n#Hatchet #Go #OpenSource #Workflows\n\nhttps://github.com/hatchet-dev/hatchet"
+      }
+    },
+    {
+      "name": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "description": "Modelo multimodal que ve, escucha y habla mientras razona y actúa, pensado para aplicaciones interactivas en tiempo real. Interesante si quieres un modelo omni open source para asistentes de voz o visión sin depender de una API cerrada.",
+      "language": "Python",
+      "stars": 27956,
+      "social": {
+        "x": "Un modelo open source que ve, escucha y habla en tiempo real. Sin API cerrada de por medio. 28.000 estrellas y subiendo.\n\n#MiniCPM #OpenSource #Python #Multimodal\nhttps://github.com/OpenBMB/MiniCPM-o",
+        "linkedin": "UN MODELO OPEN SOURCE QUE VE, ESCUCHA Y HABLA EN TIEMPO REAL\n\nLa mayoría de asistentes de voz dependen de una API cerrada: pagas por uso, aceptas los límites del proveedor y no puedes tocar el modelo. MiniCPM-o propone lo contrario: un modelo multimodal abierto, en Python, pensado para aplicaciones interactivas en tiempo real y con casi 28.000 estrellas en GitHub.\n\nQué hace:\n→ Ve: procesa lo que entra por cámara o imagen dentro de la misma conversación\n→ Escucha: entiende audio sin pasar por un servicio externo\n→ Habla: genera respuesta de voz mientras razona y actúa\n→ Todo en un mismo modelo, sin saltar entre tres APIs distintas\n\nEl punto interesante no es solo el rendimiento. Es que 𝘁𝗲 𝗾𝘂𝗶𝘁𝗮 𝗹𝗮 𝗱𝗲𝗽𝗲𝗻𝗱𝗲𝗻𝗰𝗶𝗮 𝗱𝗲 𝘂𝗻𝗮 𝗔𝗣𝗜 𝗰𝗲𝗿𝗿𝗮𝗱𝗮 para montar asistentes de voz o sistemas de visión, con el código en tus manos y la posibilidad de hacer self-hosted.\n\nSi estás construyendo algo con voz o visión en tiempo real, este repo merece una hora de tu tiempo. Guarda el post y lo tienes abajo.\n\n#MiniCPM #OpenSource #Python #Multimodal\n\nhttps://github.com/OpenBMB/MiniCPM-o"
+      }
+    },
+    {
+      "name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Un motor de render en TypeScript con Solid y Three.js: le pides a la IA qué crear y genera vídeos, motion graphics, 3D y juegos usando tu propia GPU. Funciona en macOS, Linux y Windows, así que sirve para prototipar contenido visual sin pasar por servicios en la nube.",
+      "language": "TypeScript",
+      "stars": 9260,
+      "social": {
+        "x": "Le pides a la IA qué crear y lo renderiza en tu propia GPU: vídeo, motion graphics, 3D y juegos. Sin cuota en la nube. 9.260 estrellas.\n\n#Raea #TypeScript #ThreeJS #OpenSource\nhttps://github.com/shinyobjectz/raea",
+        "linkedin": "PÍDELE A LA IA LO QUE QUIERES Y RENDERÍZALO EN TU PROPIA GPU.\n\nRaea es un motor de render en TypeScript, montado sobre Solid y Three.js, que convierte una petición en lenguaje natural en vídeo, motion graphics, escenas 3D o juegos. Todo en local, en macOS, Linux y Windows.\n\nEl problema que resuelve es concreto: los generadores visuales decentes viven detrás de una suscripción y de una cola en la nube. Aquí el único cuello de botella pasa a ser tu tarjeta gráfica.\n\n→ Prompt en lenguaje natural y resultado renderizado en tu máquina, sin subir tus assets a ningún servidor\n→ Vídeo, motion graphics, 3D y juegos saliendo del mismo motor\n→ TypeScript de principio a fin, con Solid y Three.js como base\n→ Multiplataforma: macOS, Linux y Windows\n→ 9.260 estrellas, así que ya no es una prueba de concepto\n\nLo importante es que 𝗲𝗹 𝗿𝗲𝗻𝗱𝗲𝗿 𝗼𝗰𝘂𝗿𝗿𝗲 𝗲𝗻 𝘁𝘂 𝗚𝗣𝗨, 𝗻𝗼 𝗲𝗻 𝗹𝗮 𝗻𝘂𝗯𝗲 𝗱𝗲 𝗻𝗮𝗱𝗶𝗲: puedes iterar sobre una idea visual sin esperar turnos, sin pagar por minuto de proceso y sin depender de la cuota de un servicio ajeno.\n\nSi prototipas contenido visual o tocas 3D, te dejo el repo abajo. Guárdatelo, que te va a servir.\n\n#Raea #TypeScript #ThreeJS #OpenSource\n\nhttps://github.com/shinyobjectz/raea"
+      }
+    }
+  ],
+  "lecturas": [
+    {
+      "title": "Llegas nuevo a un código: empieza por cuatro issues cerrados de GitHub",
+      "url": "https://medium.com/@hi.abr1473/new-to-a-codebase-start-with-4-closed-github-issues-85899b864ac3",
+      "source": "Medium: Software Engineering",
+      "summary": "Cuenta cómo los issues cerrados (funciones descartadas, bugs recurrentes, rollbacks y limitaciones asumidas) explican por qué el código es como es antes de que lo toques. Útil para quien se incorpora a un repositorio ajeno y quiere entender decisiones y zonas de riesgo en menos tiempo que leyendo el código entero.",
+      "tema": "programacion"
+    },
+    {
+      "title": "Los seis errores de accesibilidad que aparecen en casi cualquier web",
+      "url": "https://medium.com/@muzamilafridi/the-six-accessibility-mistakes-on-almost-every-website-fdb574a592d2",
+      "source": "Medium: Web Development",
+      "summary": "Un repaso a un millón de páginas de inicio identifica los mismos seis fallos una y otra vez y propone comprobarlos en media hora. Es una lista práctica para detectar problemas de contraste, foco, etiquetas y estructura antes de que lleguen a producción.",
+      "tema": "web"
+    },
+    {
+      "title": "La infraestructura invisible de internet: qué hay detrás de una petición web",
+      "url": "https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the",
+      "source": "ByteByteGo",
+      "summary": "Recorre la capa que casi nadie mira: DNS, cables submarinos, CDN, puntos de intercambio y protocolos de enrutamiento. Sirve para entender por qué una web va lenta o se cae por motivos que no están en tu código.",
+      "tema": "arquitectura"
+    },
+    {
+      "title": "Cómo escribir guías de estilo que sirvan a la vez a agentes de IA y a personas",
+      "url": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too",
+      "source": "Stack Overflow Blog",
+      "summary": "Las guías pensadas solo para humanos se quedan cortas cuando quien programa es un agente: conviene ser más explícito, mostrar patrones con ejemplos y dejar claras las reglas. Aprenderás a redactar convenciones que mejoran tanto las sugerencias de la IA como el trabajo del equipo.",
+      "tema": "ia"
+    },
+    {
+      "title": "Transformaciones afines y homografía: una derivación visual para entenderlas de verdad",
+      "url": "https://towardsdatascience.com/affine-transformations-and-homography-explained",
+      "source": "Towards Data Science",
+      "summary": "Deriva paso a paso desde matrices 2x2 hasta la homografía, con el autovector como pieza clave. Útil si trabajas con visión por computador, gráficos o corrección de perspectiva y prefieres entender la geometría en lugar de copiar fórmulas.",
+      "tema": "datos"
+    },
+    {
+      "title": "De desarrollador móvil a arquitecto: lo que hay que aprender más allá del código",
+      "url": "https://medium.com/@akij.mia/from-mobile-developer-to-software-architect-skills-beyond-coding-b2f15b26b860",
+      "source": "Medium: Software Engineering",
+      "summary": "El salto no consiste en dominar otro framework, sino en ver el sistema completo que hay detrás de un botón: límites entre módulos, decisiones sobre los datos, costes y riesgos. Útil si te planteas un rol con más responsabilidad técnica y quieres saber qué habilidades se valoran de verdad.",
+      "tema": "carrera"
+    }
+  ]
+}
